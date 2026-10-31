@@ -73,6 +73,7 @@ python pipeline/upload_youtube.py --dir pipeline/out/<name> --thumb-only   # サ
 
 ## 場面クリップ（Mac の Codex で生成する方式 = 定期タスクの方法B）
 - クラウド側: 場面絵 push 時に `episodes/scenes/<id>/WANT_CLIPS` を一緒に置く → `origin/clips` の `clips/<id>/DONE` ができるまで待つ（最大30分）→ `clips/<id>/*.mp4` を `episodes/scenes/<id>/` にコピー。
+- 公開済み回のサムネだけ作り直す: `episodes/scenes/<id>/WANT_THUMB` を置くと bot がサムネだけ作って `clips/<id>/thumb.jpg` に push する（クリップは触らない）。取り込みは `git show origin/clips:clips/<id>/thumb.jpg > /tmp/t.jpg && python3 save_thumb.py <id> /tmp/t.jpg` → `upload_youtube.py --dir out/<name> --thumb-only`（out/<name>/ に script.json と youtube.json{video_id} があればよい）。
 - Mac 側はサムネも作る（2026-10-28〜）: クリップの後に Codex で `thumb.jpg`（既存サムネと同じ筆文字＋三人＋場面絵の構図。OPENAI_API_KEY か連携済みの画像生成ツールが要る。無ければスキップ）を作り `clips/<id>/thumb.jpg` として同梱。クラウド側は `python3 save_thumb.py <id> <path>` で `episodes/thumbs/<id>.jpg` に置けば投稿時に使われる。bot は main の未 push コミットを捨てない（`git push origin main` を促すログを出す）。
 - Mac 側: `pipeline/mac/clipbot.sh` を launchd が5分おきに実行（導入は `pipeline/mac/install.sh` を1回）。WANT_CLIPS があり DONE が無いエピソードを見つけたら Codex（Runway 連携）で mp4 を作り、ブランチ `clips` に push。ログ `~/github/mimei-clipbot.log`。
 - mp4 は main には入れない（.gitignore）。clips ブランチだけに置く。

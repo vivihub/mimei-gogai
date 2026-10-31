@@ -51,12 +51,16 @@ git fetch -q origin clips 2>>"$LOG" && git reset -q --hard origin/clips 2>>"$LOG
 
 for d in "$REPO"/pipeline/episodes/scenes/*/; do
   id="$(basename "$d")"
-  [ -f "$d/WANT_CLIPS" ] || continue
-  [ -f "$CLIPS_WT/clips/$id/DONE" ] && { log "$id: already DONE, skip"; continue; }
+  # WANT_CLIPS: クリップ6本（＋サムネ）。WANT_THUMB: サムネだけ作り直す（公開済み回のサムネ差し替え用。clips/<id>/thumb.jpg が無いときだけ）
+  want_clips=0; want_thumb=0
+  [ -f "$d/WANT_CLIPS" ] && [ ! -f "$CLIPS_WT/clips/$id/DONE" ] && want_clips=1
+  [ -f "$d/WANT_THUMB" ] && [ ! -s "$CLIPS_WT/clips/$id/thumb.jpg" ] && want_thumb=1
+  [ "$want_clips" = 1 ] || [ "$want_thumb" = 1 ] || continue
   njpg=$(ls "$d"/*.jpg 2>/dev/null | wc -l | tr -d ' ')
   [ "$njpg" -ge 1 ] || { log "$id: no jpg yet"; continue; }
-  log "$id: start ($njpg jpg)"
+  log "$id: start ($njpg jpg, clips=$want_clips thumb=$want_thumb)"
 
+  if [ "$want_clips" = 1 ]; then
   PROMPT="pipeline/episodes/scenes/$id/ にある hook.jpg, ch1.jpg, ch2.jpg, ch3.jpg, ch4.jpg, ch5.jpg（1920x1080）を Runway の image-to-video（gen4_turbo）で各10秒・1280x720（ratio 1280:720）の mp4 にして、同じフォルダに同名（hook.mp4, ch1.mp4, …, ch5.mp4）で保存してください。プロンプトは pipeline/episodes/$id.json の \"scenes\"[key] の英文 ＋（あれば）\"motion\"[key] の英文（その場面固有の動きの指示）＋ pipeline/gen_scene_video.py の MOTION 定数の文（Clear, smooth, continuous motion … no violent shaking.）を順につないだもの。動きははっきり見える量で（霧が流れる・光が揺れる・雲が動く・カメラがゆっくり寄る）。Runway の API キーが環境変数 RUNWAYML_API_SECRET にあるなら pipeline ディレクトリで python3 gen_scene_video.py $id を実行するだけでよい（runwayml パッケージが無ければ pip3 install runwayml pillow）。無い場合は連携済みの Runway ツールで1枚ずつ生成してダウンロードする。6本できたら ls -la pipeline/episodes/scenes/$id/*.mp4 を出力して終了。git へのコミットや push はしない。"
 
   # codex 0.128+ では --full-auto が廃止。書き込みは作業フォルダ内のみ、承認なし、ネット許可（Runway 呼び出しと mp4 DL に必要）
@@ -74,6 +78,7 @@ for d in "$REPO"/pipeline/episodes/scenes/*/; do
     if [ "$n" -lt 3 ]; then log "$id: codex failed quickly (attempt $n/3). Will retry next run"; continue; fi
     log "$id: codex failed 3 times, giving up (DONE with no clips)"
   fi
+  fi   # want_clips
 
   # サムネ（ChatGPT 画像生成と同じ路線を Codex で。できなければスキップ＝クラウド側は自動サムネ）
   if [ ! -s "$d/thumb.jpg" ]; then
@@ -88,6 +93,11 @@ for d in "$REPO"/pipeline/episodes/scenes/*/; do
   # 検品してから clips ブランチへ
   mkdir -p "$CLIPS_WT/clips/$id"
   if [ -s "$d/thumb.jpg" ]; then cp -f "$d/thumb.jpg" "$CLIPS_WT/clips/$id/thumb.jpg" && log "$id: thumb.jpg attached"; else log "$id: no thumb.jpg (cloud will use the auto thumbnail)"; fi
+  if [ "$want_clips" != 1 ]; then   # サムネだけの依頼: DONE は触らず thumb.jpg だけ push
+    (cd "$CLIPS_WT" && git add "clips/$id" && git commit -qm "thumb: $id" && git push -q origin clips) >> "$LOG" 2>&1 \
+      && log "$id: pushed thumb.jpg" || log "$id: thumb push failed (or nothing to push)"
+    continue
+  fi
   ok=""
   for k in hook ch1 ch2 ch3 ch4 ch5; do
     f="$d/$k.mp4"
