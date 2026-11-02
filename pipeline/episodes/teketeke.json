@@ -1,0 +1,359 @@
+{
+  "id": "teketeke",
+  "title": "テケテケ",
+  "subtitle": "踏切の事故は確認できない。名前が先に走った",
+  "thumb_text": "踏切の事故は／あったのか？",
+  "category": "未明ダイブ",
+  "summary": "上半身だけで、テケテケと音を立てて追ってくる怪異。「冬の北海道で女子高生が列車に轢かれた」という由来は本当なのか。1980年ごろの沖縄の語り、1972年の「カシマさん」、各地の「パタパタさん」「コトコトさん」、1935年の新聞記事、そして90年代の学校の怪談ブーム。研究者と作家の調査をもとに、テケテケを部品ごとに分解します。",
+  "sources": [
+    "朝里樹「上半身だけの怪異「テケテケ」はどこで生まれたのか？／学校の怪談」webムー 2024 https://web-mu.jp/history/44674/",
+    "Wikipedia「テケテケ」 https://ja.wikipedia.org/wiki/テケテケ",
+    "Wikipedia「カシマさん」 https://ja.wikipedia.org/wiki/カシマさん",
+    "都市伝説ラボ「テケテケとは何か？起源・類話・なぜ語り継がれるのか徹底解説」 https://www.toshidensetsu-labo.net/teketeke-truth-analysis/",
+    "taraiochi「都市伝説・テケテケとカシマさんの元ネタを探してみました！」note https://note.com/taraiochi/n/n59bcf063703b",
+    "松山ひろし「かしまさん関連年表」現代奇談 http://go_raptor.tripod.com/history.htm",
+    "瑣事加減「鉄道人身事故の怪異（2）」はてなブログ 2014-04-21 https://samatsutei.hatenablog.com/entry/20140421/1398091189",
+    "zozozo.jp「【シリーズ・都市伝説】下半身を失った亡霊「テケテケ」」 https://zozozo.jp/rumor/urban-legend-8",
+    "Wikipedia (en)「Teke Teke」 https://en.wikipedia.org/wiki/Teke_Teke",
+    "Wikipedia (en)「Teketeke (film)」 https://en.wikipedia.org/wiki/Teketeke_(film)",
+    "Wikipedia (en)「School Ghost Stories」 https://en.wikipedia.org/wiki/School_Ghost_Stories"
+  ],
+  "scenes": {
+    "hook": "A snowbound railway crossing at night in northern Japan, the crossing gate lowered, red warning lights blinking, frozen rails glinting, blowing snow, a single sodium lamp, dark pine trees behind. No people.",
+    "ch1": "An empty school corridor at dusk, long windows on one side letting in dim orange-purple light, rows of shoe lockers, a wet floor reflecting the light, a distant stairwell in shadow. No people, no readable text.",
+    "ch2": "A quiet subtropical park at night in Okinawa, a parked old sedan under a humming sodium streetlight, palm trees and banyan roots, humid haze, a concrete bench, the sea faintly beyond. No people.",
+    "ch3": "A dim 1970s Japanese living room, tatami floor, a black rotary-dial telephone on a low table, a stack of weekly magazines and an unopened letter beside it, a paper lampshade glowing, a window with rain outside. No readable text, no people.",
+    "ch4": "A detective's desk at night with a yellowed old newspaper, a magnifying glass, a brass desk lamp, a thermometer, a small model railway crossing signal, snow falling outside the window behind. No readable text, no people.",
+    "ch5": "A pedestrian overpass at night over a wet city road, sodium lamps, puddles reflecting neon, blank movie poster frames on a wall below, a glowing shop window, rain. No people, no readable text."
+  },
+  "motion": {
+    "hook": "Blowing snow streams across the crossing toward the camera; the red warning lights blink in rhythm; the crossing gate trembles in the wind; the camera slowly pushes in along the rails.",
+    "ch1": "Dust motes drift in the window light; the light on the wet floor slowly shifts; a curtain sways; the camera drifts slowly down the corridor.",
+    "ch2": "Humid haze drifts under the streetlight; the sodium lamp flickers; palm fronds sway in a slow breeze; the camera slowly pushes in toward the parked car.",
+    "ch3": "Rain streaks down the window; the paper lamp glow pulses softly; shadows sway on the tatami; the camera slowly pushes in toward the telephone.",
+    "ch4": "Snow falls outside the window; the desk lamp flickers; the signal lamp on the model crossing blinks red; the camera slowly pushes in toward the newspaper.",
+    "ch5": "Rain falls and ripples the puddles; neon reflections shimmer; the shop window light flickers; the camera slowly pulls back along the overpass."
+  },
+  "lines": [
+    {
+      "c": "mimei",
+      "bgm": "ominous",
+      "scene": "hook",
+      "telop": "北海道の踏切",
+      "t": "雪の踏切。遮断機の向こうで、何かが這う。",
+      "fx": "fog,pulse"
+    },
+    {
+      "c": "mimei",
+      "bgm": "ominous",
+      "t": "上半身だけ。両肘で地面を叩き、テケテケ、テケテケと音を立てて、時速百キロで追ってくる。"
+    },
+    {
+      "c": "hasu",
+      "bgm": "ominous",
+      "t": "……足は……どこ……",
+      "fx": "flash"
+    },
+    {
+      "c": "mimei",
+      "bgm": "normal",
+      "telop": "事故は確認できない",
+      "t": "先に結論。テケテケの元になった踏切事故は、確認できない。先にあったのは、上半身だけの怪異という型と、1972年のカシマさん。テケテケは、各地の話に九十年代が貼った名札です。",
+      "fx": "zoom"
+    },
+    {
+      "c": "mimei",
+      "bgm": "normal",
+      "scene": "",
+      "t": "未明新聞のミメイです。今日は「テケテケ」を部品ごとに分解します。"
+    },
+    {
+      "c": "mimei",
+      "bgm": "normal",
+      "chapter": "噂の中身：上半身・鎌・三日",
+      "scene": "ch1",
+      "telop": "時速100km",
+      "t": "第一面。まず噂の中身です。夜道や学校に、上半身だけの女が現れる。両肘か両手で地面を叩き、テケテケと音を立てて走る。速さは時速百キロとも、百五十キロとも言われる。",
+      "fx": "dark"
+    },
+    {
+      "c": "mimei",
+      "bgm": "normal",
+      "t": "追いつかれると、鎌で腰から真っ二つにされる。自分と同じ姿にする、という理屈です。語り手によっては、足を奪う、下半身を探している、という形にもなる。"
+    },
+    {
+      "c": "mimei",
+      "bgm": "normal",
+      "t": "呼び名の由来は、両腕で移動するときの音とされる。姿は女子高生が定番ですが、少年や老婆、兵隊として語る地域もある。姿より先に、音が決まっている怪異です。"
+    },
+    {
+      "c": "yomi",
+      "bgm": "normal",
+      "t": "聞いた人のところにも来る、ってやつですよね。"
+    },
+    {
+      "c": "mimei",
+      "bgm": "normal",
+      "telop": "三日以内",
+      "t": "そう。この話を聞いた者のところに三日以内に現れる、という後半が付く。助かる方法もある。呪文を唱える、十人に話す、など諸説。前半が事故の由来、後半が連鎖。この二段構えが噂の基本形です。"
+    },
+    {
+      "c": "mimei",
+      "bgm": "normal",
+      "t": "由来の部分はこう語られる。冬の北海道。遮断機の下りた踏切を渡った女子高生が列車にはねられ、体が上下に分かれた。寒さで傷口が凍り、すぐには死ななかった。",
+      "fx": "shake"
+    },
+    {
+      "c": "mimei",
+      "bgm": "normal",
+      "t": "助けを求めたが、駅員はブルーシートをかけて放置し、しばらくして息絶えた。見捨てられた恨みで人を襲う。これが、今いちばん広まっている前日譚です。",
+      "fx": "red"
+    },
+    {
+      "c": "hasu",
+      "bgm": "ominous",
+      "t": "……凍ったのは……傷口だけ……？"
+    },
+    {
+      "c": "mimei",
+      "bgm": "normal",
+      "chapter": "初出と広まり方：沖縄と、学校の怪談",
+      "scene": "ch2",
+      "telop": "1980年ごろ 沖縄",
+      "t": "第二面。この話はいつ、どこから始まったのか。作家の朝里樹さんが整理しています。松山ひろしさんの著書『呪いの都市伝説 カシマさんを追う』は、沖縄県が発祥の可能性が高いとする。",
+      "fx": "fog"
+    },
+    {
+      "c": "mimei",
+      "bgm": "normal",
+      "t": "1980年ごろの語りとして、こんな話がある。公園で遊んでいると、停めた車の屋根に頬杖をついた少年がいる。近づくと上半身だけで、テケテケ、と寄ってくる。沖縄方言のイントネーションで語られたという。"
+    },
+    {
+      "c": "yomi",
+      "bgm": "normal",
+      "t": "北海道じゃなくて、沖縄なんですか？"
+    },
+    {
+      "c": "mimei",
+      "bgm": "normal",
+      "t": "少なくとも初期の記録は南に多い。『学校の怪談13』という投稿集には、テケテケと名付けられた上半身の怪異が、初期には沖縄に非常に多かったとある。ただし投稿者の記憶に基づく話で、一次資料とは呼べません。",
+      "fx": ""
+    },
+    {
+      "c": "mimei",
+      "bgm": "normal",
+      "telop": "1996年",
+      "t": "活字で確認できる早い例は、1990年代半ば。常光徹さんの『みんなの学校の怪談』が1996年とされる。つまり口で語られていた期間が先に十数年あり、本になったのは学校の怪談ブームのさなかです。"
+    },
+    {
+      "c": "mimei",
+      "bgm": "normal",
+      "t": "1990年に講談社KK文庫の『学校の怪談』シリーズが始まり、映画やドラマが続く。子どもが怪談を出版社に投稿し、本がまた学校に戻る。この往復の中で、テケテケという名前は全国共通になっていった。"
+    },
+    {
+      "c": "yomi",
+      "bgm": "normal",
+      "t": "投稿が本になって、本がまた学校に戻る……。"
+    },
+    {
+      "c": "mimei",
+      "bgm": "normal",
+      "t": "そう。民俗学者の常光さんは、学校という制度が強いる緊張の「解消と冷却」が怪談を生む、と指摘しているとされる。通学路、踏切、夜、ひとり。テケテケの舞台は、その緊張の地図そのものです。"
+    },
+    {
+      "c": "hasu",
+      "bgm": "ominous",
+      "t": "……名前が……先に……走った……"
+    },
+    {
+      "c": "mimei",
+      "bgm": "normal",
+      "chapter": "古い部品：カシマさんと、這う上半身",
+      "scene": "ch3",
+      "telop": "1972年",
+      "t": "第三面。古い部品を探します。上半身だけの怪異には、先輩がいる。カシマさんです。怪談研究家の吉田悠軌さんや松山さんの調査で、1972年までさかのぼれる。",
+      "fx": "dark"
+    },
+    {
+      "c": "mimei",
+      "bgm": "normal",
+      "t": "1972年8月の『平凡パンチ』が、札幌の中学生から広まった噂として「化神魔」を紹介している。下半身のない妖怪で、三日以内に五人に伝えないと来る。幸運の手紙の口コミ版だ、と記事は書いていた。"
+    },
+    {
+      "c": "mimei",
+      "bgm": "normal",
+      "telop": "脚いるか？",
+      "t": "同じ年の10月、朝日新聞の新潟版も糸魚川の「カシマ」を報じている。こちらは顔の半分が焼けただれ、右足がない。問いかけは「脚いるか」。答えを間違えると、体の一部を奪われる。"
+    },
+    {
+      "c": "yomi",
+      "bgm": "normal",
+      "t": "出てくる条件も、問答も、テケテケにそっくりですね。"
+    },
+    {
+      "c": "mimei",
+      "bgm": "normal",
+      "t": "そう。聞いた者のところへ来る、足を奪う、下半身がない。テケテケの後半は、ほぼカシマさんの型です。朝里さんも、カシマさんの影響がうかがえると書いている。ただし経路を示す資料はない。"
+    },
+    {
+      "c": "mimei",
+      "bgm": "normal",
+      "telop": "パタパタさん",
+      "t": "そしてテケテケという名前が付く前から、同じ型の怪異は各地にいた。鹿児島の「パタパタさん」、滋賀の「コトコトさん」、神奈川の「カタカタ」。みんな擬音です。老人や男の姿で語られることも多かった。",
+      "fx": "pulse"
+    },
+    {
+      "c": "mimei",
+      "bgm": "normal",
+      "t": "さらに古い層もある。松山さんの年表には、1945年5月の東京の空襲で下半身を失った女性が、しばらく上半身だけで這ったという話が、戦時中の流言として載っている。這う上半身は、戦争の記憶から来た部品かもしれない。"
+    },
+    {
+      "c": "hasu",
+      "bgm": "ominous",
+      "t": "……這う音は……昔から……"
+    },
+    {
+      "c": "mimei",
+      "bgm": "normal",
+      "chapter": "決め手：踏切事故は本当にあったか",
+      "scene": "ch4",
+      "telop": "凍って止血？",
+      "t": "第四面。決め手の検証です。北海道の踏切事故は、確認できるのか。まず医学的な指摘。寒さで血管が凍って止血される、という説明は現実には起こりにくいとされる。列車で上下に切断されて意識が残ることも、まずない。",
+      "fx": "snow"
+    },
+    {
+      "c": "mimei",
+      "bgm": "normal",
+      "t": "次に記録。特定の事故を示す一次資料は、見つかっていない。室蘭の踏切、という具体的な地名が付く語りもありますが、これも出典のない話です。"
+    },
+    {
+      "c": "yomi",
+      "bgm": "normal",
+      "t": "じゃあ、事故の話はどこから来たんですか？"
+    },
+    {
+      "c": "mimei",
+      "bgm": "normal",
+      "telop": "踏切事故伝説",
+      "t": "朝里さんは、この踏切事故の怪談はもともと別の都市伝説だった、と指摘している。松山さんの本では「踏切事故伝説」として別に追われていて、1980年の北海道の例では、少女はしゃべるだけで追ってこない。",
+      "fx": ""
+    },
+    {
+      "c": "mimei",
+      "bgm": "normal",
+      "t": "上半身が追いかけてくる形が確認されるのは、1985年の福岡の例から、と松山さんの年表にはある。つまり事故の話と、這う怪異の話は、別々に育ってから合流した可能性が高い。"
+    },
+    {
+      "c": "mimei",
+      "bgm": "normal",
+      "telop": "1935年 赤羽駅",
+      "t": "ただし、元になりそうな現実はある。松山さんが引くのは1935年5月31日の東京朝日新聞。東北本線の赤羽駅付近で、両足を切断された女性が四時間あまり生きていた、という記事です。",
+      "fx": "shake"
+    },
+    {
+      "c": "mimei",
+      "bgm": "normal",
+      "t": "切られてもすぐには死なない、という恐怖は、作り話ではなく、こういう記事の記憶から来ている可能性がある。ただし、そこから特定の少女の事故を導くことはできない。確認できる、と、できない、の線はここです。"
+    },
+    {
+      "c": "hasu",
+      "bgm": "ominous",
+      "t": "……四時間……誰も……来なかった……"
+    },
+    {
+      "c": "mimei",
+      "bgm": "normal",
+      "chapter": "その後：ぬ〜べ〜、映画、カツカツさん",
+      "scene": "ch5",
+      "telop": "1990年代",
+      "t": "第五面。その後です。テケテケは九十年代のメディアで一気に顔を持った。『地獄先生ぬ〜べ〜』には「てけてけの怪の巻」がある。三日以内に忘れないと現れる、という触れ込みで読者を震えさせた。",
+      "fx": "rain"
+    },
+    {
+      "c": "mimei",
+      "bgm": "normal",
+      "t": "1995年から1999年には、東宝の映画『学校の怪談』が夏休みに4作続く。花子さん、口裂け女と並ぶ学校の怪談の顔ぶれの中に、テケテケは定席を得た。"
+    },
+    {
+      "c": "yomi",
+      "bgm": "normal",
+      "t": "単独の映画にもなりましたよね、確か。"
+    },
+    {
+      "c": "mimei",
+      "bgm": "normal",
+      "telop": "2009年3月21日",
+      "t": "2009年3月21日、白石晃士監督の映画『テケテケ』が公開。主演は大島優子さん。歩道橋で振り返った者を追う怪異を描き、同じ年に『テケテケ2』も作られた。2021年にはSteamでホラーゲームも出ている。",
+      "fx": ""
+    },
+    {
+      "c": "mimei",
+      "bgm": "normal",
+      "t": "面白いのは派生です。朝里さんによると、九十年代以降のテケテケは性別も年齢も、人間かどうかも多様になり、失われた下半身のほうが怪異化した「カツカツさん」まで現れた。上半身が走れば、下半身も走る。"
+    },
+    {
+      "c": "mimei",
+      "bgm": "normal",
+      "t": "海外にも渡った。英語圏の百科事典やホラー事典では、テケテケは日本を代表する怪談として紹介され、カシマレイコと並べて語られる。輸出される頃には、北海道の踏切が公式の由来の席に座っていた。"
+    },
+    {
+      "c": "hasu",
+      "bgm": "ominous",
+      "t": "……下半身は……まだ……探してる……"
+    },
+    {
+      "c": "mimei",
+      "bgm": "normal",
+      "chapter": "まとめ：一般化できる条件",
+      "scene": "",
+      "telop": "三つの条件",
+      "t": "第六面。テケテケから取り出せる条件を三つ。一つ、名前が擬音であること。パタパタ、コトコト、カタカタ。音の名前は地域を越えて覚えやすく、どの話にも貼れる。",
+      "fx": ""
+    },
+    {
+      "c": "mimei",
+      "bgm": "normal",
+      "t": "二つ、先に「型」があること。聞いた者のところへ来る、足を奪う。1972年のカシマさんが作った型に、新しい名前が乗った。型が古いほど、新顔はすぐ馴染む。"
+    },
+    {
+      "c": "mimei",
+      "bgm": "normal",
+      "t": "三つ、由来が後から付くこと。沖縄の少年、空襲の女、踏切の少女。語り手は怖い理由を欲しがるので、いちばん具体的な事故の話が、やがて公式の由来の席に座る。"
+    },
+    {
+      "c": "yomi",
+      "bgm": "normal",
+      "t": "結局、テケテケって誰なんでしょう。"
+    },
+    {
+      "c": "mimei",
+      "bgm": "normal",
+      "t": "誰でもない、が答えです。沖縄の少年でも、北海道の女子高生でもない。各地で別々に語られた上半身の怪異に、九十年代の子どもと出版社が共同で付けた名札。それがテケテケです。"
+    },
+    {
+      "c": "mimei",
+      "bgm": "ending",
+      "t": "今日の結論。テケテケの元になった踏切事故は確認できない。先にあったのは、上半身だけの怪異という型と、1972年のカシマさん。名前が先に走り、由来は後から追いついた。"
+    },
+    {
+      "c": "mimei",
+      "bgm": "ending",
+      "t": "踏切を渡るとき、後ろから音がしても振り返らなくていい。それはたぶん、三十年ぶんの語り手の足音です。"
+    },
+    {
+      "c": "mimei",
+      "bgm": "ending",
+      "t": "次回は「件」。人の顔に牛の体を持つ予言獣。江戸の瓦版から戦時中の噂、小松左京の小説まで、予言はなぜ牛から生まれるのかを分解します。"
+    },
+    {
+      "c": "yomi",
+      "bgm": "ending",
+      "t": "……選ばれたのは、あなたです。チャンネル登録、お願いします。"
+    },
+    {
+      "c": "hasu",
+      "bgm": "ending",
+      "t": "……テケ……テケ……後ろ……"
+    }
+  ]
+}
