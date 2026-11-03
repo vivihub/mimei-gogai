@@ -1,0 +1,353 @@
+{
+  "id": "kudan",
+  "title": "件（くだん）",
+  "subtitle": "予言獣は、飢饉のたびに刷られたお守りだった",
+  "thumb_text": "なぜ三日で／死ぬのか？",
+  "category": "未明ダイブ",
+  "summary": "人の顔に牛の体。生まれてすぐ人の言葉で豊作や疫病、戦争を予言し、三日で死ぬという獣「件」。1819年の武士の日記、天保の飢饉のさなかに刷られた1836年の瓦版、明治の新聞と見世物小屋、小豆飯を食べれば空襲を免れるという1945年の噂、内田百閒と小松左京の小説、西宮の牛女まで。件はなぜ必ず死ぬのか、予言はなぜ必ず当たるのかを、研究者の指摘をもとに部品ごとに分解します。",
+  "sources": [
+    "Wikipedia「件」 https://ja.wikipedia.org/wiki/件",
+    "Wikipedia (en)「Kudan (yōkai)」 https://en.wikipedia.org/wiki/Kudan_(yōkai)",
+    "学術文庫＆選書メチエ編集部「吉か凶か？ 未来を告げる予言獣・件（くだん）の出現に大騒ぎする日本人」現代ビジネス（講談社） 2023-03-16 https://gendai.media/articles/-/107261",
+    "yokai.jp「Kudan」 https://yokai.jp/en/yokai/kudan",
+    "Matthew Meyer「Kudan」yokai.com https://matthewmeyer.net/?p=33403",
+    "VG+「小松左京「くだんのはは」が初の舞台化 8月19日より神戸で公演」 2023 https://virtualgorillaplus.com/play/kudan-no-haha-play/",
+    "VG+「小松左京「くだんのはは」がYouTubeチャンネル オカルトエンタメ大学に登場！」 https://virtualgorillaplus.com/topic/kudan-no-haha-okaruto-entame/",
+    "竹本拓也・村上貴浩「狙われた理由（4）阪神空襲と米軍文書 西宮－御影業火に包む」神戸新聞NEXT 2021-08-21 https://www.kobe-np.co.jp/news/hanshin/202108/0014608753.shtml"
+  ],
+  "scenes": {
+    "hook": "Inside an old Japanese cattle barn at night in the mountains of Tango, a single hanging paper lantern, straw on the floor, rough wooden posts and beams, a paper charm pinned to a post, deep snow visible through the half-open door, cold breath of mist. No animals, no people, no readable text.",
+    "ch1": "An Edo-period woodblock print shop at night: carved wooden printing blocks, ink dishes, brushes, stacks of freshly printed sheets hung to dry on strings, a candle flame, paper screens, shadows on the wall. No people, no readable text.",
+    "ch2": "A famine-stricken mountain village in Tango in deep winter: thatched farmhouse roofs heavy with snow, empty terraced rice fields, a low mountain looming behind, one faint lantern glow in a window, bare trees, grey-purple sky. No people, no text.",
+    "ch3": "A misty alpine trail on Mount Tateyama at dawn: jagged rocks, stone cairns, a woven herb-gatherer's basket left on a boulder, thin cloud drifting below, pale amber light breaking over the ridge, alpine flowers. No people, no text.",
+    "ch4": "A wartime Japanese kitchen in 1945 at night: a low wooden table with a clay pot of red bean rice and a lacquer bowl, blackout curtain over the window with a sliver of night sky, an old radio, a single candle, a thread wound around a chopstick rest. No people, no text.",
+    "ch5": "An old Western-style mansion in the hills above Kobe at dusk in summer: overgrown garden, iron gate, closed shutters, one upstairs window dimly lit, humid haze, distant city lights and the sea far below, cicada-season sky. No people, no text."
+  },
+  "motion": {
+    "hook": "The paper lantern sways slowly and its flame flickers; cold mist drifts in through the half-open door; snow blows past the doorway; the camera slowly pushes in toward the pinned charm.",
+    "ch1": "The candle flame flickers and shadows sway on the wall; the hanging printed sheets stir gently in a draft; ink glistens; the camera slowly drifts along the drying sheets.",
+    "ch2": "Snow falls steadily over the rooftops; the lantern glow in the window pulses softly; low cloud slides across the mountain; the camera slowly pushes in toward the village.",
+    "ch3": "Mist flows across the rocks and down the slope; the dawn light brightens slowly over the ridge; cloud drifts below the trail; the camera slowly rises along the path.",
+    "ch4": "The candle flame flickers; steam rises faintly from the pot; the blackout curtain sways; a searchlight beam sweeps slowly across the sliver of sky; the camera slowly pushes in toward the table.",
+    "ch5": "Humid haze drifts across the garden; the upstairs window light flickers; leaves sway in a slow breeze; distant city lights shimmer; the camera slowly pushes in toward the lit window."
+  },
+  "lines": [
+    {
+      "c": "mimei",
+      "bgm": "ominous",
+      "scene": "hook",
+      "telop": "丹後国 倉橋山",
+      "t": "雪の夜。牛小屋で、仔牛が人の言葉を話す。",
+      "fx": "fog,pulse"
+    },
+    {
+      "c": "mimei",
+      "bgm": "ominous",
+      "t": "人の顔、牛の体。これから豊作が続く、と告げて、三日で死んだ。件、と書いて、くだん。"
+    },
+    {
+      "c": "hasu",
+      "bgm": "ominous",
+      "t": "……三日で……死ぬ……",
+      "fx": "flash"
+    },
+    {
+      "c": "mimei",
+      "bgm": "normal",
+      "telop": "検証できない",
+      "t": "先に結論。件が三日で死ぬのは、予言を確かめさせないためです。件は牛ではなく、飢饉と疫病のたびに刷られたお守り付きのニュース。語るたびに死に、当たったときだけ思い出される獣です。",
+      "fx": "zoom"
+    },
+    {
+      "c": "mimei",
+      "bgm": "normal",
+      "scene": "",
+      "t": "未明新聞のミメイです。今日は「件」を部品ごとに分解します。"
+    },
+    {
+      "c": "mimei",
+      "bgm": "normal",
+      "chapter": "噂の中身：人面牛身と、三日の命",
+      "scene": "ch1",
+      "telop": "人面牛身",
+      "t": "第一面。まず噂の中身です。件は牛から生まれる。顔は人、体は牛。生まれてすぐ人の言葉を話し、豊作か凶作か、疫病か、戦争かを予言する。そして数日のうちに死ぬ。",
+      "fx": "dark"
+    },
+    {
+      "c": "mimei",
+      "bgm": "normal",
+      "t": "予言は必ず当たるとされる。だから件の絵を貼っておけば家が栄え、厄を避けられる。瓦版はそう書いて、絵をお守りとして売った。名前の由来は字の形です。人と牛を並べて、件。"
+    },
+    {
+      "c": "yomi",
+      "bgm": "normal",
+      "t": "証文の最後に書く「件の如し」って、この件ですよね？"
+    },
+    {
+      "c": "mimei",
+      "bgm": "normal",
+      "telop": "件の如し",
+      "t": "西日本では長くそう説明されてきた。件は嘘をつかないから、証文の末尾に「件の如し」と書く、と。ただしこれは後で検証します。先に言うと、俗説です。"
+    },
+    {
+      "c": "mimei",
+      "bgm": "normal",
+      "t": "姿にも幅がある。標準は人面牛身ですが、越中立山のクタベは長い髪の女の顔や老人の顔で、牛らしさが薄い。逆に牛の顔に人の体という形もあって、これは後で出てくる牛女につながる。"
+    },
+    {
+      "c": "mimei",
+      "bgm": "normal",
+      "t": "共通するのは三つ。牛から生まれる、人の言葉で未来を言う、すぐ死ぬ。この三つ目が、今日の主役です。",
+      "fx": "pulse"
+    },
+    {
+      "c": "hasu",
+      "bgm": "ominous",
+      "t": "……死んだら……誰が……確かめる……"
+    },
+    {
+      "c": "mimei",
+      "bgm": "normal",
+      "chapter": "初出：武士の日記と、飢饉の瓦版",
+      "scene": "ch2",
+      "telop": "1819年 上関",
+      "t": "第二面。いつから語られているのか。確認できる早い記録は、文政2年、1819年。周防国上関の武士の日記『密局日乗』に、民家の牛から人面牛身の仔牛が生まれ、自ら件と名乗ったとある。",
+      "fx": "snow"
+    },
+    {
+      "c": "mimei",
+      "bgm": "normal",
+      "t": "その仔牛は、七年豊作が続き、八年目に兵乱が起こると予言したという。日記の書き手は噂を書き留めただけで、見たわけではない。それでも、件の型はこのときすでに完成している。"
+    },
+    {
+      "c": "mimei",
+      "bgm": "normal",
+      "telop": "天保7年 瓦版",
+      "t": "決定的なのは天保7年、1836年12月の瓦版です。丹後国与謝郡の倉橋山に件が現れ、数年の豊作を告げた。絵を貼れば家内繁盛、厄除け。これが現存する最古級の件の印刷物とされる。"
+    },
+    {
+      "c": "yomi",
+      "bgm": "normal",
+      "t": "1836年って、天保の飢饉の真っ最中じゃないですか。"
+    },
+    {
+      "c": "mimei",
+      "bgm": "normal",
+      "t": "そこが要です。飢饉の底で、来年から豊作だ、と言う獣の絵が売られた。研究では、この瓦版は希望を配る護符だったと見られている。件は、飢えた村に刷られた吉報だった。",
+      "fx": ""
+    },
+    {
+      "c": "mimei",
+      "bgm": "normal",
+      "telop": "三日で死ぬ",
+      "t": "慶応3年、1867年の錦絵「件獣之写真」では、件は生まれて三日で死ぬと明記される。明治になると新聞が引き継ぐ。1909年の名古屋新聞は、五島列島で人面の仔牛が日露戦争を予言し、31日目に死んだと報じた。"
+    },
+    {
+      "c": "mimei",
+      "bgm": "normal",
+      "t": "その剥製は長崎の博物館に並んだとされるが、館は閉じ、行方は分からない。見世物小屋には件のミイラが登場し、2004年には作家の木原浩勝さんが、群馬の興行師の息子からそのひとつを譲り受けている。"
+    },
+    {
+      "c": "hasu",
+      "bgm": "ominous",
+      "t": "……ミイラは……まだ……話す……？"
+    },
+    {
+      "c": "mimei",
+      "bgm": "normal",
+      "chapter": "古い部品：白澤と、奇形の仔牛",
+      "scene": "ch3",
+      "telop": "白澤",
+      "t": "第三面。古い部品を探します。社会学者の佐藤健二さんは1993年の論文で、件の図像は中国伝来の瑞獣、白澤に由来すると指摘した。人面で、体に目を持つ獣。江戸では白澤の絵が魔除けの札として配られていた。",
+      "fx": "fog"
+    },
+    {
+      "c": "mimei",
+      "bgm": "normal",
+      "t": "もうひとつの先輩がクタベ。文政10年、1827年ごろ、越中立山に現れたとされる。数年のうちに名も知れぬ病が流行るが、この絵を一度見れば免れる。豊作は言わない。疫病だけを告げる獣です。"
+    },
+    {
+      "c": "yomi",
+      "bgm": "normal",
+      "t": "絵を見れば助かる、って、アマビエと同じ売り方ですね。"
+    },
+    {
+      "c": "mimei",
+      "bgm": "normal",
+      "t": "そう。江戸後期には神社姫、アマビコ、アマビエと、予言して絵で守る「予言獣」が次々に刷られた。当時の随筆には、クタベは流行中の神社姫をまねて作られた、と書くものもある。件はこの商品群のひとつです。",
+      "fx": ""
+    },
+    {
+      "c": "mimei",
+      "bgm": "normal",
+      "telop": "アカバネ病",
+      "t": "そして現実の部品。人の顔に見える奇形の仔牛は、アカバネ病などで実際に生まれることがある。農家がそれを見て、件が生まれた、と語り出した可能性が指摘されている。ミイラの中身も、こうした仔牛だったのかもしれない。"
+    },
+    {
+      "c": "mimei",
+      "bgm": "normal",
+      "t": "整理すると、絵の型は白澤から、売り方は予言獣の流行から、体は奇形の仔牛から。件は三つの部品を、飢饉の年に組み立てた獣です。"
+    },
+    {
+      "c": "hasu",
+      "bgm": "ominous",
+      "t": "……組み立てたのは……誰……"
+    },
+    {
+      "c": "mimei",
+      "bgm": "normal",
+      "chapter": "決め手：小豆飯と、外れない予言",
+      "scene": "ch4",
+      "telop": "1930年 香川",
+      "t": "第四面。決め手です。件の予言はなぜ外れないのか。昭和に入ると件は戦争を語り始める。1930年ごろ、香川県で、大戦争があって勝つが疫病が流行る、三日以内に小豆飯を食べ手首に糸を結べば助かる、という噂が立った。",
+      "fx": "dark,pulse"
+    },
+    {
+      "c": "mimei",
+      "bgm": "normal",
+      "t": "1932年には長崎の平戸で件が生まれたという噂が広まり、民俗学者の桜田勝徳さんが採取している。1933年には長野県で、小学生が小豆飯を弁当に詰めて登校した。噂は学校を通って走った。"
+    },
+    {
+      "c": "mimei",
+      "bgm": "normal",
+      "t": "合言葉は短い。三日以内、小豆飯、手首に糸。昭和の件は、学校の教室を走れる長さに削られていた。合言葉が短いほど、噂は速い。"
+    },
+    {
+      "c": "yomi",
+      "bgm": "normal",
+      "t": "小豆飯って、昔のお祝いのごはんですよね。それで助かるんですか。"
+    },
+    {
+      "c": "mimei",
+      "bgm": "normal",
+      "telop": "1945年春 神戸",
+      "t": "助かる、と信じたい人がいた。1945年春、神戸に件が生まれ、三日以内に小豆飯かおはぎを食べた者は空襲を免れると言った、という噂が愛媛の松山まで届いている。その年の8月6日、西宮はB29、255機の焼夷弾で焼かれた。",
+      "fx": "shake,flash"
+    },
+    {
+      "c": "mimei",
+      "bgm": "normal",
+      "t": "噂は海も越えた。1944年、ブラジルの日系移民の間で、人の頭に獣の体の「件子」が生まれ、今年中に枢軸側の勝利で戦争が終わると予言した、という話が広まった。研究ではこれが、戦後の「勝ち組」の芽だったと見られている。"
+    },
+    {
+      "c": "mimei",
+      "bgm": "normal",
+      "telop": "外れない仕組み",
+      "t": "ここで仕組みが見える。件は必ず死ぬので、本人に確かめられない。予言は豊作か凶作か、病か戦争か。数年のうちにどれかは起こる。当たれば件のおかげ、外れれば忘れる。外れない予言とは、検証されない予言のことです。",
+      "fx": "red"
+    },
+    {
+      "c": "mimei",
+      "bgm": "normal",
+      "t": "「件の如し」も同じ。この決まり文句は平安時代の『枕草子』にすでにあり、件の獣が現れる江戸後期より八百年ほど古い。獣が証文の保証人になったのではなく、証文の言葉が獣に正直さを貸した。民間語源です。",
+      "fx": ""
+    },
+    {
+      "c": "hasu",
+      "bgm": "ominous",
+      "t": "……小豆飯……食べた人も……焼けた……"
+    },
+    {
+      "c": "mimei",
+      "bgm": "normal",
+      "chapter": "その後：百閒、左京、牛女",
+      "scene": "ch5",
+      "telop": "1921年 内田百閒",
+      "t": "第五面。その後です。件は文学に入った。1921年、内田百閒の短編「件」。語り手は自分が件になっていることに気づき、三日のうちに予言を求める群衆に囲まれる。何も言えないまま、三日が過ぎる話です。",
+      "fx": "fog"
+    },
+    {
+      "c": "mimei",
+      "bgm": "normal",
+      "t": "その二年前、1919年には小川未明が「牛女」を書いている。そして1968年、小松左京が『話の特集』に「くだんのはは」を発表した。空襲の続く兵庫の屋敷に疎開した中学生が、奥の部屋の何かに気づく。"
+    },
+    {
+      "c": "yomi",
+      "bgm": "normal",
+      "t": "小松左京って、神戸の空襲を実際に経験してるんですよね。"
+    },
+    {
+      "c": "mimei",
+      "bgm": "normal",
+      "t": "そう。本人の少年時代が投影された作品とされ、彼のホラーの中でも最も怖いと言われる。三度漫画化され、朗読劇になり、2023年には神戸で初めて舞台化された。件は戦後、小説の中で生き直した。",
+      "fx": ""
+    },
+    {
+      "c": "mimei",
+      "bgm": "normal",
+      "telop": "牛女",
+      "t": "そして牛女。終戦前後、西宮の甲山あたりで、牛の顔に人の体、和服の女が焼け跡で死骸を貪っていた、肉牛商の娘が座敷牢にいたのだ、という噂が流れた。伝承はほぼ西宮に集中する。",
+      "fx": "dark"
+    },
+    {
+      "c": "mimei",
+      "bgm": "normal",
+      "t": "木原さんは、件と牛女は別物だと言う。件は牛から生まれて話す。牛女は人から生まれて話さない。ただ「くだんのはは」が、この牛女の噂を広めたと考えられている。小説が、噂の母になった。"
+    },
+    {
+      "c": "mimei",
+      "bgm": "normal",
+      "telop": "2020年",
+      "t": "そして2020年。疫病の年に、絵を見れば助かるアマビエが流行り、立山のクタベも疫病退散の妖怪として注目された。兵庫県立歴史博物館では、安政7年の件の報告書が見つかったと報じられた。予言獣は、不安の年に必ず掘り起こされる。"
+    },
+    {
+      "c": "hasu",
+      "bgm": "ominous",
+      "t": "……次は……どの年に……"
+    },
+    {
+      "c": "mimei",
+      "bgm": "normal",
+      "chapter": "まとめ：一般化できる条件",
+      "scene": "",
+      "telop": "三つの条件",
+      "t": "第六面。件から取り出せる条件を三つ。一つ、語り手が消えること。件は三日で死ぬ。確かめられない予言だけが、外れないまま残る。",
+      "fx": ""
+    },
+    {
+      "c": "mimei",
+      "bgm": "normal",
+      "t": "二つ、予言が「どれか当たる」形であること。豊作か凶作か、病か戦争か。数年の幅を取れば、何かは起こる。当たった分だけ語り継がれ、外れた分は忘れられる。"
+    },
+    {
+      "c": "mimei",
+      "bgm": "normal",
+      "t": "三つ、対処法が売り物であること。絵を貼る、小豆飯を食べる、糸を結ぶ。怖い予言に、安い逃げ道が付く。瓦版も噂も、この逃げ道で広まった。"
+    },
+    {
+      "c": "yomi",
+      "bgm": "normal",
+      "t": "結局、件は何を予言していたんでしょう。"
+    },
+    {
+      "c": "mimei",
+      "bgm": "normal",
+      "t": "未来ではなく、その年の不安です。天保の飢饉には豊作を、明治には疫病を、昭和には戦争を。件が語ったのは、人がいちばん聞きたかったことと、いちばん恐れていたことでした。"
+    },
+    {
+      "c": "mimei",
+      "bgm": "ending",
+      "t": "今日の結論。件が三日で死ぬのは、予言を確かめさせないため。件は牛ではなく、飢饉と疫病のたびに刷られたお守り付きのニュース。語るたびに死に、当たったときだけ思い出される獣です。"
+    },
+    {
+      "c": "mimei",
+      "bgm": "ending",
+      "t": "もし今夜、牛小屋で人の声がしても、聞き返さなくていい。それはたぶん、二百年ぶんの不安の声です。"
+    },
+    {
+      "c": "mimei",
+      "bgm": "ending",
+      "t": "次回は「ヒンターカイフェック事件」。1922年、ドイツの農場で一家が殺された未解決事件。屋根裏の足音と、百年後の再検証を分解します。"
+    },
+    {
+      "c": "yomi",
+      "bgm": "ending",
+      "t": "……選ばれたのは、あなたです。チャンネル登録、お願いします。"
+    },
+    {
+      "c": "hasu",
+      "bgm": "ending",
+      "t": "……三日……あと……三日……"
+    }
+  ]
+}
