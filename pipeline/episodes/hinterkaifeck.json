@@ -1,0 +1,359 @@
+{
+  "id": "hinterkaifeck",
+  "title": "ヒンターカイフェック事件",
+  "subtitle": "犯人は事件の後も、その家で数日暮らした",
+  "thumb_text": "屋根裏の足音は／誰だった？",
+  "category": "未明ダイブ",
+  "summary": "1922年3月31日、ドイツ・バイエルンの森に接した農場で、一家と来たばかりの女中の計六人が命を落とした。その前に家族は、誰も買っていない新聞、森から来て戻らない雪の足跡、消えた鍵、屋根裏の足音に気づいていた。事件の後も誰かが牛に餌をやり、パンを食べ、煙突から煙が上がった。霊媒に頼った警察、翌年に屋根裏から出てきた凶器、百人を超える容疑者、2007年の警察学校の再検証、百万部の小説まで。百年たっても名前が出ない事件を、部品ごとに分解します。",
+  "sources": [
+    "Wikipedia (en)「Hinterkaifeck murders」 https://en.wikipedia.org/wiki/Hinterkaifeck_murders",
+    "Wikipedia「ヒンターカイフェック事件」 https://ja.wikipedia.org/wiki/ヒンターカイフェック事件",
+    "Wikipedia (de)「Mordfall Hinterkaifeck」 https://de.wikipedia.org/wiki/Mordfall_Hinterkaifeck",
+    "Elena Hiemer（企画）「Der sechsfache Mord in Hinterkaifeck」展示カタログ バイエルン州立中央公文書館 2026 https://www.gda.bayern.de/mam/aktuelles/ausstellungskatalog_hinterkaifeck.pdf",
+    "Mental Floss「The Chilling Story of the Hinterkaifeck Killings, Germany's Most Famous Unsolved Crime」 https://www.mentalfloss.com/article/502044/chilling-story-hinterkaifeck-killings-germanys-most-famous-unsolved-crime",
+    "Tim Frische「Hinterkaifeck: Sechs Tote, kein Täter, Inzest und mysteriöse Theorien」WEB.DE 2024-11-09 https://web.de/magazine/panorama/true-crime/100-jahren-oberbayern-sechsfachmord-taeter-40303198",
+    "t-online「Ungeklärte Kriminalfälle: Wer war die Bestie von Hinterkaifeck?」 2019-12-27 https://www.t-online.de/nachrichten/panorama/kriminalitaet/id_87056554/ungeklaerte-kriminalfaelle-wer-war-die-bestie-von-hinterkaifeck-.html",
+    "Defrosting Cold Cases「Case of the Month: Hinterkaifeck」 https://defrostingcoldcases.com/case-month-hinterkaifeck",
+    "Wikipedia (en)「Andrea Maria Schenkel」 https://en.wikipedia.org/wiki/Andrea_Maria_Schenkel",
+    "Wikipedia「屋根裏の散歩者」 https://ja.wikipedia.org/wiki/屋根裏の散歩者"
+  ],
+  "scenes": {
+    "hook": "Inside the dark attic of an old Bavarian farmhouse at night: heavy slanted timber beams, loose straw spread over the floorboards, one roof tile pushed aside letting in a thin shaft of cold moonlight, dust in the air, a narrow ladder hatch glowing faintly from below. No people, no text.",
+    "ch1": "A lonely Bavarian farmstead at dusk in early spring, seen from the edge of a dark pine forest: a low whitewashed farmhouse joined to a wooden barn, patches of old snow on the muddy yard, a single warm window, bare fruit trees, grey-purple sky. No people, no text.",
+    "ch2": "Fresh deep snow at night between a dark forest and a farm shed: a single line of footprints coming out of the trees toward the shed door and stopping there, no tracks leading back, moonlight on the snow, the shed's broken padlock hanging open, cold mist. No people, no text.",
+    "ch3": "A dim 1920s parlour prepared for a seance: a round table with a dark cloth, one candle, a glass of water, a small stack of yellowed police folders, a closed wooden box, heavy curtains, tobacco haze in the candlelight. No people, no faces, no text.",
+    "ch4": "A half-demolished farmhouse in late winter: the roof torn open, exposed attic floorboards with one board pried up, a long-handled farm hoe lying on the planks, broken roof tiles and rubble in the yard, thin rain, grey sky. No people, no text.",
+    "ch5": "A small concrete wayside memorial at the edge of a ploughed field at dusk in autumn: a few candles in red glass, wilted flowers, a tall old tree, the dark forest behind, mist rising from the furrows, one distant farm light. No people, no readable text."
+  },
+  "motion": {
+    "hook": "Dust drifts slowly through the shaft of moonlight; the straw on the floorboards stirs in a faint draft; the light from the hatch below flickers; the camera slowly pushes in toward the open roof tile.",
+    "ch1": "Low mist creeps along the forest edge; the warm window light pulses softly; thin clouds slide across the sky; the camera slowly drifts sideways along the tree line toward the farmhouse.",
+    "ch2": "Fine snow falls steadily; the broken padlock sways gently; mist drifts across the footprints; the camera slowly tracks along the line of footprints toward the shed door.",
+    "ch3": "The candle flame flickers and bends; tobacco haze curls in the light; the curtains sway slightly; the camera slowly pushes in toward the stack of folders.",
+    "ch4": "Thin rain streaks down; the pried-up board rocks slightly in the wind; dust blows off the rubble; the camera slowly pushes in toward the farm hoe on the planks.",
+    "ch5": "Mist rises from the furrows; the candle flames in red glass flicker; leaves drift down from the old tree; the camera slowly pushes in toward the memorial."
+  },
+  "lines": [
+    {
+      "c": "mimei",
+      "bgm": "ominous",
+      "scene": "hook",
+      "telop": "バイエルン 1922",
+      "t": "夜の農場。屋根裏で、誰かが歩いている。",
+      "fx": "fog,pulse"
+    },
+    {
+      "c": "mimei",
+      "bgm": "ominous",
+      "t": "ドイツの森の際の一軒家。家族は足音を聞き、雪の上に森から来た足跡を見つけた。帰った足跡は、なかった。"
+    },
+    {
+      "c": "hasu",
+      "bgm": "ominous",
+      "t": "……まだ……上に……",
+      "fx": "flash"
+    },
+    {
+      "c": "mimei",
+      "bgm": "normal",
+      "telop": "百年、未解決",
+      "t": "先に結論。屋根裏の足音の主は、百年たっても分からない。分かっているのは、その誰かが六人を殺した後も数日間、牛に餌をやり、パンを食べて、その家に住み続けたことです。",
+      "fx": "zoom"
+    },
+    {
+      "c": "mimei",
+      "bgm": "normal",
+      "scene": "",
+      "t": "未明新聞のミメイです。今日は「ヒンターカイフェック事件」を部品ごとに分解します。"
+    },
+    {
+      "c": "mimei",
+      "bgm": "normal",
+      "chapter": "事件の詳細：森の際の一軒家",
+      "scene": "ch1",
+      "telop": "1922年3月31日",
+      "t": "第一面。事件の詳細です。舞台はドイツ南部のバイエルン。ミュンヘンから北へ約70キロ、森に接した農場、ヒンターカイフェック。1922年3月31日、金曜の夜。ここで六人が命を落とした。",
+      "fx": "fog"
+    },
+    {
+      "c": "mimei",
+      "bgm": "normal",
+      "t": "農場主の夫婦、未亡人の娘、その子ども二人。そして、この日の午後に働きに来たばかりの女中。彼女は農場に着いて数時間で、犠牲になった。"
+    },
+    {
+      "c": "yomi",
+      "bgm": "normal",
+      "t": "来たその日に、ですか。"
+    },
+    {
+      "c": "mimei",
+      "bgm": "normal",
+      "telop": "発見は4月4日",
+      "t": "そう。発見は四日後の4月4日。郵便がたまり、七歳の娘が学校に来ず、日曜の礼拝にも家族が現れない。不審に思った隣人たちが戸を破ると、納屋の干し草の下に四人、母屋に二人が見つかった。",
+      "fx": "shake"
+    },
+    {
+      "c": "mimei",
+      "bgm": "normal",
+      "t": "凶器は、つるはしに似た農具とされる。目撃者はいない。家族は一人ずつ納屋に呼び出され、そこで襲われたと警察は推定した。事件そのものの詳細は、ここまでにします。"
+    },
+    {
+      "c": "mimei",
+      "bgm": "normal",
+      "t": "農場は村の外れにあり、正式な地名ですらなかった。隣の集落から数百メートル、森がすぐ裏にある。誰かが入っても、誰も気づかない場所です。"
+    },
+    {
+      "c": "yomi",
+      "bgm": "normal",
+      "t": "四日間、誰も気づかなかったのはそのせいですか。"
+    },
+    {
+      "c": "mimei",
+      "bgm": "normal",
+      "t": "それもある。ただ、一家は近所づきあいが薄く、評判も良くなかったとされる。孤立した家ほど、発見は遅れる。今日は事件より、その「前と後」に注目します。"
+    },
+    {
+      "c": "hasu",
+      "bgm": "ominous",
+      "t": "……前と……後……"
+    },
+    {
+      "c": "mimei",
+      "bgm": "normal",
+      "chapter": "予兆：足跡・新聞・鍵・足音",
+      "scene": "ch2",
+      "telop": "森からの足跡",
+      "t": "第二面。事件の前に起きていたこと。家族は近所に、こう話していた。3月の半ば、誰も買っていないミュンヘンの新聞が敷地に落ちていた。数日前には、森から農場へ続く足跡が新雪の上にあり、戻る足跡は無かった。",
+      "fx": "snow"
+    },
+    {
+      "c": "mimei",
+      "bgm": "normal",
+      "t": "機械小屋の錠が壊され、家の鍵が一本消えた。そして夜、屋根裏で足音がした。農場主は灯りを持って上がったが、誰もいない。森から農場を見ている男がいた、という話もある。警察には届けなかった。"
+    },
+    {
+      "c": "yomi",
+      "bgm": "normal",
+      "t": "前の女中さんが辞めたのも、それが理由ですよね。"
+    },
+    {
+      "c": "mimei",
+      "bgm": "normal",
+      "telop": "半年前に退職",
+      "t": "とされる。半年前に辞めた女中は、屋根裏の物音が怖い、家に何かが憑いている、と周囲に話していた。彼女は生き延び、代わりに来た女中は、初日に亡くなった。"
+    },
+    {
+      "c": "mimei",
+      "bgm": "normal",
+      "t": "そして事件の後。四日のあいだ、誰かが農場にいた。牛は餌をもらい、パンは減り、貯蔵庫の肉が切られ、週末には煙突から煙が出ているのを見た人がいる。犯人は、逃げなかった。",
+      "fx": ""
+    },
+    {
+      "c": "mimei",
+      "bgm": "normal",
+      "t": "この「前後」が、事件を百年の怪談にした。外から来て去った強盗ではなく、家の中に先に住み着き、終わった後も暮らした誰か。ドイツで最も有名な未解決事件と呼ばれる理由です。",
+      "telop": "牛に餌をやった"
+    },
+    {
+      "c": "hasu",
+      "bgm": "ominous",
+      "t": "……一緒に……暮らした……"
+    },
+    {
+      "c": "mimei",
+      "bgm": "normal",
+      "chapter": "古い部品：霊媒と、屋根裏の怪",
+      "scene": "ch3",
+      "telop": "霊媒",
+      "t": "第三面。古い部品を探します。まず捜査の側の古さ。1922年のミュンヘン警察は、犠牲者の頭部を霊媒に見せるという手段を取った。ニュルンベルクの霊媒は、精神病院から逃げたパン職人の名を挙げた。",
+      "fx": "dark,pulse"
+    },
+    {
+      "c": "mimei",
+      "bgm": "normal",
+      "t": "5月9日には別の霊能者が降霊会を開き、似た答えを出した、と州立公文書館の資料にある。その男は見つからず、送られた頭蓋骨も後に行方が分からなくなった。犠牲者は、頭部の無いまま埋葬されている。"
+    },
+    {
+      "c": "yomi",
+      "bgm": "normal",
+      "t": "警察が霊媒に頼るって、当時は普通だったんですか。"
+    },
+    {
+      "c": "mimei",
+      "bgm": "normal",
+      "t": "珍しくはなかった。第一次大戦の後、ヨーロッパでは心霊主義が流行し、警察や新聞が霊能者を頼る例が各地にあった。科学捜査の空白を、霊が埋めていた時代です。指紋は、採られていない。"
+    },
+    {
+      "c": "mimei",
+      "bgm": "normal",
+      "telop": "1925年 乱歩",
+      "t": "もうひとつの部品は「屋根裏に潜む者」という型。日本では事件の三年後、1925年に江戸川乱歩が「屋根裏の散歩者」を書いている。関係は無い。ただ、天井の上に人がいる恐怖は、同じ時代の空気だった。",
+      "fx": ""
+    },
+    {
+      "c": "mimei",
+      "bgm": "normal",
+      "t": "そして一家皆殺しの型。作家のビル・ジェイムズは2017年の著書で、アメリカの鉄道沿いで続いた一家殺害事件と、この事件を同じ人物の仕業と疑った。ドイツ生まれの男だという。あくまで一説です。"
+    },
+    {
+      "c": "hasu",
+      "bgm": "ominous",
+      "t": "……天井の……上……"
+    },
+    {
+      "c": "mimei",
+      "bgm": "normal",
+      "chapter": "決め手：家の農具と、隣人",
+      "scene": "ch4",
+      "telop": "1923年 取り壊し",
+      "t": "第四面。決め手です。凶器は事件直後には見つからなかった。翌1923年、農場が取り壊されたとき、屋根裏の床板の下から農具が出てきた。農場主が自分で作った道具だった。",
+      "fx": "rain"
+    },
+    {
+      "c": "mimei",
+      "bgm": "normal",
+      "t": "つまり犯人は、外から武器を持ち込んでいない。家の道具を使い、家の屋根裏に隠し、家の食べ物を食べた。農場の中を知っている誰か。警察は当初、物盗りを疑ったが、母屋に多額の現金が残っていたため、その線は消えた。"
+    },
+    {
+      "c": "mimei",
+      "bgm": "normal",
+      "t": "現場も不利だった。警察が着く前に野次馬が家に入り、台所で料理までしていた。雪と雨で犬は匂いを追えず、指紋は残っていない。2000年の警察の事件分析は、金目当ては除外でき、個人的な対立の可能性が高い、と結論した。"
+    },
+    {
+      "c": "yomi",
+      "bgm": "normal",
+      "t": "じゃあ、怨恨。容疑者はいたんですか。"
+    },
+    {
+      "c": "mimei",
+      "bgm": "normal",
+      "telop": "隣人",
+      "t": "最も長く疑われたのは、遺体を見つけた隣人の男です。未亡人の娘と関係があり、二歳の男の子の父親かどうかで争っていた。発見のとき遺体を動かし、犯人しか知らないはずのことを口にした、とも言われる。",
+      "fx": "pulse"
+    },
+    {
+      "c": "mimei",
+      "bgm": "normal",
+      "t": "ただし、現場にいた証拠はない。彼は自分を犯人と呼んだ人々を名誉毀損で訴えて勝ち、1941年に亡くなった。後の捜査報告は「除外できないが、何も証明できない」と書いている。"
+    },
+    {
+      "c": "mimei",
+      "bgm": "normal",
+      "telop": "戦死のはずの夫",
+      "t": "もうひとりは、娘の夫。1914年12月に西部戦線で戦死したと記録されたが、遺体は確認されていない。戦後、ソ連から戻った捕虜が、ドイツ語を話す将校が自分が犯人だと言った、と語り、夫ではないかという噂が立った。これも確認できない。"
+    },
+    {
+      "c": "mimei",
+      "bgm": "normal",
+      "t": "懸賞金は事件の八日後に十万マルク。容疑者として調べられた人は百人を超え、聴取は何年も続いた。起訴は一度も無い。記録は1955年に閉じられ、最後の事情聴取は1986年です。",
+      "fx": "red"
+    },
+    {
+      "c": "hasu",
+      "bgm": "ominous",
+      "t": "……誰も……捕まらない……"
+    },
+    {
+      "c": "mimei",
+      "bgm": "normal",
+      "chapter": "その後：百年目の再検証",
+      "scene": "ch5",
+      "telop": "2007年 警察学校",
+      "t": "第五面。その後です。2007年、フュルステンフェルトブルックの警察学校で、15人の訓練生が古い記録を読み直した。結論は「ほぼ確実に、犯人は特定できない」。ただし全員が、同じ一人を疑った。",
+      "fx": "fog"
+    },
+    {
+      "c": "mimei",
+      "bgm": "normal",
+      "t": "その名前は公表されていない。子孫への配慮です。百年前の事件で、まだ生きている人が傷つく。それがこの事件の現在地です。後に指導者自身が、その主要容疑者は無実だと思う、と語ったとも伝えられる。"
+    },
+    {
+      "c": "yomi",
+      "bgm": "normal",
+      "t": "小説にもなってますよね。"
+    },
+    {
+      "c": "mimei",
+      "bgm": "normal",
+      "telop": "『凍える森』",
+      "t": "2006年、アンドレア・マリア・シェンケルの小説が、舞台を1950年代の架空の村に移してこの事件を描いた。ドイツで百万部を超え、二十以上の言語に訳され、2009年に映画化。日本語版は『凍える森』です。",
+      "fx": "dark"
+    },
+    {
+      "c": "mimei",
+      "bgm": "normal",
+      "t": "2018年には配信ドラマ「ロア」が一話を割き、ポッドキャストは今も作られ続けている。事件はドイツの外で、怪談として消費されるようになった。",
+      "fx": ""
+    },
+    {
+      "c": "mimei",
+      "bgm": "normal",
+      "telop": "2026年 資料展",
+      "t": "農場は1923年に取り壊され、跡地には小さな慰霊の場がある。2026年にはバイエルン州立の公文書館が事件の資料展を開いた。頭蓋骨は失われ、凶器の実物も空襲で焼けたとされる。残ったのは、紙の記録だけ。"
+    },
+    {
+      "c": "mimei",
+      "bgm": "normal",
+      "t": "被害者には、七歳と二歳の子どもがいた。この事件が語り継がれる理由のひとつは、誰が子どもまで手にかけられたのか、という問いに、百年たっても答えが無いことです。"
+    },
+    {
+      "c": "hasu",
+      "bgm": "ominous",
+      "t": "……答えは……屋根裏に……"
+    },
+    {
+      "c": "mimei",
+      "bgm": "normal",
+      "chapter": "まとめ：一般化できる条件",
+      "scene": "",
+      "telop": "三つの条件",
+      "t": "第六面。ヒンターカイフェックから取り出せる条件を三つ。一つ、恐怖が「外」ではなく「内」にあること。森から来た足跡は家に入り、出ていない。侵入者は、家の一部になった。",
+      "fx": ""
+    },
+    {
+      "c": "mimei",
+      "bgm": "normal",
+      "t": "二つ、予兆が後から意味を持つこと。新聞、足跡、鍵、足音。どれも起きた時点では小さな違和感で、事件の後に並べ直されて、初めて前兆になった。語りは、いつも後ろから組み立てられる。"
+    },
+    {
+      "c": "mimei",
+      "bgm": "normal",
+      "t": "三つ、答えが消えていくこと。頭蓋骨は行方不明、凶器は焼失、容疑者は死に、名前は伏せられた。確かめる手段が一つずつ失われるほど、話は残る。"
+    },
+    {
+      "c": "yomi",
+      "bgm": "normal",
+      "t": "結局、屋根裏にいたのは誰だったんでしょう。"
+    },
+    {
+      "c": "mimei",
+      "bgm": "normal",
+      "t": "分からない、が正直な答えです。ただ、家の道具を使い、家の食べ物を食べ、家の屋根裏で眠った誰か。外から来た怪物ではなく、その家をよく知る人間だった可能性が、いちばん高い。"
+    },
+    {
+      "c": "mimei",
+      "bgm": "ending",
+      "t": "今日の結論。屋根裏の足音の主は、百年たっても分からない。分かっているのは、その誰かが事件の後も数日間、牛に餌をやり、パンを食べて、その家に住み続けたことです。"
+    },
+    {
+      "c": "mimei",
+      "bgm": "ending",
+      "t": "今夜、天井で音がしても、上がらなくていい。それはたぶん、百年ぶんの、まだ降りてこない足音です。"
+    },
+    {
+      "c": "mimei",
+      "bgm": "ending",
+      "t": "次回は「赤い部屋」。「あなたは好きですか」のポップアップ。Flash怪談が本物の事件と結びついた経緯を分解します。"
+    },
+    {
+      "c": "yomi",
+      "bgm": "ending",
+      "t": "……選ばれたのは、あなたです。チャンネル登録、お願いします。"
+    },
+    {
+      "c": "hasu",
+      "bgm": "ending",
+      "t": "……足音が……止まった……"
+    }
+  ]
+}
