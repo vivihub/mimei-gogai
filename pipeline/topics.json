@@ -1,12 +1,6 @@
 {
   "queue": [
     {
-      "id": "kudan",
-      "title": "件（くだん）",
-      "genre": "都市伝説",
-      "angle": "人面牛身の予言獣。江戸の瓦版から戦時中の噂、小松左京『くだんのはは』まで"
-    },
-    {
       "id": "hinterkaifeck",
       "title": "ヒンターカイフェック事件",
       "genre": "未解決事件",
@@ -109,6 +103,12 @@
       "title": "テケテケ",
       "date": "2026-11-02",
       "note": "全自動（本編10分07秒・ショート30秒・6章・55行・出典11件・場面絵6枚・場面クリップ6/6（方法B: Mac bot、約10分で到着）・サムネ custom（Mac bot 製 thumb.jpg）・テロップ15・エフェクト12・結論まで約15秒）本編 https://youtu.be/DiSj0x1gYIs ／ ショート https://youtu.be/CKMoGwozVCk（2026-11-03 20:00 JST 予約公開。Drive の youtube_oauth.json が期限切れだったためデバイス認証で再取得して投稿。確認時に章タイトル3本（第2・3・5面）を1行に収まる長さに短縮して再生成）"
+    },
+    {
+      "id": "kudan",
+      "title": "件（くだん）",
+      "date": "2026-11-04",
+      "note": "全自動（本編10分25秒・ショート30秒・6章・54行・出典8件・場面絵6枚・場面クリップ0/6（方法B: Mac bot の Codex から Runway 残クレジット11で生成拒否。ユーザー承認のうえ今回のみ静止画ズームで制作）・サムネ custom（Mac bot 製 thumb.jpg）・テロップ16・エフェクト12・結論まで約13秒）本編 https://youtu.be/Tmxyro-fAPM ／ ショート https://youtu.be/-nrRAtqx3GI（2026-11-04 20:00 JST 予約公開。11-03 20:00 はテケテケ）"
     }
   ]
 }
