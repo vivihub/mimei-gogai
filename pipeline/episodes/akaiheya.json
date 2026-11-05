@@ -1,0 +1,358 @@
+{
+ "id": "akaiheya",
+ "title": "赤い部屋",
+ "subtitle": "呪いは作者のいる創作。名前を広めたのは本物の事件",
+ "thumb_text": "消すと死ぬ広告／誰が作った？",
+ "category": "未明ダイブ",
+ "summary": "深夜のモニターに開く赤い窓。「あなたは……好きですか」。閉じても出る広告は、やがて「あなたは赤い部屋が好きですか」に変わり、見た者の名簿へ飛ぶ。2003年にひとりのFlash作者が個人サイトで公開した短い怪談は、翌2004年、長崎・佐世保の事件の報道で名前を呼ばれ、「見ると死ぬ」都市伝説になった。ポップアップブロック以前の恐怖、合成音声、赤マントや『リング』から受け継いだ古い部品、英語圏で太くなった噂、映画化、そしてFlash終了と2025年の作者確認まで。赤い部屋がなぜ二十年残ったのかを、部品ごとに分解します。",
+ "sources": [
+  "Wikipedia「赤い部屋 (ウェブサイト)」 https://ja.wikipedia.org/wiki/赤い部屋_(ウェブサイト)",
+  "Wikipedia (en)「Red Room Curse」 https://en.wikipedia.org/wiki/Red_Room_Curse",
+  "電ファミニコゲーマー「「インターネット普及とともに出回った都市伝説」『赤い部屋』【ホラゲレビュー百物語】」 2016-08-09 https://news.denfaminicogamer.jp/horror2016/hr-review050",
+  "TECOPARK株式会社「『赤い部屋』『Dancing★Onigiri』の作者であるO-Toro氏の問い合わせ窓口代行のお知らせ」 2025-03-19 https://tecopark.com/news/5l46pfyag98c",
+  "オカルト研究室「平成のネット怪談「赤い部屋」―見ると死ぬと噂されたFlashコンテンツ」 2026-08-31 https://occultlab.com/urbanlegend/8598/",
+  "都市伝説ラボ編集部「「赤い部屋」は実話？都市伝説の正体と好きですかFLASHの真相」 2025-10-23 https://www.toshidensetsu-labo.net/red-room/",
+  "ニコニコニュースオリジナル「「赤い部屋」「ウォーリーを探さないで」etc… 2000年前後に流行した懐かしのホラーFlashを振り返る」 https://originalnews.nico/477764",
+  "ニコニコ大百科「赤い部屋」 https://dic.nicovideo.jp/a/赤い部屋",
+  "Wikipedia「佐世保小6女児同級生殺害事件」 https://ja.wikipedia.org/wiki/佐世保小6女児同級生殺害事件",
+  "森島正博「長崎の赤い部屋」 2004-06-10 https://masahiro.morishima.com/2004/06/10/長崎の赤い部屋/",
+  "Wikipedia「赤マント」 https://ja.wikipedia.org/wiki/赤マント",
+  "ジョルダン映画「渋谷怪談 THE リアル都市伝説 赤いホームページ 作品情報」 https://movie.jorudan.co.jp/film/37644/",
+  "窓の杜「Windows XP SP2 日本語版 導入ガイド」 2004-09-02 https://forest.watch.impress.co.jp/article/2004/09/02/xpsp2guide.html"
+ ],
+ "scenes": {
+  "hook": "A dark teenage bedroom very late at night, early 2000s: a bulky CRT computer monitor on a cluttered desk glowing deep red, the red light spilling over a keyboard, a corded telephone and scattered CD cases, curtains drawn, the only light in the room coming from the screen. No people, no readable text on the screen, just a blank red glowing window shape.",
+  "ch1": "Close view of an early-2000s computer desk at night: a beige CRT monitor with a small red rectangular window glowing on a dark screen, a ball mouse, a dial-up modem with tiny blinking lights, a half-empty glass, a desk lamp switched off, red reflections on the glossy desk surface. No people, no letters.",
+  "ch2": "A cramped personal-website-era room at night around 2003: a tower PC humming under the desk, a stack of floppy disks and CD-R spindles, a corkboard with blank pinned notes, a dial-up modem, a cheap webcam, a window showing a dark apartment block outside with a few lit windows. Warm amber desk-lamp light and a faint red tint from the monitor. No people, no text.",
+  "ch3": "A narrow Tokyo back alley at dusk in the 1930s: low wooden houses, paper lanterns, laundry poles, and a single red cloak-like cloth hanging on a line, fluttering in the wind, long shadows across the stone path, a faint mist. No people, no text.",
+  "ch4": "A rainy harbor-town street at night in early summer: wet asphalt reflecting streetlights, a newspaper vending box and a public phone booth glowing pale, puddles rippling, hills with scattered house lights behind, a red traffic light far down the street. No people, no readable text.",
+  "ch5": "A dusty storage room with an old beige computer and CRT monitor covered by a thin cloth, cardboard boxes, a coiled cable, a single bare bulb off, and one thin shaft of red light from a crack in the door falling across the covered screen. No people, no text."
+ },
+ "motion": {
+  "hook": "The red glow on the monitor pulses slowly like breathing; faint scanlines flicker across the screen; the curtain stirs in a draft; the camera slowly pushes in toward the red window.",
+  "ch1": "The modem lights blink in sequence; the red window on the screen flickers and brightens; dust drifts in the lamp-less red light; the camera slowly drifts sideways across the desk toward the monitor.",
+  "ch2": "The desk-lamp light trembles slightly; a few lit windows in the apartment block outside blink off one by one; the PC fan vibration makes the CD spindle shimmer; the camera slowly pulls back from the monitor.",
+  "ch3": "The red cloth flutters and billows in the wind; paper lanterns sway gently; thin mist crawls along the stone path toward the camera; the camera slowly tracks forward down the alley.",
+  "ch4": "Steady rain falls and ripples the puddles; the phone-booth light flickers; the far traffic light changes from red to dark; the camera slowly pushes in along the wet street.",
+  "ch5": "Dust motes drift through the shaft of red light; the cloth over the monitor stirs almost imperceptibly; the red light slowly widens as if the door is opening a little; the camera slowly pushes in toward the covered screen."
+ },
+ "lines": [
+  {
+   "c": "mimei",
+   "bgm": "ominous",
+   "scene": "hook",
+   "telop": "2003年",
+   "t": "深夜。モニターに、赤い窓が開く。",
+   "fx": "fog,pulse"
+  },
+  {
+   "c": "mimei",
+   "bgm": "ominous",
+   "t": "「あなたは……好きですか」。閉じても、また開く。やがて文の真ん中が割れて、「赤い部屋が」と足される。"
+  },
+  {
+   "c": "hasu",
+   "bgm": "ominous",
+   "t": "……消しちゃ……だめ……"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "telop": "呪いは創作",
+   "t": "先に結論。赤い部屋の呪いは、作者のいる創作です。2003年にひとりのFlash作者が作った短い怪談が、翌年、本物の事件の報道で名前を呼ばれ、都市伝説になった。",
+   "fx": "zoom"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "scene": "",
+   "t": "未明新聞のミメイです。今日は「赤い部屋」を部品ごとに分解します。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "chapter": "出来事の詳細：消せない広告",
+   "scene": "ch1",
+   "telop": "ポップアップ広告",
+   "t": "第一面。出来事の詳細です。舞台は、ポップアップブロックがまだ無かった頃のパソコンの前。物語の主人公は学生で、友人からひとつの噂を聞く。「消すと死ぬ広告がある」。",
+   "fx": "dark,pulse"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "家に帰ってネットを巡っても、広告はなかなか出ない。忘れかけた頃、それは出る。赤い背景に、合成音声の機械的な声。「あなたは……好きですか」。文の真ん中に、空白がある。"
+  },
+  {
+   "c": "yomi",
+   "bgm": "normal",
+   "t": "何が好きか、言ってないんですね。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "telop": "閉じても出る",
+   "t": "そう。そこがこの作品の設計です。主人公は怖がらずに窓を閉じる。すると、また出る。閉じても閉じても出て、しまいには、何もしていないのに勝手にクリックされる。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "そして空白が割れ、言葉が足される。「あなたは赤い部屋が好きですか」。直後にページが勝手に移り、画面いっぱいに人の名前が並ぶ。いちばん下には、噂を教えてくれた友人の名前。",
+   "fx": "red"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "主人公は離れようとするが体が動かず、背後に気配を感じる。翌日、学校は、同じ学校の生徒二人が死んだというニュースで持ちきりになる。部屋は赤かった、と。",
+   "fx": "shake"
+  },
+  {
+   "c": "yomi",
+   "bgm": "normal",
+   "t": "名前の一覧は、見た人の名簿ってことですか。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "作中ではそう示されます。最後に、その一覧へ新しい名前が加わって物語は終わる。しかもこのFlashには仕掛けがあって、再生が終わると、見ている人のブラウザに本当にポップアップを開かせた。"
+  },
+  {
+   "c": "yomi",
+   "bgm": "normal",
+   "t": "画面の中の話が、こっちまで来る。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "そう。物語の中の呪いが、画面の外のあなたの机まで届く。これが「赤い部屋」のいちばん怖い部品で、動画サイトで見ても再現されない部分です。出来事の詳細は、ここまで。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "chapter": "初出と広まり方：2003年",
+   "scene": "ch2",
+   "telop": "2003年公開",
+   "t": "第二面。初出と広まり方です。作者は分かっています。「オーとろ」と名乗るFlash作者が、個人サイト「THE 冷蔵庫の中身」で2003年に公開した。同じ年に音楽ゲーム「Dancing Onigiri」も出した人です。",
+   "fx": "dark"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "サイトはジオシティーズ上にあり、作者名を大きく掲げる作りではなかった。だから「作者不明の呪いのサイト」として語られやすかった。2025年に旧知の会社が本人の問い合わせ窓口を代行すると発表し、来歴が改めて確認された。"
+  },
+  {
+   "c": "yomi",
+   "bgm": "normal",
+   "t": "なぜ、ただの自作ホラーが呪いになったんですか。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "telop": "XP SP2",
+   "t": "部品は三つ。一つ目は時代です。2004年のWindows XP SP2でブラウザにポップアップブロックが標準で入るまで、広告の窓は勝手に開くものだった。「閉じても出る窓」は、全員が毎日体験している恐怖だった。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "二つ目は合成音声。当時のFlashでよく使われた、感情のない読み上げの声。人間が言えば演技になるが、機械が言う「好きですか」は、意味の無さがそのまま不気味さになる。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "telop": "見ると死ぬ",
+   "t": "三つ目は伝え方です。2ちゃんねるや学校の口コミで「見ると死ぬ」が付いて回った。「検索してはいけない言葉」という遊びの定番にもなる。作品の外側に、噂の層が巻きついていった。"
+  },
+  {
+   "c": "hasu",
+   "bgm": "normal",
+   "t": "……あなたは……好きですか……"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "chapter": "古い部品：赤と呪いの媒体",
+   "scene": "ch3",
+   "telop": "赤マント 1936",
+   "t": "第三面。古い部品です。「赤」と「死」を結ぶ話は、ネットよりずっと前からある。昭和十一年、1936年頃の東京で広まったとされる「赤マント」。赤いマントの怪人が子どもをさらう噂で、ほぼ口伝えだけで全国に広がった。",
+   "fx": "fog"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "そこから学校のトイレの「赤いマント・青いマント」、さらに「赤い紙、青い紙」が派生したという説がある。赤を選べば血、青を選べば窒息。選択を迫られる構造も、ここで出来ていた。"
+  },
+  {
+   "c": "yomi",
+   "bgm": "normal",
+   "t": "赤い部屋の「好きですか」も、選択ですね。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "telop": "リング 1998年",
+   "t": "そう。はいと答えても、閉じても、同じ場所へ行く。偽の選択肢です。もう一つの部品は「見ると死ぬ媒体」。1991年の小説『リング』と1998年の映画が、ビデオテープを呪いの入れ物にした。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "テープの次に来た入れ物が、ポップアップ広告だった。「見た者の名簿」も古い。回覧される呪いの手紙、不幸の手紙の系譜です。赤い部屋は、新しい発明というより、古い部品の組み直しだった。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "telop": "乱歩 1925年",
+   "t": "そして名前。江戸川乱歩に同じ題の短編があります。大正十四年、1925年の『赤い部屋』。語り手の告白が最後に作り話だと明かされる話で、Flash版とは別物ですが、題の不穏さはここから借りている可能性がある。"
+  },
+  {
+   "c": "hasu",
+   "bgm": "normal",
+   "t": "……部屋は……前から……赤かった……"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "chapter": "決め手：本物の事件と結びつく",
+   "scene": "ch4",
+   "telop": "2004年6月1日",
+   "t": "第四面。決め手です。2004年6月1日、長崎県佐世保市の小学校で、六年生の女児が同級生に命を奪われる事件が起きた。加害者も小学生だった。事件そのものの詳細は、ここでは扱いません。",
+   "fx": "rain"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "報道が、この作品の名前を呼んだ。事件から一週間ほど後、地元紙などが、加害女児のホームページに「赤い部屋」へのリンクがあった、ブックマークにあった、と伝えたとされる。警察が関連を調べている、という書き方だった。",
+   "fx": "shake,flash"
+  },
+  {
+   "c": "yomi",
+   "bgm": "normal",
+   "t": "赤い部屋が原因だった、と認められたんですか。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "telop": "因果は未認定",
+   "t": "いいえ。報道は因果関係を断定していないし、その後の公的な調査報告で「赤い部屋」が原因と認定された事実も確認できない。けれどネットには、「あの事件の子が見ていた呪いのFlash」という一文だけが残った。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "ここが決め手です。創作の怪談が、本物の、しかも子どもが子どもを傷つけた事件と、名前だけで結びついた。見た人は、もう「作り話」として笑えなくなった。呪いに、現実の重さが乗った。",
+   "fx": "red"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "telop": "Red Room",
+   "t": "英語圏に渡ると、この部分がさらに太くなる。「犯人はこのFlashのファンだった」「ブックマークしていた」と書かれ、Red Room Curse として海外の都市伝説サイトに定着する。原文にない言葉が、翻訳のたびに足された。"
+  },
+  {
+   "c": "yomi",
+   "bgm": "normal",
+   "t": "噂が、報道より大きく育った。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "そう。ただ、ここは慎重に言います。亡くなった子がいて、遺族がいる事件です。赤い部屋は事件を説明しない。事件が赤い部屋を有名にした。その向きだけは、間違えないでほしい。",
+   "fx": "dark"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "chapter": "その後：映画とFlash終了",
+   "scene": "ch5",
+   "telop": "2006年 映画化",
+   "t": "第五面。その後の展開です。2006年1月、オムニバス映画「渋谷怪談 THE リアル都市伝説 赤いホームページ」が公開された。見ると魂を代償にする赤いサイトの話で、この都市伝説を下敷きにしている。",
+   "fx": "dark,fog"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "別の作者による「赤い部屋 完全版」も出回った。物語を削って、恐怖画像を直接見せる作りで、こちらで知った人も多い。本家と完全版が混ざって、「赤い部屋」はひとつの作品名ではなく、ジャンル名のようになった。"
+  },
+  {
+   "c": "yomi",
+   "bgm": "normal",
+   "t": "今も見られるんですか。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "telop": "2020年終了",
+   "t": "元の形では、もう見られません。ジオシティーズが2019年に終了し、Adobe Flashも2020年12月31日にサポートを終えた。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "インターネットアーカイブに保存ページは残るが、あの「最後に本物の窓が開く」仕掛けは、今のブラウザのブロック機能が止める。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "つまり、呪いの核だった部品は、技術の側から消された。残ったのは、動画サイトの実況の中の、名前と筋書きだけ。2016年には海外で、この伝説をもとにした同名の短編映画も作られている。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "telop": "2025年 作者確認",
+   "t": "そして2025年、作者の問い合わせ窓口を代行するという発表で、「作った人がいる」ことが改めて公になった。都市伝説としては、ここで一度、種明かしが済んだ形です。"
+  },
+  {
+   "c": "hasu",
+   "bgm": "normal",
+   "t": "……窓は……閉じたのに……"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "chapter": "まとめ：一般化できる条件",
+   "scene": "",
+   "t": "第六面。まとめです。赤い部屋が二十年残った条件を、一般化します。一つ目、毎日の嫌な体験を怪異にすること。閉じても出る広告は、呪いの前から全員の敵だった。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "二つ目、問いの形で終わること。「あなたは好きですか」は答えを要求する。答えた瞬間、見た側が物語の登場人物になる。三つ目、画面の外に出る仕掛け。最後に本物の窓が開くことで、作品と現実の境目が溶けた。"
+  },
+  {
+   "c": "yomi",
+   "bgm": "normal",
+   "t": "四つ目は、事件ですか。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "そうです。四つ目は、本物の出来事に名前を呼ばれること。これは作者が望んで起きることではないし、起きてはいけない結びつき方でもある。でも、怪談が長生きする理由の中で、いちばん強いのがこれです。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "逆に言えば、赤い部屋の呪いそのものは、2003年に一人の作者が作った、数分の創作です。怖がるのは自由。信じる必要はない。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "ending",
+   "t": "今日の結論。赤い部屋の呪いは、作者のいる創作です。2003年にひとりのFlash作者が作った短い怪談が、翌年、本物の事件の報道で名前を呼ばれ、都市伝説になった。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "ending",
+   "t": "今夜、画面に赤い窓が開いたら、閉じていい。それは呪いではなく、二十年前にブロック機能が止めそこねた、ただの広告です。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "ending",
+   "t": "次回は「コトリバコ」。2ちゃんねるに投稿された、呪いの箱の怪談を部品ごとに分解します。"
+  },
+  {
+   "c": "yomi",
+   "bgm": "ending",
+   "t": "……選ばれたのは、あなたです。チャンネル登録、お願いします。"
+  },
+  {
+   "c": "hasu",
+   "bgm": "ending",
+   "t": "……あなたは……好きですか……"
+  }
+ ]
+}
