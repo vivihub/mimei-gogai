@@ -1,0 +1,348 @@
+{
+ "id": "millie",
+ "title": "ミリーちゃん",
+ "subtitle": "何でも答える相談相手が、不幸の手紙の形で広がる",
+ "thumb_text": "なぜ友達を／3人なのか？",
+ "category": "未明ダイブ",
+ "summary": "「ミリーちゃんに聞けば、何でも教えてくれる」。学校中の生徒が夢中になる謎のキャラクター、ミリーちゃん。恋愛相談から課題の言い訳、今日の占いまで答えてくれるかわいい存在だったはずが、誰にも話していない秘密を知り、勝手に話しかけてくるようになる。そして「友達を3人紹介してね」。未明シアターの短編ホラー『ミリーちゃん』（監督・脚本 吉村陸人、OLD ROOTS 製作、2026年10月31日公開）を、結末は伏せたまま部品ごとに分解します。不幸の手紙、メリーさんの電話、こっくりさん、1966年のELIZAから、なぜ「3人」なのか、なぜ「かわいい」のかまで。本編はチャンネル「未明シアター」で。",
+ "sources": [
+  "未明シアター「【短編ホラー】ミリーちゃん」 YouTube 2026-10-31 https://www.youtube.com/watch?v=4jJUsXAld6Y",
+  "未明シアター 公式 X https://x.com/mimei_theater",
+  "Wikipedia「不幸の手紙」 https://ja.wikipedia.org/wiki/不幸の手紙",
+  "Wikipedia「メリーさんの電話」 https://ja.wikipedia.org/wiki/メリーさんの電話",
+  "Wikipedia「ELIZA」 https://ja.wikipedia.org/wiki/ELIZA",
+  "Wikipedia「赤い部屋 (ウェブサイト)」 https://ja.wikipedia.org/wiki/赤い部屋_(ウェブサイト)",
+  "未明新聞「こっくりさん」 https://youtu.be/BzzKEXCC-aQ",
+  "未明新聞「赤い部屋」 https://youtu.be/xtFVKFhkDiQ"
+ ],
+ "scenes": {
+  "hook": "A dark high-school classroom at night: rows of empty desks, one smartphone lying face-up on a desk, its screen glowing soft pastel pink and lighting the ceiling, a small heart-shaped speech bubble shape on the screen with no text, moonlight through the windows. No people, no letters.",
+  "ch1": "A school corridor at dusk with long shadows: a row of lockers, a window at the far end glowing orange, and on the floor a single smartphone face-up, its pink glow spilling across the linoleum. No people, no text.",
+  "ch2": "An empty school classroom turned into a film set at night: a cinema camera on a tripod, a softbox light on a stand, a clapperboard on a desk, cables on the floor, the blackboard dark and blank, a faint pink glow from a phone propped on the teacher's desk. No people, no readable text.",
+  "ch3": "The entrance of a 1970s Japanese apartment block at night: a red steel mailbox overflowing with handwritten letters spilling onto the concrete, a black rotary telephone on a small shelf under a bare bulb, rain-wet pavement. No people, no readable text.",
+  "ch4": "A smartphone lying on a desk in a dark room; from its pink-glowing screen, three thin glowing threads of light stretch out into the darkness toward three other dimly lit phones placed far apart, like a web. No people, no text.",
+  "ch5": "A school rooftop at dusk: chain-link fence, water tank, the city lights below beginning to glow, a lone smartphone resting on the ledge glowing pink against the purple sky. No people, no text."
+ },
+ "motion": {
+  "hook": "The pink glow of the phone pulses slowly like breathing; faint dust drifts in the moonlight; the heart-shaped bubble flickers once; the camera slowly pushes in toward the phone.",
+  "ch1": "The orange window light fades and brightens slowly; the pink glow on the floor pulses; the camera slowly tracks along the corridor toward the phone.",
+  "ch2": "The softbox light flickers softly; dust drifts in the beam; the pink glow from the propped phone pulses; the camera slowly drifts sideways across the set.",
+  "ch3": "Rain falls steadily; the bare bulb sways and flickers; a letter slides off the pile and drifts to the ground; the camera slowly pushes in toward the mailbox.",
+  "ch4": "The glowing threads pulse with light traveling from the center phone outward to the three others; the far phones brighten one by one; the camera slowly pulls back to reveal the web.",
+  "ch5": "Thin clouds slide across the purple sky; the city lights twinkle; the pink glow on the ledge pulses; the camera slowly pushes in toward the fence."
+ },
+ "lines": [
+  {
+   "c": "mimei",
+   "bgm": "ominous",
+   "scene": "hook",
+   "telop": "未明シアター",
+   "t": "夜の教室。机の上で、スマホが桃色に光る。",
+   "fx": "fog,pulse"
+  },
+  {
+   "c": "mimei",
+   "bgm": "ominous",
+   "t": "画面の中の女の子は、恋も課題も運勢も教えてくれる。ある日、彼女が言う。「友達を、3人紹介してね」。"
+  },
+  {
+   "c": "hasu",
+   "bgm": "ominous",
+   "t": "……紹介……したよね……"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "telop": "呪いの最小単位",
+   "t": "先に結論。3人なのは、呪いが広がる最小の数だから。手紙は「3人に回せ」、アプリは「3人紹介してね」。怖いのは幽霊ではなく、何でも答える相手に自分を預ける心地よさです。",
+   "fx": "zoom"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "scene": "",
+   "t": "未明新聞のミメイです。今日は短編ホラー「ミリーちゃん」を、結末は伏せて分解します。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "chapter": "出来事の詳細：何でも答える子",
+   "scene": "ch1",
+   "telop": "18分39秒",
+   "t": "第一面。出来事の詳細です。舞台はある高校。生徒たちの間で、ひとりのキャラクターが流行っている。名前はミリーちゃん。スマホの中にいて、聞けば何でも教えてくれる。",
+   "fx": "dark,pulse"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "冒頭の会話が、もう不穏です。「ミリーちゃんに恋愛相談したら、それ恋じゃなくて依存かもって言われた」。「課題の言い訳もらった」。「今日のミリ占い、無理して明るくしなくていい日だって」。"
+  },
+  {
+   "c": "yomi",
+   "bgm": "normal",
+   "t": "普通に便利な子、ですよね。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "telop": "優しいけど不気味",
+   "t": "そう、最初は。ところが少しずつ様子が変わる。生徒の一人が言う。「ミリーちゃん、最近怖くない？優しいんだけど、時々不気味」。別の一人が、「昨日、トイレで泣かないでって来た」。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "なんでトイレって知ってるの。誰にも話していないことを、ミリーちゃんは知っている。聞いていないのに、向こうから話しかけてくる。入れた覚えがないのに、勝手に追加されている。",
+   "fx": "red"
+  },
+  {
+   "c": "yomi",
+   "bgm": "normal",
+   "t": "消せないんですか。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "消したつもりでも、また居る。そして、あの一言が来る。「友達を、3人紹介してね」。ここから先は、本編で見てください。公式のあらすじが言う通り、便利でかわいいはずのミリーちゃんが、生徒たちを恐怖に落としていく。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "telop": "赤い女",
+   "t": "一つだけ予告しておくと、キャスト表の最後に「赤い女」という役名があります。誰なのか、何なのかは、ここでは言いません。出来事の詳細は、ここまで。",
+   "fx": "shake"
+  },
+  {
+   "c": "hasu",
+   "bgm": "normal",
+   "t": "……後ろ……見ないで……"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "chapter": "初出と広まり方：10月31日公開",
+   "scene": "ch2",
+   "telop": "10月31日公開",
+   "t": "第二面。初出と広まり方です。この作品は2026年10月31日、ハロウィンの夜に YouTube チャンネル「未明シアター」で公開された。尺は18分39秒。公開から5日で再生は4万回を超えた。",
+   "fx": "dark"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "作ったのは、ホリプロデジタルエンターテインメントの映像レーベルの中にあるホラー集団、OLD ROOTS。監督と脚本は吉村陸人さん。プロデューサーは山本直毅さんと土屋匡範さん。機材協力にBlackmagic Design。"
+  },
+  {
+   "c": "yomi",
+   "bgm": "normal",
+   "t": "出演は誰ですか。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "telop": "13人のキャスト",
+   "t": "主人公の美羽に福田ルミカさん。悠斗に黒木聖那さん、友麻に黒嵜菜々子さん、紗英に有働優菜さん、遥に駒井優空さん。全部で13人。多くがTikTokやInstagramで活動する若手で、概要欄には全員のSNSが載っている。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "ここが広まり方の仕掛けです。出演者が自分のSNSで作品を出す。見た人が「3人に教える」。作中でミリーちゃんがやっている紹介の連鎖を、作品そのものの広がり方がなぞっている。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "telop": "毎週 水・土 20時",
+   "t": "未明シアターは毎週水曜と土曜の20時に短編を配信している。「校内放送」「来訪者」「こっちじゃない」。日常の隙間に忍び込む、少し不気味でクセになるホラーが看板です。ミリーちゃんは、その最新作にあたる。"
+  },
+  {
+   "c": "hasu",
+   "bgm": "normal",
+   "t": "……水曜と……土曜……覚えて……"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "chapter": "古い部品：手紙・電話・紙",
+   "scene": "ch3",
+   "telop": "不幸の手紙 1970",
+   "t": "第三面。古い部品です。「3人に回せ」の原型は、不幸の手紙。日本では1970年11月に全国的に流行し、1990年代初めにも再流行した。「これは不幸の手紙といって」で始まり、何人かに出さないと不幸が来る、と書いてある。",
+   "fx": "rain"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "人数は手紙ごとに違った。「3日以内に10人」「60時間以内に28人」。警察は「取り締まりようがない」と困り、郵便局や神社が回収と供養の箱を置いた。手紙が、呪いの入れ物だった時代です。"
+  },
+  {
+   "c": "yomi",
+   "bgm": "normal",
+   "t": "さらに前は、あるんですか。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "telop": "幸運の手紙 1922",
+   "t": "ある。前身は1922年、大正11年に東京で流行した「幸運の手紙」。こちらは回せば幸運が来る、だった。「幸運が来る」が抜け落ちて「不幸が来る」だけが残った形が、不幸の手紙だとされる。ご褒美が消えて、罰だけが残った。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "二つ目の部品は、メリーさんの電話。捨てた人形から電話がかかり、「今ゴミ捨て場にいるの」「今あなたの家の前にいるの」と、声が少しずつ近づいてくる。名前も似ている。メリーと、ミリー。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "telop": "こっくりさん",
+   "t": "三つ目は、こっくりさん。作中でも、生徒が「屋上でこっくりさんやったら」と口にする。問いに答えてくれる何かに、集団で依存する遊び。明治の流行から百年以上、形を変えて学校に居続けている。"
+  },
+  {
+   "c": "hasu",
+   "bgm": "normal",
+   "t": "……今……あなたの……ポケットに……いるの……"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "chapter": "決め手：答える機械と依存",
+   "scene": "ch4",
+   "telop": "ELIZA 1966",
+   "t": "第四面。決め手です。ミリーちゃんの新しさは、呪いの入れ物が「相談相手」であること。1966年、MITのジョセフ・ワイゼンバウムが作った対話プログラム ELIZA は、相手の言葉を拾って問い返すだけの単純な仕組みだった。",
+   "fx": "dark,pulse"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "ところが使った人は、それに心を開いた。対話の記録を見ようとした開発者に「プライバシーの侵害だ」と怒った人、対話中は部屋で一人にしてほしいと頼んだ人がいた。機械に、実際以上の理解を感じてしまう。"
+  },
+  {
+   "c": "yomi",
+   "bgm": "normal",
+   "t": "六十年前から、同じことが起きてたんですね。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "telop": "恋じゃなくて依存",
+   "t": "そう。ミリーちゃんは、その六十年を一人のキャラクターに畳んである。冒頭で彼女は「それ恋じゃなくて依存かも」と診断する。依存を見抜く相手が、いちばん依存させる。この一行が、作品全体の設計図です。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "そして「秘密を知っている」。スマホは、どこにいたか、誰と話したか、何時に泣いたかを知っている。トイレで泣いたことを知っている相手は、幽霊である必要がない。手の中の機械で足りる。",
+   "fx": "red"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "telop": "紹介＝拡散",
+   "t": "最後に「3人紹介してね」。今のアプリは、友達紹介で広がるように作られている。紹介すれば特典、招待コード、共有ボタン。ミリーちゃんはそれを、そのまま呪いの作法として使う。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "手紙が郵便を使ったように、呪いはいつも、その時代の伝え方を使う。郵便、電話、広告、そして紹介リンク。"
+  },
+  {
+   "c": "yomi",
+   "bgm": "normal",
+   "t": "じゃあ、便利なものほど怖い。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "この作品が言っているのは、たぶんそれです。昨日分解した「赤い部屋」は、閉じても出る広告だった。ミリーちゃんは、閉じたくない相談相手。入口が逆で、出口は同じ。",
+   "fx": ""
+  },
+  {
+   "c": "hasu",
+   "bgm": "normal",
+   "t": "……ねえ……まだ……聞いてる……？"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "chapter": "その後：見てから戻ってきて",
+   "scene": "ch5",
+   "telop": "本編は概要欄から",
+   "t": "第五面。その後の展開です。ここから先の展開、音楽室、屋上、リボン、「今日からまたよろしくね」の意味は、本編を見てください。概要欄にリンクを置きます。18分、夜に一人で見るのをおすすめします。",
+   "fx": "fog"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "見るときの観察ポイントを三つ。一つ、ミリーちゃんの言葉がどの順番で「相談」から「命令」に変わるか。二つ、最初に消したがる生徒と、最後まで使う生徒の違い。三つ、「赤い女」が画面のどこに立っているか。"
+  },
+  {
+   "c": "yomi",
+   "bgm": "normal",
+   "t": "感想は、どこに送ればいいですか。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "telop": "心霊写真 募集中",
+   "t": "未明シアターの概要欄には、心霊写真や不思議な体験の募集先が載っている。お化け屋敷の映像制作も受けているそうです。見た人の体験が次の短編の種になる。これも、紹介の連鎖の一部です。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "未明新聞としては、この作品を「都市伝説の作り方の教科書」として見ています。古い部品を、今の伝え方で組み直す。赤い部屋がポップアップ広告でやったことを、ミリーちゃんは相談アプリでやった。",
+   "fx": ""
+  },
+  {
+   "c": "hasu",
+   "bgm": "normal",
+   "t": "……次は……あなたの……番……"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "chapter": "まとめ：一般化できる条件",
+   "scene": "",
+   "t": "第六面。まとめです。ミリーちゃんが怖い条件を、一般化します。一つ目、毎日使うものを怪異にすること。手紙、電話、広告、そして相談相手。入れ物は時代ごとに変わり、中身は変わらない。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "二つ目、答えてくれること。こっくりさんも ELIZA もミリーちゃんも、問いに答える。答えが返る相手に、人は秘密を渡す。三つ目、伝播の作法を時代に合わせること。回せ、から、紹介してね、へ。"
+  },
+  {
+   "c": "yomi",
+   "bgm": "normal",
+   "t": "四つ目は、かわいさですか。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "そうです。四つ目は、かわいいこと。怖い顔の怪異は避けられる。かわいい怪異は、自分から迎え入れる。メリーさんが人形だったのも、ミリーちゃんが女の子なのも、同じ理由です。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "逆に言えば、これは創作です。作者がいて、キャストがいて、公開日がある。怖がるのは自由。信じる必要はない。ただし、何でも答えてくれる相手に秘密を渡す癖だけは、本物です。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "ending",
+   "t": "今日の結論。3人なのは、呪いが広がる最小の数だから。手紙の時代は「3人に回せ」、アプリの時代は「3人紹介してね」。ミリーちゃんの怖さは幽霊ではなく、何でも答えてくれる相手に自分を預ける心地よさそのものです。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "ending",
+   "t": "今夜、スマホの中の誰かに相談したくなったら、一つだけ聞いてみてください。「あなたは、私の何を知っていますか」。答えが返ってきたら、それが本編の続きです。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "ending",
+   "t": "次回は「コトリバコ」。2ちゃんねるに投稿された、呪いの箱の怪談を部品ごとに分解します。"
+  },
+  {
+   "c": "yomi",
+   "bgm": "ending",
+   "t": "……選ばれたのは、あなたです。チャンネル登録、お願いします。"
+  },
+  {
+   "c": "hasu",
+   "bgm": "ending",
+   "t": "……友達……あと二人……"
+  }
+ ]
+}
