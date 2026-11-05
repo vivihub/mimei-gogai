@@ -1,10 +1,12 @@
 #!/usr/bin/env bash
 # 未明新聞 場面クリップ bot（Mac 常駐。launchd が5分おきに起動）
 #
-# 役割: GitHub の main に「pipeline/episodes/scenes/<id>/WANT_CLIPS」が置かれたら、
-#       その場面絵 6 枚を Mac 上の Codex（Runway 連携）で 10 秒の mp4 にし、
-#       ブランチ `clips` の clips/<id>/ に push する（完了印 DONE 付き）。サムネ thumb.jpg も作れたら同梱する。
-#       クラウド側の定期タスクは origin/clips を見て mp4 を取り込む。
+# 役割: GitHub の main（またはローカル作業ツリー）に「pipeline/episodes/scenes/<id>/WANT_CLIPS」が置かれたら、
+#       そのエピソードのサムネ thumb.jpg を Codex（ChatGPT 画像生成）で作り、
+#       WANT_CLIPS の1行目に書かれた場面キーだけ（例: "hook"。2026-11-05〜 無償方式が標準なので通常はフック1本まで。
+#       "all" なら6場面、空または "none" ならクリップは作らずサムネだけ）を Runway image-to-video で 10 秒の mp4 にして、
+#       ブランチ `clips` の clips/<id>/ に push する（完了印 DONE 付き）。WANT_THUMB はサムネだけ作り直す印。
+#       クラウド側の定期タスクは origin/clips を見て mp4 と thumb.jpg を取り込む。
 # ログ: ~/github/mimei-clipbot.log
 set -u
 REPO="$HOME/github/mimei-gogai"
@@ -58,10 +60,17 @@ for d in "$REPO"/pipeline/episodes/scenes/*/; do
   [ "$want_clips" = 1 ] || [ "$want_thumb" = 1 ] || continue
   njpg=$(ls "$d"/*.jpg 2>/dev/null | wc -l | tr -d ' ')
   [ "$njpg" -ge 1 ] || { log "$id: no jpg yet"; continue; }
-  log "$id: start ($njpg jpg, clips=$want_clips thumb=$want_thumb)"
-
+  # Runway で動かす場面キー: WANT_CLIPS の1行目（"hook" / "hook ch1" / "all" / 空・"none"＝クリップ無し・サムネのみ）。2026-11-05〜
+  keys=""
   if [ "$want_clips" = 1 ]; then
-  PROMPT="pipeline/episodes/scenes/$id/ にある hook.jpg, ch1.jpg, ch2.jpg, ch3.jpg, ch4.jpg, ch5.jpg（1920x1080）を Runway の image-to-video（gen4_turbo）で各10秒・1280x720（ratio 1280:720）の mp4 にして、同じフォルダに同名（hook.mp4, ch1.mp4, …, ch5.mp4）で保存してください。プロンプトは pipeline/episodes/$id.json の \"scenes\"[key] の英文 ＋（あれば）\"motion\"[key] の英文（その場面固有の動きの指示）＋ pipeline/gen_scene_video.py の MOTION 定数の文（Clear, smooth, continuous motion … no violent shaking.）を順につないだもの。動きははっきり見える量で（霧が流れる・光が揺れる・雲が動く・カメラがゆっくり寄る）。Runway の API キーが環境変数 RUNWAYML_API_SECRET にあるなら pipeline ディレクトリで python3 gen_scene_video.py $id を実行するだけでよい（runwayml パッケージが無ければ pip3 install runwayml pillow）。無い場合は連携済みの Runway ツールで1枚ずつ生成してダウンロードする。6本できたら ls -la pipeline/episodes/scenes/$id/*.mp4 を出力して終了。git へのコミットや push はしない。"
+    keys="$(head -n1 "$d/WANT_CLIPS" 2>/dev/null | tr -d '\r' | tr -s ' ')"
+    case "$keys" in all) keys="hook ch1 ch2 ch3 ch4 ch5";; none|"") keys="";; esac
+  fi
+  log "$id: start ($njpg jpg, clips=$want_clips [${keys:-none}] thumb=$want_thumb)"
+
+  if [ "$want_clips" = 1 ] && [ -n "$keys" ]; then
+  jpgs=""; mp4s=""; for k in $keys; do jpgs="$jpgs $k.jpg"; mp4s="$mp4s $k.mp4"; done
+  PROMPT="pipeline/episodes/scenes/$id/ にある${jpgs}（1920x1080）だけを Runway の image-to-video（gen4_turbo）で各10秒・1280x720（ratio 1280:720）の mp4 にして、同じフォルダに同名（${mp4s# }）で保存してください。それ以外の場面（指定の無い ch*.jpg）は生成しない（無償の静止画ズームで足りる場面なので、クレジットを使わない）。プロンプトは pipeline/episodes/$id.json の \"scenes\"[key] の英文 ＋（あれば）\"motion\"[key] の英文（その場面固有の動きの指示）＋ pipeline/gen_scene_video.py の MOTION 定数の文（Clear, smooth, continuous motion … no violent shaking.）を順につないだもの。動きははっきり見える量で（霧が流れる・光が揺れる・雲が動く・カメラがゆっくり寄る）。Runway の API キーが環境変数 RUNWAYML_API_SECRET にあるなら pipeline ディレクトリで python3 gen_scene_video.py $id --keys $(echo $keys | tr ' ' ',') を実行するだけでよい（runwayml パッケージが無ければ pip3 install runwayml pillow）。無い場合は連携済みの Runway ツールで1枚ずつ生成してダウンロードする。残クレジットが足りなければ購入や再試行はせず、残クレジット数を1行出力して終了。できたら ls -la pipeline/episodes/scenes/$id/*.mp4 を出力して終了。git へのコミットや push はしない。"
 
   # codex 0.128+ では --full-auto が廃止。書き込みは作業フォルダ内のみ、承認なし、ネット許可（Runway 呼び出しと mp4 DL に必要）
   ( cd "$REPO" && codex exec --sandbox workspace-write -c 'sandbox_workspace_write.network_access=true' -c 'approval_policy="never"' "$PROMPT" ) >> "$LOG" 2>&1 &
@@ -78,6 +87,8 @@ for d in "$REPO"/pipeline/episodes/scenes/*/; do
     if [ "$n" -lt 3 ]; then log "$id: codex failed quickly (attempt $n/3). Will retry next run"; continue; fi
     log "$id: codex failed 3 times, giving up (DONE with no clips)"
   fi
+  elif [ "$want_clips" = 1 ]; then
+    log "$id: no runway keys requested (free mode) -> thumbnail only"
   fi   # want_clips
 
   # サムネ（ChatGPT 画像生成と同じ路線を Codex で。できなければスキップ＝クラウド側は自動サムネ）
