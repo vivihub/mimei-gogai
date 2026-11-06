@@ -11,6 +11,7 @@
   dark    … 全体を暗く落とす（不穏・夜更け）
   shake   … 行の冒頭1.2秒、画面が揺れる（衝撃・物音・発見）
   zoom    … その行のあいだ、ゆっくり寄る（「先に結論」・決め手の一言）
+  flicker … 画面全体の明るさが 2〜5% 不規則にゆらぐ（蛍光灯・ろうそく・モニターの明滅。屋内フック向け。2026-11-06〜）
 使い方: fx.apply(img, fxset, t_global, t_line, seed) → 新しい RGB Image。fxset は set/str/None。
 """
 import math, random
@@ -143,6 +144,14 @@ def apply(img, fxset, t_global, t_line, seed=0):
         v = _vignette((0, 0, 0), 255).copy(); v.putalpha(v.split()[3].point(lambda a: int(a * k)))
         im.alpha_composite(v)
     im = im.convert("RGB")
+    if "flicker" in fx:
+        # 複数周期の正弦＋擬似乱数で不規則に。暗くする方向のみ（0〜5%）、まれに 8% 落ちる「瞬き」
+        t = t_global
+        a = 0.5 + 0.5 * math.sin(2 * math.pi * 1.7 * t) * math.sin(2 * math.pi * 0.37 * t + 1.0)
+        b = 0.5 + 0.5 * math.sin(2 * math.pi * 4.3 * t + seed)
+        amt = 0.02 + 0.03 * (0.6 * a + 0.4 * b)
+        if random.Random(int(t * 10) + seed).random() < 0.06: amt += 0.05
+        im = Image.blend(im, Image.new("RGB", (W, H), (0, 0, 0)), min(0.12, amt))
     if "flash" in fx:
         a = _flash_amount(t_global, seed)
         if a > 0: im = Image.blend(im, _white(), min(0.85, a * 0.85))

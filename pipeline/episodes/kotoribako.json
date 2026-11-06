@@ -1,0 +1,352 @@
+{
+ "id": "kotoribako",
+ "title": "コトリバコ",
+ "subtitle": "作者のいる創作。実話に見えたのは本物の歴史を借りたから",
+ "thumb_text": "開けない箱が／なぜ人を殺す？",
+ "category": "未明ダイブ",
+ "summary": "古い家の納戸の奥、寄木のように組まれた黒い小箱。開けなくても、近くにいるだけで女性と子どもが死ぬとされる「コトリバコ」。2005年に2ちゃんねるのオカルト板へ投稿されたこの怪談は、幽霊が一度も出ないのに、ネット怪談の投票で最多の票を集める名作になった。隠岐騒動という本物の歴史、間引きと差別の記憶、箱の名前と年数の体系、そして「期限が今」になる時間の仕掛け。読むだけで体調を崩すと噂された怪談が、なぜ実話に見えたのかを部品ごとに分解します。",
+ "sources": [
+  "吉田悠軌「『女と子供を取り殺す。触れるどころか周囲にいるだけでね』ネット怪談“コトリバコ”は、なぜ殿堂入りの名作となったのか」文春オンライン（『現代怪談考』より） 2022-05-15 https://bunshun.jp/articles/-/53563",
+  "ニコニコ大百科「コトリバコ」 https://dic.nicovideo.jp/a/コトリバコ",
+  "ちょげぶろぐ「死ぬほど洒落にならない怖い話を集めてみない?（洒落怖）一覧」 2026-01-11 https://www.choge-blog.com/history/syarekowa-2/",
+  "ホラーもっとマガジン「コトリバコとは？元ネタ・正体・実話説を徹底考察｜2ちゃんねる発の最恐ネット怪談」 2023-02-01 https://www.pointheart.net/entry/kotoribako",
+  "Theつぶろ「【都市伝説】コトリバコについて考察【真相】」 2018-05-17 https://thetuburo.com/2018/05/17/2018-05-17-171822/",
+  "たぬき「洒落怖あらすじ「コトリバコ」」note 2023-02-18 https://note.com/komattanuki/n/n6bf589eeae82",
+  "怖い話・都市伝説「『コトリバコ』｜洒落怖名作まとめ【箱シリーズ】」 https://kaidanstorys.com/hako-series/5/",
+  "Wikipedia「隠岐騒動」 https://ja.wikipedia.org/wiki/隠岐騒動",
+  "MOVIE WALKER PRESS「“検索してはいけない言葉”コトリバコとは…「2ちゃんねる」を騒然とさせた怪談に迫る」 2021-01-24 https://press.moviewalker.jp/news/article/1018372/",
+  "久保田和馬「コトリバコ、きさらぎ駅、ひとりかくれんぼ…ネット発の“怖すぎる”怪談たち」MOVIE WALKER PRESS 2021-02-17 https://press.moviewalker.jp/news/article/1019575/p3",
+  "映画.com「【安易に検索してはいけない】2021年1月1日、「樹海村」公式HPに“謎のサイト”出現」 2020-12-30 https://eiga.com/news/20201230/11/",
+  "KAI-YOU「まだら牛のTRPGシナリオ『新約・コトリバコ』小説化　k4senら推薦コメント」 2024-01-15 https://kai-you.net/article/88640",
+  "電ファミニコゲーマー「ホラー小説『新約・コトリバコ』が発売」 2024-04-03 https://news.denfaminicogamer.jp/news/240403l",
+  "ウォーカープラス「あの都市伝説「コトリバコ」が現世に蘇る。ゲームクリエイター・まだら牛×異才・手代木正太郎の最凶エンターテインメント」 2024-07-05 https://www.walkerplus.com/article/1199447/"
+ ],
+ "scenes": {
+  "hook": "A dark storage closet in an old Japanese farmhouse at night: a small black wooden box with intricate interlocking joinery like a puzzle box sitting on a dusty wooden shelf among old chests and rolled straw mats, cobwebs, a single candle flame on the floor casting warm trembling light upward onto the box, deep shadows everywhere else. No people, no text, no faces.",
+  "ch1": "Inside an old Japanese house at night, tatami floor, a sliding closet door half open, a small dark puzzle-jointed wooden box resting on a folded white cloth on the tatami, a dropped flashlight lying on the floor with its beam cutting across the dust toward the box, a kerosene heater and a low table in the dim background. No people, no text.",
+  "ch2": "A cramped 2005-era Japanese apartment room at night: a beige desktop PC with a CRT monitor glowing pale blue-white with the blank layout of an anonymous text board (no readable letters), a flip phone and a cola can on the desk, a cheap curtain, a wall clock, the monitor light the only light in the room spilling over a keyboard. No people, no readable text.",
+  "ch3": "A rocky coast of a remote Japanese island in 1868 at dusk: dark volcanic cliffs, a few small wooden fishing boats pulled onto a pebble beach, rough grey sea with white foam, a signal bonfire burning on a bluff with sparks rising, storm clouds, thin sea mist. No people, no text.",
+  "ch4": "A small weathered Shinto shrine deep in a cedar forest at night: moss-covered stone steps, a wooden offering hall with its doors open, two paper lanterns glowing amber on either side of the steps, a small dark wooden box wrapped in white cloth placed on the altar inside, mist drifting between the cedar trunks. No people, no text.",
+  "ch5": "An empty modern cinema screening room at night seen from the back row: rows of dark red seats, the huge screen glowing with a dense misty green forest at twilight, the screen light washing over the seat backs, a faint projector beam with dust in the air above. No people, no readable text."
+ },
+ "motion": {
+  "hook": "The candle flame flickers and the warm light trembles over the black box; dust drifts in the air; the shadows on the shelf breathe; the camera slowly pushes in toward the box.",
+  "ch1": "The flashlight beam flickers weakly as if the battery is dying; dust motes drift through the beam; the closet door shadow sways slightly; the camera slowly drifts sideways toward the box.",
+  "ch2": "The monitor glow flickers faintly and its brightness pulses; the wall clock hand moves; the curtain stirs in a draft; the camera slowly pushes in toward the screen.",
+  "ch3": "Waves crash and foam against the rocks; the bonfire flares and sparks rise into the wind; storm clouds slide across the sky; sea mist crawls along the beach toward the camera.",
+  "ch4": "The paper lanterns sway and their amber light flickers; mist drifts slowly between the cedar trunks; the white cloth on the altar stirs almost imperceptibly; the camera slowly pushes in up the steps.",
+  "ch5": "The forest image on the screen slowly brightens and darkens; the projector beam shimmers with dust; the light on the seat backs breathes; the camera slowly pushes in toward the screen."
+ },
+ "lines": [
+  {
+   "c": "mimei",
+   "bgm": "ominous",
+   "scene": "hook",
+   "telop": "島根県の某所",
+   "t": "古い家の、納戸の奥。",
+   "fx": "fog,pulse,flicker"
+  },
+  {
+   "c": "mimei",
+   "bgm": "ominous",
+   "t": "寄木のように組まれた、黒い小箱。開けるな。近づけるな。女と子どもには、絶対に。"
+  },
+  {
+   "c": "hasu",
+   "bgm": "ominous",
+   "t": "……箱が……息をしてる……",
+   "fx": "fog,pulse,red"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "telop": "作者のいる創作",
+   "t": "先に結論。コトリバコは、2005年に2ちゃんねるへ投稿された、作者のいる創作です。隠岐騒動という本物の歴史と、間引きと差別の記憶を借りたから、実話に見えた。",
+   "fx": "zoom"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "scene": "",
+   "t": "未明新聞のミメイです。今日は「コトリバコ」を部品ごとに分解します。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "chapter": "出来事の詳細：納戸の小箱",
+   "scene": "ch1",
+   "telop": "2005年",
+   "t": "第一面。出来事の詳細です。語り手は「小箱」と名乗る投稿者。島根県のある地域で、友人たちと古い家に集まっていたとき、仲間の一人が納戸の奥から、見たことのない木の箱を持ち出してくる。",
+   "fx": "dark,pulse"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "複雑に組み合わさった、継ぎ目の分からない箱。それを見た瞬間、神社の家に生まれた友人Mの顔色が変わる。「女と子どもを、今すぐ離せ」。箱の名は、コトリバコ。子取り箱、と書く。"
+  },
+  {
+   "c": "yomi",
+   "bgm": "normal",
+   "t": "開けてもいないのに、ですか。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "telop": "触れずに殺す",
+   "t": "そう。この箱は、開けなくていい。触れなくていい。近くにあるだけで、子どもと、子を産める女性が、少しずつ弱って死ぬとされる。幽霊も怨霊も出ない。出てくるのは、箱と、その由来だけです。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "Mは語る。箱は百年以上前、この集落で作られた呪いの道具だと。箱を木で組み、動物の血で満たし、間引きされた子どもの体の一部を納める。納めた子どもの数で、箱の名前が変わる。",
+   "fx": "red"
+  },
+  {
+   "c": "yomi",
+   "bgm": "normal",
+   "t": "それは、聞いていて苦しい話です。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "苦しくていい。この怪談の核は、幽霊ではなく「子どもが殺された」という事実のほうにある。箱はMの家の神社に運ばれ、祓いにかけられる。投稿は数時間にわたって続き、読者は結果を待った。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "この「待たされる」感覚が、この怪談の第一の部品です。完成した物語を読むのではなく、今起きていることを一緒に見ている。出来事の詳細は、ここまで。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "chapter": "初出と広まり方：2005年6月",
+   "scene": "ch2",
+   "telop": "洒落怖",
+   "t": "第二面。初出と広まり方です。舞台は2ちゃんねるオカルト板の名物スレッド、「死ぬ程洒落にならない怖い話を集めてみない？」。通称、洒落怖。2005年6月、その99番目のスレッドに、小箱さんの書き込みが現れた。",
+   "fx": "dark,flicker"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "反応は、その日のうちに来た。同じ日の夜には「ことりばこ」の専用スレッドが立ち、本館と呼ばれるスレッドは十四まで続いたと、怪談研究家の吉田悠軌さんは記録しています。関連スレッドは2021年にも残っていた。"
+  },
+  {
+   "c": "yomi",
+   "bgm": "normal",
+   "t": "他の洒落怖と比べて、どれくらい人気なんですか。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "telop": "1000票超",
+   "t": "まとめサイトの人気投票で1000票を超え、掲載作品の中で最多だったとされる。「きさらぎ駅」の翌年、「危険な好奇心」の前年。洒落怖の黄金期に、その頂点に立った作品です。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "広まり方には、もう一つ層がある。「読むと体調を崩す」「妊娠中の人は読まないで」という注意書きが、まとめサイトに付いて回った。読む側の体に、禁忌が向けられた。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "やがて「検索してはいけない言葉」の定番になり、動画サイトの朗読で、原文を読まない世代にも名前だけが届く。作品の外に、噂の層が巻きついていった。これは「赤い部屋」と同じ経路です。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "chapter": "古い部品：箱と血と島の乱",
+   "scene": "ch3",
+   "telop": "蠱毒",
+   "t": "第三面。古い部品です。器に生き物を閉じ込めて呪いを作る術は、古代中国の「蠱毒」として知られ、日本にも伝わって、律令で禁じられた。箱に命を封じて人を害する、という骨格はここにある。",
+   "fx": "fog,embers"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "「開けてはいけない箱」も古い。浦島太郎の玉手箱、西洋ならパンドラの箱。コトリバコは、その禁忌を一段きつくした。開けなくても、近くにいるだけで害が及ぶ。"
+  },
+  {
+   "c": "yomi",
+   "bgm": "normal",
+   "t": "寄木のような箱、というのも何かの引用ですか。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "継ぎ目の分からない組み木の箱は、箱根の寄木細工や秘密箱として知られる工芸です。ただし作中の集落は山陰で、その技がなぜそこにあったかは説明されない。実在の工芸の手触りだけを借りている。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "telop": "隠岐騒動 1868",
+   "t": "そして、いちばん大きな部品。隠岐騒動です。これは本当にあった出来事で、1868年、慶応四年の春、隠岐の島民が松江藩の郡代を島から追い出し、およそ八十日間、自分たちで島を治めた。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "松江藩は兵を送って鎮圧し、死者も出た。作中では、この乱に関わった男が島根の集落へ逃げてきて、箱の作り方を教えたとされる。史実の後ろに、創作の扉を一枚つけた形です。",
+   "fx": "shake,flash"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "telop": "間引き",
+   "t": "最後の部品は、間引きの記憶。江戸から明治にかけて、貧しい村で生まれた子を育てきれず命を絶つことは、実際にあった。各地に水子供養の石が残る。コトリバコは、その痛みを呪いの材料にした。"
+  },
+  {
+   "c": "hasu",
+   "bgm": "normal",
+   "t": "……数えてごらん……箱の中……"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "chapter": "決め手：名前と年数の体系",
+   "scene": "ch4",
+   "telop": "イッポウ〜チッポウ",
+   "t": "第四面。決め手です。この怪談が実話に見えた最大の理由は、体系があること。箱は、納めた子どもの数で名前が決まる。一人ならイッポウ、二人ならニホウ、サンポウ、シッポウ、ゴホウ、ロッポウ、七人でチッポウ。",
+   "fx": "fog"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "そして八人目の箱、ハッカイ。これだけは、箱の作り方を教えた男が「絶対に作るな」と禁じたとされる。七つの名前と、一つの禁止。数の体系に、禁忌が一つ混ざると、人はそれを掟だと感じる。"
+  },
+  {
+   "c": "yomi",
+   "bgm": "normal",
+   "t": "本物の掟みたいに聞こえますね。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "telop": "約140年",
+   "t": "二つ目の決め手は年数です。箱の呪いは年を経ると薄まるとされ、集落の家々が持ち回りで箱を守り、期限が来たら神社で処分する。強い箱ほど長く、チッポウで約140年、と作中では語られる。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "1860年代に140年を足すと、2000年代。つまり期限が切れるのは「今」、投稿された2005年の前後になる。過去の話が、読んでいるこの瞬間に接続される。時間の設計です。",
+   "fx": "pulse"
+  },
+  {
+   "c": "yomi",
+   "bgm": "normal",
+   "t": "作中の集落が「迫害されていた」というのも、決め手ですか。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "telop": "弱い側の武器",
+   "t": "ここは丁寧に言います。作中の集落は、差別され、迫害を受けていた人たちだとされる。箱は、虐げられた側が身を守るために作った武器として描かれる。呪う側が怪物ではない。それがこの話の重さです。",
+   "fx": "red"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "ただし、ここには現実の痛みがある。日本に差別の歴史は実際にあり、今も傷ついている人がいる。この怪談はその記憶を借りて作られた創作で、現実の地域や人を指すものではない。特定しようとする読み方は、しないでほしい。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "一方で、怪談として見れば、ここが決め手です。歴史、工芸、禁忌、数、年数。借り物の部品を体系に組んだとき、読者は「作り話にしては細かすぎる」と感じた。細部の量が、真実味に変わった。"
+  },
+  {
+   "c": "hasu",
+   "bgm": "normal",
+   "t": "……期限は……今夜……"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "chapter": "その後：樹海村と新約",
+   "scene": "ch5",
+   "telop": "2021年 樹海村",
+   "t": "第五面。その後の展開です。2021年2月5日、清水崇監督の映画「樹海村」が公開された。主人公の姉妹が幼なじみの家の軒下で古びたコトリバコを見つけ、呪いに導かれて富士の樹海へ向かう。",
+   "fx": "dark,pulse"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "公開前の2021年1月1日には、公式サイトが深夜に「謎のサイト」へ飛ぶ仕掛けが話題になり、そこにコトリバコの説明があったと報じられた。「検索してはいけない」という噂の層を、宣伝が逆に利用した形です。"
+  },
+  {
+   "c": "yomi",
+   "bgm": "normal",
+   "t": "掲示板の怪談が、全国の映画館に。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "telop": "新約・コトリバコ",
+   "t": "次は2024年。ゲームクリエイターのまだら牛さんが作ったTRPGシナリオ「新約・コトリバコ」を、手代木正太郎さんが小説にして、4月3日にKADOKAWAから刊行された。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "こちらは、コトリバコを奪ったテロリストと、奪還に動く特務機関の物語。「日本近代以降、最悪の呪物」という扱いで、箱はもう怪談の小道具ではなく、国家級の危険物になっている。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "2005年の匿名の書き込みが、映画になり、小説になり、ゲームの卓に乗る。作者が名乗らなかったからこそ、誰のものでもない「伝説」として、次の作り手が自由に使えた。"
+  },
+  {
+   "c": "hasu",
+   "bgm": "normal",
+   "t": "……まだ……数が足りない……"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "chapter": "まとめ：一般化できる条件",
+   "scene": "",
+   "t": "第六面。まとめです。コトリバコが二十年残った条件を、一般化します。一つ目、本物の歴史を一枚だけ借りること。隠岐騒動は調べれば実在する。そこから先が創作でも、入口が本物なら全体が本物に見える。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "二つ目、体系を作ること。七つの名前、一つの禁止、箱ごとの年数。規則があると、人はその裏に歴史を想像する。三つ目、期限を今に合わせること。140年の計算が、読者の机の上で終わる。"
+  },
+  {
+   "c": "yomi",
+   "bgm": "normal",
+   "t": "四つ目は、やっぱり「読む側に禁忌を向けること」ですか。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "そうです。読むと体調を崩す、妊娠中は読まないで。物語の中の禁忌が、読んでいるあなたの体に移る。赤い部屋が画面の外に窓を開けたのと同じで、作品と現実の境目を溶かす仕掛けです。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "そして忘れないでほしい。この怪談は、子どもの命と、差別という本物の痛みを材料にしている。怖がるのは自由。でも、それが誰かの歴史から借りたものだという一点は、箱と一緒に抱えておいてください。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "ending",
+   "t": "今日の結論。コトリバコは、2005年に2ちゃんねるへ投稿された、作者のいる創作です。隠岐騒動という本物の歴史と、間引きと差別の記憶を借りたから、実話に見えた。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "ending",
+   "t": "今夜、納戸の奥に見覚えのない箱があっても、それはただの箱です。開けていい。ただし、中に誰かの痛みが入っていないかだけは、少し考えてから。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "ending",
+   "t": "次回は「ひとりかくれんぼ」。ぬいぐるみに自分を探させる、生放送時代の儀式を部品ごとに分解します。"
+  },
+  {
+   "c": "yomi",
+   "bgm": "ending",
+   "t": "……選ばれたのは、あなたです。チャンネル登録、お願いします。"
+  },
+  {
+   "c": "hasu",
+   "bgm": "ending",
+   "t": "……八人目は……あなた……"
+  }
+ ]
+}
