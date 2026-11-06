@@ -138,13 +138,13 @@
       "id": "akaiheya",
       "title": "赤い部屋",
       "date": "2026-11-05",
-      "note": "全自動（本編9分58秒・ショート30秒・6章・55行・出典13件・場面絵6枚・場面クリップ0/6（Runway 残クレジット1で Mac bot の生成不可 → 静止画ズームで制作）・サムネ custom（Mac bot 製 thumb.jpg）・テロップ16・エフェクト12・結論まで約15秒）本編 https://youtu.be/xtFVKFhkDiQ ／ ショート https://youtu.be/vnntrwad6-g（2026-11-06 20:00 JST 予約公開。11-05 20:00 はヒンターカイフェック事件のため翌日に）"
+      "note": "全自動（本編9分58秒・ショート30秒・6章・55行・出典13件・場面絵6枚・場面クリップ0/6（Runway 残クレジット1で Mac bot の生成不可 → 静止画ズームで制作）・サムネ custom（Mac bot 製 thumb.jpg）・テロップ16・エフェクト12・結論まで約15秒）本編 https://youtu.be/xtFVKFhkDiQ ／ ショート https://youtu.be/vnntrwad6-g（2026-11-07 20:00 JST 予約公開。当初 11-06 だったが Shu の指示でミリーちゃんと入れ替え）"
     },
     {
       "id": "millie",
       "title": "ミリーちゃん（未明シアター短編ホラーの紹介・考察）",
       "date": "2026-11-05",
-      "note": "Shu の指示で臨時制作（queue 外。自社ドラマの紹介、結末は伏せる）。本編9分42秒・ショート32秒・6章・54行・出典8件・場面絵6枚・場面クリップ 無償方式（Runway 要否判定: hook の動きは pulse/fog/zoom で足りる → 無償）・サムネ custom（Mac bot 製、新 clipbot の free mode で約3分）・テロップ16・エフェクト10・結論まで約17秒。本編 https://youtu.be/ZB4_isR_fYc ／ ショート https://youtu.be/j6h7PIrvH30（2026-11-07 20:00 JST 予約公開。11-05 ヒンターカイフェック・11-06 赤い部屋のため）"
+      "note": "Shu の指示で臨時制作（queue 外。自社ドラマの紹介、結末は伏せる）。本編9分42秒・ショート32秒・6章・54行・出典8件・場面絵6枚・場面クリップ 無償方式（Runway 要否判定: hook の動きは pulse/fog/zoom で足りる → 無償）・サムネ custom（Mac bot 製、新 clipbot の free mode で約3分）・テロップ16・エフェクト10・結論まで約17秒。本編 https://youtu.be/ZB4_isR_fYc ／ ショート https://youtu.be/j6h7PIrvH30（2026-11-06 20:00 JST 予約公開。当初 11-07 だったが Shu の指示で赤い部屋と入れ替え（YouTube API で4本の publishAt を更新））"
     }
   ]
 }
