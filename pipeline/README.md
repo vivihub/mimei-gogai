@@ -40,14 +40,14 @@ ChatGPT 等で作ったサムネを使いたいときは `episodes/thumbs/<id>.j
 - 投稿後に差し替え: `python3 upload_youtube.py --dir out/<name> --thumb-only`（`--thumb path.jpg` で明示も可）
 - 定期タスク: Drive「未明新聞_自動生成動画」に `thumb_<id>.jpg` があれば download_file_content で取り出して `save_thumb.py <id> <path>` → 投稿時に自動で使われる。
 
-## 制作方針：無償方式が標準、Runway はフック1本まで（2026-11-05〜）
-Shu の指示「Runway を使った際に無償でできるものを毎回学習させて、Runway はどうしても品質を担保できない時のみ使う」を運用に落とした。
-- **標準＝無償方式**: 場面絵（Canva generate-image）＋静止画ズーム／パン（`render.scene_bg`）＋演出エフェクト（`fx.py`）＋サムネは Mac bot の Codex（ChatGPT 画像生成）製。これで本編・ショートを作って投稿する。
-- **Runway は「フック場面（hook）1本・約50クレジット」まで**、かつ次の両方を満たすときだけ: (a) `motion.hook` に書いた動きが fx.py の種類（fog/rain/snow/embers/flash/pulse/red/dark/shake/zoom）とズーム／パンでは再現できない「物の動き」で、それがフックの怖さの核になっている（例: 水面の波紋、カーテンの揺れ、看板のきしみ、ライトが壁をなめる）。(b) 無償方式で作ったフック冒頭の確認フレームを見て、静止画だと明らかに「止まって見える」と判定した。迷ったら無償方式。第1〜5章は常に無償方式（章は字幕とテロップが主役で、背景の動きは視聴維持に効かない）。
-- 依頼の仕方: `episodes/scenes/<id>/WANT_CLIPS` の1行目に Runway で動かすキーを書く（`hook` ／ 無償のみなら `none` または空 ／ 全場面は `all`）。Mac の `clipbot.sh` はこのキーだけ Runway に投げ、サムネは常に作る。
-- **毎回の学習**: プロジェクト docs `claude/未明新聞_無償表現ノウハウ.md` に「無償で足りた表現／足りなかった表現／次に試す案」を実行のたびに追記し、次回はそれを読んでから台本の `fx`・`motion` を書く。fx.py に新しい効果を足すときは1回の実行で1種類まで、確認フレームで効果を確かめてから使う（崩れたら `git checkout -- fx.py` で戻す）。
+## 制作方針：全6場面を ChatGPT 経由の Runway で動かす（2026-11-06〜）
+Shu の指示（2026-11-06）「ChatGPT が Runway を無償で使えるようになったので、ChatGPT のトークン内で Runway を使う」を運用に落とした。11-05 の「無償方式が標準・Runway はフック1本まで」は撤回。
+- **標準＝全6場面クリップ**: 場面絵（Canva generate-image）→ `WANT_CLIPS` の1行目に `all` を書いて push／Mac に置く → Mac の `clipbot.sh` が Codex（ChatGPT）に連携された Runway で hook・ch1〜ch5 の mp4（10秒・1280x720）とサムネ `thumb.jpg` を作る。**有料の Runway API キー（`RUNWAYML_API_SECRET`／`gen_scene_video.py` の直接実行）は使わない**（クレジットの購入・補充もしない）。
+- クリップの上に `fx.py` の演出エフェクトも従来どおり重ねる（霧・雨・稲光などはクリップと併用して効く）。
+- **待ち時間**: 場面絵 push 後、3分おきに最大30分待つ。上限までに揃わなかった場面は静止画ズーム（無償方式）にフォールバックして制作を止めない（待ちで未制作のまま終える運用は廃止のまま）。Codex 側で Runway 連携が使えない・上限に達したとログに出たら、残りを待たずにフォールバック。
+- **毎回の学習**: プロジェクト docs `claude/未明新聞_無償表現ノウハウ.md` は引き続き更新する（Runway クリップで良かった動き／静止画で足りた場面／fx との相性）。fx.py に新しい効果を足すときは1回の実行で1種類まで、確認フレームで効果を確かめてから使う（崩れたら `git checkout -- fx.py` で戻す）。
 
-## 場面クリップ（Runway image-to-video、2026-10-24〜。2026-11-05〜はフック1本までの例外運用）
+## 場面クリップ（Runway image-to-video、2026-10-24〜。2026-11-06〜は Mac の Codex＝ChatGPT 連携で全6場面。下の `gen_scene_video.py`（有料 API）は予備）
 場面絵をそのまま 10 秒の動画にして、静止画ズームの代わりに背景で動かす（霧・光のゆらぎ・ゆっくりしたカメラ寄り）。
 - `python3 gen_scene_video.py <id>` が `episodes/scenes/<id>/<key>.jpg` → `<key>.mp4`（gen4_turbo・1280x720・10秒）を作る。既にある mp4 はスキップ（`--force` で作り直し）。
 - API キー: 環境変数 `RUNWAYML_API_SECRET`、無ければ `/home/claude/runway_api_key.txt`（Drive「未明新聞_自動生成動画」の `runway_api_key.txt` から取り出す）。キーが無い／失敗した場面は静止画ズームに自動フォールバック。
@@ -79,7 +79,7 @@ python pipeline/upload_youtube.py --dir pipeline/out/<name> --thumb-only   # サ
 `topics.json` の `queue` から順に消化し、作ったら `done` へ移す。
 
 ## 場面クリップ（Mac の Codex で生成する方式 = 定期タスクの方法B）
-- クラウド側: 場面絵 push 時に `episodes/scenes/<id>/WANT_CLIPS` を一緒に置く（1行目に Runway で動かすキー。無償のみなら `none`。2026-11-05〜） → `origin/clips` の `clips/<id>/DONE` ができるまで待つ（最大30分）→ `clips/<id>/*.mp4` を `episodes/scenes/<id>/` にコピー。
+- クラウド側: 場面絵 push 時に `episodes/scenes/<id>/WANT_CLIPS` を一緒に置く（1行目に Runway で動かすキー。2026-11-06〜 標準は `all`。サムネだけなら `none`） → `origin/clips` の `clips/<id>/DONE`（push できない環境では Mac 作業ツリーの `episodes/scenes/<id>/*.mp4`）ができるまで待つ（最大30分）→ mp4 を `episodes/scenes/<id>/` にコピー。
 - Mac 側はサムネも作る（2026-10-28〜）: クリップの後に Codex で `thumb.jpg`（既存サムネと同じ筆文字＋三人＋場面絵の構図。OPENAI_API_KEY か連携済みの画像生成ツールが要る。無ければスキップ）を作り `clips/<id>/thumb.jpg` として同梱。クラウド側は `python3 save_thumb.py <id> <path>` で `episodes/thumbs/<id>.jpg` に置けば投稿時に使われる。bot は main の未 push コミットを捨てない（`git push origin main` を促すログを出す）。
 - Mac 側: `pipeline/mac/clipbot.sh` を launchd が5分おきに実行（導入は `pipeline/mac/install.sh` を1回）。WANT_CLIPS があり DONE が無いエピソードを見つけたら Codex（Runway 連携）で mp4 を作り、ブランチ `clips` に push。ログ `~/github/mimei-clipbot.log`。
 - mp4 は main には入れない（.gitignore）。clips ブランチだけに置く。
