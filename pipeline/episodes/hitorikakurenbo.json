@@ -1,0 +1,355 @@
+{
+  "id": "hitorikakurenbo",
+  "title": "ひとりかくれんぼ",
+  "subtitle": "自作自演の儀式が、手順だけで本物になった",
+  "thumb_text": "ぬいぐるみに／なぜ爪を入れる？",
+  "category": "未明ダイブ",
+  "summary": "午前三時。綿を抜いたぬいぐるみに米と自分の爪を詰め、赤い糸で縫い、名前をつけて風呂桶に沈める。刃物で刺し、「次の鬼は」と三回唱えて、今度は自分が隠れる。2007年4月に2ちゃんねるのオカルト板「検証実況スレ」で生まれ、わずか2か月後に仕掛け人が自作自演を認めた「ひとりかくれんぼ」は、それでも映画になり、海外のクリーピーパスタになり、配信の定番になった。形代、丑の刻参り、塩、丑三つ時という古い部品と、「手順」という形式、そして実況という体験。作り話と分かった儀式が、なぜ今夜も誰かに試されるのかを部品ごとに分解します。",
+  "sources": [
+    "Theつぶろ「【都市伝説】「ひとりかくれんぼ」は釣りだったのか？真相を追う」 2019-10-26 https://thetuburo.com/2019/10/26/2019-10-26-130537/",
+    "美野辺沙羅「『都市伝説、徹底考察』「ひとりかくれんぼ」の真相を暴く！！ ① 概要編」note 2019-11-18 https://note.com/sara_minobe/n/n4e653f0f0232",
+    "蟹場たらば「ひとりかくれんぼの歴史～ブームは自作自演によって生み出されたものだった～」カクヨム https://kakuyomu.jp/works/16818622176626783769/episodes/16818622176627487049",
+    "ホラーもっとマガジン「ひとりかくれんぼの真相｜発祥の実況体験談と6つの考察を徹底解説」 https://www.pointheart.net/entry/hitorikakurenbo",
+    "ウィキペディア「ひとりかくれんぼ」 https://ja.wikipedia.org/wiki/ひとりかくれんぼ",
+    "ピクシブ百科事典「ひとりかくれんぼ」 https://dic.pixiv.net/a/ひとりかくれんぼ",
+    "savag.net「「ひとりかくれんぼ」は都市伝説なのか」 https://www.savag.net/hitorikakurenbo/",
+    "都市伝説ファイル「現代怪異「ひとりかくれんぼ」における民俗学的象徴と心理学的機序の包括的分析」 2026-01-16 https://iostpoint.com/2026/01/16/%E7%8F%BE%E4%BB%A3%E6%80%AA%E7%95%B0%E3%80%8C%E3%81%B2%E3%81%A8%E3%82%8A%E3%81%8B%E3%81%8F%E3%82%8C%E3%82%93%E3%81%BC%E3%80%8D%E3%81%AB%E3%81%8A%E3%81%91%E3%82%8B%E6%B0%91%E4%BF%97%E5%AD%A6%E7%9A%84/",
+    "DreamNews「『ひとりかくれんぼ 劇場版』5月23日公開」プレスリリース 2009-05-08 https://www.dreamnews.jp/press/0000006726",
+    "allcinema「ひとりかくれんぼ 劇場版（2009）」 https://www.allcinema.net/cinema/333617",
+    "映画館情報ジョルダン「ひとりかくれんぼ 新劇場版 作品情報」 https://movie.jorudan.co.jp/film/41178/",
+    "Know Your Meme「One-Man Hide and Seek / Hide and Seek Alone」 https://knowyourmeme.com/memes/one-man-hide-and-seek-hide-and-seek-alone",
+    "窓の杜「ニコニコ自作ゲームPick Up 第6回：みんなかくれんぼ」 2013-09-05 https://forest.watch.impress.co.jp/docs/serial/nicogame/614076.html",
+    "gamebiz「SEEC、『脱出ゲーム ひとりかくれんぼ-暗闇からの脱出-』を配信開始」 2016-01-04 https://gamebiz.jp/news/154877"
+  ],
+  "scenes": {
+    "hook": "A cramped Japanese bathroom at 3 a.m.: a plastic wash basin filled with water on the tiled floor, a small limbless-looking stuffed bear doll floating face down in it, tightly wound with red thread, a kitchen knife resting on the edge of the bathtub. The only light is the cold blue-white glow of a CRT television static spilling in through the half-open door from the next room, drawing a long bright trapezoid across the wet tiles. Deep shadows, condensation on the mirror. No people, no text, no faces.",
+    "ch1": "A small Japanese apartment living room at night, lights off, an old CRT television showing grey static as the only light source, its glow washing over a low table where a spool of red thread, a sewing needle, a small heap of white rice on a sheet of paper and a pair of nail clippers lie. A plastic bath basin with water sits on the floor nearby. Curtains drawn. No people, no text, no faces.",
+    "ch2": "A messy student room in 2007 at night: a bulky CRT computer monitor glowing pale green-white with an abstract scrolling text board (no readable letters), an open flip phone on the desk with its small screen lit, energy drink cans, cables, a wall calendar with no readable text, curtains closed, the monitor light reflecting on the window glass. No people, no text, no faces.",
+    "ch3": "A Shinto shrine grove deep at night: an ancient cedar tree with a straw effigy doll nailed to its trunk, red thread hanging from it, a single paper lantern on a stone post casting warm amber light upward through drifting ground mist, torii gate faint in the dark behind, scattered paper human-shaped katashiro cutouts on the mossy ground. No people, no text, no faces.",
+    "ch4": "Inside a dark Japanese oshiire closet, seen from within: folded futon shelves, a single glass of salt water on the tatami-covered floor catching a thin vertical sliver of flickering blue television light that leaks through the gap of the sliding fusuma door, dust floating in the beam, a round wall clock face barely visible outside through the gap with its hands near three. No people, no text, no faces.",
+    "ch5": "An empty small cinema at night: rows of dark red seats, a projector beam cutting through dust from the back, the screen showing a dim blue-grey image of a bathroom doorway lit by television static, a smartphone left on an armrest glowing with a blank live-stream-like interface (no readable text). No people, no text, no faces."
+  },
+  "motion": {
+    "hook": "The television static glow from the doorway flickers irregularly over the wet tiles and the water; faint ripples cross the water surface around the doll; the camera slowly pushes in toward the floating doll.",
+    "ch1": "The CRT static light flickers and pulses across the table; dust drifts in the glow; the camera slowly drifts sideways across the objects toward the basin.",
+    "ch2": "The monitor glow flickers faintly as lines scroll; the flip phone screen pulses; the camera slowly pushes in toward the monitor.",
+    "ch3": "Ground mist crawls between the cedar trunks toward the camera; the lantern flame trembles and throws moving shadows; a few paper katashiro stir in the breeze; the camera slowly pushes in toward the effigy.",
+    "ch4": "The sliver of television light flickers on the glass of salt water; dust motes drift through the beam; the camera slowly pushes in toward the gap in the door.",
+    "ch5": "The projector beam shimmers with dust; the screen image flickers with static; the phone screen pulses; the camera slowly drifts forward down the aisle."
+  },
+  "lines": [
+    {
+      "c": "mimei",
+      "bgm": "ominous",
+      "scene": "hook",
+      "telop": "午前3時",
+      "t": "午前三時。水を張った、洗面器。",
+      "fx": "fog,pulse,flicker"
+    },
+    {
+      "c": "mimei",
+      "bgm": "ominous",
+      "t": "赤い糸を巻いたぬいぐるみが、浮いている。隣の部屋で、テレビの砂嵐だけが光っている。"
+    },
+    {
+      "c": "hasu",
+      "bgm": "ominous",
+      "t": "……次の鬼は……あなた……",
+      "fx": "fog,pulse,red"
+    },
+    {
+      "c": "mimei",
+      "bgm": "normal",
+      "telop": "自作自演の儀式",
+      "t": "先に結論。ひとりかくれんぼは、2007年4月に2ちゃんねるの実況スレで生まれ、2か月後に仕掛け人が自作自演を認めた創作です。残ったのは、手順が本物の呪術の部品だったから。",
+      "fx": "zoom"
+    },
+    {
+      "c": "mimei",
+      "bgm": "normal",
+      "scene": "",
+      "t": "未明新聞のミメイです。今日は「ひとりかくれんぼ」を部品ごとに分解します。"
+    },
+    {
+      "c": "mimei",
+      "bgm": "normal",
+      "chapter": "出来事の詳細：午前3時の手順",
+      "scene": "ch1",
+      "telop": "道具は六つ",
+      "t": "第一面。出来事の詳細です。用意するものは六つ。手足のあるぬいぐるみ、米、自分の爪、赤い糸と針、刃物、そしてコップ一杯の塩水。まず、ぬいぐるみに名前をつける。",
+      "fx": "dark,flicker"
+    },
+    {
+      "c": "mimei",
+      "bgm": "normal",
+      "t": "綿を抜き、代わりに米を詰め、自分の切った爪を入れる。赤い糸で縫い閉じ、余った糸を体に巻きつける。米は内臓、糸は血管を表す、とも言われる。"
+    },
+    {
+      "c": "yomi",
+      "bgm": "normal",
+      "t": "それ、もう人形じゃなくて、自分の分身ですよね。"
+    },
+    {
+      "c": "mimei",
+      "bgm": "normal",
+      "telop": "最初の鬼は私",
+      "t": "そう。そこが肝です。午前三時、ぬいぐるみに向かって「最初の鬼は、自分の名前」と三回言う。水を張った風呂桶に沈め、家中の明かりを消して、テレビだけをつける。砂嵐の画面だけが光る。"
+    },
+    {
+      "c": "mimei",
+      "bgm": "normal",
+      "t": "目を閉じて十数える。刃物を持って風呂場へ行き、「見つけた」と言って、ぬいぐるみを刺す。そして「次の鬼は、ぬいぐるみの名前」と三回。ここで立場が逆転する。今度は、自分が隠れる番。",
+      "fx": "dark,flicker,shake"
+    },
+    {
+      "c": "mimei",
+      "bgm": "normal",
+      "telop": "私の勝ち×3",
+      "t": "隠れ場所には塩水のコップ。終わるときは、塩水を口に含んで出ていき、ぬいぐるみを見つけて、残りの塩水と口の中の塩水をかけ、「私の勝ち」と三回宣言する。ぬいぐるみは燃やして処分。"
+    },
+    {
+      "c": "mimei",
+      "bgm": "normal",
+      "t": "禁止事項もある。一時間から二時間以内に終わらせること。途中でやめないこと。家から出ないこと。声を出さないこと。守らないと、探しに来たものが帰らない、とされる。出来事の詳細は、ここまで。"
+    },
+    {
+      "c": "mimei",
+      "bgm": "normal",
+      "chapter": "初出と広まり方：2007年4月",
+      "scene": "ch2",
+      "telop": "2007年4月18日",
+      "t": "第二面。初出と広まり方です。舞台は2ちゃんねるのオカルト板。2007年4月18日、「降霊 検証実況スレ 本館」というスレッドが立った。こっくりさんやエンジェル様を、実際に試して実況する場所です。",
+      "fx": "pulse,flicker"
+    },
+    {
+      "c": "mimei",
+      "bgm": "normal",
+      "t": "その最初の書き込みに、「一人隠れんぼ」という名前が、他の降霊術と並んで挙がっていた。手順の全文が出たのは三日後、4月21日の深夜。書いたのは、トリップ付きの一人の投稿者です。"
+    },
+    {
+      "c": "yomi",
+      "bgm": "normal",
+      "t": "実況、というのがポイントですか。"
+    },
+    {
+      "c": "mimei",
+      "bgm": "normal",
+      "telop": "携帯で実況",
+      "t": "はい。その投稿者は参加者を募り、深夜三時に自分で始めて、携帯から経過を書き込んだ。テレビの音が消えた、何かを叩く音がした、視線を感じる。読者は朝まで、画面の前で一緒に待った。"
+    },
+    {
+      "c": "mimei",
+      "bgm": "normal",
+      "t": "スレッドは爆発的に伸びた。二か月足らずで二十スレッドを超え、書き込みは二万を超えたとされる。翌年には書籍やDVDに取り上げられ、動画サイトの「やってみた」実況が、後に続いた。"
+    },
+    {
+      "c": "mimei",
+      "bgm": "normal",
+      "telop": "2007年6月 告白",
+      "t": "ところが、2007年6月。スレッドの中で、仕掛け人が告白する。最初の投稿者も、参加者も、まとめサイトの管理人も、同じ人間。携帯を三台使い、一度も実際にはやっていなかった、と。",
+      "fx": "pulse,flicker,shake"
+    },
+    {
+      "c": "yomi",
+      "bgm": "normal",
+      "t": "それで終わらなかったんですね。"
+    },
+    {
+      "c": "mimei",
+      "bgm": "normal",
+      "t": "終わらなかった。告白のあとも「術式は改変したが元は本物」と本人が言い張り、住民の多くはそれを信じた。実況は数年続き、ウィキペディアには今も「2006年4月」という、一年ずれた初出が載っている。"
+    },
+    {
+      "c": "mimei",
+      "bgm": "normal",
+      "t": "「もともと関西や四国で知られた遊び」「大学のサークルが流布させた」という説も載るが、出典は怪談本やDVDで、裏付けは確認できない。確かなのは、2007年4月の、あのスレッドだけです。"
+    },
+    {
+      "c": "mimei",
+      "bgm": "normal",
+      "chapter": "古い部品：形代と丑の刻",
+      "scene": "ch3",
+      "t": "第三面。古い部品です。人の形をしたものに、自分の一部を入れて身代わりにする。これは「形代」と呼ばれ、神道の祓いで古くから使われてきた。紙の人形で体をなで、穢れを移して川に流す。",
+      "fx": "fog,drift"
+    },
+    {
+      "c": "mimei",
+      "bgm": "normal",
+      "telop": "丑の刻参り",
+      "t": "そこに、丑の刻参りが重なる。藁人形に相手の髪や爪を入れ、深夜二時過ぎに神社の杉へ釘で打ちつける呪い。人形、爪、深夜、神域。ひとりかくれんぼの部品は、ほぼこの二つから来ている。",
+      "fx": "fog,embers"
+    },
+    {
+      "c": "yomi",
+      "bgm": "normal",
+      "t": "でも、刺すのは自分の分身なんですよね。"
+    },
+    {
+      "c": "mimei",
+      "bgm": "normal",
+      "t": "そう。自分の爪を入れた人形を、自分で刺す。だから「自分を呪う遊び」だという解釈が生まれる。民俗学で言う感染呪術、体の一部はその人と繋がっているという考えを、自分に向けた形です。"
+    },
+    {
+      "c": "mimei",
+      "bgm": "normal",
+      "telop": "塩と砂嵐",
+      "t": "塩水は、祓いと清め。塩が穢れを除くという感覚は、葬式の清め塩と同じ。そして、テレビの砂嵐。これは古い部品ではなく、2007年当時の新しい部品で、アナログ放送の終了後は再現できなくなった。"
+    },
+    {
+      "c": "mimei",
+      "bgm": "normal",
+      "t": "もう一つ、かくれんぼそのものが古い。夕暮れにかくれんぼをすると子どもが連れていかれる、という言い伝えは各地に残る。隠れる遊びは、もともと「いなくなる」遊びだった。"
+    },
+    {
+      "c": "hasu",
+      "bgm": "normal",
+      "t": "……もういいかい……まだだよ……"
+    },
+    {
+      "c": "mimei",
+      "bgm": "normal",
+      "chapter": "決め手：手順という形式",
+      "scene": "ch4",
+      "telop": "レシピの形",
+      "t": "第四面。決め手です。この怪談が広まった最大の理由は、物語ではなく「手順」だったこと。道具のリスト、時刻、唱える回数、終わらせ方。料理のレシピのように、無機質に書かれていた。",
+      "fx": "dark,pulse"
+    },
+    {
+      "c": "mimei",
+      "bgm": "normal",
+      "t": "幽霊の話は信じなくていい。でも手順があれば、誰でも、今夜、自分の家で試せる。試した人が報告を書く。報告が次の人を呼ぶ。実話かどうかは、もう関係なくなる。"
+    },
+    {
+      "c": "yomi",
+      "bgm": "normal",
+      "t": "報告される現象には、共通点があるんですか。"
+    },
+    {
+      "c": "mimei",
+      "bgm": "normal",
+      "telop": "物音・視線",
+      "t": "ある。物音、話し声、視線、ぬいぐるみの位置が変わっていた。暗闇で、静寂で、刃物を持って二時間。人は暗いところで顔や人影を見出し、静かなところで音を聞き取る。パレイドリアと感覚遮断で、説明がつく。"
+    },
+    {
+      "c": "mimei",
+      "bgm": "normal",
+      "t": "そして決め手の二つ目。「終わり方」が決まっていること。塩水、私の勝ちを三回、燃やす。途中でやめると来たものが残る、という警告が、やめる自由を奪う。始めたら、最後までやるしかない。",
+      "fx": "dark,pulse,red"
+    },
+    {
+      "c": "yomi",
+      "bgm": "normal",
+      "t": "終わりの手順があるから、途中が怖くなるんですね。"
+    },
+    {
+      "c": "mimei",
+      "bgm": "normal",
+      "t": "こっくりさんも、帰ってもらうまでが儀式でした。ひとりかくれんぼはそれを、鬼ごっこの「私の勝ち」に置き換えた。遊びの言葉で、儀式を閉じる。この設計が、2007年の匿名掲示板で生まれた。",
+      "fx": "dark,pulse",
+      "telop": "儀式を閉じる"
+    },
+    {
+      "c": "hasu",
+      "bgm": "normal",
+      "t": "……見つけた……"
+    },
+    {
+      "c": "mimei",
+      "bgm": "normal",
+      "chapter": "その後：映画と海外と配信",
+      "scene": "ch5",
+      "telop": "2008年 DVD化",
+      "t": "第五面。その後の展開です。掲示板の一年後、2008年には早くもDVDと書籍が出た。第1回ケータイホラー小説大賞を受けた原作が、2008年にDVDで映画化され、ヒットしたとされる。",
+      "fx": "dark,flicker"
+    },
+    {
+      "c": "mimei",
+      "bgm": "normal",
+      "t": "2009年5月23日、山田雅史監督の「ひとりかくれんぼ 劇場版」が公開。翌2010年7月には「新劇場版」。女子生徒の失踪から儀式へ、という筋立てで、怪談は映画のジャンルになった。"
+    },
+    {
+      "c": "yomi",
+      "bgm": "normal",
+      "t": "海外にも広まったんですよね。"
+    },
+    {
+      "c": "mimei",
+      "bgm": "normal",
+      "telop": "2008年 海外へ",
+      "t": "はい。2008年9月、英語圏のブログで「ワンマン・ハイド・アンド・シーク」として紹介されたとされ、2011年にはクリーピーパスタの百科事典に、2013年にはレディットの怪談板に連載が載った。日本のネット儀式が、世界の儀式になった。"
+    },
+    {
+      "c": "mimei",
+      "bgm": "normal",
+      "t": "ゲームにもなった。2013年のニコニコ自作ゲームフェスには「みんなかくれんぼ」、2016年には「脱出ゲーム ひとりかくれんぼ」がスマホで配信。ボーカロイドの同名曲もある。"
+    },
+    {
+      "c": "mimei",
+      "bgm": "normal",
+      "telop": "配信の時代",
+      "t": "そして配信の時代。生放送や動画で「やってみた」が繰り返され、それ自体が新しい実況スレになった。2007年に携帯の文字で始まった実況が、カメラ付きで戻ってきた形です。"
+    },
+    {
+      "c": "mimei",
+      "bgm": "normal",
+      "t": "ただし、映像の「現象」は編集も演出もできる。文字の実況が映像に変わって、信じやすくもなり、疑いやすくもなった。それでも視聴者は、2007年の読者と同じように、朝まで一緒に待つ。"
+    },
+    {
+      "c": "hasu",
+      "bgm": "normal",
+      "t": "……まだ……隠れてる……"
+    },
+    {
+      "c": "mimei",
+      "bgm": "normal",
+      "chapter": "まとめ：一般化できる条件",
+      "scene": "",
+      "t": "第六面。まとめです。ひとりかくれんぼが二十年近く残った条件を、一般化します。一つ目、物語ではなく手順を渡すこと。レシピは信じなくても試せる。試した人の数だけ、報告が増える。"
+    },
+    {
+      "c": "mimei",
+      "bgm": "normal",
+      "t": "二つ目、古い部品で組むこと。形代、爪、塩、丑三つ時。初めて聞くのに、どこか知っている。既視感が真実味に変わる。三つ目、終わり方を決めること。途中でやめられない設計が、恐怖を最後まで運ぶ。"
+    },
+    {
+      "c": "yomi",
+      "bgm": "normal",
+      "t": "四つ目は、「実況」ですか。"
+    },
+    {
+      "c": "mimei",
+      "bgm": "normal",
+      "t": "そうです。完成した話を読むのではなく、今起きていることを一緒に待つ。仕掛け人が自作自演を認めても、その形式だけは本物だった。だから、告白のあとも、誰かが今夜も始める。"
+    },
+    {
+      "c": "mimei",
+      "bgm": "normal",
+      "t": "最後に一つ。暗い家の中で刃物を持って二時間、というのは、霊とは別に、普通に危ない。真似をするなら、せめてその一点だけは、覚えておいてください。"
+    },
+    {
+      "c": "mimei",
+      "bgm": "ending",
+      "t": "今日の結論。ひとりかくれんぼは、2007年4月に2ちゃんねるの実況スレで生まれ、2か月後に仕掛け人が自作自演を認めた創作です。残ったのは、手順が本物の呪術の部品だったから。"
+    },
+    {
+      "c": "mimei",
+      "bgm": "ending",
+      "t": "今夜、押し入れの中で塩水のコップを握っている人がいたら、思い出してください。鬼は最初から、あなたの名前を名乗っていた。"
+    },
+    {
+      "c": "mimei",
+      "bgm": "ending",
+      "t": "次回は「ジョン・タイター」。2000年に掲示板へ現れた、自称タイムトラベラーの予言を部品ごとに分解します。"
+    },
+    {
+      "c": "yomi",
+      "bgm": "ending",
+      "t": "……選ばれたのは、あなたです。チャンネル登録、お願いします。"
+    },
+    {
+      "c": "hasu",
+      "bgm": "ending",
+      "t": "……私の勝ち……"
+    }
+  ]
+}

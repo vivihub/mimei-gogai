@@ -12,6 +12,7 @@
   shake   … 行の冒頭1.2秒、画面が揺れる（衝撃・物音・発見）
   zoom    … その行のあいだ、ゆっくり寄る（「先に結論」・決め手の一言）
   flicker … 画面全体の明るさが 2〜5% 不規則にゆらぐ（蛍光灯・ろうそく・モニターの明滅。屋内フック向け。2026-11-06〜）
+  drift   … 手前の低い霧の層が fog と逆方向に速く流れる二層霧（パララックスで奥行き。fog と重ねて使う。森・境内・路地。2026-11-07〜）
 使い方: fx.apply(img, fxset, t_global, t_line, seed) → 新しい RGB Image。fxset は set/str/None。
 """
 import math, random
@@ -45,6 +46,17 @@ def _noise_layer(seed, scale=160, blur=40, alpha=40, tint=(200, 196, 225)):
     big = big.point(lambda v: max(0, min(255, int((v - 118) * 1.7))))
     a = big.point(lambda v: v * alpha // 255)
     layer = Image.new("RGBA", (W * 2, H), tint + (0,)); layer.putalpha(a)
+    _CACHE[key] = layer; return layer
+
+def _drift_layer(seed):
+    """drift 用の手前の霧: 大きな塊（scale 300）・下 60% に縦グラデーションで寄せる。幅 2W。"""
+    key = ("drift", seed)
+    if key in _CACHE: return _CACHE[key]
+    base = _noise_layer(seed, scale=300, blur=70, alpha=34, tint=(214, 208, 236))
+    grad = Image.linear_gradient("L").rotate(180).resize((W * 2, H))  # 上0 → 下255
+    grad = grad.point(lambda v: max(0, min(255, int((v - 90) * 1.6))))
+    a = ImageChops.multiply(base.split()[3], grad)
+    layer = base.copy(); layer.putalpha(a)
     _CACHE[key] = layer; return layer
 
 def _rain_frames(n=6, count=420, seed=7):
@@ -120,6 +132,11 @@ def apply(img, fxset, t_global, t_line, seed=0):
             layer = _noise_layer(seed * 10 + n, alpha=alpha)
             x = int(t_global * speed) % W
             im.alpha_composite(layer.crop((x, 0, x + W, H)))
+    if "drift" in fx:
+        # 手前の層: 大きな塊・薄め・画面下半分に寄せ、fog と逆向きに速く流す（パララックス）
+        layer = _drift_layer(seed * 10 + 7)
+        x = W - (int(t_global * 60) % W)
+        im.alpha_composite(layer.crop((x, 0, x + W, H)))
     if "rain" in fx:
         fr = _rain_frames(); f = fr[int(t_global * 30) % len(fr)]
         f = ImageChops.offset(f, 0, int(t_global * 900) % H)
