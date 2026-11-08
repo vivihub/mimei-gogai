@@ -1,0 +1,349 @@
+{
+ "id": "johntitor",
+ "title": "ジョン・タイター",
+ "subtitle": "予言は全部外れた。それでも残ったのは仕組みのせい",
+ "thumb_text": "全部外れたのに／なぜ信じた？",
+ "category": "未明ダイブ",
+ "summary": "2000年11月2日、アメリカの掲示板に「私は2036年から来た兵士だ」と名乗る投稿者が現れた。任務は1975年へ行ってIBM5100を回収すること。アメリカの内戦、2015年の核戦争、最後のオリンピック。四か月にわたって未来を語った男は、2001年3月に「任務は終わった」と書き残して消えた。予言はほぼ全部外れた。それなのに25年たった今も「ジョン・タイター」の名が残るのはなぜか。世界線のずれという免責、IBM5100の本当にあった隠し機能、財団と弁護士、そしてSteins;Gate。インターネット最初期の「未来人」を部品ごとに分解します。",
+ "sources": [
+  "Wikipedia (en)「John Titor」 https://en.wikipedia.org/wiki/John_Titor",
+  "Wikipedia (ja)「ジョン・タイター」 https://ja.wikipedia.org/wiki/ジョン・タイター",
+  "Rochester Magazine / Post Bulletin「John Titor: Who was the time traveler that visited Rochester?」 https://www.postbulletin.com/rochester-magazine/john-titor-who-was-the-time-traveler-that-visited-rochester",
+  "David Kushner「The Curious Case of John Titor - Time Traveller」IEEE Spectrum 2009-07-17 https://spectrum.ieee.org/the-curious-case-of-john-titor-time-traveller",
+  "Keith Veronese「The Man Who Told the Internet He'd Come from the Future」Gizmodo 2011-12-20 https://gizmodo.com/the-man-who-told-the-internet-hed-come-from-the-future-5869362",
+  "Mike Vago「In the year 2000, a time traveler appeared to predict the future」The A.V. Club 2016-05-22 https://www.avclub.com/in-the-year-2000-a-time-traveler-appeared-to-predict-t-1798247490",
+  "Boing Boing「John Titor, the internet's most famous time traveler, vanished in 2001」 https://boingboing.net/?p=1115838",
+  "ニコニコ大百科「ジョン・タイター」 https://dic.nicovideo.jp/a/ジョン・タイター",
+  "南田ゴウ「『STEINS;GATE』のIBN5100の元ネタ IBM5100とは」週刊アスキー 2014-10-15 https://weekly.ascii.jp/elem/000/002/626/2626817/",
+  "Keiichi Yokoyama「未来人ジョン・タイターが、第三次世界大戦阻止を目的とする作戦を告知。『シュタインズゲート』関連の企画か？」AUTOMATON 2020-07-27 https://automaton-media.com/articles/newsjp/20200727-131793/"
+ ],
+ "scenes": {
+  "hook": "A cramped American home office in the year 2000 at night: a beige desktop PC with a bulky CRT monitor glowing pale blue-white with the blank layout of an old internet message board (no readable letters), a dial-up modem with tiny green blinking lights, a fax machine, a coffee mug, printouts and a road atlas on the desk, a rain-streaked window behind, the monitor the only light in the room washing over the keyboard. No people, no readable text, no faces.",
+  "ch1": "The inside of a suburban American garage at night, 1975: a dark 1967 Chevrolet Corvette convertible with its top down, a bulky grey metal apparatus with cables and gauges strapped onto the passenger seat, a single hanging work lamp casting a warm cone of light over the car, tool shelves and oil cans in the shadows, a closed garage door. No people, no text.",
+  "ch2": "A late-night American radio studio in 1998: a wide desk with a large microphone on a boom, a fax machine on a side table with a long curl of paper spilling out, an illuminated red on-air lamp glowing above the door, dim console lights, a window into darkness, cigarette smoke haze in the lamp light. No people, no readable text.",
+  "ch3": "A Victorian study at night, 1895: a brass-and-ivory contraption with a large spinning disc and crystal rods standing in the middle of a Persian rug, a gas lamp glowing amber on a side table, bookshelves, a globe, old star charts pinned to the wall, dust in the lamp light. No people, no text.",
+  "ch4": "A 1975 computer laboratory at night: an IBM 5100 portable computer sitting on a steel desk, its tiny built-in screen glowing green with a blank grid (no readable characters), a magnetic tape cartridge beside it, punched-card boxes, a humming fluorescent tube above casting cold light, metal filing cabinets, a cathode-ray glow reflected on the linoleum floor. No people, no readable text.",
+  "ch5": "A narrow rainy backstreet in Akihabara, Tokyo at dusk: a small retro computer shop window lit from inside displaying old beige computers and CRT monitors, neon and signboards above glowing pink and cyan (abstract shapes, no readable letters), wet asphalt reflecting the lights, bundled cables overhead, a vending machine glowing at the corner. No people, no readable text."
+ },
+ "motion": {
+  "hook": "The CRT monitor glow flickers faintly with rolling scanlines; the modem lights blink; rain streaks slide down the window; the camera slowly pushes in toward the screen.",
+  "ch1": "The hanging work lamp sways very slightly and its light breathes over the car; dust drifts in the cone of light; the gauges on the apparatus glow and dim; the camera slowly drifts sideways.",
+  "ch2": "The red on-air lamp pulses; the fax paper curls and trembles; cigarette smoke drifts through the lamp light; the console lights blink; the camera slowly pushes in toward the fax.",
+  "ch3": "The gas lamp flame flickers and shadows breathe on the bookshelves; dust drifts in the lamp light; the brass disc glints as if slowly turning; the camera slowly pushes in toward the machine.",
+  "ch4": "The fluorescent tube flickers; the tiny green screen flickers with scanlines; the tape reel glints; the camera slowly pushes in toward the IBM 5100.",
+  "ch5": "Rain falls steadily; the neon signs flicker and their reflections ripple on the wet asphalt; steam rises from a grate; the camera slowly drifts along the street."
+ },
+ "lines": [
+  {
+   "c": "mimei",
+   "bgm": "ominous",
+   "scene": "hook",
+   "telop": "2000年11月2日",
+   "fx": "pulse,flicker,scan",
+   "t": "深夜。ブラウン管の青い光。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "ominous",
+   "t": "アメリカの掲示板に、一人の男が書き込む。「私は2036年から来た」。四か月後、男は消えた。"
+  },
+  {
+   "c": "hasu",
+   "bgm": "ominous",
+   "fx": "pulse,flicker,red",
+   "t": "……まだ、そこにいる……"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "telop": "外れても壊れない",
+   "fx": "zoom",
+   "t": "先に結論。ジョン・タイターの予言は、ほぼ全部外れました。それでも25年残ったのは、「外れても壊れない仕組み」と、本物の秘密を一つだけ混ぜたからです。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "scene": "",
+   "t": "未明新聞のミメイです。今日は「ジョン・タイター」を部品ごとに分解します。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "chapter": "出来事の詳細：2036年の兵士",
+   "scene": "ch1",
+   "telop": "2036年",
+   "fx": "dark,pulse",
+   "t": "第一面。出来事の詳細です。2000年11月2日、アメリカの掲示板「タイムトラベル・インスティテュート」に、TimeTravel_0と名乗る投稿者が現れた。自分は2036年のアメリカから来た兵士だ、と。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "任務は、1975年へ行ってIBM5100というコンピュータを回収すること。2036年では古いプログラムの修理にその機械が要る。祖父がその開発に関わっていたから、自分が選ばれたのだと書いた。"
+  },
+  {
+   "c": "yomi",
+   "bgm": "normal",
+   "t": "で、どうして2000年にいるんですか。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "telop": "1967年コルベット",
+   "t": "帰り道の寄り道だと言う。家族に会い、内戦で失った写真を回収するため。時間移動装置は1967年型シボレー・コルベットに積み、のちに1987年型のトラックに移したとされる。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "設定は細かい。年齢は38、フロリダ出身で、タンパの空軍基地が拠点。所属は第177時間偵察部隊。装置の写真、配線図、操作マニュアルの一部、部隊の記章まで、求められるままに貼った。"
+  },
+  {
+   "c": "yomi",
+   "bgm": "normal",
+   "t": "名前は最初から「ジョン・タイター」だったんですか。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "いいえ。最初は番号のようなハンドルネームだけ。2001年1月、ラジオ司会者アート・ベルの掲示板に書き込み始めたころから、「ジョン・タイター」と名乗るようになった。",
+   "telop": "2001年1月"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "fx": "dark,pulse,shake",
+   "t": "そして2001年3月24日。「任務は終わった」という趣旨を書き残し、投稿は途絶える。約四か月。以後、本人を名乗る確かな書き込みは一度も現れていない。出来事の詳細は、ここまで。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "chapter": "予言と、広まり方",
+   "scene": "ch2",
+   "telop": "1998年7月29日",
+   "fx": "dark,flicker",
+   "t": "第二面。予言と広まり方です。実は掲示板より前がある。1998年7月29日、深夜ラジオ「コースト・トゥ・コースト」の司会者アート・ベルのもとに、2034年に時間移動が発明されると書いたファクスが届いていた。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "ファクスと掲示板が同じ人物かは、確かめられていない。ただ、オカルト好きが集まる深夜ラジオと掲示板、二つの場所に同じ話が流れたことで、ファンがサイトを作り、年表を作り、話は一気に広まった。"
+  },
+  {
+   "c": "yomi",
+   "bgm": "normal",
+   "t": "肝心の予言は、何を言ったんですか。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "telop": "2015年",
+   "fx": "dark,flicker,red",
+   "t": "2004年の大統領選のころからアメリカが乱れ、2008年には内戦になる。2015年にロシアの核攻撃でワシントンが消え、首都はオマハへ移る。2004年を最後にオリンピックは無くなる。CERNは2001年に時間移動の基礎を見つける。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "ほかにも、狂牛病が広がる、西暦2000年問題で大混乱が起きる。結果は、ご存じの通り。内戦も核戦争も起きず、オリンピックは続き、CERNは時間移動を発見していない。予言としては、全滅に近い。"
+  },
+  {
+   "c": "yomi",
+   "bgm": "normal",
+   "t": "それなのに、なぜ今も語られるんですか。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "telop": "ずれ 約2%",
+   "t": "ここが第一の部品。彼は最初から「自分の世界線とこの世界は1〜2%ずれている」と書いていた。だから、外れても「それはこちらの世界で起きなかっただけ」になる。反証できない構造です。"
+  },
+  {
+   "c": "hasu",
+   "bgm": "normal",
+   "t": "……外れたのは……こっちの世界……"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "chapter": "古い部品：時間旅行者の系譜",
+   "scene": "ch3",
+   "telop": "1895年",
+   "fx": "fog,flicker",
+   "t": "第三面。古い部品です。「未来から来た男」という型は古い。1895年、H・G・ウェルズの小説「タイム・マシン」が、機械で時間を移動する人物を定着させた。タイターの装置の説明は、この系譜の上にある。"
+  },
+  {
+   "c": "yomi",
+   "bgm": "normal",
+   "t": "日本なら、浦島太郎も時間旅行者ですよね。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "浦島太郎は「未来へ行く」型。帰ってきたら時間が過ぎていた。タイターは逆に「過去へ来る」型で、未来の記憶をこちらへ持ち込む。だから予言になる。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "telop": "多世界解釈 1957",
+   "t": "もう一つの部品は、並行世界。1957年に物理学者エヴェレットが提案した多世界解釈は、SFを通じて「少しずつ違う世界が無数にある」という感覚を広めた。タイターはその言葉を借りた。"
+  },
+  {
+   "c": "yomi",
+   "bgm": "normal",
+   "t": "予言者としては、ノストラダムスの系譜ですか。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "近いけれど、違う。ノストラダムスは曖昧な詩で、後から当てはめられた。タイターは逆に、年と地名をはっきり言い、しかも外れを先に許しておいた。曖昧さではなく、免責で生き残った。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "telop": "2038年問題",
+   "t": "そして現実の部品。コンピュータの「2038年問題」は本物です。古い方式で日付を数えるシステムが、2038年1月に桁あふれを起こす。2036年に古い機械が要る、という設定の土台はここにある。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "ウェルズの機械、多世界の言葉、2038年の現実。古い部品と本物の部品が、ここで一本の筋に組まれる。古い部品は、ここまで。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "chapter": "決め手：IBM5100の秘密",
+   "scene": "ch4",
+   "telop": "IBM 5100",
+   "fx": "dark,scan,flicker",
+   "t": "第四面。決め手です。IBM5100は1975年に発売された、机に載る初期のコンピュータ。タイターは「この機械には、マニュアルに無い機能がある」と書いた。大型機のプログラムを読める翻訳機能だ、と。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "そして後に、開発に関わった技術者が、その機能が実在したと認めた。大型機システム370を模倣する仕組みが内部にあり、当時は公にされていなかった。"
+  },
+  {
+   "c": "yomi",
+   "bgm": "normal",
+   "t": "それは、未来から来た証拠になりませんか。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "telop": "ネットにあった",
+   "fx": "pulse,scan",
+   "t": "ならない、というのが技術者自身の答えです。ロチェスターの地元誌の取材に、元技術者は「その情報はインターネットで手に入るものだった」と語り、「開発チームの人間なら、レガシーコードという言い方はしない」とも言った。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "ただし、2000年の時点でそこまで調べていた投稿者は、相当な知識の持ち主です。嘘だとしても、安い嘘ではない。この「本物の秘密を一つだけ混ぜる」が、決め手の部品です。"
+  },
+  {
+   "c": "yomi",
+   "bgm": "normal",
+   "t": "ほかに、信じさせた部品はありますか。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "態度です。彼は「信じなくていい」と繰り返し、予言を売り込まなかった。質問には丁寧に、分からないことは分からないと答えた。売り込まない人を、人は疑いにくい。"
+  },
+  {
+   "c": "hasu",
+   "bgm": "normal",
+   "t": "……信じなくていい……それが一番、効く……"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "chapter": "その後：財団とシュタゲ",
+   "scene": "ch5",
+   "telop": "2003年9月16日",
+   "fx": "rain",
+   "t": "第五面。その後の展開です。2003年9月16日、フロリダに「ジョン・タイター財団」が設立され、同じ年に投稿をまとめた本「ジョン・タイター ある時間旅行者の物語」が出た。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "fx": "rain,dark",
+   "t": "2008年、イタリアのテレビ番組「ボイジャー」が私立探偵を雇って調べたが、その名の人物は見つからなかった。財団の代表はフロリダの芸能専門弁護士。2009年には調査サイトが、弁護士とその弟が作った話ではないかと主張した。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "弁護士は一貫して否定しています。2018年には、ネットの謎遊び「オングズ・ハット」の作者が「相談役だったが、始めたのは自分ではない」と語った。本人だと名乗り出た人は、今日まで一人もいない。"
+  },
+  {
+   "c": "yomi",
+   "bgm": "normal",
+   "t": "日本では、やっぱりあの作品ですよね。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "telop": "2009年 シュタゲ",
+   "t": "2009年のゲーム「Steins;Gate」です。秋葉原を舞台に、2000年に現れたジョン・タイターと、IBN5100という名の機械が物語の鍵になる。2011年にはアニメ化され、日本ではここから再発見された。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "2020年7月には、作中の予告めいた「未来人ジョン・タイター」のSNSアカウントが現れ、ゲームの公式が拡散して話題になった。アメリカで忘れられかけた匿名の投稿が、日本で作品の骨格になり、逆輸入された形です。"
+  },
+  {
+   "c": "hasu",
+   "bgm": "normal",
+   "t": "……作者がいない話は……死なない……"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "chapter": "まとめ：一般化できる条件",
+   "scene": "",
+   "t": "第六面。まとめです。タイターが25年残った条件を一般化します。一つ目、外れを先に許しておくこと。「世界線がずれている」と最初に言えば、どんな外れも物語の一部になる。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "二つ目、本物の秘密を一つだけ混ぜること。IBM5100の隠し機能は、調べれば本当だった。入口が本物なら、全体が本物に見える。コトリバコの隠岐騒動と同じ使い方です。"
+  },
+  {
+   "c": "yomi",
+   "bgm": "normal",
+   "t": "三つ目は、「消えること」ですか。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "そうです。四か月で、きれいに消えた。続けていれば、矛盾が溜まって崩れていた。終わりを自分で決めた語り手は、伝説になる。そして作者が名乗らなかったから、次の作り手が自由に使えた。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "最後に一つ。彼の予言した2015年は、何も起きずに過ぎました。でも、2038年1月19日は、まだ来ていない。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "ending",
+   "t": "今日の結論。ジョン・タイターの予言は、ほぼ全部外れました。それでも25年残ったのは、「外れても壊れない仕組み」と、本物の秘密を一つだけ混ぜたからです。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "ending",
+   "t": "今夜、掲示板で「未来から来た」と名乗る誰かを見かけたら、予言の中身ではなく、その人が何を「先に許しているか」を見てください。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "ending",
+   "t": "次回は「フラナン諸島灯台事件」。1900年、スコットランドの孤島の灯台から三人の灯台守が消えた謎を部品ごとに分解します。"
+  },
+  {
+   "c": "yomi",
+   "bgm": "ending",
+   "t": "……選ばれたのは、あなたです。チャンネル登録、お願いします。"
+  },
+  {
+   "c": "hasu",
+   "bgm": "ending",
+   "t": "……2038年に……また会おう……"
+  }
+ ]
+}

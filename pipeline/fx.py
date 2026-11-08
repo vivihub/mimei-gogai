@@ -13,6 +13,7 @@
   zoom    … その行のあいだ、ゆっくり寄る（「先に結論」・決め手の一言）
   flicker … 画面全体の明るさが 2〜5% 不規則にゆらぐ（蛍光灯・ろうそく・モニターの明滅。屋内フック向け。2026-11-06〜）
   drift   … 手前の低い霧の層が fog と逆方向に速く流れる二層霧（パララックスで奥行き。fog と重ねて使う。森・境内・路地。2026-11-07〜）
+  scan    … CRT 走査線＋ゆっくり下へ流れる明るい帯＋微ノイズ（モニター・砂嵐・ネット怪談・掲示板の場面。flicker と重ねる。2026-11-08〜）
 使い方: fx.apply(img, fxset, t_global, t_line, seed) → 新しい RGB Image。fxset は set/str/None。
 """
 import math, random
@@ -92,6 +93,24 @@ def _vignette(color=(0, 0, 0), strength=255):
     layer = Image.new("RGBA", (W, H), color + (0,)); layer.putalpha(m)
     _CACHE[key] = layer; return layer
 
+def _scan_layers():
+    """scan 用: (走査線レイヤー, 明るい帯レイヤー(高さ 2H), ノイズフレーム×4)。初回だけ作る。"""
+    if "scan" in _CACHE: return _CACHE["scan"]
+    lines = Image.new("RGBA", (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(lines)
+    for y in range(0, H, 3):
+        d.line((0, y, W, y), fill=(0, 0, 0, 46), width=1)
+    band = Image.new("RGBA", (W, H * 2), (0, 0, 0, 0)); bd = ImageDraw.Draw(band)
+    for i in range(140):   # 高さ 140px の柔らかい帯（中心が最も明るい）
+        a = int(26 * (1 - abs(i - 70) / 70.0))
+        bd.line((0, i, W, i), fill=(210, 225, 255, a), width=1)
+    rng = random.Random(11); frames = []
+    for f in range(4):
+        small = Image.new("L", (W // 4, H // 4))
+        small.putdata([rng.randint(0, 255) for _ in range(small.width * small.height)])
+        a = small.resize((W, H), Image.NEAREST).point(lambda v: 14 if v > 236 else 0)
+        n = Image.new("RGBA", (W, H), (230, 235, 255, 0)); n.putalpha(a); frames.append(n)
+    _CACHE["scan"] = (lines, band, frames); return _CACHE["scan"]
+
 def _white():
     if "white" not in _CACHE: _CACHE["white"] = Image.new("RGB", (W, H), (240, 240, 255))
     return _CACHE["white"]
@@ -151,6 +170,12 @@ def apply(img, fxset, t_global, t_line, seed=0):
             layer = _dots_layer(seed * 10 + 5 + n, count, 1.8, 4.5, col, 255)
             y = int(t_global * speed) % H; x = int(math.sin(t_global * 0.9 + n * 2) * drift)
             im.alpha_composite(ImageChops.offset(layer, x, -y).crop((0, 0, W, H)))
+    if "scan" in fx:
+        lines, band, frames = _scan_layers()
+        im.alpha_composite(lines)
+        y = int(t_global * 110) % H           # 約10秒で画面を一巡する明るい帯
+        im.alpha_composite(ImageChops.offset(band, 0, y).crop((0, 0, W, H)))
+        im.alpha_composite(frames[int(t_global * 12) % len(frames)])
     # --- 色・縁 ---
     if "dark" in fx:
         im.alpha_composite(Image.new("RGBA", (W, H), (0, 0, 0, 90)))
