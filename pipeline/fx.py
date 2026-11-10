@@ -14,6 +14,7 @@
   flicker … 画面全体の明るさが 2〜5% 不規則にゆらぐ（蛍光灯・ろうそく・モニターの明滅。屋内フック向け。2026-11-06〜）
   drift   … 手前の低い霧の層が fog と逆方向に速く流れる二層霧（パララックスで奥行き。fog と重ねて使う。森・境内・路地。2026-11-07〜）
   scan    … CRT 走査線＋ゆっくり下へ流れる明るい帯＋微ノイズ（モニター・砂嵐・ネット怪談・掲示板の場面。flicker と重ねる。2026-11-08〜）
+  rain:top … 雨を画面の上側（〜42%、62%まで減衰）だけに降らせる（屋内で窓越し・軒先の雨。dark/flicker と重ねる。2026-11-10〜）
 使い方: fx.apply(img, fxset, t_global, t_line, seed) → 新しい RGB Image。fxset は set/str/None。
 """
 import math, random
@@ -111,6 +112,17 @@ def _scan_layers():
         n = Image.new("RGBA", (W, H), (230, 235, 255, 0)); n.putalpha(a); frames.append(n)
     _CACHE["scan"] = (lines, band, frames); return _CACHE["scan"]
 
+def _top_mask():
+    """上側だけ不透明な縦グラデーション（rain:top 用）。"""
+    key = ("topmask",)
+    if key in _CACHE: return _CACHE[key]
+    m = Image.new("L", (W, H), 0); d = ImageDraw.Draw(m)
+    y0, y1 = int(H * 0.42), int(H * 0.62)
+    d.rectangle((0, 0, W, y0), fill=255)
+    for y in range(y0, y1):
+        d.line((0, y, W, y), fill=int(255 * (1 - (y - y0) / (y1 - y0))))
+    _CACHE[key] = m; return m
+
 def _white():
     if "white" not in _CACHE: _CACHE["white"] = Image.new("RGB", (W, H), (240, 240, 255))
     return _CACHE["white"]
@@ -156,9 +168,13 @@ def apply(img, fxset, t_global, t_line, seed=0):
         layer = _drift_layer(seed * 10 + 7)
         x = W - (int(t_global * 60) % W)
         im.alpha_composite(layer.crop((x, 0, x + W, H)))
-    if "rain" in fx:
+    rain_mode = next((x for x in fx if x == "rain" or x.startswith("rain:")), None)
+    if rain_mode:
         fr = _rain_frames(); f = fr[int(t_global * 30) % len(fr)]
         f = ImageChops.offset(f, 0, int(t_global * 900) % H)
+        if rain_mode == "rain:top":
+            # 画面の上側だけに雨（屋内の窓越し・軒先向け。2026-11-10〜）: 42%〜62% で柔らかく消える
+            f = f.copy(); f.putalpha(ImageChops.multiply(f.split()[3], _top_mask()))
         im.alpha_composite(f)
     if "snow" in fx:
         for n, (speed, drift, count) in enumerate(((60, 18, 260), (110, 30, 160))):

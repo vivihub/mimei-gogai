@@ -1,0 +1,372 @@
+{
+ "id": "flannan",
+ "title": "フラナン諸島灯台事件",
+ "subtitle": "有名な日誌は創作。公式結論は「大波」",
+ "thumb_text": "灯台守3人は／どこへ消えた？",
+ "category": "未明ダイブ",
+ "summary": "1900年12月、スコットランド北西の孤島アイリーン・モア。交代船が着くと、灯台の扉は閉まり、ランプは磨かれ、三人の灯台守だけが消えていた。「嵐は去り、海は静か。神はすべての上に」と結ばれた日誌、食べかけの夕食、倒れた椅子。世界で最も有名な集団失踪の一つは、実は公式報告書と、詩人と雑誌が付け足した創作が混ざってできている。北部灯台局の報告書、残された一着の雨具、島に伝わる「七人の狩人」の恐れ、そしてオペラと映画へ。灯台守三人がどこへ消えたのかを、部品ごとに分解します。",
+ "sources": [
+  "National Records of Scotland「The Flannan Islands Lighthouse: a disappearance」（For the Safety of All: Scotland's Lighthouses） https://nrscotland.gov.uk/learning-and-events/for-the-safety-of-all-scotlands-lighthouses/the-flannan-islands-lighthouse-a-disappearance/",
+  "National Records of Scotland blog「Though three men dwell on Flannan Isle: the lighthouse keepers' disappearance」 2023-12-12 https://blog.nrscotland.gov.uk/2023/12/12/flannan-isles-lighthouse-keepers-the-disappearance/",
+  "Wikipedia (en)「Flannan Isles Lighthouse」 https://en.wikipedia.org/wiki/Flannan_Isles_Lighthouse",
+  "Brian Dunning「The Flannan Isles Mystery」Skeptoid Podcast #610 2018-02-13 https://skeptoid.com/episodes/610",
+  "Nathaniel Lloyd「Blind Spot: Three Men Gone from Eilean Mor, the Missing Keepers of the Flannan Isles Light」Historical Blindness 2018-01-22 https://www.historicalblindness.com/episodes//blind-spot-three-men-gone-from-eilean-mor-the-missing-keepers-of-the-flannan-isles-light",
+  "Lucy Davidson「The Flannan Isle Mystery: When Three Lighthouse Keepers Vanished Overnight」History Hit 2022-04-01 https://www.historyhit.com/the-flannan-isle-mystery-when-three-lighthouse-keepers-vanished-overnight/",
+  "Ria Gupta「The Vanishing of Flannan's Lighthouse Keepers」Amusing Planet 2022-06-27 https://www.amusingplanet.com/2022/06/the-vanishing-of-flannans-lighthouse.html",
+  "Caitlin Schneider「The Mystery of the Missing Keepers at the Flannan Isles Lighthouse」Mental Floss 2015-10-21 https://www.mentalfloss.com/history/mystery/115-year-old-mystery-flannan-lighthouses-missing-keepers",
+  "Wikipedia (ja)「フラナン諸島」 https://ja.wikipedia.org/wiki/フラナン諸島",
+  "Mike Dash「True Strange Stories?」Fortean Times 2017-01（Wikipedia・Skeptoid 経由で参照）"
+ ],
+ "scenes": {
+  "hook": "A lone stone lighthouse on top of a sheer black sea cliff on a tiny treeless island in the North Atlantic at night, the lantern room at the top completely dark and unlit, violent storm, huge waves exploding white against the rocks far below, driving rain, and a single red signal flare bursting high in the stormy sky casting a harsh red glow over the wet tower and the churning sea. No people, no text, no faces.",
+  "ch1": "Inside a tidy Edwardian lighthouse keepers' kitchen in 1900: a scrubbed wooden table with nothing on it, a cast-iron range, a stopped wall clock, a single yellow oilskin coat hanging on a peg by the door, a small brass oil lamp lit on the table as the only light, a small window showing rain and darkness outside, everything neat and orderly. No people, no text, no faces.",
+  "ch2": "A dim writer's study in the early twentieth century: a cluttered desk with blank handwritten sheets of paper, an inkwell and pen, a stack of old pulp magazines, a brass ship model, heavy curtains, a green-shaded desk lamp as the single warm light source casting a pool of light on the paper while the rest of the room fades into shadow. No people, no readable text, no faces.",
+  "ch3": "Ruins of a tiny ancient stone chapel on a windswept grassy slope of a remote treeless island at dusk, drystone walls half collapsed, seabirds circling, the dark Atlantic and six other rocky islets in the distance, heavy grey clouds with a single break where the last pale light of the sun spills across the wet grass, thin mist drifting low over the ground. No people, no text, no faces.",
+  "ch4": "The west landing of a remote lighthouse island after a storm: wet concrete steps cut into a black cliff, iron railings twisted and bent, a wooden box smashed open with coiled ropes scattered on the rocks, a huge dislodged boulder lying across a narrow rail track, white spray of enormous waves surging up a narrow inlet below, a single storm lantern left on the steps glowing amber in the gloom. No people, no text, no faces.",
+  "ch5": "An empty old theatre at night seen from the stalls: on the stage a painted set of a lighthouse on a cliff, a single spotlight beam cutting through dust from above and lighting the lighthouse set, red velvet seats in darkness, faint reflections on the polished stage floor. No people, no text, no faces."
+ },
+ "motion": {
+  "hook": "Rain streaks down across the frame; mist and sea spray drift across the dark tower; the red signal flare pulses and slowly fades in the sky; the camera slowly pushes in toward the unlit lantern room.",
+  "ch1": "The oil lamp flame flickers and the warm light trembles on the table; rain streaks down the small window; the shadow of the hanging oilskin sways very slightly; the camera slowly drifts toward the empty peg.",
+  "ch2": "The desk lamp light trembles slightly; dust drifts through the cone of light; the edges of the paper lift faintly as if in a draft; the camera slowly pushes in toward the blank sheets.",
+  "ch3": "Low mist drifts across the grass toward the camera; clouds slide slowly so the shaft of light moves across the ruins; seabirds glide past; the camera slowly pans along the chapel wall.",
+  "ch4": "Sea spray and mist blow up from the inlet across the steps; rain falls; the lantern flame flickers; waves surge and recede below; the camera slowly pushes in toward the twisted railings.",
+  "ch5": "The spotlight beam flickers slightly and dust swirls within it; the painted sea backdrop seems to sway faintly; the camera slowly pushes in toward the lighthouse set."
+ },
+ "lines": [
+  {
+   "c": "mimei",
+   "bgm": "ominous",
+   "scene": "hook",
+   "telop": "1900年12月",
+   "t": "大西洋の孤島。灯台の灯りが、消えている。",
+   "fx": "fog,rain,pulse"
+  },
+  {
+   "c": "mimei",
+   "bgm": "ominous",
+   "t": "船が汽笛を鳴らし、信号弾を上げても、誰も出てこない。扉は閉まり、ランプは磨かれ、三人だけが、いない。"
+  },
+  {
+   "c": "hasu",
+   "bgm": "ominous",
+   "t": "……波が……呼んでる……",
+   "fx": "fog,rain,flash"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "telop": "公式結論は大波",
+   "t": "先に結論。三人は、嵐の中で西の桟橋の道具を守りに下り、巨大な波にさらわれた。これが公式の結論です。有名な「神はすべての上に」の日誌と、食べかけの夕食は、後から作られた創作でした。",
+   "fx": "zoom"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "scene": "",
+   "t": "未明新聞のミメイです。今日は「フラナン諸島灯台事件」を部品ごとに分解します。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "chapter": "出来事の詳細：消えた灯り",
+   "scene": "ch1",
+   "telop": "アイリーン・モア",
+   "t": "第一面。出来事の詳細です。舞台はスコットランド北西、ルイス島の西の沖に浮かぶフラナン諸島。その最大の島、アイリーン・モアに、1899年12月、新しい灯台が点灯した。",
+   "fx": "dark,flicker"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "常駐は三人。主任のジェームズ・デュカット、助手のトーマス・マーシャル、病欠の同僚に代わって入っていた臨時のドナルド・マッカーサー。もう一人の助手ジョセフ・ムーアは、交代で陸にいた。"
+  },
+  {
+   "c": "yomi",
+   "bgm": "normal",
+   "t": "交代制で、定期的に船が来る、という形ですか。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "telop": "12月15日",
+   "t": "そうです。異変の最初の記録は1900年12月15日の夜。沖を通った蒸気船アークター号が、灯台の光が点いていないことに気づいた。ただし、報告はすぐには灯台局に届かなかった。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "ルイス島の岸からも、灯りは十日間見えていなかったとされる。悪天候で交代船ヘスペラス号は出港できず、島に着いたのは12月26日の正午ごろ。汽笛にも信号弾にも、応答はなかった。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "telop": "扉は閉まっていた",
+   "t": "上陸したのは交代要員のムーア。門も玄関の扉も閉まっていた。中は片付いていて、ランプは芯を整えて油も満たされ、レンズと機械は磨かれ、台所も整頓されていた。",
+   "fx": "dark,flicker,shake"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "寝台は整えられていなかった。雨具は三着あるべきところ二着が無く、一着だけが掛かっていた。船長の電報には、時計が止まっていた、とある。人の姿は、島のどこにもなかった。"
+  },
+  {
+   "c": "yomi",
+   "bgm": "normal",
+   "t": "食べかけの夕食と、倒れた椅子は？"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "いい質問です。ムーアの報告に、その二つはありません。第二面で分解します。出来事の詳細は、ここまで。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "chapter": "初出と広まり方：詩と日誌",
+   "scene": "ch2",
+   "telop": "1901年1月8日",
+   "t": "第二面。初出と広まり方です。最初の公式記録は、北部灯台局の監督官ロバート・ミュアヘッドの報告書。1901年1月8日付で、三人をよく知る上司が島へ渡って調べたものです。",
+   "fx": "pulse,flicker"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "結論は、十五日の午後、西の桟橋へ下りた三人が、予想外の大波にさらわれた、というもの。遺体は見つからず、死亡記録の死因は「おそらく溺死」と書かれたとされる。"
+  },
+  {
+   "c": "yomi",
+   "bgm": "normal",
+   "t": "では、謎はどこから生まれたんですか。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "telop": "1912年の詩",
+   "t": "1912年。詩人ウィルフリッド・ウィルソン・ギブソンが「フラナン島」という物語詩を発表した。捜索隊が灯台に入ると、手つかずの食事が並び、椅子が一脚倒れている。この光景が、ここで初めて現れる。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "つまり、食卓と椅子は詩人の創作です。でも絵として強すぎた。以後の記事は、詩の場面を事実のように書き写していった。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "telop": "神はすべての上に",
+   "t": "もう一つの部品が日誌です。十二日「二十年で見たことのない嵐」、十三日「デュカットが黙り込み、マッカーサーが泣いている」、十五日「嵐は去り、海は静か。神はすべての上に」。有名な一節ですね。",
+   "fx": "pulse,flicker,red"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "ところが、現存する記録では日誌の最後の記入は十二月十三日まで。十四日と十五日朝九時の気象の数値は石板に書かれていた。嵐も、泣く男も、祈りも、そこにはない。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "telop": "1965年",
+   "t": "作家マイク・ダッシュの調査では、この日誌の文面が本で確認できる最初の例は1965年のアメリカの怪奇本で、さらに遡ると1929年の雑誌に載った創作記事に行き着くとされる。"
+  },
+  {
+   "c": "hasu",
+   "bgm": "normal",
+   "t": "……嵐は……来なかった……"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "chapter": "古い部品：七人の狩人",
+   "scene": "ch3",
+   "telop": "七人の狩人",
+   "t": "第三面。古い部品です。フラナン諸島には別名がある。「七人の狩人」。七つの岩の島が海に並ぶからだと言われます。無人の島には、古くから近づきにくい空気があった。",
+   "fx": "fog,drift"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "島には七世紀の聖人フラナンにちなむ石の礼拝堂の跡が残る。ルイス島の人々は海鳥の卵や羽毛を取りに渡ったが、守るべき作法があったと、旅行家マーティン・マーティンが十七世紀末に記録している。"
+  },
+  {
+   "c": "yomi",
+   "bgm": "normal",
+   "t": "作法、ですか。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "telop": "言い換えの掟",
+   "t": "礼拝堂の前で上着を脱いで祭壇に置き、三度祈る。島にいるあいだ、ふだんの言葉のいくつかを口にしてはならず、別の言い方に換える。東風のときだけ渡り、西風は凶兆、とされた。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "さらに、島には小さな民が住んでいたという伝承もあり、小さな骨が土から出た、と語られた。灯台が建つ前から、ここは「人の場所ではない」と感じさせる島だった。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "だから三人が消えたとき、地元では海の怪物、幽霊の船、そして「七人の狩人の亡霊」が噂された。外国のスパイや海蛇に攫われた、という説も語られた。",
+   "fx": "fog,drift,dark"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "ここが構造です。事故の説明が公式に出ても、島に積もっていた古い恐れが、その上に重なる。灯台の謎は、島の謎として語られ始めた。"
+  },
+  {
+   "c": "hasu",
+   "bgm": "normal",
+   "t": "……西風だ……"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "chapter": "決め手の謎：残された雨具",
+   "scene": "ch4",
+   "telop": "高さ33メートル",
+   "t": "第四面。決め手となる謎です。ミュアヘッドが西の桟橋で見たもの。クレーン台を囲う鉄の手すりがねじ曲がり、縄や係留具の箱は、海面から約三十三メートルの岩棚から壊れて飛び、中身が散っていた。",
+   "fx": "fog,rain"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "一トンを超える石の塊が、動かされて通路の上に乗っていた。救命浮環は、同じ高さの手すりから引きちぎられていた。本人が「実際に見なければ信じがたい」と書いた破壊です。",
+   "fx": "fog,rain,shake,flash"
+  },
+  {
+   "c": "yomi",
+   "bgm": "normal",
+   "t": "三十三メートルの高さまで、波が来るんですか。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "島の西側には、ジオと呼ばれる細い入り江があり、押し寄せた水が洞窟の中で圧縮されて、吹き上がる。研究者クリストファー・ニコルソンは、この地形が異常な波を作ると指摘している。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "動機もある。マーシャルは以前、嵐で備品を流して罰金五シリングを科されていたとされる。道具を守りに下りた理由は、そこにあったのかもしれない。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "telop": "雨具一着",
+   "t": "そして、いちばんの謎。残された一着の雨具です。規則では、灯台を無人にしてはいけない。マッカーサーは留守番だったはず。なのに、雨具を掛けたまま、シャツ一枚で外へ出た形跡がある。",
+   "fx": "fog,rain,dark"
+  },
+  {
+   "c": "yomi",
+   "bgm": "normal",
+   "t": "二人が波にさらわれるのを見て、助けに走った？"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "それが最も人間的な説で、1950年代にここで働いた元灯台守ウォルター・アルデバートも、一人が流され、残りが助けようとして失われたと考えたと伝えられる。ただ、門と扉が閉まっていた理由は残る。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "別の説もある。マッカーサーは気性が荒かったとされ、崖の縁で喧嘩になって三人とも落ちた、という筋書き。しかし裏づける証拠はない。残っているのは、掛かった雨具一着と、壊れた箱だけ。",
+   "fx": "fog,rain,red"
+  },
+  {
+   "c": "hasu",
+   "bgm": "normal",
+   "t": "……三人目は……見ていた……"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "chapter": "その後の展開：オペラと映画",
+   "scene": "ch5",
+   "telop": "1971年 自動化",
+   "t": "第五面。その後の展開です。灯台は交代の灯台守によって守られ続け、1971年に自動化された。今は無人で、ルイス島から遠隔で監視されている。",
+   "fx": "dark,flicker"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "物語の側では、まず1912年のギブソンの詩が英語圏で広く読まれた。1968年には、まだ無名だったジェネシスが、この事件を歌った曲を録音したとされる。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "作曲家ピーター・マクスウェル・デイヴィスは、この事件に想を得た室内オペラ「灯台」を書いた。三人の灯台守の心が、孤島で少しずつ崩れていく。",
+   "telop": "室内オペラ『灯台』"
+  },
+  {
+   "c": "yomi",
+   "bgm": "normal",
+   "t": "映画にもなりましたよね。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "telop": "2018年 映画",
+   "t": "2018年の映画「バニシング」。ジェラルド・バトラー主演で、三人の灯台守が島に流れ着いた箱をめぐって争う脚色です。日誌の創作も、椅子の創作も、こうして物語の側で生き続ける。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "一方で、記録の側も動いている。スコットランド国立公文書館は報告書やムーアの手紙を所蔵し、2023年の記事で灯台守名簿を紹介した。デュカットの欄には赤いインクで「1900年12月15日前後に失踪」とある。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "デュカットには妻と四人の子が、マッカーサーには妻と二人の子がいたとされる。百二十年を経ても、家族に答えは届いていない。謎として楽しむとき、この一点だけは忘れないでください。"
+  },
+  {
+   "c": "hasu",
+   "bgm": "normal",
+   "t": "……灯りは……まだ……"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "chapter": "まとめ：消失が謎になる条件",
+   "scene": "",
+   "t": "第六面。まとめです。この事件が百二十年残った条件を、一般化します。一つ目、「整いすぎた現場」。扉は閉まり、ランプは磨かれている。混乱の痕跡が無いことが、かえって想像を呼ぶ。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "二つ目、説明の穴を一つ残すこと。大波の説は八割を説明するが、雨具一着とマッカーサーの行動だけが残る。全部説明できる話は謎にならず、全部説明できない話は信じられない。"
+  },
+  {
+   "c": "yomi",
+   "bgm": "normal",
+   "t": "三つ目は、創作が事実に混ざることですか。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "そうです。詩が付け足した食卓と椅子、雑誌が付け足した日誌。出典をたどれば分かるのに、絵として強いものは残る。四つ目、場所の古い恐れ。七人の狩人の島だから、海が呼んだ、と人は言える。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "ending",
+   "t": "今日の結論。三人は、嵐の中で西の桟橋の道具を守りに下り、巨大な波にさらわれた。これが公式の結論です。有名な日誌と食べかけの夕食は、後から作られた創作でした。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "ending",
+   "t": "それでも、閉まった扉の内側に残った一着の雨具だけは、誰にも説明できていない。今夜、灯台の光を見かけたら、それを守っている人がいることを、少しだけ思い出してください。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "ending",
+   "t": "次回は「ポリビウス」。1981年のポートランドに現れたという幻のアーケードゲームを、部品ごとに分解します。"
+  },
+  {
+   "c": "yomi",
+   "bgm": "ending",
+   "t": "……選ばれたのは、あなたです。チャンネル登録、お願いします。"
+  },
+  {
+   "c": "hasu",
+   "bgm": "ending",
+   "t": "……雨具を……着ていきなさい……"
+  }
+ ]
+}
