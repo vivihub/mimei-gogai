@@ -1,0 +1,382 @@
+{
+ "id": "honnoro",
+ "title": "ほん呪 最恐回「不気味な女」",
+ "subtitle": "怖いのは霊の姿ではなく、撮影者の沈黙",
+ "thumb_text": "最恐の一本は／何が映った？",
+ "category": "未明ダイブ",
+ "summary": "1999年から続く投稿心霊映像シリーズ「ほんとにあった！呪いのビデオ」。120本を超える作品の中で、ファンの選出でたびたび「最恐」に挙げられるのが、2007年の第25巻に収められた「不気味な女」です。引っ越したばかりの部屋を携帯電話で撮っただけの、数十秒の映像。そこに何が映り、取材で何が見つかり、なぜ二十年近く語り継がれるのか。あらすじと、怖さを生む仕組みを、部品ごとに分解します。※本編の映像は使用せず、場面はすべて当チャンネルのイメージアニメーションです。",
+ "sources": [
+  "Wikipedia (ja)「ほんとにあった! 呪いのビデオ」 https://ja.wikipedia.org/wiki/ほんとにあった!_呪いのビデオ",
+  "さえきしの「モキュメンタリーホラーの先駆け『ほんとにあった！呪いのビデオ』が描いた「生々しい恐怖」と「伝説回」」ふたまん＋ 2025-08-03 https://futaman.futabanet.jp/articles/-/129234?page=1",
+  "「【ほんとにあった！呪いのビデオ】おわかりいただける最恐映像42選」心霊ビデオ評 https://sinrei-video.gyahunkoubou.com/noroi-no-video-best42.html",
+  "「ほんとにあった！呪いのビデオ25（ネタバレあり）」わいのイッヌが世界一かわいい 2019-08-13 https://gurimocha.com/2019/08/13/hon_noro25/",
+  "心霊ビデオ研究会 選「『ほんとにあった！呪いのビデオ』傑作選」MOVIE WALKER PRESS 2023-07-30 https://press.moviewalker.jp/news/article/1149394/",
+  "イソガイマサト「おわかりいただけただろうか…中村義洋監督と「オウマガトキFILM」ヒロが語り合う」MOVIE WALKER PRESS 2025-06-07 https://press.moviewalker.jp/news/article/1267995/",
+  "映画.com「劇場版 ほんとにあった!呪いのビデオ109」 https://eiga.com/movie/102627/",
+  "ザテレビジョン「ほんとにあった！呪いのビデオ25 不気味な女」番組情報 https://thetv.jp/program/0000848659/2/"
+ ],
+ "scenes": {
+  "hook": "Code-drawn animation: a flip-phone camera viewfinder panning across a dim new apartment at night toward a window where a tall black faceless silhouette stands; REC indicator, low-resolution noise.",
+  "ch1": "Code-drawn animation: a newly moved-in room with cardboard boxes, a half-open closet with a pale small shape in the gap, phone viewfinder frame slowly panning.",
+  "ch1b": "Code-drawn animation: a flip phone lying on a dark floor, its screen glowing, a low groaning sound waveform pulsing out of it.",
+  "ch2": "Code-drawn animation: 1999, a CRT television with static and a VCR, cassette reels spinning, stacks of VHS tapes, tape counter running.",
+  "ch2b": "Code-drawn animation: rental video shop shelves scrolling in parallax under a flickering fluorescent tube.",
+  "ch3": "Code-drawn animation: a red darkroom, photographs hanging on a line and swaying, a safelight glowing.",
+  "ch3b": "Code-drawn animation: an editing room with monitors, footage rewinding and replaying with a slow zoom box and timecode.",
+  "ch4": "Code-drawn animation: a bathroom ceiling crawl space, a flashlight beam sweeping through dust, a stained rope hanging and swaying.",
+  "ch4b": "Code-drawn animation: an apartment corridor in perspective, a single door at the end, corridor lamps flickering one by one.",
+  "ch5": "Code-drawn animation: a cinema, projector beam with drifting dust, a glowing screen, rows of empty seats.",
+  "ch5b": "Code-drawn animation: a smartphone showing a grid of dark video thumbnails endlessly scrolling, screen glow on a desk."
+ },
+ "motion": {
+  "hook": "The viewfinder pans right; noise crawls; the REC dot blinks; the silhouette appears at the window and the frame glitches.",
+  "ch1": "The frame pans slowly; the closet gap shape fades in and out; dust drifts.",
+  "ch1b": "The waveform pulses outward; the phone screen flickers.",
+  "ch2": "Static crawls on the CRT; reels spin; the counter runs; scan band rolls.",
+  "ch2b": "Shelves slide in three parallax layers; the tube flickers.",
+  "ch3": "Photos sway on the line; the safelight breathes; drops fall.",
+  "ch3b": "Footage rewinds with tracking lines; a zoom box closes in; timecode runs.",
+  "ch4": "The beam sweeps left and right; dust drifts; the rope swings.",
+  "ch4b": "The camera dollies forward; lamps flicker in sequence; the door edge glows.",
+  "ch5": "Dust swirls in the beam; the screen light flickers on the seats.",
+  "ch5b": "Thumbnails scroll upward; glow pulses."
+ },
+ "lines": [
+  {
+   "c": "mimei",
+   "bgm": "ominous",
+   "scene": "hook",
+   "telop": "携帯の動画",
+   "t": "引っ越したばかりの部屋を、携帯で撮る。",
+   "fx": "pulse"
+  },
+  {
+   "c": "mimei",
+   "bgm": "ominous",
+   "t": "母に見せるための、何でもない動画。カメラが窓のほうを向いたとき、そこに、黒い服の女が立っていた。"
+  },
+  {
+   "c": "hasu",
+   "bgm": "ominous",
+   "t": "……先に……住んでた……",
+   "fx": "pulse,red"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "telop": "第25巻",
+   "t": "先に結論。最恐と名高いのは、2007年の第25巻「不気味な女」。映ったのは窓辺に立つ黒い女。怖さの正体は霊の姿より、悲鳴も上げずに逃げる撮影者の沈黙と、説明されない取材の断片です。",
+   "fx": "zoom"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "scene": "",
+   "t": "未明新聞のミメイです。今日は「ほん呪」最恐回を部品ごとに分解します。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "chapter": "出来事の詳細：新居の動画",
+   "scene": "ch1",
+   "telop": "不気味な女",
+   "t": "第一面。出来事の詳細です。「ほんとにあった！呪いのビデオ」第25巻に収められた一本。投稿者は一人暮らしを始めた女性で、新しい部屋を親に見せるため、携帯電話の動画で室内を撮っていた。",
+   "fx": "pulse"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "画面は小さく、粗い。玄関、台所、そしてクローゼット。半開きの扉の奥に、子どもの顔のようなものが一瞬映る。彼女は気づいて確かめるが、そこには何もない。"
+  },
+  {
+   "c": "yomi",
+   "bgm": "normal",
+   "t": "その時点で、もう逃げたいです。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "でも撮影は続く。カメラが居間のほうへ振られた瞬間、窓のそばに黒い服の女が立っている。ぼやけた輪郭。目鼻は凹凸があるだけで、表情が読めない。",
+   "fx": "pulse,red,shake"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "scene": "ch1b",
+   "telop": "無言で逃げる",
+   "t": "ここからが、この映像の核です。彼女は叫ばない。声も出さずに携帯を放り出し、部屋から逃げる。画面は床に転がって真っ暗になる。",
+   "fx": "dark"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "そして、誰もいないはずの部屋で、音だけが録られ続ける。赤ん坊の泣き声をゆっくり再生したような、低くくぐもった声。子どもとも、獣ともつかない呻きだったとされる。"
+  },
+  {
+   "c": "hasu",
+   "bgm": "normal",
+   "t": "……まだ……録れてる……"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "映像はここまで。数十秒の、何でもない引っ越し動画です。出来事の詳細は、以上。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "chapter": "初出と広まり方：1999年",
+   "scene": "ch2",
+   "telop": "1999年8月",
+   "t": "第二面。初出と広まり方です。シリーズの第一巻は1999年8月に発売された。視聴者から届いた心霊映像を、スタッフが検証するという形式のビデオ作品。通称、ほん呪。",
+   "fx": "scan,flicker"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "初期の構成と演出は、のちに映画監督として知られる中村義洋さんと鈴木謙一さん。同じ1999年には、アメリカで「ブレア・ウィッチ・プロジェクト」が公開されている。作り物と記録の境目を使う恐怖が、同時に立ち上がった年です。"
+  },
+  {
+   "c": "yomi",
+   "bgm": "normal",
+   "t": "「呪いのビデオ」って、あの映画の言葉ですよね。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "scene": "ch2b",
+   "t": "そう。前の年、1998年に映画「リング」が公開され、「呪いのビデオ」という言葉は誰もが知っていた。そこへ「ほんとにあった」と付けた題名が、レンタル店の棚に並んだ。",
+   "fx": "flicker"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "telop": "120作超",
+   "t": "シリーズは途切れず続き、2024年の時点で通常版だけで108巻、関連作を含めると120作を超えたとされる。「不気味な女」の第25巻は2007年、児玉和土さんが演出を担った時期の一本です。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "この回は、テレビのバラエティ番組でも紹介されたと語るファンがいる。ファンサイトの最恐映像の選出では1位。近年の回顧記事でも「伝説回」の筆頭に挙げられている。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "広まり方にも特徴がある。レンタル店で借りる、友だちの家で見る、深夜のテレビで断片を見る。全巻を追っていなくても、「あの携帯の女のやつ」と言えば通じる。一本だけが、題名を離れて歩き出した。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "大事な点を一つ。このシリーズは一般に、記録映像の形を借りた疑似ドキュメンタリーと位置づけられている。ただし、制作側が作り物だと明言したことはないとされる。"
+  },
+  {
+   "c": "hasu",
+   "bgm": "normal",
+   "t": "……ほんとに……あった……"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "chapter": "古い部品：心霊写真と再生",
+   "scene": "ch3",
+   "telop": "心霊写真",
+   "t": "第三面。古い部品です。一つ目は心霊写真。1970年代、何気ない記念写真に写り込んだ顔や手を探す遊びが、雑誌やテレビで大流行した。「写ってはいけないものを探す目」が、日本中で訓練された。",
+   "fx": "red,flicker"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "心霊写真の作法は三つ。日常の一枚であること。撮った本人は気づいていないこと。そして、誰かが「ここです」と指さすこと。ほん呪は、これをそのまま動画に移した。"
+  },
+  {
+   "c": "yomi",
+   "bgm": "normal",
+   "t": "指さす役が、あのナレーションですか。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "scene": "ch3b",
+   "telop": "リプレイ",
+   "t": "その通り。「おわかりいただけただろうか」。一度流し、巻き戻し、拡大して、もう一度流す。見逃した自分の目を、ナレーションが叱る。心霊写真の赤丸が、リプレイになった。",
+   "fx": "scan"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "二つ目の部品は、投稿という形式。テレビの心霊特集は、視聴者の手紙や写真で成り立っていた。「送ってきた誰か」がいることで、映像は作品ではなく、証拠の顔をする。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "telop": "一瞬だけ映す",
+   "t": "三つ目は、映す時間の短さ。ナレーターを続ける中村義洋さんは2025年の対談で、投稿映像の霊はカメラが振られる途中に一瞬映り、ほとんど動かない、長く映ると怖さが薄れる、という趣旨を語っている。",
+   "fx": "scan,pulse"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "つまり型は三つの古い部品でできている。探す目を育てた心霊写真。証拠の顔を与える投稿。そして、見せすぎない一瞬。「不気味な女」は、この三つが最も純度高く噛み合った回だと言えます。"
+  },
+  {
+   "c": "hasu",
+   "bgm": "normal",
+   "t": "……もう一度……ご覧いただこう……"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "chapter": "決め手の謎：天井裏のロープ",
+   "scene": "ch4",
+   "t": "第四面。決め手となる謎です。「不気味な女」は、映像のあとに取材が続く。投稿者は部屋に戻れず、荷物は撮影した日のまま。スタッフがその部屋に入る。",
+   "fx": "fog,dark"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "telop": "ロープ",
+   "t": "部屋そのものに異常はない。ところが、浴室の天井裏から、薄汚れたロープが一本見つかる。所々に白い塊。調べると人の皮脂で、微量の血も検出された、と作中で語られる。",
+   "fx": "fog,dark,shake"
+  },
+  {
+   "c": "yomi",
+   "bgm": "normal",
+   "t": "それは……何に使われたロープなんですか。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "語られない。ここが巧い。不動産会社は、この部屋で事件や事故の記録は無いと答える。ロープは「何かがあった」とだけ告げて、何があったかは言わない。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "scene": "ch4b",
+   "telop": "201号室",
+   "t": "次の断片。数年前まで建物を管理していた人の話。単身者向けなのに、その部屋から赤ん坊の泣き声がする、と苦情が出ていた。当時の住人は三十代くらいの女性で、赤ん坊はいないと答えた。",
+   "fx": "flicker,dark"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "その女性は引っ越し、行方は分からない。クローゼットの子ども。窓辺の女。泣き声。ロープ。部品は四つ並ぶのに、線で結ぶ説明は最後まで出てこない。",
+   "fx": "flicker,dark,red"
+  },
+  {
+   "c": "yomi",
+   "bgm": "normal",
+   "t": "結ぶのは、見ている私たちなんですね。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "telop": "悲鳴がない",
+   "t": "そう。そして最大の決め手は、最初に言った沈黙です。ホラー映画なら悲鳴が入る。この映像の撮影者は、息をのんで、ただ逃げる。人が本当に怖いとき声は出ない、と見る側は知っている。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "もう一つ、機材。2007年の携帯の動画は、小さく、暗く、粗い。女の顔が読めないのは演出でなく画素の限界に見える。見えないものを、脳が勝手に補う。粗さが、最良の特殊効果になった。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "整理します。この一本の怖さは、足し算ではなく引き算でできている。悲鳴を引く。画質を引く。説明を引く。残った空白を、見る人が自分の一番怖いもので埋める。"
+  },
+  {
+   "c": "hasu",
+   "bgm": "normal",
+   "t": "……顔は……あなたが描いた……"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "chapter": "その後の展開：劇場と配信",
+   "scene": "ch5",
+   "telop": "後日談 第30巻",
+   "t": "第五面。その後の展開です。この一本には続きがある。第30巻に前後編の「後日談」が収められ、映像を見ていた別の投稿者の友人が体調を崩した、という話が語られる。",
+   "fx": "flicker"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "見た人に何かが起きる。ここで「呪いのビデオ」という題名が回収される。映像の中の出来事が、見ているあなたの部屋に一歩近づく。きさらぎ駅やコトリバコと同じ、境目を溶かす仕掛けです。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "telop": "劇場版100",
+   "t": "シリーズ自体も続いた。2023年には第100巻が劇場版として公開され、中村義洋さんが久々に構成を担当。2024年11月には、誕生25周年を記念して劇場版109が公開された。"
+  },
+  {
+   "c": "yomi",
+   "bgm": "normal",
+   "t": "四半世紀、同じ形式で、ですか。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "scene": "ch5b",
+   "telop": "心霊系YouTube",
+   "t": "形式が強いからです。投稿、検証、リプレイ、言い切らない結び。この型は、いま心霊系の動画チャンネルやフェイクドキュメンタリーの流行に、そのまま受け継がれている。",
+   "fx": "pulse"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "2025年には第112巻の発売が告知された。「不気味な女」は公式の配信でも見られるとされ、二十年近く前の携帯動画が、今も最恐の基準として引かれ続けている。"
+  },
+  {
+   "c": "hasu",
+   "bgm": "normal",
+   "t": "……次の投稿……届いてる……"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "chapter": "まとめ：最恐になる条件",
+   "scene": "",
+   "t": "第六面。まとめです。数十秒の映像が最恐になる条件を、一般化します。一つ目、日常の目的で撮られていること。母に部屋を見せる。怖がらせる気のない映像ほど、信用される。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "二つ目、撮影者の反応が本物に見えること。悲鳴より沈黙。演技の定型から外れた瞬間に、人は記録だと感じる。三つ目、見せる時間を削ること。一瞬で、粗く、動かない。"
+  },
+  {
+   "c": "yomi",
+   "bgm": "normal",
+   "t": "四つ目は、説明しないこと、ですね。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "はい。ロープも泣き声も、前の住人も、点のまま置く。物語を完成させるのは見た人の頭で、自分で作った物語を、人は一番信じる。だからこの一本は、見終わったあとに怖くなる。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "ending",
+   "t": "今日の結論。最恐と名高いのは、2007年の第25巻「不気味な女」。怖さの正体は霊の姿より、悲鳴も上げずに逃げる撮影者の沈黙と、説明されない取材の断片でした。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "ending",
+   "t": "今夜、自分の部屋を携帯で撮ってみても、たぶん何も映りません。ただ、撮り終えた動画を見返すとき、窓のあたりを、少しだけ長く見てしまうはずです。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "ending",
+   "t": "次回は「ポリビウス」。1981年のポートランドに現れたという幻のアーケードゲームを、部品ごとに分解します。"
+  },
+  {
+   "c": "yomi",
+   "bgm": "ending",
+   "t": "……選ばれたのは、あなたです。チャンネル登録、お願いします。"
+  },
+  {
+   "c": "hasu",
+   "bgm": "ending",
+   "t": "……おわかり……いただけただろうか……"
+  }
+ ]
+}

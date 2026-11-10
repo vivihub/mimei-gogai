@@ -78,6 +78,8 @@ def clip_frames(key):
 def clip_frame(key, t_rel):
     """場面開始からの経過秒 t_rel に対応するクリップのフレーム（半速・ピンポン）。"""
     fr = clip_frames(key); n = len(fr)
+    if os.path.exists(os.path.join(SCENE_DIR, f"{key}.loop")):   # コード描画の継ぎ目なしループ（2026-11-11〜）: 等速・順方向で回す
+        return Image.open(fr[int(t_rel * CLIP_FPS) % n]).convert("RGB")
     i = int(t_rel * CLIP_FPS / CLIP_SLOW) % (2 * n - 2)
     if i >= n: i = 2 * n - 2 - i
     return Image.open(fr[i]).convert("RGB")
