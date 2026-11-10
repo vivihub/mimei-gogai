@@ -1,12 +1,6 @@
 {
  "queue": [
   {
-   "id": "flannan",
-   "title": "フラナン諸島灯台事件",
-   "genre": "未解決事件",
-   "angle": "1900年、スコットランドの孤島から灯台守3人が消えた。日誌の記述と嵐の矛盾"
-  },
-  {
    "id": "polybius",
    "title": "ポリビウス",
    "genre": "都市伝説",
@@ -179,6 +173,14 @@
    "angle": "2000年に掲示板に現れた自称タイムトラベラー。予言の的中と外れ、IBM5100の謎",
    "date": "2026-11-08",
    "note": "全自動（本編9分42秒・ショート28秒・6章・54行・出典10件・場面絵6枚・場面クリップ 無償方式 6/6（Runway 要否判定: hook の動き＝CRT の明滅・走査線・モデムの点滅・寄り。flicker/scan/pulse/zoom で表せ、hook.jpg はブラウン管が強い光源で静止でも止まって見えない → 無償）・サムネ custom（Mac bot 製 thumb.jpg、WANT_CLIPS=none で約6分）・テロップ15・エフェクト12（fx.py に scan（CRT 走査線＋帯＋微ノイズ）を新規追加、hook と ch4 で使用）・結論まで約15秒）本編 https://youtu.be/cmO2D9Coxf4 ／ ショート https://youtu.be/r6EnZaqzEb0（2026-11-10 20:00 JST 予約公開。11-08 コトリバコ・11-09 ひとりかくれんぼのため）。GitHub push は 403 → Mac 作業ツリーへ書き込み＋patch を docs に保存"
+  },
+  {
+   "id": "flannan",
+   "title": "フラナン諸島灯台事件",
+   "genre": "未解決事件",
+   "angle": "1900年、スコットランドの孤島から灯台守3人が消えた。日誌の記述と嵐の矛盾",
+   "date": "2026-11-10",
+   "note": "全自動（本編9分58秒・ショート33秒・6章・58行・出典10件・場面絵6枚・場面クリップ 無償方式 6/6（Runway 要否判定: hook の動き＝雨・霧・信号弾の赤い光の脈動・寄り。rain/fog/pulse/zoom で表せ、hook.jpg は赤い信号弾が強い光源で静止でも止まって見えない → 無償）・サムネ custom（Mac bot 製 thumb.jpg、WANT_CLIPS=none で約5分）・テロップ16・エフェクト14（fx.py に rain:top（上側だけの雨）を試作、室内の壁にも雨が掛かるため本編では未使用）・結論まで約15秒）。YouTube は未投稿: Drive の youtube_oauth.json のリフレッシュトークンが失効（invalid_grant、11-02 取得分。テスト中アプリの7日期限とみられる）。Mac の pipeline/out/mimei_flannan_20261110/ に本編・ショート・サムネ・説明文を配置済み。再認証後に --publish-at 2026-11-11T20:00:00+09:00 で投稿のこと（11-10 20:00 はジョン・タイター）。GitHub push は 403 → Mac 作業ツリーへ書き込み＋patch を docs に保存"
   }
  ]
 }
