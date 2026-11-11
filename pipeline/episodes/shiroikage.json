@@ -1,0 +1,356 @@
+{
+ "id": "shiroikage",
+ "title": "津波の映像に映った白い影",
+ "subtitle": "真偽は不明。魂に見えたのは百年の語りがあるから",
+ "thumb_text": "白い影は／誰の魂か？",
+ "category": "未明ダイブ",
+ "summary": "2013年の夏、東日本大震災の津波を空から撮った映像に「白い人影が波から飛び出し、建物を登って消える」とする動画が、海外から広まりました。元の映像は特定されておらず、加工を疑う声が多く、真偽は確かめられていません。それでも多くの人がそこに「魂」を見たのはなぜか。岩手・遠野のブログの考察を入口に、明治の大津波を語る「遠野物語」第九十九話、死の前触れ「シルマシ」、そして震災後の石巻で聞き取られたタクシーの話までをたどります。※実際の災害映像は使用せず、場面はすべて当チャンネルのイメージアニメーションです。犠牲になられた方々に哀悼の意を表します。",
+ "sources": [
+  "dostoev「津波の中の化け物」不思議空間「遠野」－「遠野物語」をｗｅｂせよ！－ 2013-08-27 https://dostoev.exblog.jp/20281147/",
+  "「Ghost Or Alien Rises From Japan Tsunami 2013 (Video)」UFO Sightings Hotspot 2013-08-10 http://ufosightingshotspot.blogspot.com/2013/08/ghost-or-alien-rises-from-japan-tsunami.html",
+  "Wikipedia (ja)「遠野物語」 https://ja.wikipedia.org/wiki/遠野物語",
+  "魚住昭「大津波が残した「被災地」もう一つの姿 ～東北は死者と生者との距離が近い?」現代ビジネス（週刊現代）2016-03-26 https://gendai.media/articles/-/48230",
+  "週刊女性編集部「あの世とこの世をつなぐ 被災地で“幽霊タクシー”が話題」週刊女性PRIME 2016-03-11 https://www.jprime.jp/articles/-/7439",
+  "金菱清（ゼミナール）編『呼び覚まされる霊性の震災学』新曜社 2016（上記記事経由で参照）"
+ ],
+ "scenes": {
+  "hook": "Code-drawn animation: abstract aerial relay view of a coastline, a dark water front with a white foam line advancing over a grid of fields, a white fluffy shape rising at the edge; relay-camera frame.",
+  "ch1": "Code-drawn animation: closer aerial view of one building block; the white fluffy shape hops onto the roof, pauses, and fades; a replay box closes in.",
+  "ch1b": "Code-drawn animation: a video page with a play window, a view counter climbing and comment bubbles rising.",
+  "ch2": "Code-drawn animation: a dark world map of dots with arcs travelling from abroad to Japan.",
+  "ch2b": "Code-drawn animation: an old picture scroll unrolling sideways, a long white cloth spirit flying over ink waves.",
+  "ch3": "Code-drawn animation: layered mountains of Tono in mist with a thatched house light, an old book with turning pages.",
+  "ch3b": "Code-drawn animation: a moonlit beach in fog, shimmering sea, two faint silhouettes walking away along the shore.",
+  "ch4": "Code-drawn animation: a temple room at dusk, a tea cup tipped over with tea spreading on the floor, a paper lantern, a faint white outline passing the gate.",
+  "ch4b": "Code-drawn animation: white particles morphing between a formless drifting wisp and a standing human-shaped outline.",
+  "ch5": "Code-drawn animation: a taxi at night on an empty coastal road, streetlights sliding past, the meter glowing, a soft white glow in the rear window.",
+  "ch5b": "Code-drawn animation: paper lanterns floating on dark calm water at night, reflections, slow drift."
+ },
+ "motion": {
+  "hook": "The water front advances; foam flickers; the camera drifts; the white shape rises and sinks.",
+  "ch1": "The shape hops up, sways and fades; the replay box shrinks around it.",
+  "ch1b": "Counter digits roll; comment bubbles float upward; progress bar runs.",
+  "ch2": "Arcs draw across the map; dots pulse.",
+  "ch2b": "The scroll slides; the cloth undulates; waves roll.",
+  "ch3": "Mist layers drift in parallax; pages turn; the window light flickers.",
+  "ch3b": "Fog drifts; moonlight shimmers on the sea; the two figures walk away and fade.",
+  "ch4": "The tea spreads; steam rises; the lantern sways; the outline passes.",
+  "ch4b": "Particles flow between the two forms.",
+  "ch5": "Streetlights pass; the meter blinks; the glow breathes.",
+  "ch5b": "Lanterns drift and bob; flames flicker; ripples spread."
+ },
+ "lines": [
+  {
+   "c": "mimei",
+   "bgm": "ominous",
+   "scene": "hook",
+   "telop": "2011年3月11日",
+   "t": "あの日の、空からの映像。",
+   "fx": "pulse"
+  },
+  {
+   "c": "mimei",
+   "bgm": "ominous",
+   "t": "押し寄せる水の際で、白いものが跳ね上がり、建物をよじ登って、消える。そう見える動画があります。"
+  },
+  {
+   "c": "hasu",
+   "bgm": "ominous",
+   "t": "……だれか……帰ってきた……"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "telop": "真偽は不明",
+   "t": "先に結論。この動画は元の映像が特定されておらず、加工の疑いが強く、真偽は確かめられていません。それでも人が白い影に魂を見たのは、津波の死者と出会う話を、東北が百年以上語ってきたからです。",
+   "fx": "zoom"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "scene": "",
+   "t": "未明新聞のミメイです。今日は「津波の映像の白い影」を、静かに分解します。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "chapter": "出来事の詳細：白い影の動画",
+   "scene": "ch1",
+   "telop": "白い影",
+   "t": "第一面。出来事の詳細です。最初にお断りを。東日本大震災では一万八千人を超える方が亡くなり、あるいは行方が分からないままです。今日は怖がるためではなく、人が何を見ようとしたのかを考える回です。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "問題の動画は、上空から津波を撮った映像の一部だとされる。水が家々の間へ入っていく。その波の際から、白くふわふわした人のような形が飛び出す。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "telop": "登って、消える",
+   "t": "白い形は跳ねるように動き、建物の壁を登り、屋根のあたりで見えなくなる。ほんの数秒。紹介した海外のサイトは「波から立ち上がる白い人型」と書いています。",
+   "fx": "pulse"
+  },
+  {
+   "c": "yomi",
+   "bgm": "normal",
+   "t": "本物の中継に、それが映っていたんですか。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "scene": "ch1b",
+   "t": "そこが分からない。どの局の、どの場所の、何時の映像なのか、動画には示されていない。岩手県遠野のブログの筆者も、元の映像を探したが見つからなかった、加工かもしれない、と書いている。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "telop": "検証できない",
+   "t": "つまり、確かめる手がかりが無い。当時から「作り物だ」と検証する動画も出ていました。この番組も、本物だとは言いません。分かるのは、そう見える動画が出回った、という事実までです。"
+  },
+  {
+   "c": "hasu",
+   "bgm": "normal",
+   "t": "……でも……見えた……"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "ええ。見えた、と多くの人が感じた。だから今日の問いは「映っていたのは何か」ではなく、「なぜ魂に見えたのか」です。出来事の詳細は、ここまで。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "chapter": "初出と広まり方：2013年夏",
+   "scene": "ch2",
+   "telop": "2013年8月",
+   "t": "第二面。初出と広まり方です。動画が広まったのは震災から二年後、2013年の8月。題名は英語で「日本の津波から幽霊か宇宙人が飛び出す」という意味のものでした。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "海外の不思議系サイトが8月10日に紹介し、日本にも届く。日本語では「津波の中の化け物」という題で出回った。投稿したのは日本の人ではなさそうだ、と遠野のブログは見ています。"
+  },
+  {
+   "c": "yomi",
+   "bgm": "normal",
+   "t": "日本では、どう受け取られたんですか。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "scene": "ch2b",
+   "telop": "一反木綿",
+   "t": "動画に付いた感想の一つが「一反木綿！」。白い布がひらひら飛ぶ、鹿児島に伝わる妖怪です。漫画で広く知られた。白くて、ふわふわして、飛ぶ。日本の目は、まず妖怪の棚を探した。",
+   "fx": "fog"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "一方、英語の題は「ゴーストか、エイリアンか」。同じ白い形に、片方は妖怪の名を、片方は幽霊と宇宙人の名を当てた。見る人の持っている言葉で、影の名前が変わる。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "ここに注目したのが、遠野のブログでした。筆者は「遠野物語」を長く読み込んできた人。2013年8月27日の記事で、この白い影を、遠野の言葉で読み解こうとした。"
+  },
+  {
+   "c": "hasu",
+   "bgm": "normal",
+   "t": "……遠野には……名前がある……"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "chapter": "古い部品：遠野物語九十九話",
+   "scene": "ch3",
+   "telop": "遠野物語 1910年",
+   "t": "第三面。古い部品です。「遠野物語」は1910年、柳田國男が、遠野出身の佐々木喜善から聞いた話をまとめた本。山の神、河童、ザシキワラシ。その第九十九話に、津波の話があります。",
+   "fx": "fog"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "遠野から海辺の田の浜へ婿に入った、福二という男。明治二十九年、1896年6月の三陸大津波で、妻と子を失った。残った子どもと、屋敷の跡に小屋を掛けて暮らしていた。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "scene": "ch3b",
+   "telop": "霧の浜",
+   "t": "津波から一年ほどの、夏の初めの月夜。福二が浜を歩いていると、霧の中から男と女の二人連れが近づいてくる。女は、亡くなったはずの妻でした。",
+   "fx": "fog"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "名を呼ぶと、妻は振り返って笑う。連れの男は、同じ津波で亡くなった里の人。結婚する前に妻と心を通わせていたと聞いていた相手です。妻は言う。「今は、この人と夫婦になっています」。"
+  },
+  {
+   "c": "yomi",
+   "bgm": "normal",
+   "t": "……子どもは、かわいくないのか、と聞きたくなります。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "福二もそう聞いた。妻は少し顔色を変えて、泣いた。そして二人は足早に立ち去り、山陰へ消える。福二は追いかけて、ふと気づく。あれは死んだ者だ、と。夜明けまで道に立ち尽くしたと語られます。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "これは怪談というより、遺された人の話です。会いたい。でも、会えた相手はもう別の場所で暮らしている。百年以上前から、東北は津波の死者を、こういう形で語ってきた。"
+  },
+  {
+   "c": "hasu",
+   "bgm": "normal",
+   "t": "……霧の日は……浜に……"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "chapter": "決め手：シルマシと魂の形",
+   "scene": "ch4",
+   "telop": "シルマシ",
+   "t": "第四面。決め手です。遠野物語には「シルマシ」という言葉が出てくる。しるし、前触れのこと。重い病の人が、亡くなるその時刻に、離れた寺や普請の場に姿を見せる。",
+   "fx": "flicker"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "ある話では、寺を訪ねた老人に茶を出した。帰ったあと見ると、茶は畳にこぼれていた。その日、老人は亡くなっていた。魂は、生きていた時の姿のまま、人の形で現れる。"
+  },
+  {
+   "c": "yomi",
+   "bgm": "normal",
+   "t": "あの動画の影は、人の形とは言い切れませんでしたね。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "scene": "ch4b",
+   "telop": "人の形か、煙か",
+   "t": "そこがブログの筆者の着眼です。西洋の心霊では、魂は「エクトプラズム」という白い煙のようなものとして体から抜けると語られた。白くてふわふわした影は、その絵に近い。",
+   "fx": "pulse"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "日本の語りなら、亡くなった人はその人の姿で現れる。福二の妻のように。だからこの動画は外国の人が作ったのではないか、と筆者は推し量る。真偽は分からないが、よくできている、とも。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "これは推測です。でも大事な示唆がある。白い影が「魂」に見えるかどうかは、映像ではなく、見る側の持つ物語で決まる。妖怪の棚、幽霊の棚、宇宙人の棚。人は手持ちの棚にしまう。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "telop": "魂であってほしい",
+   "t": "そして、あの日の映像にだけは、もう一つの棚がある。「誰かの魂であってほしい」という願いです。流されただけではなかった。空へ上がった。そう思いたい気持ちが、数秒の影に形を与えた。"
+  },
+  {
+   "c": "hasu",
+   "bgm": "normal",
+   "t": "……上へ……上へ……"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "chapter": "その後の展開：石巻のタクシー",
+   "scene": "ch5",
+   "t": "第五面。その後の展開です。動画とは別に、被災地では本当に、亡くなった人に会ったという話が静かに語られていた。それを学問として聞き取った人たちがいます。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "telop": "2016年",
+   "t": "東北学院大学の金菱清教授のゼミ。学生の一人が一年ほど宮城県石巻へ通い、駅前で百人を超えるタクシー運転手に声をかけた。体験を語ってくれたのは七人。2016年、論集「呼び覚まされる霊性の震災学」に収められた。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "初夏なのに厚いコートを着た女性が乗ってくる。行き先は、津波で更地になった地区。運転手が尋ね返すと、女性は震える声で言う。「私は、死んだのですか」。振り向くと、後ろの席には誰もいなかった。",
+   "fx": "pulse"
+  },
+  {
+   "c": "yomi",
+   "bgm": "normal",
+   "t": "運転手さんは、怖くなかったんでしょうか。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "調べた学生は、運転手たちが霊に対して畏敬の念を抱いていた、と語っています。怖い客ではなく、送り届けたいお客さん。聞き取りの途中で「ふざけて扱うな」と叱られたこともあったという。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "scene": "ch5b",
+   "telop": "死者と生者の距離",
+   "t": "仮設住宅を訪ねてお茶を飲んで帰るおばあさんの話も、記録されている。東北は死者と生者の距離が近い、と書いた記者もいます。福二の浜から百年あまり。語りの形は、ほとんど変わっていない。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "ここで、あの動画に戻ります。作り物かもしれない数秒の影が消えずに残ったのは、こうした本物の語りが地面の下に流れていたから。影は、語りの上に乗って広まった。"
+  },
+  {
+   "c": "hasu",
+   "bgm": "normal",
+   "t": "……送って……あげて……"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "chapter": "まとめ：影が魂になる条件",
+   "scene": "",
+   "t": "第六面。まとめです。正体の分からない影が「魂」として語られる条件を、一般化します。一つ目、確かめようがないこと。元の映像が無いから、否定も肯定も終わらない。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "二つ目、形があいまいなこと。白くて、ふわふわして、数秒。あいまいな形は、見る人の持つ言葉で埋まる。一反木綿にも、ゴーストにも、亡くなった誰かにもなれる。"
+  },
+  {
+   "c": "yomi",
+   "bgm": "normal",
+   "t": "三つ目は、土地に物語があること、ですね。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "はい。福二の話、シルマシ、石巻のタクシー。津波の死者に会う話を、東北は持っていた。そして四つ目、願い。そうであってほしいと思う人がいるとき、影は怪異ではなく、祈りの置き場所になる。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "だから、この種の映像を笑うのも、本物だと言い張るのも、少し違う。真偽は調べる。分からないことは分からないと言う。そのうえで、見た人の気持ちは、粗末にしない。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "ending",
+   "t": "今日の結論。あの動画は元の映像が特定されず、加工の疑いが強く、真偽は確かめられていません。それでも白い影に魂を見たのは、津波の死者と出会う話を、東北が百年以上語ってきたからです。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "ending",
+   "t": "海辺の町に行くことがあったら、慰霊碑の前で少しだけ足を止めてください。影が映っていても、いなくても、そこに帰りたかった人たちが、確かにいました。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "ending",
+   "t": "次の号外も、未明に届けます。"
+  },
+  {
+   "c": "yomi",
+   "bgm": "ending",
+   "t": "……選ばれたのは、あなたです。チャンネル登録、お願いします。"
+  },
+  {
+   "c": "hasu",
+   "bgm": "ending",
+   "t": "……灯りは……消さないで……"
+  }
+ ]
+}
