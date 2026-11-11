@@ -1,0 +1,368 @@
+{
+ "id": "polybius",
+ "title": "ポリビウス",
+ "subtitle": "幻のゲームは、本物の事件を継ぎ接ぎして生まれた",
+ "thumb_text": "なぜ筐体が／一台も無い？",
+ "category": "未明ダイブ",
+ "summary": "1981年、オレゴン州ポートランド郊外のゲームセンターに現れたという黒い筐体「ポリビウス」。遊んだ子どもは記憶を失い、黒服の男たちが記録を回収しに来て、やがて筐体ごと消えた、と語られます。けれど筐体は一台も見つかっていません。最古の記録は2000年ごろのデータベースサイトの一項目で、材料になったのは1981年11月にポートランドで本当に起きた少年の昏倒と、10日後の賭博捜索でした。歴史家の名前と暗号、東ドイツの消えた筐体、テンペストの症状。部品はすべて実在し、束ねた筐体だけが無い伝説を、分解します。※場面はすべて当チャンネルのイメージアニメーションです。",
+ "sources": [
+  "Wikipedia (en)「Polybius (urban legend)」 https://en.wikipedia.org/wiki/Polybius_(urban_legend)",
+  "Brian Dunning「Polybius: Video Game of Death」Skeptoid #362 2013-05-14 https://skeptoid.com/episodes/4362",
+  "Ryan Houlihan「'Polybius' is real」Inverse 2020-10-31 https://www.inverse.com/input/gaming/polybius-is-real-video-game-urban-legend",
+  "Atlas Obscura「The Urban Legend of the Government's Mind-Controlling Arcade Game」 https://www.atlasobscura.com/articles/the-urban-legend-of-the-governments-mindcontrolling-arcade-game",
+  "Bess Lovejoy「Unraveling the Legend of Polybius, the Most Dangerous Video Game of the 1980s」Mental Floss 2018-04-07 https://www.mentalfloss.com/article/539287/unraveling-legend-polybius-most-dangerous-video-game-1980s",
+  "Finn J.D. John「Story of Sinister Videogame Almost Certainly a Myth」Offbeat Oregon History 2017-01-29 https://offbeatoregon.com/1701e.polybius-legendary-sinister-videogame-428.html",
+  "Nathan Carson「The Myth of 'Polybius'」Willamette Week 2026-10-20 https://www.wweek.com/culture/2026/10/20/the-myth-of-polybius/",
+  "logu_ii「現実のものか妄想の産物か定かではない都市伝説ゲーム「Polybius」」GIGAZINE 2017-10-17 https://gigazine.net/news/20171017-urban-legend-polybius",
+  "岡本玄介「中毒者続出で即撤去された都市伝説のアーケードゲーム『POLYBIUS』」ギズモード・ジャパン 2018-04-11 https://www.gizmodo.jp/article/what-is-polybius/"
+ ],
+ "scenes": {
+  "hook": "Code-drawn animation: a dark 1981 arcade at night seen down a row of glowing cabinets; at the end of the row one all-black cabinet whose screen pulses with rotating geometric vector shapes; the camera dollies slowly toward it; CRT scanline texture.",
+  "ch1": "Code-drawn animation: close-up of the black cabinet's screen, a vector tunnel of nested polygons rushing inward, a joystick and one red button below, a stack of quarters on the ledge, coin-slot light.",
+  "ch1b": "Code-drawn animation: the arcade's back lot at night in fog, a black sedan with headlights, two tall faceless silhouettes beside the open back panel of the cabinet, a cable and a small blinking recorder box.",
+  "ch2": "Code-drawn animation: a year-2000 beige CRT monitor in a dark room showing a database listing where every field reads as blank bars, a blinking cursor, a modem with blinking LEDs, a single desk lamp.",
+  "ch2b": "Code-drawn animation: a dark map of North America as glowing dots; from one point in the northwest, lines of light spread node to node, pulses travel along them, newspapers/magazine pages drift as faint rectangles.",
+  "ch3": "Code-drawn animation: a 1981 suburban arcade interior, a cabinet with drifting rock shapes on a vector screen, a wall clock with fast-spinning hands, empty soda cans on the ledge, a timer readout climbing.",
+  "ch3b": "Code-drawn animation: the same arcade at night during a search; flashlight beams sweep across cabinets, a camera flash freezes a high-score screen, evidence tags and tape, no people.",
+  "ch4": "Code-drawn animation: an ancient stone tablet carved with a 5x5 grid of letters (Polybius square); cells light up one after another in amber; a scroll and oil lamp; dust in the light.",
+  "ch4b": "Code-drawn animation: a grey East German hall with a row of identical wood-paneled cabinets; their small screens go dark one by one, a conveyor pulls them away into shadow, a single caged bulb swings.",
+  "ch5": "Code-drawn animation: a modern convention hall corner at night with a home-built black replica cabinet, neon pink/cyan signage glow, phone-camera flashes from faceless silhouettes in the crowd.",
+  "ch5b": "Code-drawn animation: a Portland arcade bar in 2026 with rain on the window, neon ARCADE-style sign reflections, rows of cabinets, and an empty black cabinet-shaped gap at the end of the row where only coins glint."
+ },
+ "motion": {
+  "hook": "Slow dolly toward the black cabinet; its screen's polygons rotate and pulse brighter; neighbouring screens flicker; scanlines crawl; near the end the black screen flashes white once.",
+  "ch1": "The polygon tunnel rushes inward continuously; the coin-slot light blinks; the joystick nudges; a quarter drops and rolls.",
+  "ch1b": "Headlight beams sweep the fog; the recorder LED blinks; the cable sways; the silhouettes' shadows stretch as the car light passes.",
+  "ch2": "The cursor blinks; the page scrolls slowly; modem LEDs chase; the lamp flickers; dust drifts.",
+  "ch2b": "Light pulses travel along links from the northwest node; new nodes ignite with a glow; faint page rectangles drift upward.",
+  "ch3": "Rock shapes drift and split on the screen; clock hands spin fast; timer digits climb; the cabinet's marquee light buzzes.",
+  "ch3b": "Two flashlight beams sweep across the room; a camera flash fires every few seconds; tape ends flutter; a cabinet's screen flickers on and off.",
+  "ch4": "Grid cells light in sequence spelling a path; lamp flame flickers; dust drifts; slow push-in.",
+  "ch4b": "Screens go dark one by one down the row then relight; the conveyor slides cabinets left; the caged bulb swings casting moving shadows.",
+  "ch5": "Neon glow pulses; phone flashes pop at random; the replica's screen plays a rotating polygon; crowd silhouettes sway.",
+  "ch5b": "Rain streaks run down the window; neon reflections shimmer; cabinet screens flicker; coins in the empty slot glint; slow pan right."
+ },
+ "lines": [
+  {
+   "c": "mimei",
+   "bgm": "ominous",
+   "scene": "hook",
+   "telop": "1981年",
+   "t": "1981年、黒い筐体が一台、置かれた。",
+   "fx": "pulse,flicker"
+  },
+  {
+   "c": "mimei",
+   "bgm": "ominous",
+   "t": "ポートランド郊外のゲームセンター。遊んだ子は記憶を失い、黒服の男たちが夜ごと記録を回収に来た、という。"
+  },
+  {
+   "c": "hasu",
+   "bgm": "ominous",
+   "t": "……まだ……硬貨が……入ってる……",
+   "fx": "pulse,red"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "telop": "2000年",
+   "t": "先に結論。ポリビウスの筐体が一台も無いのは、最初から存在しなかったから。2000年ごろ一つのサイトに現れた項目が、1981年の本物の事件を継ぎ接ぎして育った伝説です。",
+   "fx": "zoom"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "scene": "",
+   "t": "未明新聞のミメイです。今日は「ポリビウス」を部品ごとに分解します。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "chapter": "出来事の詳細：黒い筐体",
+   "scene": "ch1",
+   "telop": "ポートランド",
+   "t": "第一面。出来事の詳細です。伝説はこう語られる。1981年、オレゴン州ポートランド郊外の小さなゲームセンターに、見慣れない筐体が現れた。全身が黒く、画面には幾何学模様が回っていた。",
+   "fx": "flicker"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "子どもたちは列を作り、順番を巡って喧嘩になるほど夢中になった。ところが遊んだあと、吐き気、頭痛、悪夢、記憶の欠落。発作を起こした子も、自分の名前を忘れた子もいたという。"
+  },
+  {
+   "c": "yomi",
+   "bgm": "normal",
+   "t": "それでも、また遊びに来るんですか。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "来る。やめられないのが症状の一つだった。そして数週間ごとに、黒いスーツの男たちが店に来る。筐体の裏を開け、何かの記録を持ち帰る。硬貨には手を付けなかった。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "scene": "ch1b",
+   "telop": "黒服の男",
+   "t": "店主にも説明は無い。一か月ほど経ったある日、男たちは筐体ごと持ち去った。後に残ったのは、眠れなくなった子どもたちと、筐体に書かれていたメーカー名の記憶だけ。",
+   "fx": "fog"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "その名はジンネスレッシェン。ドイツ語を無理に繋いだ造語で、「感覚を消す」という意味になる。政府の心理実験、CIAの洗脳計画の末端だった、と伝説は結ぶ。",
+   "fx": "fog,red"
+  },
+  {
+   "c": "hasu",
+   "bgm": "normal",
+   "t": "……感覚を……消す……"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "以上が物語。ただし、ここまでの話に、日付の付いた一次資料は一つも無い。出来事の詳細は、以上。",
+   "fx": "fog"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "chapter": "初出と広まり方：2000年",
+   "scene": "ch2",
+   "telop": "2000年2月",
+   "t": "第二面。初出と広まり方です。この伝説を探すと、1980年代の新聞にも、ゲーム雑誌にも、一行も出てこない。最古の記録は、アーケードゲームのデータベースサイトに載った、一件の項目です。",
+   "fx": "scan,flicker"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "項目の日付は1998年とされるが、保存された古いページを調べると、実際に現れたのは2000年2月ごろだと分かっている。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "制作者も基板も、すべてが「不明」。添えられたのは、画面写真が一枚と「誰か知らないか」の一言。たった、それだけです。"
+  },
+  {
+   "c": "yomi",
+   "bgm": "normal",
+   "t": "匿名の一項目が、始まりなんですか。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "scene": "ch2b",
+   "telop": "2003年9月",
+   "t": "そう。同じ年にその項目がニュースグループで共有され、2003年9月、ゲーム雑誌の特集「秘密と嘘」が取り上げる。雑誌の結論は「真偽は判定できず」。ところが記者に情報を持ち込んだのは、そのサイトの運営者本人だった。",
+   "fx": "scan"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "ここから先は雪だるまです。掲示板、個人サイト、動画。2006年にはアメリカのテレビアニメの背景に黒い筐体が描かれ、知らない人のほうが少なくなった。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "2008年には大手ポータルのゲーム欄が「存在した証拠は何もない」と書いた。否定の記事が出るたび、伝説の名前は一回ずつ広まる。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "telop": "2006年",
+   "t": "2006年には、自分がジンネスレッシェンの創業者だと名乗る人物が、例のサイトに現れる。南米の会社に雇われ、映像が偶然危険になったのだ、と。サイト側は三年後に「彼は何も知らない」と一蹴し、調査のためウクライナへ飛ぶと書いた。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "その続報は、今日まで一度も無い。名乗り出る人は増え、証拠は増えない。これがこの伝説の、広まり方の型です。"
+  },
+  {
+   "c": "hasu",
+   "bgm": "normal",
+   "t": "……続きは……来ない……"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "chapter": "古い部品：本物の1981年",
+   "scene": "ch3",
+   "telop": "28時間",
+   "t": "第三面。古い部品です。伝説の材料は、ポートランドで本当に起きた出来事だった。1981年11月、郊外のゲームセンターで、12歳の少年がアステロイドの記録に挑み、28時間を超えて遊び続けた。",
+   "fx": "flicker"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "少年はコーラを飲みながら粘り、腹痛で倒れた。地元紙が11月29日に報じている。同じ日、同じ店で別の少年が、テンペストというゲームで激しい頭痛を起こし、店を出た後に見知らぬ家の庭で倒れているのが見つかった。"
+  },
+  {
+   "c": "yomi",
+   "bgm": "normal",
+   "t": "一日に二人。それだけで噂になりそうです。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "scene": "ch3b",
+   "telop": "10日後の捜索",
+   "t": "さらに約10日後。州と連邦の捜査官が、ポートランド周辺のゲームセンターを一斉に捜索した。理由は賭博。高得点に現金を払う違法な改造が行われていたからで、捜査官は事前に、証人を探すため画面の得点表示を写真に撮っていた。",
+   "fx": "flicker,shake"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "黒いスーツの男が、ゲーム機を調べ、記録を持ち帰る。伝説の「黒服」は、この捜査の姿そのものです。子どもの目には、目的の分からない大人が機械を開けている光景だった。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "telop": "発作9件",
+   "t": "加えて当時、ゲームの点滅で発作を起こした例が、1980年代前半にアメリカで少なくとも9件報告されている。1982年には18歳の青年がゲーム中に心臓の発作で亡くなり、「呪われたゲーム」の噂が流れた。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "軍が市販のゲームを改造して訓練に使っていたことも、当時の新聞に出ている。全部、本当にあった。無かったのは、それらを一つに束ねる黒い筐体だけです。"
+  },
+  {
+   "c": "hasu",
+   "bgm": "normal",
+   "t": "……全部……本当……"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "chapter": "決め手の記号：二つの名前",
+   "scene": "ch4",
+   "telop": "ポリュビオス",
+   "t": "第四面。決め手となる記号です。なぜ「ポリビウス」なのか。これは紀元前二世紀のギリシャの歴史家の名前です。アルカディア生まれ。「自分で見たか、見た者に聞いたことしか書くな」と説いた人物。",
+   "fx": "pulse"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "さらに彼は、文字を五かける五の升目で数字に置き換える暗号を考案した。ポリビウスの方陣。記録と検証、そして暗号。幻のゲームの名前として、これ以上の皮肉は無い。"
+  },
+  {
+   "c": "yomi",
+   "bgm": "normal",
+   "t": "作った人は、分かって付けていますね。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "scene": "ch4b",
+   "telop": "ポリプレイ",
+   "t": "もう一つの候補がある。1985年、東ドイツで唯一作られたアーケード筐体「ポリプレイ」。量産されたあと回収され、ほとんどが処分された。「名前が似ていて、全部消えたゲーム」が、実在した。",
+   "fx": "flicker"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "そして1981年のアタリ「テンペスト」。筒の奥から図形が迫る幾何学的なゲームで、初期の筐体で気分が悪くなった、という報告があった。伝説の「幾何学模様」と「吐き気」は、ここから借りたとみられる。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "メーカー名の造語も決め手です。ドイツ語として不自然で、辞書に無い。外国語らしい響きだけを狙った、作られた言葉。本物の会社なら、こうはならない。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "整理します。名前は歴史家と暗号、筐体は東ドイツ、症状はテンペスト、黒服は捜査官、倒れた少年は本物。部品はすべて実在し、組み立てた手だけが見えない。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "chapter": "その後の展開：作られた筐体",
+   "scene": "ch5",
+   "telop": "2007年",
+   "t": "第五面。その後の展開です。存在しないはずのゲームは、やがて作られ始めた。2007年、愛好家がパソコン用に無料のポリビウスを公開。本物の筐体に組み込んで、イベントに展示する人も現れた。",
+   "fx": "pulse,flicker"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "telop": "2013年 結論",
+   "t": "2012年、地元の研究者が初めて本格的に資料を当たり、この伝説を「伝説がどう生まれるかの、数十年がかりの実験」と呼んだ。2013年には調査ポッドキャストが全資料を検証し、「存在しなかった」と結論づける。"
+  },
+  {
+   "c": "yomi",
+   "bgm": "normal",
+   "t": "結論が出ても、終わらないんですね。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "telop": "2016年",
+   "t": "終わらない。2016年、英国の著名なゲーム作家が自作のポリビウスを発表し、翌年にはロックバンドの楽曲の映像に使われた。同じころ長編のドキュメンタリー動画が例の「創業者」を追跡し、証言は作り話だったと伝えたとされる。",
+   "fx": "scan"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "scene": "ch5b",
+   "telop": "2026年10月",
+   "t": "そして今年。2026年10月、ポートランドの週刊紙が「ポリビウスの神話は健在だ」と特集を組んだ。地元のゲームセンターの経営者は「無かったと証明できる者はいない」と語り、書き手自身も八歳のとき遊んだ記憶があると言う。",
+   "fx": "fog,flicker"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "筐体は無い。それでも「遊んだ」という人は増え続けている。45年前の記憶は、後から聞いた物語で塗り替わる。伝説が、記憶を作る側に回った段階です。"
+  },
+  {
+   "c": "hasu",
+   "bgm": "normal",
+   "t": "……あなたも……遊んだ……"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "chapter": "まとめ：幻が生き残る条件",
+   "scene": "",
+   "t": "第六面。まとめです。存在しないゲームが45年生き残る条件を、一般化します。一つ目、本物の事件を土台にすること。倒れた少年、捜査官、発作の報告。確かめると本当なので、全体も本当に見える。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "二つ目、証拠が「無い」理由を物語に組み込むこと。男たちが持ち去った、回収された、記録は消された。無いことが証拠になる構造です。三つ目、調べる人を名前で迎えること。歴史家と暗号の名は、解く人ほど深く入り込む。"
+  },
+  {
+   "c": "yomi",
+   "bgm": "normal",
+   "t": "四つ目は、誰でも作れること、ですか。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "はい。筐体も画面も自由に再現できる。作られた偽物が本物の記憶を生み、次の目撃者を育てる。幻は、手で触れられるようになった瞬間に、消えなくなる。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "ending",
+   "t": "今日の結論。ポリビウスの筐体が一台も無いのは、最初から存在しなかったから。2000年ごろ一つのサイトに現れた項目が、1981年の本物の事件を継ぎ接ぎして育った伝説でした。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "ending",
+   "t": "もし古いゲームセンターで、黒い筐体を見かけたら。硬貨を入れる前に、裏にメーカーの名前が書いてあるか、確かめてみてください。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "ending",
+   "t": "次回は「タマム・シュッド事件」。1948年、オーストラリアの浜辺で見つかった身元不明の男と、暗号の紙片を、部品ごとに分解します。"
+  },
+  {
+   "c": "yomi",
+   "bgm": "ending",
+   "t": "……選ばれたのは、あなたです。チャンネル登録、お願いします。"
+  },
+  {
+   "c": "hasu",
+   "bgm": "ending",
+   "t": "……硬貨は……まだ……入ってる……"
+  }
+ ]
+}

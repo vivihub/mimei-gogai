@@ -1,198 +1,198 @@
 {
- "queue": [
-  {
-   "id": "polybius",
-   "title": "ポリビウス",
-   "genre": "都市伝説",
-   "angle": "1981年ポートランドに現れたという幻のアーケードゲーム。政府実験説と、存在しない筐体の証拠"
-  },
-  {
-   "id": "tamamshud",
-   "title": "タマム・シュッド事件",
-   "genre": "未解決事件",
-   "angle": "1948年、豪州の浜辺で見つかった身元不明の男。ポケットの「終わり」の紙片と暗号、2022年のDNA特定まで"
-  },
-  {
-   "id": "hanako",
-   "title": "トイレの花子さん",
-   "genre": "都市伝説",
-   "angle": "学校の三階の女子トイレ三番目。昭和の学校怪談がなぜ全国で同じ手順になったのか"
-  },
-  {
-   "id": "mothman",
-   "title": "モスマン",
-   "genre": "心霊オカルト",
-   "angle": "1966年、米ウェストバージニア州の目撃談と翌年の橋の崩落。予兆として語られた経緯"
-  },
-  {
-   "id": "roanoke",
-   "title": "ロアノーク植民地の消失",
-   "genre": "未解決事件",
-   "angle": "1590年、北米の植民地から入植者百人余りが消え、残ったのは柱の「CROATOAN」の文字"
-  },
-  {
-   "id": "thisman",
-   "title": "This Man（この男を知っていますか）",
-   "genre": "奇妙なニュース",
-   "angle": "2008年、世界中の人の夢に現れたとされる男の似顔絵。仕掛け人が明かしたバイラルの作り方"
-  }
- ],
- "done": [
-  {
-   "id": "merry",
-   "title": "メリーさんの電話",
-   "date": "2026-10-20",
-   "note": "v1/v2 試作"
-  },
-  {
-   "id": "hachishaku",
-   "title": "八尺様",
-   "date": "2026-10-20",
-   "note": "全自動パイプライン初回（3分32秒）／10分版 hachishaku_long（9分11秒）番組名マストヘッド版 https://youtu.be/DREpFCo_bx0（テスト: スマホシアター）"
-  },
-  {
-   "id": "kuchisake",
-   "title": "口裂け女",
-   "date": "2026-10-21",
-   "note": "全自動（11分14秒・6章・60行・出典8件）番組名マストヘッド版 https://youtu.be/08YoQEP8rH8（テスト: スマホシアター）"
-  },
-  {
-   "id": "kunekune",
-   "title": "くねくね",
-   "date": "2026-10-23",
-   "note": "全自動（10分33秒・6章・60行・出典6件）本編 https://youtu.be/tZab3nT9Euc ／ ショート https://youtu.be/hqQaf88ujhs（スマホシアター）"
-  },
-  {
-   "id": "hikiko",
-   "title": "ひきこさん",
-   "date": "2026-10-23",
-   "note": "全自動（本編10分11秒・ショート51秒・6章・63行・出典10件）本編 https://youtu.be/QakM0SrXC7M ／ ショート https://youtu.be/F5zWzTKWrzg（2026-10-23 20:00 JST 予約公開。サムネは電話番号確認待ち）"
-  },
-  {
-   "id": "dyatlov",
-   "title": "ディアトロフ峠事件",
-   "date": "2026-10-24",
-   "note": "全自動（本編9分56秒・ショート51秒・6章・58行・出典8件）本編 https://youtu.be/WxbsMxbEJVA ／ ショート https://youtu.be/uwWEXh-JFqk（2026-10-24 20:00 JST 予約公開）"
-  },
-  {
-   "id": "kisaragi",
-   "title": "きさらぎ駅",
-   "date": "2026-10-24",
-   "note": "全自動（本編10分24秒・ショート55秒・6章・58行・出典10件）本編 https://youtu.be/YM1yoWGQsEE ／ ショート https://youtu.be/Lg_1EiJ-_Xk（2026-10-25 20:00 JST 予約公開。ディアトロフ峠が10-24 20:00のため翌日に）"
-  },
-  {
-   "id": "inunaki",
-   "title": "犬鳴村",
-   "date": "2026-10-24",
-   "note": "全自動・新ルール初適用（本編10分03秒・ショート31秒・6章・54行・出典8件・場面絵6枚・テロップ16・結論まで約16秒）本編 https://youtu.be/lawPe-_vR68 ／ ショート https://youtu.be/YLbARS-T9EU（2026-10-26 20:00 JST 予約公開）"
-  },
-  {
-   "id": "mary_celeste",
-   "title": "メアリー・セレスト号",
-   "date": "2026-10-25",
-   "note": "全自動（本編10分06秒・ショート29秒・6章・54行・出典11件・場面絵6枚・場面クリップ0/6（Runwayキー無し）・テロップ16・結論まで約14秒）本編 https://youtu.be/HSNsYn9nqbE ／ ショート https://youtu.be/BEZJLjCGwfQ（2026-10-27 20:00 JST 予約公開。10-25 きさらぎ駅・10-26 犬鳴村のため）"
-  },
-  {
-   "id": "kokkuri",
-   "title": "こっくりさん",
-   "date": "2026-10-25",
-   "note": "全自動（本編10分12秒・ショート32秒・6章・54行・出典11件・場面絵6枚・場面クリップ0/6（Runwayキー無し）・テロップ15・結論まで約15秒）本編 https://youtu.be/BzzKEXCC-aQ ／ ショート https://youtu.be/I_kGXFRSsgw（2026-10-28 20:00 JST 予約公開。10-27 メアリー・セレスト号のため）"
-  },
-  {
-   "id": "tsukimi",
-   "title": "月の裏側の都市伝説",
-   "date": "2026-10-26",
-   "note": "全自動（2026-10-26 実行。本編 https://youtu.be/WAkBirZDRgA ／ ショート https://youtu.be/rrXqPqz67qk、2026-10-29 20:00 JST 予約公開。当日の git push が拒否されたため記録が残らず、10-27 の実行時に補記。台本 json は未保存）"
-  },
-  {
-   "id": "sakuradamon",
-   "title": "三億円事件",
-   "date": "2026-10-27",
-   "note": "全自動（本編9分54秒・ショート32秒・6章・54行・出典12件・場面絵6枚・場面クリップ0/6（Runwayキー無し／git push 拒否で Mac bot 起動不可）・テロップ16・エフェクト12・結論まで約14秒）本編 https://youtu.be/0tzS-8DYK7U ／ ショート https://youtu.be/O2RMwQajA5Y（2026-10-30 20:00 JST 予約公開。10-29 月の裏側のため）"
-  },
-  {
-   "id": "ushinokubi",
-   "title": "牛の首",
-   "date": "2026-10-28",
-   "note": "全自動（本編10分30秒・ショート29秒・6章・58行・出典9件・場面絵6枚・場面クリップ6/6（方法B: Mac bot、締切後に到着したためクリップ入りで再生成し差し替え）・サムネ auto・テロップ16・エフェクト9・結論まで約11秒）本編 https://youtu.be/cX6AL3oWm4k ／ ショート https://youtu.be/mprKjdQHNHc（2026-10-31 20:00 JST 予約公開。10-28 こっくりさん・10-29 月の裏側・10-30 三億円事件のため）"
-  },
-  {
-   "id": "sugisawa",
-   "title": "杉沢村伝説",
-   "date": "2026-10-30",
-   "note": "全自動（本編10分32秒・ショート29秒・6章・54行・出典10件・場面絵6枚・場面クリップ6/6（方法B: Mac bot、約7分で到着）・サムネ custom（Mac bot 製 thumb.jpg）・テロップ15・エフェクト13・結論まで約15秒）本編 https://youtu.be/XMIXZ719Anw ／ ショート https://youtu.be/Icjh57wh5Y0（2026-11-01 20:00 JST 予約公開。10-30 三億円事件・10-31 牛の首のため）"
-  },
-  {
-   "id": "teketeke",
-   "title": "テケテケ",
-   "date": "2026-11-02",
-   "note": "全自動（本編10分07秒・ショート30秒・6章・55行・出典11件・場面絵6枚・場面クリップ6/6（方法B: Mac bot、約10分で到着）・サムネ custom（Mac bot 製 thumb.jpg）・テロップ15・エフェクト12・結論まで約15秒）本編 https://youtu.be/DiSj0x1gYIs ／ ショート https://youtu.be/CKMoGwozVCk（2026-11-03 20:00 JST 予約公開。Drive の youtube_oauth.json が期限切れだったためデバイス認証で再取得して投稿。確認時に章タイトル3本（第2・3・5面）を1行に収まる長さに短縮して再生成）"
-  },
-  {
-   "id": "kudan",
-   "title": "件（くだん）",
-   "date": "2026-11-04",
-   "note": "全自動（本編10分25秒・ショート30秒・6章・54行・出典8件・場面絵6枚・場面クリップ0/6（方法B: Mac bot の Codex から Runway 残クレジット11で生成拒否。ユーザー承認のうえ今回のみ静止画ズームで制作）・サムネ custom（Mac bot 製 thumb.jpg）・テロップ16・エフェクト12・結論まで約13秒）本編 https://youtu.be/Tmxyro-fAPM ／ ショート https://youtu.be/-nrRAtqx3GI（2026-11-04 20:00 JST 予約公開。11-03 20:00 はテケテケ）"
-  },
-  {
-   "id": "hinterkaifeck",
-   "title": "ヒンターカイフェック事件",
-   "date": "2026-11-04",
-   "note": "全自動（本編9分55秒・ショート30秒・6章・55行・出典10件・場面絵6枚・場面クリップ0/6（Runway 残クレジット1で Mac bot の生成不可 → 新ルール（11-04）により静止画ズームで制作）・サムネ custom（Mac bot 製 thumb.jpg）・テロップ16・エフェクト12・結論まで約15秒）本編 https://youtu.be/qU7TrOxjnKw ／ ショート https://youtu.be/A_b95jLdPKM（2026-11-05 20:00 JST 予約公開。11-04 20:00 は件のため。Shu の指示で定期実行の時間外に手動実行）"
-  },
-  {
-   "id": "akaiheya",
-   "title": "赤い部屋",
-   "date": "2026-11-05",
-   "note": "全自動（本編9分58秒・ショート30秒・6章・55行・出典13件・場面絵6枚・場面クリップ0/6（Runway 残クレジット1で Mac bot の生成不可 → 静止画ズームで制作）・サムネ custom（Mac bot 製 thumb.jpg）・テロップ16・エフェクト12・結論まで約15秒）本編 https://youtu.be/xtFVKFhkDiQ ／ ショート https://youtu.be/vnntrwad6-g（2026-11-06 20:00 JST 予約公開。11-05 20:00 はヒンターカイフェック事件のため翌日に）"
-  },
-  {
-   "id": "millie",
-   "title": "ミリーちゃん（未明シアター短編ホラーの紹介・考察）",
-   "date": "2026-11-05",
-   "note": "Shu の指示で臨時制作（queue 外。自社ドラマの紹介、結末は伏せる）。本編9分42秒・ショート32秒・6章・54行・出典8件・場面絵6枚・場面クリップ 無償方式（Runway 要否判定: hook の動きは pulse/fog/zoom で足りる → 無償）・サムネ custom（Mac bot 製、新 clipbot の free mode で約3分）・テロップ16・エフェクト10・結論まで約17秒。本編 https://youtu.be/ZB4_isR_fYc ／ ショート https://youtu.be/j6h7PIrvH30（2026-11-07 20:00 JST 予約公開。11-05 ヒンターカイフェック・11-06 赤い部屋のため）"
-  },
-  {
-   "id": "kotoribako",
-   "title": "コトリバコ",
-   "genre": "都市伝説",
-   "angle": "2ちゃんねる発の呪いの箱。島根の寄木細工と歴史的差別の記憶が怪談になった経緯",
-   "date": "2026-11-06",
-   "note": "全自動（本編9分57秒・ショート27秒・6章・54行・出典14件・場面絵6枚・場面クリップ 無償方式 6/6（Runway 要否判定: hook の動き＝ろうそくの明滅・埃・寄り は flicker/fog/pulse/zoom で表せる → 無償）・サムネ custom（Mac bot 製 thumb.jpg、WANT_CLIPS=none で約1分）・テロップ14・エフェクト12（fx.py に flicker を新規追加、hook と ch2 で使用）・結論まで約15秒）本編 https://youtu.be/AmOprSGmJyg ショート https://youtu.be/P4DcnL6u1RM 公開予定 2026-11-08 20:00 JST（11-06 赤い部屋・11-07 ミリーちゃんと重複回避）。GitHub push は 403 → Mac 作業ツリーへ書き込み＋patch を docs に保存"
-  },
-  {
-   "id": "hitorikakurenbo",
-   "title": "ひとりかくれんぼ",
-   "date": "2026-11-07",
-   "note": "全自動（本編9分48秒・ショート28秒・6章・54行・出典14件・場面絵6枚・場面クリップ 無償方式 6/6（Runway 要否判定: hook の動き＝砂嵐の光の明滅・水面のさざ波・寄り。明滅と寄りは flicker/pulse/zoom で表せ、hook.jpg は戸口からの砂嵐光が強い光源で静止でも止まって見えない → 無償）・サムネ custom（Mac bot 製 thumb.jpg、WANT_CLIPS=none で約6分）・テロップ16・エフェクト13（fx.py に drift（二層霧）を新規追加、ch3 で使用）・結論まで約14秒）本編 https://youtu.be/QPt1_Ep9rh0 ／ ショート https://youtu.be/3O2LIYo8vMg（2026-11-09 20:00 JST 予約公開。11-07 ミリーちゃん・11-08 コトリバコのため）。GitHub push は 403 → Mac 作業ツリーへ書き込み＋patch を docs に保存"
-  },
-  {
-   "id": "johntitor",
-   "title": "ジョン・タイター",
-   "genre": "奇妙なニュース",
-   "angle": "2000年に掲示板に現れた自称タイムトラベラー。予言の的中と外れ、IBM5100の謎",
-   "date": "2026-11-08",
-   "note": "全自動（本編9分42秒・ショート28秒・6章・54行・出典10件・場面絵6枚・場面クリップ 無償方式 6/6（Runway 要否判定: hook の動き＝CRT の明滅・走査線・モデムの点滅・寄り。flicker/scan/pulse/zoom で表せ、hook.jpg はブラウン管が強い光源で静止でも止まって見えない → 無償）・サムネ custom（Mac bot 製 thumb.jpg、WANT_CLIPS=none で約6分）・テロップ15・エフェクト12（fx.py に scan（CRT 走査線＋帯＋微ノイズ）を新規追加、hook と ch4 で使用）・結論まで約15秒）本編 https://youtu.be/cmO2D9Coxf4 ／ ショート https://youtu.be/r6EnZaqzEb0（2026-11-10 20:00 JST 予約公開。11-08 コトリバコ・11-09 ひとりかくれんぼのため）。GitHub push は 403 → Mac 作業ツリーへ書き込み＋patch を docs に保存"
-  },
-  {
-   "id": "flannan",
-   "title": "フラナン諸島灯台事件",
-   "genre": "未解決事件",
-   "angle": "1900年、スコットランドの孤島から灯台守3人が消えた。日誌の記述と嵐の矛盾",
-   "date": "2026-11-10",
-   "note": "全自動（本編9分58秒・ショート33秒・6章・58行・出典10件・場面絵6枚・場面クリップ 無償方式 6/6（Runway 要否判定: hook の動き＝雨・霧・信号弾の赤い光の脈動・寄り。rain/fog/pulse/zoom で表せ、hook.jpg は赤い信号弾が強い光源で静止でも止まって見えない → 無償）・サムネ custom（Mac bot 製 thumb.jpg、WANT_CLIPS=none で約5分）・テロップ16・エフェクト14（fx.py に rain:top（上側だけの雨）を試作、室内の壁にも雨が掛かるため本編では未使用）・結論まで約15秒）。本編 https://youtu.be/yBIvsTfBHYY ／ ショート https://youtu.be/s2rvqo14nPI（2026-11-11 20:00 JST 予約公開。11-10 の実行時は OAuth 失効で未投稿、11-11 朝に再認証して投稿）。GitHub push は 403 → Mac 作業ツリーへ書き込み＋patch を docs に保存"
-  },
-  {
-   "id": "honnoro",
-   "title": "ほん呪 最恐回「不気味な女」",
-   "date": "2026-11-11",
-   "note": "Shu の指示で臨時制作（queue 外。題材「日本で一番怖い本当にあった呪いのビデオ」→ 第25巻「不気味な女」を解説）。本編9分46秒・ショート31秒・6章・57行・出典8件。背景は新方式＝コード描画アニメーション（Canvas を Chromium で撮影、16秒の継ぎ目なしループ×11場面、Runway・Canva 不使用。episodes/scenes/<id>/<key>.loop があると等速・順方向で再生）。サムネ custom（Mac bot 製、約2.5分）・テロップ15・エフェクト17・結論まで約15秒。本編 https://youtu.be/gGdCD306v7g ／ ショート https://youtu.be/wyF5PTb1Uhs（2026-11-12 20:00 JST 予約公開。11-11 はフラナン諸島灯台事件）"
-  },
-  {
-   "id": "shiroikage",
-   "title": "津波の映像に映った白い影",
-   "date": "2026-11-11",
-   "note": "Shu の指示で臨時制作（queue 外。題材: 遠野のブログ記事 https://dostoev.exblog.jp/20281147/ ）。鎮魂の調子で、真偽不明と明示し、遠野物語99話・シルマシ・石巻のタクシー調査をたどる構成。本編9分19秒・ショート約30秒・6章・54行・出典6件・コード描画アニメーション 11/11場面・サムネ custom（Mac bot 製）・テロップ14・エフェクト9・結論まで約14秒。本編 https://youtu.be/TqblvGic5Cs ／ ショート https://youtu.be/b1uj1rwrN78（2026-11-14 20:00 JST 予約公開。11-11 フラナン・11-12 ほん呪、11-13 は当日の定期実行ぶんに空けた）"
-  }
- ]
+  "queue": [
+    {
+      "id": "polybius",
+      "title": "ポリビウス",
+      "genre": "都市伝説",
+      "angle": "1981年ポートランドに現れたという幻のアーケードゲーム。政府実験説と、存在しない筐体の証拠"
+    },
+    {
+      "id": "tamamshud",
+      "title": "タマム・シュッド事件",
+      "genre": "未解決事件",
+      "angle": "1948年、豪州の浜辺で見つかった身元不明の男。ポケットの「終わり」の紙片と暗号、2022年のDNA特定まで"
+    },
+    {
+      "id": "hanako",
+      "title": "トイレの花子さん",
+      "genre": "都市伝説",
+      "angle": "学校の三階の女子トイレ三番目。昭和の学校怪談がなぜ全国で同じ手順になったのか"
+    },
+    {
+      "id": "mothman",
+      "title": "モスマン",
+      "genre": "心霊オカルト",
+      "angle": "1966年、米ウェストバージニア州の目撃談と翌年の橋の崩落。予兆として語られた経緯"
+    },
+    {
+      "id": "roanoke",
+      "title": "ロアノーク植民地の消失",
+      "genre": "未解決事件",
+      "angle": "1590年、北米の植民地から入植者百人余りが消え、残ったのは柱の「CROATOAN」の文字"
+    },
+    {
+      "id": "thisman",
+      "title": "This Man（この男を知っていますか）",
+      "genre": "奇妙なニュース",
+      "angle": "2008年、世界中の人の夢に現れたとされる男の似顔絵。仕掛け人が明かしたバイラルの作り方"
+    }
+  ],
+  "done": [
+    {
+      "id": "merry",
+      "title": "メリーさんの電話",
+      "date": "2026-10-20",
+      "note": "v1/v2 試作"
+    },
+    {
+      "id": "hachishaku",
+      "title": "八尺様",
+      "date": "2026-10-20",
+      "note": "全自動パイプライン初回（3分32秒）／10分版 hachishaku_long（9分11秒）番組名マストヘッド版 https://youtu.be/DREpFCo_bx0（テスト: スマホシアター）"
+    },
+    {
+      "id": "kuchisake",
+      "title": "口裂け女",
+      "date": "2026-10-21",
+      "note": "全自動（11分14秒・6章・60行・出典8件）番組名マストヘッド版 https://youtu.be/08YoQEP8rH8（テスト: スマホシアター）"
+    },
+    {
+      "id": "kunekune",
+      "title": "くねくね",
+      "date": "2026-10-23",
+      "note": "全自動（10分33秒・6章・60行・出典6件）本編 https://youtu.be/tZab3nT9Euc ／ ショート https://youtu.be/hqQaf88ujhs（スマホシアター）"
+    },
+    {
+      "id": "hikiko",
+      "title": "ひきこさん",
+      "date": "2026-10-23",
+      "note": "全自動（本編10分11秒・ショート51秒・6章・63行・出典10件）本編 https://youtu.be/QakM0SrXC7M ／ ショート https://youtu.be/F5zWzTKWrzg（2026-10-23 20:00 JST 予約公開。サムネは電話番号確認待ち）"
+    },
+    {
+      "id": "dyatlov",
+      "title": "ディアトロフ峠事件",
+      "date": "2026-10-24",
+      "note": "全自動（本編9分56秒・ショート51秒・6章・58行・出典8件）本編 https://youtu.be/WxbsMxbEJVA ／ ショート https://youtu.be/uwWEXh-JFqk（2026-10-24 20:00 JST 予約公開）"
+    },
+    {
+      "id": "kisaragi",
+      "title": "きさらぎ駅",
+      "date": "2026-10-24",
+      "note": "全自動（本編10分24秒・ショート55秒・6章・58行・出典10件）本編 https://youtu.be/YM1yoWGQsEE ／ ショート https://youtu.be/Lg_1EiJ-_Xk（2026-10-25 20:00 JST 予約公開。ディアトロフ峠が10-24 20:00のため翌日に）"
+    },
+    {
+      "id": "inunaki",
+      "title": "犬鳴村",
+      "date": "2026-10-24",
+      "note": "全自動・新ルール初適用（本編10分03秒・ショート31秒・6章・54行・出典8件・場面絵6枚・テロップ16・結論まで約16秒）本編 https://youtu.be/lawPe-_vR68 ／ ショート https://youtu.be/YLbARS-T9EU（2026-10-26 20:00 JST 予約公開）"
+    },
+    {
+      "id": "mary_celeste",
+      "title": "メアリー・セレスト号",
+      "date": "2026-10-25",
+      "note": "全自動（本編10分06秒・ショート29秒・6章・54行・出典11件・場面絵6枚・場面クリップ0/6（Runwayキー無し）・テロップ16・結論まで約14秒）本編 https://youtu.be/HSNsYn9nqbE ／ ショート https://youtu.be/BEZJLjCGwfQ（2026-10-27 20:00 JST 予約公開。10-25 きさらぎ駅・10-26 犬鳴村のため）"
+    },
+    {
+      "id": "kokkuri",
+      "title": "こっくりさん",
+      "date": "2026-10-25",
+      "note": "全自動（本編10分12秒・ショート32秒・6章・54行・出典11件・場面絵6枚・場面クリップ0/6（Runwayキー無し）・テロップ15・結論まで約15秒）本編 https://youtu.be/BzzKEXCC-aQ ／ ショート https://youtu.be/I_kGXFRSsgw（2026-10-28 20:00 JST 予約公開。10-27 メアリー・セレスト号のため）"
+    },
+    {
+      "id": "tsukimi",
+      "title": "月の裏側の都市伝説",
+      "date": "2026-10-26",
+      "note": "全自動（2026-10-26 実行。本編 https://youtu.be/WAkBirZDRgA ／ ショート https://youtu.be/rrXqPqz67qk、2026-10-29 20:00 JST 予約公開。当日の git push が拒否されたため記録が残らず、10-27 の実行時に補記。台本 json は未保存）"
+    },
+    {
+      "id": "sakuradamon",
+      "title": "三億円事件",
+      "date": "2026-10-27",
+      "note": "全自動（本編9分54秒・ショート32秒・6章・54行・出典12件・場面絵6枚・場面クリップ0/6（Runwayキー無し／git push 拒否で Mac bot 起動不可）・テロップ16・エフェクト12・結論まで約14秒）本編 https://youtu.be/0tzS-8DYK7U ／ ショート https://youtu.be/O2RMwQajA5Y（2026-10-30 20:00 JST 予約公開。10-29 月の裏側のため）"
+    },
+    {
+      "id": "ushinokubi",
+      "title": "牛の首",
+      "date": "2026-10-28",
+      "note": "全自動（本編10分30秒・ショート29秒・6章・58行・出典9件・場面絵6枚・場面クリップ6/6（方法B: Mac bot、締切後に到着したためクリップ入りで再生成し差し替え）・サムネ auto・テロップ16・エフェクト9・結論まで約11秒）本編 https://youtu.be/cX6AL3oWm4k ／ ショート https://youtu.be/mprKjdQHNHc（2026-10-31 20:00 JST 予約公開。10-28 こっくりさん・10-29 月の裏側・10-30 三億円事件のため）"
+    },
+    {
+      "id": "sugisawa",
+      "title": "杉沢村伝説",
+      "date": "2026-10-30",
+      "note": "全自動（本編10分32秒・ショート29秒・6章・54行・出典10件・場面絵6枚・場面クリップ6/6（方法B: Mac bot、約7分で到着）・サムネ custom（Mac bot 製 thumb.jpg）・テロップ15・エフェクト13・結論まで約15秒）本編 https://youtu.be/XMIXZ719Anw ／ ショート https://youtu.be/Icjh57wh5Y0（2026-11-01 20:00 JST 予約公開。10-30 三億円事件・10-31 牛の首のため）"
+    },
+    {
+      "id": "teketeke",
+      "title": "テケテケ",
+      "date": "2026-11-02",
+      "note": "全自動（本編10分07秒・ショート30秒・6章・55行・出典11件・場面絵6枚・場面クリップ6/6（方法B: Mac bot、約10分で到着）・サムネ custom（Mac bot 製 thumb.jpg）・テロップ15・エフェクト12・結論まで約15秒）本編 https://youtu.be/DiSj0x1gYIs ／ ショート https://youtu.be/CKMoGwozVCk（2026-11-03 20:00 JST 予約公開。Drive の youtube_oauth.json が期限切れだったためデバイス認証で再取得して投稿。確認時に章タイトル3本（第2・3・5面）を1行に収まる長さに短縮して再生成）"
+    },
+    {
+      "id": "kudan",
+      "title": "件（くだん）",
+      "date": "2026-11-04",
+      "note": "全自動（本編10分25秒・ショート30秒・6章・54行・出典8件・場面絵6枚・場面クリップ0/6（方法B: Mac bot の Codex から Runway 残クレジット11で生成拒否。ユーザー承認のうえ今回のみ静止画ズームで制作）・サムネ custom（Mac bot 製 thumb.jpg）・テロップ16・エフェクト12・結論まで約13秒）本編 https://youtu.be/Tmxyro-fAPM ／ ショート https://youtu.be/-nrRAtqx3GI（2026-11-04 20:00 JST 予約公開。11-03 20:00 はテケテケ）"
+    },
+    {
+      "id": "hinterkaifeck",
+      "title": "ヒンターカイフェック事件",
+      "date": "2026-11-04",
+      "note": "全自動（本編9分55秒・ショート30秒・6章・55行・出典10件・場面絵6枚・場面クリップ0/6（Runway 残クレジット1で Mac bot の生成不可 → 新ルール（11-04）により静止画ズームで制作）・サムネ custom（Mac bot 製 thumb.jpg）・テロップ16・エフェクト12・結論まで約15秒）本編 https://youtu.be/qU7TrOxjnKw ／ ショート https://youtu.be/A_b95jLdPKM（2026-11-05 20:00 JST 予約公開。11-04 20:00 は件のため。Shu の指示で定期実行の時間外に手動実行）"
+    },
+    {
+      "id": "akaiheya",
+      "title": "赤い部屋",
+      "date": "2026-11-05",
+      "note": "全自動（本編9分58秒・ショート30秒・6章・55行・出典13件・場面絵6枚・場面クリップ0/6（Runway 残クレジット1で Mac bot の生成不可 → 静止画ズームで制作）・サムネ custom（Mac bot 製 thumb.jpg）・テロップ16・エフェクト12・結論まで約15秒）本編 https://youtu.be/xtFVKFhkDiQ ／ ショート https://youtu.be/vnntrwad6-g（2026-11-06 20:00 JST 予約公開。11-05 20:00 はヒンターカイフェック事件のため翌日に）"
+    },
+    {
+      "id": "millie",
+      "title": "ミリーちゃん（未明シアター短編ホラーの紹介・考察）",
+      "date": "2026-11-05",
+      "note": "Shu の指示で臨時制作（queue 外。自社ドラマの紹介、結末は伏せる）。本編9分42秒・ショート32秒・6章・54行・出典8件・場面絵6枚・場面クリップ 無償方式（Runway 要否判定: hook の動きは pulse/fog/zoom で足りる → 無償）・サムネ custom（Mac bot 製、新 clipbot の free mode で約3分）・テロップ16・エフェクト10・結論まで約17秒。本編 https://youtu.be/ZB4_isR_fYc ／ ショート https://youtu.be/j6h7PIrvH30（2026-11-07 20:00 JST 予約公開。11-05 ヒンターカイフェック・11-06 赤い部屋のため）"
+    },
+    {
+      "id": "kotoribako",
+      "title": "コトリバコ",
+      "genre": "都市伝説",
+      "angle": "2ちゃんねる発の呪いの箱。島根の寄木細工と歴史的差別の記憶が怪談になった経緯",
+      "date": "2026-11-06",
+      "note": "全自動（本編9分57秒・ショート27秒・6章・54行・出典14件・場面絵6枚・場面クリップ 無償方式 6/6（Runway 要否判定: hook の動き＝ろうそくの明滅・埃・寄り は flicker/fog/pulse/zoom で表せる → 無償）・サムネ custom（Mac bot 製 thumb.jpg、WANT_CLIPS=none で約1分）・テロップ14・エフェクト12（fx.py に flicker を新規追加、hook と ch2 で使用）・結論まで約15秒）本編 https://youtu.be/AmOprSGmJyg ショート https://youtu.be/P4DcnL6u1RM 公開予定 2026-11-08 20:00 JST（11-06 赤い部屋・11-07 ミリーちゃんと重複回避）。GitHub push は 403 → Mac 作業ツリーへ書き込み＋patch を docs に保存"
+    },
+    {
+      "id": "hitorikakurenbo",
+      "title": "ひとりかくれんぼ",
+      "date": "2026-11-07",
+      "note": "全自動（本編9分48秒・ショート28秒・6章・54行・出典14件・場面絵6枚・場面クリップ 無償方式 6/6（Runway 要否判定: hook の動き＝砂嵐の光の明滅・水面のさざ波・寄り。明滅と寄りは flicker/pulse/zoom で表せ、hook.jpg は戸口からの砂嵐光が強い光源で静止でも止まって見えない → 無償）・サムネ custom（Mac bot 製 thumb.jpg、WANT_CLIPS=none で約6分）・テロップ16・エフェクト13（fx.py に drift（二層霧）を新規追加、ch3 で使用）・結論まで約14秒）本編 https://youtu.be/QPt1_Ep9rh0 ／ ショート https://youtu.be/3O2LIYo8vMg（2026-11-09 20:00 JST 予約公開。11-07 ミリーちゃん・11-08 コトリバコのため）。GitHub push は 403 → Mac 作業ツリーへ書き込み＋patch を docs に保存"
+    },
+    {
+      "id": "johntitor",
+      "title": "ジョン・タイター",
+      "genre": "奇妙なニュース",
+      "angle": "2000年に掲示板に現れた自称タイムトラベラー。予言の的中と外れ、IBM5100の謎",
+      "date": "2026-11-08",
+      "note": "全自動（本編9分42秒・ショート28秒・6章・54行・出典10件・場面絵6枚・場面クリップ 無償方式 6/6（Runway 要否判定: hook の動き＝CRT の明滅・走査線・モデムの点滅・寄り。flicker/scan/pulse/zoom で表せ、hook.jpg はブラウン管が強い光源で静止でも止まって見えない → 無償）・サムネ custom（Mac bot 製 thumb.jpg、WANT_CLIPS=none で約6分）・テロップ15・エフェクト12（fx.py に scan（CRT 走査線＋帯＋微ノイズ）を新規追加、hook と ch4 で使用）・結論まで約15秒）本編 https://youtu.be/cmO2D9Coxf4 ／ ショート https://youtu.be/r6EnZaqzEb0（2026-11-10 20:00 JST 予約公開。11-08 コトリバコ・11-09 ひとりかくれんぼのため）。GitHub push は 403 → Mac 作業ツリーへ書き込み＋patch を docs に保存"
+    },
+    {
+      "id": "flannan",
+      "title": "フラナン諸島灯台事件",
+      "genre": "未解決事件",
+      "angle": "1900年、スコットランドの孤島から灯台守3人が消えた。日誌の記述と嵐の矛盾",
+      "date": "2026-11-10",
+      "note": "全自動（本編9分58秒・ショート33秒・6章・58行・出典10件・場面絵6枚・場面クリップ 無償方式 6/6（Runway 要否判定: hook の動き＝雨・霧・信号弾の赤い光の脈動・寄り。rain/fog/pulse/zoom で表せ、hook.jpg は赤い信号弾が強い光源で静止でも止まって見えない → 無償）・サムネ custom（Mac bot 製 thumb.jpg、WANT_CLIPS=none で約5分）・テロップ16・エフェクト14（fx.py に rain:top（上側だけの雨）を試作、室内の壁にも雨が掛かるため本編では未使用）・結論まで約15秒）。本編 https://youtu.be/yBIvsTfBHYY ／ ショート https://youtu.be/s2rvqo14nPI（2026-11-11 20:00 JST 予約公開。11-10 の実行時は OAuth 失効で未投稿、11-11 朝に再認証して投稿）。GitHub push は 403 → Mac 作業ツリーへ書き込み＋patch を docs に保存"
+    },
+    {
+      "id": "honnoro",
+      "title": "ほん呪 最恐回「不気味な女」",
+      "date": "2026-11-11",
+      "note": "Shu の指示で臨時制作（queue 外。題材「日本で一番怖い本当にあった呪いのビデオ」→ 第25巻「不気味な女」を解説）。本編9分46秒・ショート31秒・6章・57行・出典8件。背景は新方式＝コード描画アニメーション（Canvas を Chromium で撮影、16秒の継ぎ目なしループ×11場面、Runway・Canva 不使用。episodes/scenes/<id>/<key>.loop があると等速・順方向で再生）。サムネ custom（Mac bot 製、約2.5分）・テロップ15・エフェクト17・結論まで約15秒。本編 https://youtu.be/gGdCD306v7g ／ ショート https://youtu.be/wyF5PTb1Uhs（2026-11-12 20:00 JST 予約公開。11-11 はフラナン諸島灯台事件）"
+    },
+    {
+      "id": "shiroikage",
+      "title": "津波の映像に映った白い影",
+      "date": "2026-11-11",
+      "note": "Shu の指示で臨時制作（queue 外。題材: 遠野のブログ記事 https://dostoev.exblog.jp/20281147/ ）。鎮魂の調子で、真偽不明と明示し、遠野物語99話・シルマシ・石巻のタクシー調査をたどる構成。本編9分19秒・ショート約30秒・6章・54行・出典6件・コード描画アニメーション 11/11場面・サムネ custom（Mac bot 製）・テロップ14・エフェクト9・結論まで約14秒。本編 https://youtu.be/TqblvGic5Cs ／ ショート https://youtu.be/b1uj1rwrN78（2026-11-14 20:00 JST 予約公開。11-11 フラナン・11-12 ほん呪、11-13 は当日の定期実行ぶんに空けた）"
+    }
+  ]
 }
