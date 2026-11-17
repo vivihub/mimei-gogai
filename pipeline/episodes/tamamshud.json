@@ -1,0 +1,366 @@
+{
+ "id": "tamamshud",
+ "title": "タマム・シュッド事件",
+ "subtitle": "74年後にDNAが名前を出し、それでも謎は残った",
+ "thumb_text": "浜辺の男は／誰なのか？",
+ "category": "未明ダイブ",
+ "summary": "1948年12月1日、南オーストラリア州アデレード近郊のソマートンの浜辺で、身なりの良い男が死んでいました。衣服のラベルはすべて切り取られ、財布も身分証も無く、毒物は検出されず、ズボンの隠しポケットには「Tamám Shud（終わった）」と印刷された紙片が一枚。紙片は詩集「ルバイヤート」の最終ページから破り取られたもので、届け出られた本の裏表紙には解読されていない五行の文字と、浜から400メートルの家の電話番号が残っていました。冷戦の始まりとともに「スパイ説」が育ち、名乗り出る情報は251通。それから74年、石膏像に埋まっていた髪の毛のDNAと家系図から、2022年に男は「カール・チャールズ・ウェッブ」と突き止められました。けれど、なぜ浜辺で死んだのかは今も分かっていません。警察から検死官への報告は2026年の時点でまだ出ていません。※場面はすべて当チャンネルのイメージアニメーションです。",
+ "sources": [
+  "Wikipedia (en)「Somerton Man」 https://en.wikipedia.org/wiki/Somerton_Man",
+  "Wikipedia (ja)「タマム・シュッド事件」 https://ja.wikipedia.org/wiki/タマム・シュッド事件",
+  "Smithsonian Magazine「The Enduring Mystery of the Somerton Man, One of Australia's Most Puzzling Cold Cases」 https://www.smithsonianmag.com/history/the-enduring-mystery-somerton-man-one-of-australias-most-puzzling-cold-cases-50795611/",
+  "Sarah Kuta「Have Scholars Finally Identified the Mysterious Somerton Man?」Smithsonian Magazine 2022-07-28 https://www.smithsonianmag.com/smart-news/have-scholars-finally-identified-the-mysterious-somerton-man-180980540/",
+  "InDaily「Somerton Man's identity revealed, professor says」2022-07-27 https://indaily.com.au/news/local/2022/07/27/somerton-mans-identity-revealed-professor-says",
+  "Ben Cheshire「Somerton Man Charles Webb's true identity revealed in family photographs and divorce papers」ABC News 2022-11-21 https://www.abc.net.au/news/2022-11-21/somerton-manfamily-photographs-revealed-/101643524",
+  "Eugene Boisvert「SA Police report to coroner into Somerton Man case complete 'very soon'」ABC News 2026-07-06 https://www.abc.net.au/news/2026-07-06/sa-police-report-coroner-into-somerton-man-case-very-soon/106869302",
+  "Nick Pelling「Somerton Man identified as Carl Charles Webb, but mystery still intact」Cipher Mysteries 2022-07-26 https://ciphermysteries.com/2022/07/26/somerton-man-identified-as-carl-charles-webb-but-mystery-still-intact",
+  "Wikipedia (en)「Derek Abbott」 https://en.wikipedia.org/wiki/Derek_Abbott",
+  "konohazuku「オーストラリア最大の未解決事件の捜査が再開。男性の遺体が掘り起こされる「タマム・シュッド事件」（1948年）」カラパイア 2019-10-31 https://karapaia.com/?p=47502"
+ ],
+ "scenes": {
+  "hook": "Code-drawn animation, old-newsprint halftone texture: a night beach at Somerton, a low concrete seawall running diagonally, a faceless silhouette of a man slumped against it with legs crossed, a half-smoked cigarette ember glowing on his collar, waves rolling in, a single streetlamp on the esplanade above as the light source.",
+  "ch1": "Code-drawn animation: dawn on the same beach seen from the esplanade; the seawall, the slumped silhouette now small, two faceless silhouettes standing at a distance, pale grey sky with a low sun, gulls, waves.",
+  "ch1b": "Code-drawn animation: the cloakroom of Adelaide railway station; rows of shelves with luggage, one brown suitcase open on a counter under a hanging bulb, its contents laid out (slippers, screwdriver, scissors, a tie with a tiny name tag), a wall clock.",
+  "ch2": "Code-drawn animation: a desk in a police office; a small book (the Rubaiyat) open to its last page with the final line torn away, a rolled scrap of paper beside it, a magnifying glass, a desk lamp.",
+  "ch2b": "Code-drawn animation: the inside of the book's back cover under ultraviolet light; five lines of faint capital letters emerge, one struck through, a pencilled phone number below; a UV lamp glow and dust.",
+  "ch3": "Code-drawn animation: an 11th-century Persian study at night; a scroll of calligraphy, a brass astrolabe turning, a wine cup and a rose, an oil lamp, stars through an arched window.",
+  "ch3b": "Code-drawn animation: a Norwegian valley in snow and mist (Isdalen), dark pines, a suitcase on a railway platform bench under a platform lamp, falling snow.",
+  "ch4": "Code-drawn animation: a Glenelg street at dusk; a house with a lit window 400 metres from the sea, a telephone on a hall table with its dial glowing, a plaster bust on a side table in shadow, curtains moving.",
+  "ch4b": "Code-drawn animation: a dark room with a lightbox; two anatomical ear outlines side by side and a dental chart with two gaps, drawn as glowing white lines; a slide projector beam with dust.",
+  "ch5": "Code-drawn animation: a forensic laboratory at night; the plaster bust on a bench under a lamp, three hairs under a magnifier glint, a DNA double helix of light rotating on a monitor, a spreading family tree of glowing nodes.",
+  "ch5b": "Code-drawn animation: West Terrace cemetery in Adelaide at dusk; rows of headstones, one grave with fresh flowers, a lantern, long shadows, a few leaves drifting; the sea glimmering far beyond."
+ },
+ "motion": {
+  "hook": "Slow push-in toward the seawall; waves roll in and withdraw; the cigarette ember pulses; the streetlamp flickers; halftone grain crawls.",
+  "ch1": "Slow pan right along the esplanade; waves; gulls circle; the sun brightens slightly; the two silhouettes sway.",
+  "ch1b": "The hanging bulb swings casting a moving shadow; the clock's second hand ticks; a tag on the tie flutters; dust drifts.",
+  "ch2": "The lamp flickers; the magnifying glass slides over the torn page; the scrap unrolls and rolls back; pages lift.",
+  "ch2b": "The UV lamp sweeps and the letters fade in and out with it; dust in the beam; the struck-through line pulses.",
+  "ch3": "The astrolabe turns; the lamp flame flickers; stars drift past the window; calligraphy ink glints.",
+  "ch3b": "Snow falls; mist layers drift in parallax; the platform lamp flickers; the suitcase latch glints.",
+  "ch4": "Curtains sway; the telephone dial glows and the bell shivers; the window light flickers; the bust's shadow breathes.",
+  "ch4b": "The projector beam dust drifts; the ear outlines are traced by a moving bright point; the dental gaps blink; slow push-in.",
+  "ch5": "The helix rotates; the family tree spreads node by node then fades; the magnifier glint moves; the lamp flickers.",
+  "ch5b": "Leaves drift; the lantern flame flickers; shadows lengthen slowly; the sea glimmers; slow pan left."
+ },
+ "lines": [
+  {
+   "c": "mimei",
+   "bgm": "ominous",
+   "scene": "hook",
+   "telop": "1948年12月1日",
+   "t": "ポケットの奥に、紙片が一枚。",
+   "fx": "pulse,flicker"
+  },
+  {
+   "c": "mimei",
+   "bgm": "ominous",
+   "t": "印刷された二つの言葉は「終わった」。1948年、オーストラリアの浜辺で死んでいた男の、ほぼ唯一の手がかりだった。"
+  },
+  {
+   "c": "hasu",
+   "bgm": "ominous",
+   "t": "……終わった……のは……誰……",
+   "fx": "pulse,red"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "telop": "2022年",
+   "t": "先に結論。浜辺の男の名は、74年後の2022年、DNAで「カール・ウェッブ」と突き止められた。けれど、なぜそこで死んだのかは、今も分かっていない。",
+   "fx": "zoom"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "scene": "",
+   "t": "未明新聞のミメイです。今日は「タマム・シュッド事件」を部品ごとに分解します。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "chapter": "出来事の詳細：浜辺の男",
+   "scene": "ch1",
+   "telop": "ソマートン",
+   "t": "第一面。出来事の詳細です。1948年12月1日の朝、南オーストラリア州アデレード近郊、ソマートンの浜辺。防波堤に頭をもたせ、足を組んで横たわる男が見つかった。眠っているようで、冷たくなっていた。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "年齢は40代半ば、身長はおよそ180センチ。白いシャツにネクタイ、茶色のズボン、磨かれた革靴。浜辺には似合わない身なりで、襟には吸いかけの煙草が一本、乗っていた。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "telop": "ラベルが無い",
+   "t": "ポケットには、未使用の列車の切符、バスの切符、アメリカ製の櫛、ガム、煙草、マッチ。財布も身分証も無い。衣服のラベルは、すべて切り取られていた。"
+  },
+  {
+   "c": "yomi",
+   "bgm": "normal",
+   "t": "前の晩に、見た人はいなかったんですか。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "いた。前日の夕方、同じ場所で同じ姿勢の男を二組の男女が見ている。右腕を持ち上げ、力なく落とすのも見られた。酔っているのだろう、と通り過ぎた。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "検死では、脾臓が通常の三倍に腫れ、肝臓と胃に損傷と出血。病理医は「自然死ではない」と見た。ところが、どの検査からも毒物は出てこなかった。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "scene": "ch1b",
+   "telop": "1949年1月14日",
+   "t": "翌1949年1月14日、アデレード駅の手荷物預かり所から、男のものとみられるスーツケースが見つかる。着替え、電気工のドライバー、先を研いだナイフとはさみ。ここでもラベルは剥がされていた。",
+   "fx": "flicker"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "ただ三か所だけ、名前が残っていた。ネクタイに「T. キーン」、洗濯袋に「キーン」、肌着にも「キーン」。ところが英語圏のどの国にも、該当する行方不明者はいなかった。"
+  },
+  {
+   "c": "hasu",
+   "bgm": "normal",
+   "t": "……名前を……消した……"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "そして検死審問を前にした1949年、病理学者が、ズボンの腰の内側の小さな隠しポケットに気づく。中に、固く巻かれた紙片が一枚。印刷された文字は「タマム・シュッド」。出来事の詳細は、以上。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "chapter": "初出と広まり方：終わった",
+   "scene": "ch2",
+   "telop": "ルバイヤート",
+   "t": "第二面。初出と広まり方です。「タマム・シュッド」はペルシア語で「終わった」「済んだ」。11世紀ペルシアの詩人オマル・ハイヤームの四行詩集「ルバイヤート」、その英訳版の最後に置かれる言葉です。",
+   "fx": "flicker"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "紙片は本の最終ページから破り取られていた。警察が本を探すと、1949年7月、グレネルグの男性が「車の後部座席にあった」という一冊を届け出た。1941年にニュージーランドで刷られた版だった。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "scene": "ch2b",
+   "telop": "5行の文字",
+   "t": "本の裏表紙の内側に、鉛筆の筆圧が残っていた。紫外線で浮かび上がったのは、大文字のアルファベットが五行。一行は線で消されている。そして、地元の電話番号がひとつ。",
+   "fx": "scan,flicker"
+  },
+  {
+   "c": "yomi",
+   "bgm": "normal",
+   "t": "暗号、ということですか。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "そう見えた。だが解けなかった。海軍情報部は「単純な暗号ではなく、詩の頭文字かもしれない」と見た。1978年には国防省の暗号官が挑み、「満足な答えは出せない」と結論。今も未解読です。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "telop": "251通",
+   "t": "事件は新聞で大きく報じられ、1953年11月までに警察へ寄せられた「解決案」は251通。船員だ、踊り手だ、と名が挙がっては消えた。すべて、確認できなかった。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "そして冷戦。翌1949年にはオーストラリアの情報機関が生まれ、州の砂漠では兵器の実験場が動き出す。ラベルの無い服、解けない文字、見つからない毒。「スパイでは」という読みが、事件の背骨になる。",
+   "fx": "scan,red"
+  },
+  {
+   "c": "hasu",
+   "bgm": "normal",
+   "t": "……誰も……知らない……男……"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "chapter": "古い部品：詩と、名の無い死者",
+   "scene": "ch3",
+   "telop": "11世紀",
+   "t": "第三面。古い部品です。まず「ルバイヤート」。ハイヤームは11世紀の天文学者で数学者。酒と薔薇と今日という日を詠んだ四行詩を、19世紀の英国人フィッツジェラルドが訳し、英語圏で大流行した。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "主題は、人は必ず死ぬ、だから今を生きよ。その最後の言葉だけを切り取って、死の床に持つ。「終わった」という遺書に読める。警察が早くから自殺を疑ったのは、このためです。"
+  },
+  {
+   "c": "yomi",
+   "bgm": "normal",
+   "t": "本を贈る習慣も、あったんですよね。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "あった。戦時中、兵士へ贈る本として人気だった。電話番号の持ち主の女性も、1945年にシドニーのホテルで陸軍中尉アルフ・ボクソールに一冊を贈り、扉に詩の一節と愛称を書いていた。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "scene": "ch3b",
+   "telop": "イスダルの女",
+   "t": "次に、似た事件。1970年11月、ノルウェーのベルゲン郊外の谷で、焼けた女性の遺体が見つかった。衣服のラベルはすべて切り取られ、駅のスーツケースからは暗号めいたメモ。「イスダルの女」と呼ばれ、今も身元は不明です。",
+   "fx": "fog"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "もう一つの部品は、名の無い死者を弔う習わし。1949年6月14日、男はアデレードの西テラス墓地に葬られた。救世軍が式を行い、費用は競馬のブックメーカー組合が出した。墓にはやがて、誰かが花を手向けるようになる。"
+  },
+  {
+   "c": "hasu",
+   "bgm": "normal",
+   "t": "……花は……誰が……"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "chapter": "決め手：電話番号と看護師",
+   "scene": "ch4",
+   "telop": "400メートル",
+   "t": "第四面。決め手となる記号です。本に書かれた電話番号の持ち主は、グレネルグに住む看護師の女性だった。遺体が見つかった浜から、わずか400メートルの家。警察は男の顔の石膏像を、彼女に見せる。",
+   "fx": "pulse"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "後に捜査資料をまとめた元刑事によれば、彼女は「完全に不意を突かれ」、倒れそうになった。それでも「知らない人です」と答え、名前を記録に残さないよう求めた。警察は応じた。",
+   "fx": "pulse,shake"
+  },
+  {
+   "c": "yomi",
+   "bgm": "normal",
+   "t": "それ、認めているようなものでは……"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "そう思える。だが彼女は生涯、口を閉ざした。本を贈られたボクソールはシドニーで存命と確認され、彼の本の最終ページは無傷だった。男はボクソールではなく、本は別にもう一冊あったことになる。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "scene": "ch4b",
+   "telop": "耳と歯",
+   "t": "もう一つの決め手は、身体の特徴です。男の耳は上のくぼみが下より大きく、歯は生まれつき二本足りない型。どちらも珍しい。2009年から調べ始めた大学の研究者は、看護師の息子の写真に、同じ耳と歯の特徴を見つけた。",
+   "fx": "flicker"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "息子は1946年生まれで、のちにバレエダンサーになった。男のふくらはぎは踊り手のように発達していた。研究者は「男は息子の父親では」と考え、2011年に遺体の掘り起こしを申請する。却下された。"
+  },
+  {
+   "c": "hasu",
+   "bgm": "normal",
+   "t": "……似ている……だけ……"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "chapter": "その後の展開：74年目の名前",
+   "scene": "ch5",
+   "t": "第五面。その後の展開です。転機は石膏像だった。2017年、像の表面に、型取りのとき埋まった男の髪が三本見つかる。翌年そこからミトコンドリアDNAが読み出された。ヨーロッパ人の約1パーセントしか持たない型だった。",
+   "fx": "flicker"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "telop": "2021年5月19日",
+   "t": "2019年、州の司法長官が掘り起こしを許可し、2021年5月19日、警察は72年ぶりに遺体を墓から上げた。研究者の側も髪のDNAを家系データベースに載せ、遠い親戚から約4,000人の家系図を組む。"
+  },
+  {
+   "c": "yomi",
+   "bgm": "normal",
+   "t": "そして、名前が出たんですね。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "scene": "ch5b",
+   "telop": "2022年7月26日",
+   "t": "2022年7月26日。研究者と系図学者は、男を「カール・チャールズ・ウェッブ」と発表した。1905年11月16日、メルボルンのフッツクレー生まれ。電気計器の職人。パン屋の六人きょうだいの末っ子で、父はハンブルクからの移民だった。",
+   "fx": "pulse"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "1941年に薬剤師の女性と結婚するが、1946年に妻は家を出る。1951年の離婚申し立てで妻は述べた。「気分の波が激しく、友人がいなかった。死についての詩をたくさん書いていた」。死亡記録の無い、唯一の家族だった。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "スーツケースの「T. キーン」も解ける。ウェッブの姉の嫁ぎ先がキーン家で、その息子は戦時中に亡くなっていた。甥の服を譲り受けたのだろう、と研究者は見る。一方、看護師の息子との血縁は、DNAで否定された。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "telop": "2026年",
+   "t": "警察の確認は、まだ終わっていない。2026年7月、地元放送局は「警察から検死官への報告は間もなく」と伝え、年内に検死官の判断が出る見込みとされる。遺族は、アデレードの墓にそのまま眠らせることも考えている。",
+   "fx": "fog"
+  },
+  {
+   "c": "hasu",
+   "bgm": "normal",
+   "t": "……まだ……終わって……ない……"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "chapter": "まとめ：身元不明が謎になる条件",
+   "scene": "",
+   "t": "第六面。まとめです。一人の死が国民的な謎になる条件を、一般化します。一つ目、「消された」痕跡があること。切り取られたラベルは、ただの不明ではなく「隠した」という物語を呼ぶ。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "二つ目、意味ありげな断片。「終わった」の紙片と五行の文字。解けない記号は、解く人を何世代も呼ぶ。三つ目、沈黙する証人。400メートル先の看護師が語らなかった空白を、想像が埋めた。"
+  },
+  {
+   "c": "yomi",
+   "bgm": "normal",
+   "t": "四つ目は、時代ですか。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "はい。冷戦の始まりという時代が、名前の無い男に「スパイ」の役を与えた。そして最後に、答えが出ても終わらない構造。名前は分かった。でも、なぜ浜辺で死んだのかは、名前では説明できない。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "ending",
+   "t": "今日の結論。浜辺の男の名は、74年後の2022年、DNAで「カール・ウェッブ」と突き止められました。けれど、なぜそこで死んだのかは、今も分かっていません。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "ending",
+   "t": "もし古い本を手にしたら、最後のページを見てください。「終わった」の言葉が、切り取られていないかどうか。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "ending",
+   "t": "次回は「トイレの花子さん」。三階の女子トイレ、三番目の個室。昭和の学校怪談が、なぜ全国で同じ手順になったのかを、部品ごとに分解します。"
+  },
+  {
+   "c": "yomi",
+   "bgm": "ending",
+   "t": "……選ばれたのは、あなたです。チャンネル登録、お願いします。"
+  },
+  {
+   "c": "hasu",
+   "bgm": "ending",
+   "t": "……ラベルは……もう……無い……"
+  }
+ ]
+}
