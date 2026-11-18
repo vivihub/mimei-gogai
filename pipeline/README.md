@@ -97,3 +97,9 @@ python pipeline/upload_youtube.py --dir pipeline/out/<name> --thumb-only   # サ
 - すべての動きを「16秒で整数回」の周期にするとループの継ぎ目が出ない。字幕帯・話者・テロップに隠れるので、絵は 0.84 倍で左上寄せ（`SC/OX/OY`）、重要な物は画面の上6割に置く。
 - `<key>.loop`（空ファイル）を mp4 と並べて置くと、`render.clip_frame` が半速ピンポンではなく等速・順方向で回す。`<key>.jpg`（代表フレーム）も必ず置く（章カード・サムネ・ショート用）。場面キーは hook/ch1〜ch5 以外も使える（1章2場面でカットを増やす）。
 - 描画時間: クリップのフレーム読み込みで本編の描画は約35分（静止画方式の約2.5倍）。フィルムグレインを強くすると本編が 400MB を超えるので控えめに。
+
+## Instagram リール予約（2026-11-18〜、Metricool 経由）
+YouTube 投稿のあと、ショート版を Metricool のブランド「異界放送」（blogId 8197369、Instagram @ikaihousou）にリールとして同じ公開時刻（20:00 JST）で予約する。Metricool アカウントは shu.1sec@gmail.com、Google Drive（web.shu.suzuki@horipro.net）連携済み。
+- 動画: ショートを 720x1280・約620kbps（3MB 未満）に再エンコードして Drive「未明新聞_自動生成動画 › instagram_media」（ID 149mrO526V0AvHwTO24eM8gMxN8H40aQ8）に `YYYYMMDD_<id>_short.mp4` で置く（ホリプロ Drive は外部共有不可。Metricool MCP の `createScheduledPost` に Drive URL を渡す方法は「can't access」で通らない）。
+- 標準手順は Metricool の Web（プランナー → 投稿を作成 → リール → メディア追加 → Google Drive → ファイル検索 → 承認 → キャプション → AI生成コンテンツ ON → 日時 → 予約投稿）を Claude のブラウザで操作する。キャプションは「【怪異新聞】題名｜問い」＋フック＋結論＋本編 URL＋VOICEVOX クレジット＋ハッシュタグ。
+- 確認は Metricool MCP の `getScheduledPosts`（brandId 8197369）で status PENDING を見る。実績: トイレの花子さん → Metricool 432617095（2026-11-19 20:00）。
