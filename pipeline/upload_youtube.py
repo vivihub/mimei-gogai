@@ -39,10 +39,10 @@ def build_meta(outdir, cfg, privacy, publish_at, short=False):
         head = f"{script['title']}（ショート版）\n" + (f"▶ 本編（約10分）はこちら: {long_url}\n\n" if long_url else "\n")
         description = head + description + "\n#Shorts #都市伝説 #怪談"
     else:
-        title = cfg.get("title_format", "{title}").format(category=script.get("category", "未明新聞"),
+        title = cfg.get("title_format", "{title}").format(category=script.get("category", "怪異新聞"),
                                                           title=script["title"], subtitle=script.get("subtitle", ""))
         if len(title) > mx:  # YouTube hard limit is 100 chars; fall back to 【category】title
-            title = f"【{script.get('category', '未明新聞')}】{script['title']}"[:mx]
+            title = f"【{script.get('category', '怪異新聞')}】{script['title']}"[:mx]
     status = {"privacyStatus": privacy, "selfDeclaredMadeForKids": False}
     if publish_at:
         status["privacyStatus"] = "private"   # YouTube requires private + publishAt for scheduled publishing

@@ -16,7 +16,7 @@
    - 場面の動き: トップレベルの `"motion": {"hook": "<英語>", ...}` に、各場面で「何がどう動くか」を具体的に（1場面2〜3要素。人物は動かさない・出さない）。
    - 演出エフェクト: 行に `"fx": "fog,flash"` のように付ける（`"fx": ""` で解除。舞台に戻ると自動解除）。種類: fog / rain / snow / embers / flash / pulse / red / dark / shake / zoom。目安: フック行=`fog,pulse`（雨の場面なら `rain,pulse`）、ハスの一言=`flash`（屋外の場面のとき）、「先に結論。」=`zoom`、第1〜5章の最初の行には場面に合うものを1つ以上（屋外: fog / rain / snow、屋内: dark / pulse。屋内に雨は使わない）、事件・衝撃の行=`shake,flash` または `shake`、血・警告=`red`、火・儀式・夏の夜=`embers`。1エピソード 8〜14 箇所。
    - テロップ: 日付・数字・固有名詞・キーワードを `"telop": "23時14分"`（10字以内）として10〜16行に付ける。連続する行には付けない。各章に2〜3個。
-   - `title`, `subtitle`（結論を一言で、30字以内。YouTube タイトルは「【カテゴリ】題名｜subtitle」になる）, `thumb_text`（サムネとショート冒頭の大テロップになる「問い」。16字以内の疑問形か違和感の一文。「／」で2行に折る位置を指定、1行8字以内）, `category`（未明ダイブ等。画面上のラベルは render.py の LABEL が使われ、category は YouTube タイトルにだけ使われる）, `summary`（概要欄用3文）, `sources[]`（「著者「記事名」媒体 日付 URL」形式）を埋める。
+   - `title`, `subtitle`（結論を一言で、30字以内。YouTube タイトルは「【カテゴリ】題名｜subtitle」になる。category は「怪異新聞」固定（2026-11-18〜））, `thumb_text`（サムネとショート冒頭の大テロップになる「問い」。16字以内の疑問形か違和感の一文。「／」で2行に折る位置を指定、1行8字以内）, `category`（未明ダイブ等。画面上のラベルは render.py の LABEL が使われ、category は YouTube タイトルにだけ使われる）, `summary`（概要欄用3文）, `sources[]`（「著者「記事名」媒体 日付 URL」形式）を埋める。
    - 実在の個人の名誉を傷つける表現、未確認情報の断定はしない。事件ものは被害者・遺族への配慮を優先し、残虐描写・死因の詳細は避ける。
 5. 場面絵の生成（Canva MCP。ツール名は `mcp__canva__generate-image` など。ユーザーは場面絵ボード design `DAHY617vOcg` への自動追加・保存を承認済みなので確認せず進める）:
    - 各 scene について `generate-image`（prompt = README の「スタイル接頭辞」+ scenes の説明, aspectRatio `LANDSCAPE_16_9`）を呼び、jobId を控える。6件を先に全部投げてから、`get-generate-image-job` で順に SUCCESS まで待ち（PENDING なら20秒待って再確認）、各 media id を控える。FAILURE の場面は説明を少し穏やかに書き換えて1回だけ再生成。
