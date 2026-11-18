@@ -1,0 +1,374 @@
+{
+  "id": "hanako",
+  "title": "トイレの花子さん",
+  "subtitle": "1948年の白い手に、学校が名前を付けた",
+  "thumb_text": "なぜ三番目の／個室なのか？",
+  "category": "未明ダイブ",
+  "summary": "三階の女子トイレ、奥から三番目の個室を三回ノックして「花子さん、いらっしゃいますか」。全国の学校で同じ手順になった怪談は、どこから来たのか。1948年ごろの岩手で記録された「三番目の個室から白い手」の怪、1987年の松谷みよ子『現代民話考』、1990年の常光徹『学校の怪談』、厠神の赤と白の人形、河童の腕、そして1997年に医学論文に載った「花子さん症候群」まで。研究者の調査をもとに、花子さんを部品ごとに分解します。本編の映像は使用せず、場面は当チャンネルのイメージアニメーションです。",
+  "sources": [
+    "Wikipedia (ja)「トイレの花子さん」 https://ja.wikipedia.org/wiki/トイレの花子さん",
+    "Wikipedia (en)「Hanako-san」 https://en.wikipedia.org/wiki/Hanako-san",
+    "ニコ・トスカーニ「【都市伝説】最も有名な「学校の怪談」トイレの花子さん、こっくりさん、口裂け女……そのルーツを紐解く」Real Sound 2024-05 https://realsound.jp/book/2024/05/post-1670048.html",
+    "板倉君枝（話し手: 吉岡一志）「「学校の怪談」から見えてくる子どもたちの日常と教師との「分断線」」nippon.com 2023-08-30 https://www.nippon.com/ja/japan-topics/g02322/",
+    "奈良﨑英穂「「学校の怪談」の形態学」大阪樟蔭女子大学 2022-03-25 https://osaka-shoin.repo.nii.ac.jp/record/4848/files/「学校の怪談」の形態学.pdf",
+    "週刊女性PRIME「なぜか廃れない「学校の怪談」が実は必要な理由」東洋経済オンライン 2019-08-04 https://toyokeizai.net/articles/-/295259",
+    "Lynzee Loveridge「Hunting for Hanako」Anime News Network 2020-02-05 https://www.animenewsnetwork.com/feature/2020-02-05/hunting-for-hanako/.155878",
+    "Matsumoto S. ほか「\"Ghost Hanako's syndrome\": report of 2 cases」泌尿器科紀要 43(8) 1997 https://cir.nii.ac.jp/crid/1050001202300408576"
+  ],
+  "scenes": {
+    "hook": "Code-drawn animation, faded 8mm school-film texture: a school lavatory at night, a row of three stall doors seen from the corridor, the third door ajar, moonlight from a high frosted window, a bare bulb swaying, a tap dripping into a sink with spreading ripples. No people.",
+    "ch1": "Code-drawn animation: the third-floor girls' lavatory at dusk, orange light through frosted windows, three stall doors with the third one numbered, a mirror and a row of taps, dust in the light. No people.",
+    "ch1b": "Code-drawn animation: a dark map of Japan on a blackboard-like surface, chalk pins lighting up one after another in Yamagata, Iwate, Yokohama, Osaka, Gifu, Shimane with short chalk labels and lines, a bare bulb as the light source.",
+    "ch2": "Code-drawn animation: a 1948 wooden school latrine behind a gymnasium in Iwate, dark wooden stall doors, snow falling past a small window, a candle lantern, the floor hole of the third stall glowing pale. No people.",
+    "ch2b": "Code-drawn animation: a 1990 classroom after school, afternoon light, paperback books stacked on the desks, one book's pages flipping by themselves, curtains swaying, a chalkboard with scribbled threes.",
+    "ch3": "Code-drawn animation: an Edo-era farmhouse outhouse at night, a small shelf shrine with red and white paper dolls and offered flowers, a candle flame, moths circling, a wooden slat window with a moon. No people.",
+    "ch3b": "Code-drawn animation: a night river under a wooden bridge, moonlight, reeds, concentric ripples spreading on the water, a paper lantern on the bridge flickering, a faceless kappa-like silhouette only as a dark bump in the water.",
+    "ch4": "Code-drawn animation: a blueprint-style cross-section of a three-storey school drawn in glowing chalk lines, floors lighting one by one, the third-floor lavatory highlighted, a pulsing numeral 3, grid paper background.",
+    "ch4b": "Code-drawn animation: a school corridor at the end of the day, lockers and a ceiling speaker emitting sound rings, long afternoon light with dust, name tags on the wall swaying, a clock. No people.",
+    "ch5": "Code-drawn animation: a rainy night outside a 1995 cinema, a glowing marquee with blank frames, puddles reflecting the lights, rain streaks, a ticket booth lamp. No people, no readable text.",
+    "ch5b": "Code-drawn animation: a modern bright school lavatory in daylight, white tiles, LED lights blinking on, a sensor tap with a small blue light, the third stall door closed, a wall clock. No people."
+  },
+  "motion": {
+    "hook": "Slow push-in toward the third door; the bare bulb swings and its shadow sweeps the doors; the door trembles with three knocks; ripples spread in the sink; film scratches and flicker.",
+    "ch1": "Slow pan across the row of doors; dust drifts in the orange light; the third door swings slightly; a tap drips.",
+    "ch1b": "Pins light up one after another across the map; chalk lines draw themselves; the bulb sways.",
+    "ch2": "Snow falls past the window; the candle flame flickers; the pale glow in the floor hole breathes; the camera pushes in.",
+    "ch2b": "Pages of the book flip; curtains sway; the light beam shifts; chalk dust floats.",
+    "ch3": "The candle flame flickers and shadows sway; moths circle the flame; the paper dolls' shadows breathe; the moon drifts.",
+    "ch3b": "Concentric ripples spread and fade; reeds sway; the lantern flickers; the moon reflection wobbles.",
+    "ch4": "Chalk lines draw the building; floors light up one by one from the ground; the numeral 3 pulses; grid scrolls slowly.",
+    "ch4b": "Sound rings pulse from the speaker; name tags sway; the clock hand turns; dust drifts in the light.",
+    "ch5": "Rain falls; puddle reflections shimmer; the marquee lights chase; the booth lamp flickers.",
+    "ch5b": "LED panels blink on in sequence; the sensor light pulses; the clock hand turns; the camera pulls back slowly."
+  },
+  "lines": [
+    {
+      "c": "mimei",
+      "bgm": "ominous",
+      "scene": "hook",
+      "telop": "三階の女子トイレ",
+      "t": "三回ノックして、名前を呼ぶ。",
+      "fx": "pulse,flicker"
+    },
+    {
+      "c": "mimei",
+      "bgm": "ominous",
+      "t": "三階の女子トイレ、奥から三番目の個室。「花子さん、いらっしゃいますか」。返事があったら、もう遅い。"
+    },
+    {
+      "c": "hasu",
+      "bgm": "ominous",
+      "t": "……はぁい……",
+      "fx": "pulse,red"
+    },
+    {
+      "c": "mimei",
+      "bgm": "normal",
+      "telop": "1948年 岩手",
+      "t": "先に結論。花子さんは特定の少女の霊ではない。1948年ごろの岩手で記録された、三番目の個室から白い手が出る怪に、名前と手順が後から付き、1990年の『学校の怪談』で全国に広まった。",
+      "fx": "zoom"
+    },
+    {
+      "c": "mimei",
+      "bgm": "normal",
+      "scene": "",
+      "t": "未明新聞のミメイです。今日は「トイレの花子さん」を部品ごとに分解します。"
+    },
+    {
+      "c": "mimei",
+      "bgm": "normal",
+      "chapter": "噂の中身：三階・三番目・三回",
+      "scene": "ch1",
+      "telop": "3階・3番目・3回",
+      "t": "第一面。まず噂の中身です。舞台は学校の校舎の三階、女子トイレ。奥から三番目の扉を三回ノックして、「花子さん、いらっしゃいますか」と呼びかける。",
+      "fx": "flicker"
+    },
+    {
+      "c": "mimei",
+      "bgm": "normal",
+      "t": "すると個室の中から、かすかな声で「はい」と返事がある。扉を開けると、赤い吊りスカートにおかっぱ頭の女の子がいて、便器に引きずり込まれる。これが、いちばん広まっている形です。"
+    },
+    {
+      "c": "yomi",
+      "bgm": "normal",
+      "t": "三階、三番目、三回。全部、三なんですね。"
+    },
+    {
+      "c": "mimei",
+      "bgm": "normal",
+      "t": "そう、数字は三で揃っている。姿は赤い吊りスカートに白いシャツ、おかっぱ頭。ただしこの姿は、後で話す九十年代の本やアニメで固まったもので、もっと前の花子さんは、声だけでした。"
+    },
+    {
+      "c": "mimei",
+      "bgm": "normal",
+      "scene": "ch1b",
+      "telop": "ヨースケさん",
+      "t": "地域差が面白い。横浜では女子トイレが花子さん、男子トイレはヨースケさん。便器の周りを三回回って呼ぶと、手が出る。兵庫では各トイレに花子さんの家族がいて、父や祖父まで揃っているという。"
+    },
+    {
+      "c": "mimei",
+      "bgm": "normal",
+      "t": "大阪では、ノックすると「危ないわね、やめなさいよ」と標準語で叱られるとされる。山形では、三つの頭を持つ大トカゲが正体だという説まである。呼び名も、ゆきこさん、みーちゃんと、土地で変わる。"
+    },
+    {
+      "c": "mimei",
+      "bgm": "normal",
+      "t": "撃退法まである。百点の答案を見せると、悲鳴を上げて消える、という説です。地域ごとの変種が多いのは、それだけ長く、広く語られてきた証拠でもある。"
+    },
+    {
+      "c": "hasu",
+      "bgm": "ominous",
+      "t": "……三番目……あけないで……",
+      "fx": "flicker,red"
+    },
+    {
+      "c": "mimei",
+      "bgm": "normal",
+      "chapter": "初出：1948年、岩手の白い手",
+      "scene": "ch2",
+      "telop": "1948年ごろ",
+      "t": "第二面。初出です。作家の朝里樹さんの『日本現代怪異事典 副読本』によると、1948年ごろ、岩手県和賀郡黒沢尻町、いまの北上市の小学校で、「三番目の花子さん」という怪異が噂されていた。",
+      "fx": "flicker"
+    },
+    {
+      "c": "mimei",
+      "bgm": "normal",
+      "t": "体育館裏の便所、奥から三番目の個室。そこで呼びかけると声がして、床の穴から白い大きな手が伸びてくる。女の子の姿はない。あるのは、声と、手だけです。",
+      "fx": "flicker,shake"
+    },
+    {
+      "c": "yomi",
+      "bgm": "normal",
+      "t": "もうその時点で「三番目」で「花子さん」なんですか。"
+    },
+    {
+      "c": "mimei",
+      "bgm": "normal",
+      "telop": "1987年",
+      "t": "そう。この話は、児童文学者の松谷みよ子さんが集めた『現代民話考』の学校の巻、1987年の本に載っている。花子さんという名がいつ付いたかは定かでないものの、昭和二十三年ごろの話として記録されたものです。",
+      "fx": "flicker"
+    },
+    {
+      "c": "mimei",
+      "bgm": "normal",
+      "scene": "ch2b",
+      "t": "名前が全国に広まったのは、1990年。民俗学者の常光徹さんが、中学校の教師として生徒から聞き取った話を『学校の怪談』として出版した。講談社KK文庫でシリーズ化され、翌年にはポプラ社も同名のシリーズを出す。",
+      "fx": ""
+    },
+    {
+      "c": "mimei",
+      "bgm": "normal",
+      "t": "子どもが怪談を投稿し、本になって学校に戻る。この往復の中で、花子さんは学校の怪談の顔になった。1990年代の第二次オカルトブームと重なり、映画、漫画、アニメに次々と登場する。",
+      "telop": "1990年代"
+    },
+    {
+      "c": "mimei",
+      "bgm": "normal",
+      "t": "『学校の怪談』と名の付く実写映画は4作作られ、テレビアニメのシリーズも生まれた。花子さんは口裂け女と並んで、その常連でした。"
+    },
+    {
+      "c": "yomi",
+      "bgm": "normal",
+      "t": "声だけだった花子さんが、絵になった、と。"
+    },
+    {
+      "c": "mimei",
+      "bgm": "normal",
+      "t": "そう。教育社会学の吉岡一志さんは、おかっぱ頭で白いシャツに赤いスカートという姿は、1990年代に児童文学や漫画、アニメを通じて固定化した、と整理している。姿は、本とテレビが後から描いた。"
+    },
+    {
+      "c": "hasu",
+      "bgm": "ominous",
+      "t": "……絵は……あとから……"
+    },
+    {
+      "c": "mimei",
+      "bgm": "normal",
+      "chapter": "古い部品：厠神と、便所の手",
+      "scene": "ch3",
+      "telop": "厠神（かわやがみ）",
+      "t": "第三面。古い部品を探します。トイレには、花子さんより前に神様がいた。厠神、かわやがみ。江戸時代から昭和の初めまで、便所の神として各地で信仰されていた。",
+      "fx": "flicker"
+    },
+    {
+      "c": "mimei",
+      "bgm": "normal",
+      "t": "赤と白の紙の人形や、花を供える地域があった。生まれた子を便所の神に挨拶させる風習もある。赤い服と白いシャツ、そして「花子」という名。厠神の供え物に由来する、という説があります。"
+    },
+    {
+      "c": "yomi",
+      "bgm": "normal",
+      "t": "赤と白と花。全部、お供えから来てるかもしれないんですか。"
+    },
+    {
+      "c": "mimei",
+      "bgm": "normal",
+      "t": "あくまで説です。ただ、便所に造花を飾る習慣が戦後も残ったのは、この名残とされる。糞尿を肥料にした時代、便所は命の終わりと始まりがつながる場所だった。民俗学では、この世とあの世の境界です。"
+    },
+    {
+      "c": "mimei",
+      "bgm": "normal",
+      "scene": "ch3b",
+      "telop": "河童の腕",
+      "t": "もう一つの部品が、便所の手。『現代民話考』では、便所にまつわる怪がいちばん多い。さらに古い層として、江戸期の河童の話がある。便所に出た河童の腕を斬り落とし、腕を返す代わりに骨接ぎの秘法を授かった医者の話です。",
+      "fx": "fog"
+    },
+    {
+      "c": "mimei",
+      "bgm": "normal",
+      "t": "床の穴から伸びる手は、河童の腕の記憶かもしれない。常光さんは、正体を隠したまま現れる「手」の奇怪さが、捉えどころのない現代の不安を象徴する、と書いている。手だけの怪は、顔を持つ前の花子さんです。"
+    },
+    {
+      "c": "hasu",
+      "bgm": "ominous",
+      "t": "……手は……だれの……",
+      "fx": "fog,red"
+    },
+    {
+      "c": "mimei",
+      "bgm": "normal",
+      "chapter": "決め手：なぜ三と、名前なのか",
+      "scene": "ch4",
+      "telop": "トイレが約3割",
+      "t": "第四面。決め手です。なぜ三階の、三番目で、三回なのか。吉岡さんの調査では、学校で怪異が起きるとされる場所は圧倒的にトイレが多く、全体の約三割を占める。",
+      "fx": "scan"
+    },
+    {
+      "c": "mimei",
+      "bgm": "normal",
+      "t": "理由は二つ。毎日必ず行く場所であること。そして、ズボンやスカートを下ろした無防備な場所であること。だからこそ、特定の棟、階、個室と、細かく条件を限定しやすい。"
+    },
+    {
+      "c": "yomi",
+      "bgm": "normal",
+      "t": "条件が細かいほど、怖くなるんですか？"
+    },
+    {
+      "c": "mimei",
+      "bgm": "normal",
+      "t": "逆です。細かいほど、安心できる。あの個室に入らなければ大丈夫。子どもは恐怖を調整して楽しめる。吉岡さんは、肝試しは試練を越えて仲間と結束する通過儀礼で、怪談はコミュニケーションの道具だと指摘する。"
+    },
+    {
+      "c": "mimei",
+      "bgm": "normal",
+      "scene": "ch4b",
+      "telop": "名前を呼ぶ",
+      "t": "では、なぜ名前を呼ぶのか。研究者の戸塚ひろみさんは、柳田国男の『妖怪談義』を引きながら、学校では絶えず名前を呼ばれ、自己確認させられる日常が、便所の化け物に名前を与えたと論じている。",
+      "fx": ""
+    },
+    {
+      "c": "mimei",
+      "bgm": "normal",
+      "t": "名前のない「何か」は、呼びかける側だった。それが呼びかけられる側になり、返事をするようになった。常光さんは、学校の妖怪騒ぎを、うっ積した負のエネルギーを放出する文化装置、と呼んでいる。"
+    },
+    {
+      "c": "mimei",
+      "bgm": "normal",
+      "t": "三回のノックと「いらっしゃいますか」。出席をとる教室の手順が、そのままトイレの儀式になった。花子さんは、学校という制度が、子どもに返した呼び声です。",
+      "fx": "flicker,pulse",
+      "telop": "文化装置"
+    },
+    {
+      "c": "hasu",
+      "bgm": "ominous",
+      "t": "……呼ばれたら……返事を……"
+    },
+    {
+      "c": "mimei",
+      "bgm": "normal",
+      "chapter": "その後：映画と、花子さん症候群",
+      "scene": "ch5",
+      "telop": "1995年7月1日",
+      "t": "第五面。その後です。1995年7月1日、松竹系で映画『トイレの花子さん』が公開。監督は松岡錠司さん。花子さんは、少女を守る存在として描かれた。",
+      "fx": "rain"
+    },
+    {
+      "c": "mimei",
+      "bgm": "normal",
+      "t": "1998年には堤幸彦監督の『新生トイレの花子さん』。こちらは学校に取り憑く恐ろしい霊です。守る霊と、襲う霊。同じ名前で正反対の映画が、三年で並んだ。"
+    },
+    {
+      "c": "yomi",
+      "bgm": "normal",
+      "t": "医学の論文にまで出てきた、って本当ですか。"
+    },
+    {
+      "c": "mimei",
+      "bgm": "normal",
+      "scene": "ch5b",
+      "telop": "花子さん症候群",
+      "t": "本当です。1997年、泌尿器科の学術誌『泌尿器科紀要』に「花子さん症候群」という症例報告が載った。学校のトイレを怖がって我慢し、排尿の障害を起こした六歳と七歳の女の子の話です。",
+      "fx": "flicker"
+    },
+    {
+      "c": "mimei",
+      "bgm": "normal",
+      "t": "論文は、トイレの怪談はほぼすべての小学校にある、と書いている。怪談が本当に子どもの体に影響した例として、名前が医学用語になった。"
+    },
+    {
+      "c": "mimei",
+      "bgm": "normal",
+      "telop": "2014年",
+      "t": "2014年には漫画『地縛少年花子くん』が始まり、花子さんは少年の幽霊になった。2020年にアニメ化。台湾でもトイレの花子さんはよく知られ、海を渡った学校の怪談として研究されている。"
+    },
+    {
+      "c": "hasu",
+      "bgm": "ominous",
+      "t": "……海の向こうでも……三番目……"
+    },
+    {
+      "c": "mimei",
+      "bgm": "normal",
+      "chapter": "まとめ：一般化できる条件",
+      "scene": "",
+      "telop": "三つの条件",
+      "t": "第六面。花子さんから取り出せる条件を三つ。一つ、場所が毎日の動線にあること。トイレは全員が必ず行く。条件を限定できるから、怖さを調整できる。",
+      "fx": ""
+    },
+    {
+      "c": "mimei",
+      "bgm": "normal",
+      "t": "二つ、古い部品があること。厠神の赤と白、便所の手、河童の腕。名前が付く前から、便所には何かがいた。"
+    },
+    {
+      "c": "mimei",
+      "bgm": "normal",
+      "t": "三つ、手順が学校の日常と同じ形をしていること。ノックして、名前を呼んで、返事を待つ。出席の手順が怪談になった。だから全国で、同じ三が揃った。"
+    },
+    {
+      "c": "yomi",
+      "bgm": "normal",
+      "t": "結局、花子さんは誰なんでしょう。"
+    },
+    {
+      "c": "mimei",
+      "bgm": "normal",
+      "t": "誰でもない、が答えです。虐待された少女でも、戦争の犠牲者でもない。1948年の白い手に学校が名前を与え、1990年の本が姿を描いた。花子さんは、子どもたちが毎日呼ばれる自分の名前の、こだまです。"
+    },
+    {
+      "c": "mimei",
+      "bgm": "ending",
+      "t": "今日の結論。花子さんは、特定の少女の霊ではない。1948年ごろの岩手で記録された、三番目の個室から白い手が出る怪に、名前と手順が後から付き、1990年の『学校の怪談』で全国共通になりました。"
+    },
+    {
+      "c": "mimei",
+      "bgm": "ending",
+      "t": "学校のトイレで三回ノックの音が聞こえたら、それはたぶん、誰かが自分の名前を確かめている音です。"
+    },
+    {
+      "c": "mimei",
+      "bgm": "ending",
+      "t": "次回は「モスマン」。1966年、アメリカ・ウェストバージニア州で目撃された翼のある男と、翌年の橋の崩落。予兆の怪談がどう作られたかを分解します。"
+    },
+    {
+      "c": "yomi",
+      "bgm": "ending",
+      "t": "……選ばれたのは、あなたです。チャンネル登録、お願いします。"
+    },
+    {
+      "c": "hasu",
+      "bgm": "ending",
+      "t": "……三回目……ノックしたの……あなた……"
+    }
+  ]
+}

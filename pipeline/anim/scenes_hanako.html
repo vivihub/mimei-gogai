@@ -1,0 +1,299 @@
+<!doctype html><html><head><meta charset="utf-8"><style>html,body{margin:0;background:#000}canvas{display:block}</style></head><body>
+<canvas id="c" width="1920" height="1080"></canvas>
+<script>
+const W=1280,H=720,L=16,FPS=30,N=L*FPS,TAU=Math.PI*2;
+const cv=document.getElementById('c'),ctx=cv.getContext('2d');
+function rng(seed){let s=seed>>>0;return()=>{s=(s*1664525+1013904223)>>>0;return s/4294967296}}
+function mk(w,h){const c=document.createElement('canvas');c.width=w;c.height=h;return c}
+const cyc=(p,k=1,ph=0)=>Math.sin(TAU*(k*p+ph));           // periodic in p
+const ease=(p,k=1,ph=0)=>(1-Math.cos(TAU*(k*p+ph)))/2;     // 0..1..0
+// ---- noise frames (8-frame cycle) ----
+const NOISE=[];(()=>{const r=rng(7);for(let i=0;i<8;i++){const c=mk(320,180),x=c.getContext('2d'),d=x.createImageData(320,180);
+ for(let j=0;j<d.data.length;j+=4){const v=r()*255|0;d.data[j]=d.data[j+1]=d.data[j+2]=v;d.data[j+3]=255}x.putImageData(d,0,0);NOISE.push(c)}})();
+function grain(c,f,a){c.save();c.globalAlpha=a*0.6;c.globalCompositeOperation='overlay';c.imageSmoothingEnabled=false;c.drawImage(NOISE[f%8],0,0,W,H);c.restore()}
+function vignette(c,a=0.75,col='0,0,0'){const g=c.createRadialGradient(W/2,H/2,H*0.25,W/2,H/2,H*0.85);g.addColorStop(0,`rgba(${col},0)`);g.addColorStop(1,`rgba(${col},${a})`);c.fillStyle=g;c.fillRect(0,0,W,H)}
+function glow(c,x,y,r,col,a){const g=c.createRadialGradient(x,y,0,x,y,r);g.addColorStop(0,`rgba(${col},${a})`);g.addColorStop(1,`rgba(${col},0)`);c.save();c.globalCompositeOperation='lighter';c.fillStyle=g;c.fillRect(x-r,y-r,2*r,2*r);c.restore()}
+function rr(c,x,y,w,h,r){c.beginPath();c.roundRect(x,y,w,h,r)}
+function flick(f,seed,lo=0.6){const r=rng(seed+ (f%N)*131);const v=r();return v<0.08?lo:(v<0.2?0.85:1)}
+function dust(c,p,n,seed,col,box=[0,0,W,H]){const r=rng(seed);c.save();c.globalCompositeOperation='lighter';for(let i=0;i<n;i++){const x0=r(),y0=r(),vx=(Math.floor(r()*3)-1),vy=-(1+Math.floor(r()*2)),s=1+r()*2.2,a=0.15+r()*0.45;
+ let x=((x0+vx*p+0.03*Math.sin(TAU*(2*p+r())))%1+1)%1,y=((y0+vy*p)%1+1)%1;c.fillStyle=`rgba(${col},${a})`;c.beginPath();c.arc(box[0]+x*box[2],box[1]+y*box[3],s,0,TAU);c.fill()}c.restore()}
+
+// ================= TAMAM SHUD (2026-11-17): 1948 press-photo / newsprint halftone texture =================
+
+// ================= HANAKO (2026-11-18): faded 8mm school-film texture =================
+const S={};
+function stars(seed,n,p,box,dx=0){const r=rng(seed);for(let i=0;i<n;i++){const x=box[0]+((r()*box[2]+dx)%box[2]+box[2])%box[2],y=box[1]+r()*box[3],tw=.4+.6*Math.abs(cyc(p,2+(i%3),r()));ctx.fillStyle=`rgba(230,235,255,${.55*tw})`;ctx.fillRect(x,y,2,2)}}
+// ---- texture: warm faded tint, vertical scratches, light leak, frame flicker (all periodic in f) ----
+function film(f,p,a=1){ctx.save();ctx.setTransform(1.5*SC,0,0,1.5*SC,1.5*OX,1.5*OY);
+  ctx.globalCompositeOperation='overlay';ctx.fillStyle=`rgba(205,175,120,${.10*a})`;ctx.fillRect(0,0,W,H);
+  ctx.globalCompositeOperation='source-over';const r=rng(500+Math.floor(f/2)*7);for(let i=0;i<3;i++){const x=r()*W,al=.05+r()*.14;ctx.fillStyle=r()<.5?`rgba(255,245,225,${al})`:`rgba(20,10,5,${al})`;ctx.fillRect(x,0,1+r()*1.2,H)}
+  const leak=Math.max(0,ease(p,1,.25)-.55)/.45;if(leak>0){const g=ctx.createLinearGradient(0,0,260,0);g.addColorStop(0,`rgba(255,120,40,${.35*leak})`);g.addColorStop(1,'rgba(255,120,40,0)');ctx.globalCompositeOperation='lighter';ctx.fillStyle=g;ctx.fillRect(0,0,260,H)}
+  ctx.globalCompositeOperation='source-over';ctx.fillStyle=`rgba(255,240,210,${.05*(1-flick(f,77,0.2))})`;ctx.fillRect(0,0,W,H);
+  const r2=rng(900+Math.floor(f/3));for(let i=0;i<6;i++){ctx.fillStyle=`rgba(10,8,6,${.3+r2()*.4})`;ctx.beginPath();ctx.arc(r2()*W,r2()*H,.8+r2()*1.6,0,TAU);ctx.fill()}
+  ctx.restore()}
+function finish(f,p,vig=0.65,gr=0.25){film(f,p);grain(ctx,f,gr);vignette(ctx,vig)}
+// tiles: horizontal rows of grout lines
+function tiles(x0,y0,x1,y1,col,gcol,tw=46,th=46){ctx.fillStyle=col;ctx.fillRect(x0,y0,x1-x0,y1-y0);ctx.strokeStyle=gcol;ctx.lineWidth=1;for(let y=y0;y<y1;y+=th){ctx.beginPath();ctx.moveTo(x0,y);ctx.lineTo(x1,y);ctx.stroke()}for(let x=x0;x<x1;x+=tw){ctx.beginPath();ctx.moveTo(x,y0);ctx.lineTo(x,y1);ctx.stroke()}}
+// a flat stall door (front view). open: 0..1 swings the free edge toward the viewer (drawn as a skewed quad)
+function door(x,y,w,h,open,col,dark,knob=true){const o=open*w*.55;ctx.fillStyle=dark;ctx.fillRect(x,y,w,h);                       // dark opening behind
+  ctx.fillStyle=col;ctx.beginPath();ctx.moveTo(x,y);ctx.lineTo(x+w-o,y+open*14);ctx.lineTo(x+w-o,y+h-open*14);ctx.lineTo(x,y+h);ctx.closePath();ctx.fill();
+  ctx.strokeStyle='rgba(0,0,0,.35)';ctx.lineWidth=2;ctx.stroke();
+  if(knob){ctx.fillStyle='#d8d0b8';ctx.beginPath();ctx.arc(x+w-o-18,y+h*.5,4,0,TAU);ctx.fill()}}
+// number plate on a door
+function plate(x,y,n){ctx.fillStyle='#e8e2d0';ctx.fillRect(x-14,y-11,28,22);ctx.fillStyle='#2a2420';ctx.font='bold 18px sans-serif';ctx.textAlign='center';ctx.textBaseline='middle';ctx.fillText(String(n),x,y+1);ctx.textAlign='start';ctx.textBaseline='alphabetic'}
+// ripples: concentric ellipses expanding from (x,y), k rings per loop
+function ripples(x,y,rx,ry,p,k,col,n=3){for(let i=0;i<n;i++){const q=((p*k+i/n)%1);const a=(1-q)*.7;ctx.strokeStyle=`rgba(${col},${a})`;ctx.lineWidth=1.5;ctx.beginPath();ctx.ellipse(x,y,rx*(.1+q),ry*(.1+q),0,0,TAU);ctx.stroke()}}
+function snow(p,n,seed,box,k=2){const r=rng(seed);for(let i=0;i<n;i++){const x0=r(),y0=r(),s=1+r()*2,sw=r();const y=((y0+p*k*(.5+s*.25))%1),x=((x0+.03*Math.sin(TAU*(2*p+sw)))%1+1)%1;ctx.fillStyle=`rgba(240,240,250,${.5+.4*r()})`;ctx.beginPath();ctx.arc(box[0]+x*box[2],box[1]+y*box[3],s,0,TAU);ctx.fill()}}
+function candle(x,y,f,p,h=26,s=1){const fl=flick(f,x|0,0.7)*(.85+.15*cyc(p,8,x));ctx.fillStyle='#e9dcc0';ctx.fillRect(x-5*s,y,10*s,h*s);const fy=y-14*s*fl;ctx.fillStyle='rgba(255,200,90,.95)';ctx.beginPath();ctx.moveTo(x-5*s,y+2);ctx.quadraticCurveTo(x-6*s,fy+8*s,x+1.5*s*cyc(p,16,x),fy);ctx.quadraticCurveTo(x+6*s,fy+8*s,x+5*s,y+2);ctx.fill();ctx.fillStyle='rgba(255,250,220,.9)';ctx.beginPath();ctx.ellipse(x,y-4*s,2.5*s,5*s,0,0,TAU);ctx.fill();return fl}
+
+// ---------- hook: night lavatory corridor, three stall doors, the third ajar, swinging bulb, dripping sink ----------
+const P=(xw,yw,z)=>[640+xw/z,340+yw/z];
+S.hook=(p,f)=>{const z=1+0.07*ease(p);ctx.save();ctx.translate(820,330);ctx.scale(z,z);ctx.translate(-820,-330);
+  ctx.fillStyle='#07080c';ctx.fillRect(-200,-200,W+400,H+400);
+  const bx=640+36*cyc(p,2),by=150;const la=flick(f,13,0.45);         // swinging bulb
+  // floor (tiles in perspective) and ceiling
+  for(let i=0;i<14;i++){const z0=1+i*.5,z1=1+(i+1)*.5;const [xa,ya]=P(-600,300,z0),[xb,yb]=P(600,300,z0),[xc,yc]=P(600,300,z1),[xd,yd]=P(-600,300,z1);const sh=.55/z0;ctx.fillStyle=`rgb(${30+40*sh*la|0},${34+40*sh*la|0},${40+42*sh*la|0})`;ctx.beginPath();ctx.moveTo(xa,ya);ctx.lineTo(xb,yb);ctx.lineTo(xc,yc);ctx.lineTo(xd,yd);ctx.fill();ctx.strokeStyle='rgba(0,0,0,.35)';ctx.lineWidth=1;ctx.stroke()}
+  {const [xa,ya]=P(-600,-300,1),[xb,yb]=P(600,-300,1),[xc,yc]=P(600,-300,8),[xd,yd]=P(-600,-300,8);let g=ctx.createLinearGradient(0,ya,0,yc);g.addColorStop(0,'#15161c');g.addColorStop(1,'#07080b');ctx.fillStyle=g;ctx.beginPath();ctx.moveTo(xa,ya);ctx.lineTo(xb,yb);ctx.lineTo(xc,yc);ctx.lineTo(xd,yd);ctx.fill()}
+  // left wall with tiles, a high frosted window (moonlight) and a sink
+  {const [xa,ya]=P(-600,-300,1),[xb,yb]=P(-600,300,1),[xc,yc]=P(-600,300,8),[xd,yd]=P(-600,-300,8);ctx.fillStyle='#1a1d26';ctx.beginPath();ctx.moveTo(xa,ya);ctx.lineTo(xb,yb);ctx.lineTo(xc,yc);ctx.lineTo(xd,yd);ctx.fill();
+    ctx.strokeStyle='rgba(0,0,0,.4)';for(let i=1;i<9;i++){const [x0,y0]=P(-600,-300+i*66,1),[x1,y1]=P(-600,-300+i*66,8);ctx.beginPath();ctx.moveTo(x0,y0);ctx.lineTo(x1,y1);ctx.stroke()}
+    const [wx0,wy0]=P(-600,-280,1.6),[wx1,wy1]=P(-600,-280,2.4),[wx2,wy2]=P(-600,-130,2.4),[wx3,wy3]=P(-600,-130,1.6);ctx.fillStyle=`rgba(150,175,215,${.75+.1*cyc(p,1)})`;ctx.beginPath();ctx.moveTo(wx0,wy0);ctx.lineTo(wx1,wy1);ctx.lineTo(wx2,wy2);ctx.lineTo(wx3,wy3);ctx.fill();glow(ctx,(wx0+wx2)/2,(wy0+wy2)/2,260,'150,175,220',.25);
+    // moonlight slab on the floor
+    ctx.save();ctx.globalCompositeOperation='lighter';const [m0,n0]=P(-600,300,1.6),[m1,n1]=P(-600,300,2.4),[m2,n2]=P(-150,300,2.9),[m3,n3]=P(-150,300,1.9);ctx.fillStyle='rgba(120,150,210,.12)';ctx.beginPath();ctx.moveTo(m0,n0);ctx.lineTo(m1,n1);ctx.lineTo(m2,n2);ctx.lineTo(m3,n3);ctx.fill();ctx.restore();
+    // sink basin with ripples from the drip
+    const [sx,sy]=P(-520,110,1.35);ctx.fillStyle='#c9c6bd';ctx.beginPath();ctx.ellipse(sx,sy,78,22,0,0,TAU);ctx.fill();ctx.fillStyle='#8f949c';ctx.beginPath();ctx.ellipse(sx,sy+2,64,15,0,0,TAU);ctx.fill();ripples(sx,sy+2,60,14,p,4,'220,230,240',3);
+    ctx.fillStyle='#9a9ca4';ctx.fillRect(sx-4,sy-70,8,50);ctx.fillRect(sx-4,sy-70,30,6);const dq=(p*4)%1;if(dq<.5){ctx.fillStyle='rgba(210,225,245,.9)';ctx.beginPath();ctx.ellipse(sx+24,sy-60+dq*2*54,2.2,4,0,0,TAU);ctx.fill()}}
+  // right wall and three doors
+  {const [xa,ya]=P(600,-300,1),[xb,yb]=P(600,300,1),[xc,yc]=P(600,300,8),[xd,yd]=P(600,-300,8);ctx.fillStyle='#232028';ctx.beginPath();ctx.moveTo(xa,ya);ctx.lineTo(xb,yb);ctx.lineTo(xc,yc);ctx.lineTo(xd,yd);ctx.fill();
+    const zs=[[1.15,1.95],[2.05,2.85],[2.95,3.75]];
+    zs.forEach(([z0,z1],i)=>{const lit=Math.max(.25,1-Math.abs((640+600/((z0+z1)/2))-bx)/900)*la;
+      const [a0,a1]=P(600,-210,z0),[b0,b1]=P(600,-210,z1),[c0,c1]=P(600,290,z1),[d0,d1]=P(600,290,z0);
+      ctx.fillStyle='#050406';ctx.beginPath();ctx.moveTo(a0,a1);ctx.lineTo(b0,b1);ctx.lineTo(c0,c1);ctx.lineTo(d0,d1);ctx.fill();
+      let open=0;if(i===0){const kn=[60,74,88,300,314,328].some(k=>Math.abs(f-k)<4)?1:0;open=.2+.04*cyc(p,3)+.07*kn}
+      const xw=600-open*170,zz0=z0+open*.1;const [e0,e1]=P(xw,-210,zz0),[h0,h1]=P(xw,290,zz0);
+      const col=`rgb(${(110+70*lit)|0},${(96+60*lit)|0},${(70+45*lit)|0})`;ctx.fillStyle=col;ctx.beginPath();ctx.moveTo(e0,e1);ctx.lineTo(b0,b1);ctx.lineTo(c0,c1);ctx.lineTo(h0,h1);ctx.fill();ctx.strokeStyle='rgba(0,0,0,.5)';ctx.lineWidth=2;ctx.stroke();
+      const [k0,k1]=P(xw-8,40,zz0+.1);ctx.fillStyle='#d9d2bc';ctx.beginPath();ctx.arc(k0,k1,3.2,0,TAU);ctx.fill();
+      if(i===0){const [g0,g1]=P(600-20,60,z0+.4);glow(ctx,g0,g1,90,'120,150,200',.18*(.6+.4*cyc(p,4)))}
+      const [t0,t1]=P(xw-10,-180,zz0+.08);ctx.fillStyle='#e8e2d0';ctx.fillRect(t0-9,t1-7,18,14);ctx.fillStyle='#2a2420';ctx.font='bold 12px sans-serif';ctx.textAlign='center';ctx.fillText(String(3-i),t0,t1+4);ctx.textAlign='start'})}
+  // the bulb: cord, bulb, glow, pool on the floor
+  ctx.strokeStyle='#2a2a30';ctx.lineWidth=2;ctx.beginPath();ctx.moveTo(640,40);ctx.lineTo(bx,by-18);ctx.stroke();ctx.fillStyle=`rgba(255,225,160,${.95*la})`;ctx.beginPath();ctx.arc(bx,by,11,0,TAU);ctx.fill();glow(ctx,bx,by,380,'255,210,140',.55*la);glow(ctx,bx+30,520,420,'255,200,130',.12*la);
+  ctx.restore();dust(ctx,p,22,5,'200,195,180');finish(f,p,.7)};
+
+// ---------- ch1: the third-floor girls' lavatory at dusk, three doors front-on, orange frosted windows ----------
+S.ch1=(p,f)=>{const pan=-26+52*ease(p);ctx.save();ctx.translate(pan,0);
+  let g=ctx.createLinearGradient(0,0,0,H);g.addColorStop(0,'#2a2220');g.addColorStop(1,'#1a1512');ctx.fillStyle=g;ctx.fillRect(-100,0,W+200,H);
+  tiles(-100,0,W+200,470,'#5a5248','rgba(0,0,0,.3)',60,60);tiles(-100,470,W+200,H,'#3a3632','rgba(0,0,0,.35)',70,34);
+  // frosted windows with dusk light
+  for(let i=0;i<3;i++){const x=180+i*360;ctx.fillStyle=`rgba(255,150,70,${.85+.08*cyc(p,1,i*.3)})`;ctx.fillRect(x,52,280,90);ctx.strokeStyle='#2a2420';ctx.lineWidth=5;ctx.strokeRect(x,52,280,90);ctx.beginPath();ctx.moveTo(x+140,52);ctx.lineTo(x+140,142);ctx.stroke();glow(ctx,x+140,100,320,'255,140,60',.22)}
+  // light slabs falling through the room (parallelograms), slowly shifting
+  ctx.save();ctx.globalCompositeOperation='lighter';for(let i=0;i<3;i++){const x=180+i*360,sh=40*cyc(p,1,i*.3);const lg=ctx.createLinearGradient(0,142,0,560);lg.addColorStop(0,'rgba(255,140,60,.16)');lg.addColorStop(1,'rgba(255,140,60,0)');ctx.fillStyle=lg;ctx.beginPath();ctx.moveTo(x,142);ctx.lineTo(x+280,142);ctx.lineTo(x+330+sh,560);ctx.lineTo(x-20+sh,560);ctx.fill()}ctx.restore();
+  // three doors
+  for(let i=0;i<3;i++){const x=200+i*300;const op=i===2?(.06+.05*cyc(p,2)):0;door(x,190,240,290,op,'#9a7c58','#0b0a0c');plate(x+120,214,i+1)}
+  // partition tops
+  ctx.fillStyle='#8a6e4e';for(let i=0;i<4;i++){ctx.fillRect(190+i*300,180,12,300)}
+  // the mirror and taps on the left wall
+  ctx.fillStyle='#8f98a8';ctx.fillRect(20,170,130,120);ctx.strokeStyle='#2a2420';ctx.lineWidth=4;ctx.strokeRect(20,170,130,120);ctx.fillStyle='rgba(255,170,90,.25)';ctx.fillRect(28,178,114,104);
+  ctx.fillStyle='#cfcac0';ctx.beginPath();ctx.ellipse(85,330,70,18,0,0,TAU);ctx.fill();ctx.fillStyle='#8f949c';ctx.beginPath();ctx.ellipse(85,332,56,12,0,0,TAU);ctx.fill();ripples(85,332,52,11,p,4,'230,235,240',3);
+  ctx.fillStyle='#a0a4ac';ctx.fillRect(81,262,8,50);ctx.fillRect(81,262,28,6);const dq=(p*4)%1;if(dq<.5){ctx.fillStyle='rgba(220,230,245,.9)';ctx.beginPath();ctx.ellipse(107,272+dq*2*52,2.2,4,0,0,TAU);ctx.fill()}
+  ctx.restore();dust(ctx,p,40,9,'255,200,140',[150,140,980,380]);finish(f,p,.6)};
+
+// ---------- ch1b: chalk map of Japan on a blackboard; pins light up one by one ----------
+const JP={hok:[[860,60],[930,50],[985,95],[965,160],[905,190],[850,170],[828,115]],
+  hon:[[826,195],[872,225],[862,290],[820,330],[760,380],[700,398],[640,418],[560,440],[470,468],[420,470],[400,440],[450,418],[520,398],[590,378],[650,338],[700,298],[760,268],[792,230]],
+  shi:[[560,470],[632,458],[642,488],[582,505],[540,495]],kyu:[[430,480],[480,490],[492,540],[462,588],[420,578],[400,520]]};
+const PINS=[['岩手',800,262],['山形',762,302],['横浜',692,392],['岐阜',624,382],['大阪',592,424],['兵庫',572,408],['島根',472,432]];
+S.ch1b=(p,f)=>{ctx.fillStyle='#1d2a22';ctx.fillRect(0,0,W,H);const r=rng(41);for(let i=0;i<300;i++){ctx.fillStyle=`rgba(255,255,255,${.02+r()*.04})`;ctx.fillRect(r()*W,r()*H,2+r()*6,1)}   // chalk smudges
+  ctx.fillStyle='#6b4a2a';ctx.fillRect(0,0,W,22);ctx.fillRect(0,H-70,W,70);                                      // frame & chalk tray
+  const bx=640+26*cyc(p,2);const la=flick(f,23,0.6);ctx.strokeStyle='#2a2a30';ctx.lineWidth=2;ctx.beginPath();ctx.moveTo(640,0);ctx.lineTo(bx,64);ctx.stroke();ctx.fillStyle=`rgba(255,230,170,${.95*la})`;ctx.beginPath();ctx.arc(bx,74,10,0,TAU);ctx.fill();glow(ctx,bx,74,420,'255,220,150',.4*la);
+  ctx.save();ctx.translate(-260,-120);ctx.scale(1.45,1.45);ctx.translate(0,-10);
+  ctx.strokeStyle='rgba(235,235,225,.85)';ctx.lineWidth=3;ctx.lineJoin='round';ctx.setLineDash([9,5]);for(const k in JP){const q=JP[k];ctx.beginPath();q.forEach(([x,y],i)=>i?ctx.lineTo(x,y):ctx.moveTo(x,y));ctx.closePath();ctx.stroke();ctx.fillStyle='rgba(235,235,225,.07)';ctx.fill()}ctx.setLineDash([]);
+  // chalk line from Iwate to each pin, drawn progressively (ease: draws then erases → seamless)
+  const prog=ease(p,1);ctx.strokeStyle='rgba(255,230,160,.6)';ctx.lineWidth=2;PINS.slice(1).forEach(([n,x,y],i)=>{const t=Math.max(0,Math.min(1,(prog-i*.09)*1.8));if(t<=0)return;const [x0,y0]=[PINS[0][1],PINS[0][2]];ctx.beginPath();ctx.moveTo(x0,y0);ctx.lineTo(x0+(x-x0)*t,y0+(y-y0)*t);ctx.stroke()});
+  ctx.font='bold 20px "Noto Sans CJK JP","Noto Sans CJK SC",sans-serif';
+  PINS.forEach(([n,x,y],i)=>{const q=((p*1-i/PINS.length)%1+1)%1;const on=q<.45?Math.sin(Math.PI*q/.45):0;         // each pin lights for 45% of the loop, staggered
+    ctx.fillStyle=`rgba(255,200,120,${.35+.65*on})`;ctx.beginPath();ctx.arc(x,y,5+3*on,0,TAU);ctx.fill();if(on>0)glow(ctx,x,y,70,'255,190,100',.6*on);
+    ctx.fillStyle=`rgba(240,236,220,${.55+.45*on})`;ctx.fillText(n,x+12,y-8)});
+  ctx.restore();ctx.font='bold 34px "Noto Sans CJK JP","Noto Sans CJK SC",sans-serif';ctx.fillStyle='rgba(240,236,220,.85)';ctx.fillText('三番目の花子さん',70,120);ctx.font='22px "Noto Sans CJK JP","Noto Sans CJK SC",sans-serif';ctx.fillText('1948年ごろ 岩手県黒沢尻町',70,158);dust(ctx,p,16,21,'240,240,230');finish(f,p,.55)};
+
+// ---------- ch2: 1948, a wooden latrine behind the gymnasium in Iwate; snow outside, a lantern, the pale floor hole ----------
+S.ch2=(p,f)=>{const z=1+0.06*ease(p);ctx.save();ctx.translate(760,330);ctx.scale(z,z);ctx.translate(-760,-330);
+  let g=ctx.createLinearGradient(0,0,0,H);g.addColorStop(0,'#1a130c');g.addColorStop(1,'#0c0906');ctx.fillStyle=g;ctx.fillRect(-100,-100,W+200,H+200);
+  // plank walls
+  for(let y=0;y<H;y+=44){ctx.fillStyle=`rgb(${48+(y/44%2)*8},${36+(y/44%2)*6},${24})`;ctx.fillRect(-100,y,W+200,42)}
+  const r=rng(61);for(let i=0;i<60;i++){ctx.fillStyle='rgba(0,0,0,.25)';ctx.fillRect(r()*W,r()*H,20+r()*120,1)}
+  // small window with falling snow and a blue night outside
+  ctx.fillStyle='#0f1a2c';ctx.fillRect(110,80,190,150);ctx.save();ctx.beginPath();ctx.rect(110,80,190,150);ctx.clip();glow(ctx,205,120,180,'120,150,210',.25);snow(p,70,62,[110,80,190,150],2);ctx.restore();ctx.strokeStyle='#2a2016';ctx.lineWidth=8;ctx.strokeRect(110,80,190,150);ctx.beginPath();ctx.moveTo(205,80);ctx.lineTo(205,230);ctx.moveTo(110,155);ctx.lineTo(300,155);ctx.stroke();
+  // three dark wooden doors; the third open on the floor hole
+  for(let i=0;i<3;i++){const x=430+i*270;ctx.fillStyle='#050403';ctx.fillRect(x,150,220,330);if(i<2){door(x,150,220,330,0,'#4a3822','#050403',false);ctx.fillStyle='#2a2016';ctx.fillRect(x+8,150,204,8)}else{door(x,150,220,330,.75,'#4a3822','#050403',false);
+      // inside: the square floor opening with a pale breathing glow
+      const br=.5+.5*ease(p,2);ctx.fillStyle='#1a1510';ctx.fillRect(x+40,360,150,90);ctx.fillStyle='#020202';ctx.fillRect(x+70,392,90,44);glow(ctx,x+115,414,110,'200,215,230',.55*br);ctx.fillStyle=`rgba(210,225,235,${.35*br})`;ctx.fillRect(x+70,392,90,44)}
+    ctx.fillStyle='#2a2016';ctx.fillRect(x-14,140,14,350)}
+  ctx.fillStyle='#2a2016';ctx.fillRect(1226,140,14,350);
+  // floor boards
+  ctx.fillStyle='#2b2117';ctx.fillRect(-100,480,W+200,300);ctx.strokeStyle='rgba(0,0,0,.4)';for(let x=-60;x<W+100;x+=90){ctx.beginPath();ctx.moveTo(x,480);ctx.lineTo(x-30,H+100);ctx.stroke()}
+  // candle lantern on a post, left
+  ctx.fillStyle='#2a2016';ctx.fillRect(330,250,16,260);ctx.fillStyle='#3a2a18';ctx.fillRect(300,246,76,10);ctx.fillStyle='rgba(255,220,150,.12)';ctx.fillRect(318,262,40,60);const fl=candle(338,296,f,p,22,.9);glow(ctx,338,290,330,'255,190,100',.5*fl);glow(ctx,338,290,90,'255,220,150',.6*fl);
+  ctx.restore();dust(ctx,p,14,8,'240,230,200');finish(f,p,.68)};
+
+// ---------- ch2b: 1990 classroom after school; a book's pages flip by themselves, curtains sway ----------
+S.ch2b=(p,f)=>{let g=ctx.createLinearGradient(0,0,0,H);g.addColorStop(0,'#3a2e22');g.addColorStop(1,'#1e1812');ctx.fillStyle=g;ctx.fillRect(0,0,W,H);
+  // back wall & chalkboard with scribbled threes
+  ctx.fillStyle='#4a4034';ctx.fillRect(0,0,W,330);ctx.fillStyle='#223328';ctx.fillRect(250,60,620,230);ctx.strokeStyle='#5a4630';ctx.lineWidth=8;ctx.strokeRect(250,60,620,230);
+  ctx.fillStyle='rgba(240,235,220,.75)';ctx.font='bold 44px "Noto Sans CJK JP",sans-serif';const rr3=rng(71);for(let i=0;i<9;i++){const x=290+rr3()*540,y=120+rr3()*150;ctx.save();ctx.translate(x,y);ctx.rotate((rr3()-.5)*.5);ctx.globalAlpha=.35+.5*rr3();ctx.fillText('3',0,0);ctx.restore()}
+  ctx.font='bold 26px "Noto Sans CJK JP",sans-serif';ctx.fillStyle='rgba(240,235,220,.7)';ctx.fillText('学校の怪談',290,100);
+  // windows on the right with afternoon light and swaying curtains
+  ctx.fillStyle='#f0b060';ctx.fillRect(940,40,300,270);ctx.strokeStyle='#2a2420';ctx.lineWidth=6;ctx.strokeRect(940,40,300,270);ctx.beginPath();ctx.moveTo(1090,40);ctx.lineTo(1090,310);ctx.stroke();glow(ctx,1090,170,420,'255,170,80',.3);
+  for(let c=0;c<2;c++){const x0=c?1150:940;ctx.fillStyle='rgba(235,225,205,.85)';ctx.beginPath();ctx.moveTo(x0,36);for(let y=36;y<=320;y+=12){const w=70+10*Math.sin(y/40+TAU*(2*p+c*.5))+8*cyc(p,3,c*.2);ctx.lineTo(x0+(c?-w:w)*(1-.0*y),y)}ctx.lineTo(x0,320);ctx.fill()}
+  ctx.save();ctx.globalCompositeOperation='lighter';const lg=ctx.createLinearGradient(940,0,200,0);lg.addColorStop(0,'rgba(255,170,80,.22)');lg.addColorStop(1,'rgba(255,170,80,0)');ctx.fillStyle=lg;ctx.beginPath();ctx.moveTo(940,60);ctx.lineTo(940,310);ctx.lineTo(200,600);ctx.lineTo(200,420);ctx.fill();ctx.restore();
+  // desks (two rows) with paperbacks
+  for(let r2=0;r2<2;r2++)for(let c=0;c<4;c++){const x=120+c*290+r2*60,y=350+r2*120,w=200-r2*20,h=28;ctx.fillStyle='#8a6a44';ctx.fillRect(x,y,w,h);ctx.fillStyle='#4a3a28';ctx.fillRect(x+10,y+h,8,70);ctx.fillRect(x+w-18,y+h,8,70);
+    if((r2+c)%2){ctx.fillStyle=['#8a2a2a','#2a4a8a','#c0a040'][(c+r2)%3];ctx.fillRect(x+40,y-22,70,22);ctx.fillStyle='#e8e0c8';ctx.fillRect(x+42,y-18,66,14)}}
+  // the open book on the front-left desk, page flipping (8 flips per loop)
+  {const x=160,y=326;ctx.fillStyle='#ece4cc';ctx.fillRect(x,y-6,120,56);ctx.fillRect(x+124,y-6,120,56);ctx.fillStyle='rgba(0,0,0,.08)';for(let i=0;i<5;i++)ctx.fillRect(x+10,y+4+i*9,100,2);for(let i=0;i<5;i++)ctx.fillRect(x+134,y+4+i*9,100,2);
+    const q=(p*8)%1;const ang=q*Math.PI;const px=x+122-Math.cos(ang)*120;const lift=Math.sin(ang)*40;ctx.fillStyle='#f4ecd6';ctx.beginPath();ctx.moveTo(x+122,y-6);ctx.quadraticCurveTo((x+122+px)/2,y-6-lift,px,y-6-lift*.3);ctx.lineTo(px,y+50-lift*.3);ctx.quadraticCurveTo((x+122+px)/2,y+50-lift,x+122,y+50);ctx.fill();ctx.strokeStyle='rgba(0,0,0,.25)';ctx.lineWidth=1;ctx.stroke()}
+  // floor
+  ctx.fillStyle='#2e2418';ctx.fillRect(0,500,W,H-500);ctx.strokeStyle='rgba(0,0,0,.3)';for(let x=0;x<W;x+=80){ctx.beginPath();ctx.moveTo(x,500);ctx.lineTo(x-40,H);ctx.stroke()}
+  dust(ctx,p,40,12,'255,210,150',[250,60,900,420]);finish(f,p,.6)};
+
+// ---------- ch3: an Edo-era outhouse at night; shelf shrine with red & white paper dolls, flowers, a candle, moths ----------
+function paperDoll(x,y,col){ctx.fillStyle=col;ctx.beginPath();ctx.moveTo(x,y-26);ctx.lineTo(x+22,y+22);ctx.lineTo(x-22,y+22);ctx.closePath();ctx.fill();ctx.fillStyle='#f2e6cc';ctx.beginPath();ctx.arc(x,y-30,9,0,TAU);ctx.fill();ctx.fillStyle='#1a1410';ctx.beginPath();ctx.arc(x,y-33,9,Math.PI,TAU);ctx.fill()}
+S.ch3=(p,f)=>{const z=1+0.05*ease(p);ctx.save();ctx.translate(560,300);ctx.scale(z,z);ctx.translate(-560,-300);
+  let g=ctx.createLinearGradient(0,0,0,H);g.addColorStop(0,'#17120c');g.addColorStop(1,'#0a0705');ctx.fillStyle=g;ctx.fillRect(-100,-100,W+200,H+200);
+  for(let x=-100;x<W+100;x+=52){ctx.fillStyle=`rgb(${44+(x/52%2)*6},${32},${20})`;ctx.fillRect(x,-100,50,H+200)}   // vertical planks
+  // slat window with the moon drifting behind
+  ctx.fillStyle='#0b1220';ctx.fillRect(860,70,260,200);const mx=930+90*ease(p);ctx.fillStyle='#e9e6d0';ctx.beginPath();ctx.arc(mx,150,30,0,TAU);ctx.fill();glow(ctx,mx,150,150,'200,210,230',.35);for(let i=0;i<7;i++){ctx.fillStyle='#2a1e12';ctx.fillRect(860+i*38,70,14,200)}ctx.strokeStyle='#2a1e12';ctx.lineWidth=10;ctx.strokeRect(860,70,260,200);
+  // the shelf shrine
+  const fl=flick(f,33,0.65)*(.9+.1*cyc(p,8));
+  ctx.fillStyle='#5a4228';ctx.fillRect(200,250,420,14);ctx.fillRect(200,150,14,114);ctx.fillRect(606,150,14,114);ctx.fillStyle='#3a2a18';ctx.fillRect(200,140,420,14);
+  ctx.fillStyle='#8a7050';ctx.fillRect(300,170,150,80);ctx.fillStyle='#1a1208';ctx.fillRect(312,180,126,62);                       // small box shrine
+  // shadows of the dolls on the back wall (sway with the flame)
+  ctx.fillStyle='rgba(0,0,0,.35)';const sdx=10*cyc(p,8)*fl;paperDoll(347+sdx,218,'rgba(0,0,0,.35)');paperDoll(403+sdx,218,'rgba(0,0,0,.35)');
+  paperDoll(345,214,'#c23a2a');paperDoll(405,214,'#efe8d8');
+  // offered flowers in a bamboo vase
+  ctx.fillStyle='#7a8a4a';ctx.fillRect(500,200,26,52);ctx.strokeStyle='#4a6a2a';ctx.lineWidth=3;for(let i=0;i<4;i++){ctx.beginPath();ctx.moveTo(513,204);ctx.quadraticCurveTo(513+(i-1.5)*14,180,513+(i-1.5)*24+3*cyc(p,2,i),160);ctx.stroke()}for(let i=0;i<4;i++){ctx.fillStyle=['#e24a4a','#f0f0e0','#f0c040','#e24a4a'][i];ctx.beginPath();ctx.arc(513+(i-1.5)*24+3*cyc(p,2,i),158,8,0,TAU);ctx.fill()}
+  // candle on the shelf, left
+  candle(250,200,f,p,40,1.1);glow(ctx,250,190,360,'255,180,90',.5*fl);glow(ctx,250,190,110,'255,220,150',.6*fl);
+  // moths circling the flame (integer orbits)
+  for(let i=0;i<3;i++){const a=TAU*(p*(3+i)+i*.33),rx=40+i*18,ry=22+i*10;const x=250+rx*Math.cos(a),y=176+ry*Math.sin(a);ctx.fillStyle='rgba(230,215,180,.8)';const w=4*Math.sin(TAU*p*(40+i*8));ctx.beginPath();ctx.ellipse(x,y,5,2+Math.abs(w),a,0,TAU);ctx.fill()}
+  // floor
+  ctx.fillStyle='#1e160e';ctx.fillRect(-100,470,W+200,300);ctx.strokeStyle='rgba(0,0,0,.4)';for(let x=-60;x<W+100;x+=100){ctx.beginPath();ctx.moveTo(x,470);ctx.lineTo(x-40,H+100);ctx.stroke()}
+  ctx.restore();dust(ctx,p,16,14,'240,220,180');finish(f,p,.7)};
+
+// ---------- ch3b: night river under a wooden bridge; ripples spread; a lantern flickers; a dark bump in the water ----------
+S.ch3b=(p,f)=>{let g=ctx.createLinearGradient(0,0,0,H);g.addColorStop(0,'#070a16');g.addColorStop(.5,'#101a2c');g.addColorStop(1,'#0a1018');ctx.fillStyle=g;ctx.fillRect(0,0,W,H);
+  stars(17,60,p,[0,0,W,200]);ctx.fillStyle='#e9e6d0';ctx.beginPath();ctx.arc(1040,110,34,0,TAU);ctx.fill();glow(ctx,1040,110,220,'200,210,230',.4);
+  // far bank & reeds
+  ctx.fillStyle='#0b1018';ctx.fillRect(0,250,W,60);ctx.strokeStyle='#1c2a1c';ctx.lineWidth=3;for(let i=0;i<60;i++){const x=i*22+6;const sw=8*cyc(p,2,i*.07);ctx.beginPath();ctx.moveTo(x,310);ctx.quadraticCurveTo(x+sw*.5,270,x+sw,232-(i%3)*10);ctx.stroke()}
+  // water with the moon's reflection wobbling
+  g=ctx.createLinearGradient(0,310,0,H);g.addColorStop(0,'#141f30');g.addColorStop(1,'#060a10');ctx.fillStyle=g;ctx.fillRect(0,310,W,H-310);
+  for(let i=0;i<14;i++){const y=330+i*26;const w=40+i*6,o=12*cyc(p,3,i*.21);ctx.fillStyle=`rgba(220,225,230,${.18-i*.01})`;ctx.fillRect(1040-w/2+o,y,w,3)}
+  // ripple sets
+  ripples(560,440,260,80,p,2,'220,235,250',4);ripples(820,470,140,40,p,2,'220,235,250',3);
+  // the dark bump (no face) and its small wake
+  const bob=4*cyc(p,4);ctx.fillStyle='#070a0c';ctx.beginPath();ctx.ellipse(560,432+bob,34,16,0,Math.PI,TAU);ctx.fill();ctx.fillStyle='rgba(0,0,0,.5)';ctx.beginPath();ctx.ellipse(560,436+bob,48,7,0,0,TAU);ctx.fill();
+  // wooden bridge across the top with a paper lantern
+  ctx.fillStyle='#2a1c10';ctx.fillRect(0,150,W,34);ctx.fillRect(0,120,W,8);for(let x=20;x<W;x+=90){ctx.fillRect(x,120,8,34);ctx.fillRect(x+20,184,14,130)}
+  const la=flick(f,43,0.6)*(.9+.1*cyc(p,5));ctx.fillStyle='#2a1c10';ctx.fillRect(696,122,4,30);ctx.fillStyle=`rgba(255,200,120,${.95*la})`;rr(ctx,676,150,44,54,10);ctx.fill();ctx.strokeStyle='#4a2a10';ctx.lineWidth=2;for(let i=1;i<4;i++){ctx.beginPath();ctx.moveTo(676,150+i*14);ctx.lineTo(720,150+i*14);ctx.stroke()}glow(ctx,698,176,300,'255,190,110',.5*la);
+  // lantern reflection
+  ctx.fillStyle=`rgba(255,200,120,${.25*la})`;for(let i=0;i<10;i++){ctx.fillRect(690+6*cyc(p,3,i*.3),330+i*24,16,4)}
+  // low mist
+  ctx.save();ctx.globalAlpha=.35;for(let i=0;i<2;i++){const o=((p*(i+1)*1280)%1280);const mg=ctx.createLinearGradient(0,300+i*70,0,420+i*70);mg.addColorStop(0,'rgba(160,180,200,0)');mg.addColorStop(.5,'rgba(160,180,200,.16)');mg.addColorStop(1,'rgba(160,180,200,0)');ctx.fillStyle=mg;for(let x=-o;x<W;x+=1280){ctx.beginPath();ctx.ellipse(x+640,360+i*70,900,45+15*cyc(p,2,i*.4),0,0,TAU);ctx.fill()}}ctx.restore();
+  finish(f,p,.62)};
+
+// ---------- ch4: blueprint cross-section of a three-storey school; floors light up; the numeral 3 pulses ----------
+S.ch4=(p,f)=>{ctx.fillStyle='#0b1a33';ctx.fillRect(0,0,W,H);const sc=(p*40)%40;ctx.strokeStyle='rgba(120,170,230,.12)';ctx.lineWidth=1;for(let x=-40+sc;x<W;x+=40){ctx.beginPath();ctx.moveTo(x,0);ctx.lineTo(x,H);ctx.stroke()}for(let y=-40+sc;y<H;y+=40){ctx.beginPath();ctx.moveTo(0,y);ctx.lineTo(W,y);ctx.stroke()}
+  const prog=.22+.78*Math.min(1,ease(p,1)*1.7);const X0=360,Y0=80,FW=760,FH=120;
+  ctx.strokeStyle='rgba(200,225,255,.9)';ctx.lineWidth=3;
+  // outer box drawn progressively (perimeter)
+  const per=[[X0,Y0+3*FH],[X0+FW,Y0+3*FH],[X0+FW,Y0],[X0,Y0],[X0,Y0+3*FH]];let len=0;const segs=[];for(let i=1;i<per.length;i++){const l=Math.hypot(per[i][0]-per[i-1][0],per[i][1]-per[i-1][1]);segs.push([per[i-1],per[i],l]);len+=l}
+  let left=prog*len*1.0;ctx.beginPath();for(const [a,b,l] of segs){if(left<=0)break;const t=Math.min(1,left/l);ctx.moveTo(a[0],a[1]);ctx.lineTo(a[0]+(b[0]-a[0])*t,a[1]+(b[1]-a[1])*t);left-=l}ctx.stroke();
+  // floors and rooms (appear after the box)
+  for(let i=0;i<3;i++){const y=Y0+i*FH;const lit=Math.max(0,Math.min(1,(prog-.35-i*.18)*4));if(lit<=0)continue;ctx.globalAlpha=lit;
+    ctx.strokeStyle='rgba(200,225,255,.8)';ctx.lineWidth=2;ctx.beginPath();ctx.moveTo(X0,y);ctx.lineTo(X0+FW,y);ctx.stroke();
+    for(let r2=0;r2<5;r2++){ctx.strokeRect(X0+20+r2*150,y+14,130,FH-28)}
+    // the lavatory block at the right end
+    const tx=X0+FW-120;ctx.strokeRect(tx,y+14,100,FH-28);for(let k=0;k<3;k++)ctx.strokeRect(tx+8+k*30,y+24,24,34);
+    ctx.fillStyle='rgba(120,170,230,.10)';ctx.fillRect(X0,y,FW,FH);
+    ctx.font='16px sans-serif';ctx.fillStyle='rgba(200,225,255,.8)';ctx.fillText(['1F','2F','3F'][2-i],X0-34,y+FH/2+6);
+    ctx.globalAlpha=1}
+  // highlight: third floor (top row) lavatory, pulsing; the numeral 3
+  const hl=Math.max(0,Math.min(1,(prog-.75)*5));if(hl>0){const tx=X0+FW-120,y=Y0;const pu=.6+.4*cyc(p,6);ctx.fillStyle=`rgba(255,200,120,${.35*hl*pu})`;ctx.fillRect(tx,y+14,100,FH-28);glow(ctx,tx+50,y+60,160,'255,190,100',.5*hl*pu);
+    ctx.fillStyle=`rgba(255,230,170,${hl})`;ctx.font='bold 170px sans-serif';ctx.textAlign='center';ctx.fillText('3',170,300);glow(ctx,170,240,230,'255,200,120',.35*hl*pu);
+    ctx.font='bold 24px "Noto Sans CJK JP",sans-serif';ctx.fillStyle=`rgba(200,225,255,${.85*hl})`;ctx.fillText('3階・3番目・3回',170,350);ctx.textAlign='start'}
+  // ground line and small stairs symbol
+  ctx.strokeStyle='rgba(200,225,255,.5)';ctx.lineWidth=2;ctx.beginPath();ctx.moveTo(60,Y0+3*FH+1);ctx.lineTo(W-60,Y0+3*FH+1);ctx.stroke();
+  ctx.fillStyle='rgba(200,225,255,.6)';ctx.font='14px sans-serif';ctx.fillText('SCHOOL  SECTION  1:200',X0,Y0+3*FH+30);
+  glow(ctx,640,60,420,'120,170,230',.15);dust(ctx,p,14,31,'180,210,255');finish(f,p,.5)};
+
+// ---------- ch4b: school corridor at the end of the day; a speaker's sound rings, name tags, a clock, dust in the light ----------
+S.ch4b=(p,f)=>{const pan=14*cyc(p,1);ctx.save();ctx.translate(pan,0);
+  ctx.fillStyle='#2a2420';ctx.fillRect(-100,-100,W+200,H+200);
+  // floor & ceiling (perspective)
+  for(let i=0;i<14;i++){const z0=1+i*.5,z1=1+(i+1)*.5;const [xa,ya]=P(-600,300,z0),[xb,yb]=P(600,300,z0),[xc,yc]=P(600,300,z1),[xd,yd]=P(-600,300,z1);const sh=.9/z0;ctx.fillStyle=`rgb(${70+70*sh|0},${52+50*sh|0},${36+34*sh|0})`;ctx.beginPath();ctx.moveTo(xa,ya);ctx.lineTo(xb,yb);ctx.lineTo(xc,yc);ctx.lineTo(xd,yd);ctx.fill();ctx.strokeStyle='rgba(0,0,0,.3)';ctx.lineWidth=1;ctx.stroke()}
+  {const [xa,ya]=P(-600,-300,1),[xb,yb]=P(600,-300,1),[xc,yc]=P(600,-300,8),[xd,yd]=P(-600,-300,8);let g=ctx.createLinearGradient(0,ya,0,yc);g.addColorStop(0,'#5a5048');g.addColorStop(1,'#2a2420');ctx.fillStyle=g;ctx.beginPath();ctx.moveTo(xa,ya);ctx.lineTo(xb,yb);ctx.lineTo(xc,yc);ctx.lineTo(xd,yd);ctx.fill()}
+  // far wall with the clock (minute hand: one turn per loop)
+  {const [xa,ya]=P(-600,-300,8),[xb,yb]=P(600,-300,8),[xc,yc]=P(600,300,8),[xd,yd]=P(-600,300,8);ctx.fillStyle='#3a3028';ctx.fillRect(xa,ya,xb-xa,yc-ya);const cx=640,cy=320;ctx.fillStyle='#efe8d8';ctx.beginPath();ctx.arc(cx,cy,16,0,TAU);ctx.fill();ctx.strokeStyle='#1a1410';ctx.lineWidth=2;ctx.beginPath();ctx.moveTo(cx,cy);ctx.lineTo(cx+10*Math.sin(TAU*p),cy-10*Math.cos(TAU*p));ctx.moveTo(cx,cy);ctx.lineTo(cx+6*Math.sin(TAU*.7),cy-6*Math.cos(TAU*.7));ctx.stroke()}
+  // left wall: lockers
+  {const [xa,ya]=P(-600,-300,1),[xb,yb]=P(-600,300,1),[xc,yc]=P(-600,300,8),[xd,yd]=P(-600,-300,8);ctx.fillStyle='#4a4038';ctx.beginPath();ctx.moveTo(xa,ya);ctx.lineTo(xb,yb);ctx.lineTo(xc,yc);ctx.lineTo(xd,yd);ctx.fill();
+    for(let z=1.1;z<6;z+=.32){const [a0,a1]=P(-600,-120,z),[b0,b1]=P(-600,-120,z+.3),[c0,c1]=P(-600,250,z+.3),[d0,d1]=P(-600,250,z);ctx.fillStyle=`rgb(${120-z*10|0},${130-z*10|0},${125-z*10|0})`;ctx.beginPath();ctx.moveTo(a0,a1);ctx.lineTo(b0,b1);ctx.lineTo(c0,c1);ctx.lineTo(d0,d1);ctx.fill();ctx.strokeStyle='rgba(0,0,0,.4)';ctx.lineWidth=1;ctx.stroke()}
+    // name tags above the lockers, swaying
+    for(let z=1.15;z<5;z+=.5){const sw=.02*cyc(p,3,z);const [a0,a1]=P(-600,-190+sw*40,z),[b0,b1]=P(-600,-190-sw*40,z+.22),[c0,c1]=P(-600,-150-sw*40,z+.22),[d0,d1]=P(-600,-150+sw*40,z);ctx.fillStyle='#f0e8d0';ctx.beginPath();ctx.moveTo(a0,a1);ctx.lineTo(b0,b1);ctx.lineTo(c0,c1);ctx.lineTo(d0,d1);ctx.fill()}}
+  // right wall: windows with afternoon light slabs
+  {const [xa,ya]=P(600,-300,1),[xb,yb]=P(600,300,1),[xc,yc]=P(600,300,8),[xd,yd]=P(600,-300,8);ctx.fillStyle='#4a4038';ctx.beginPath();ctx.moveTo(xa,ya);ctx.lineTo(xb,yb);ctx.lineTo(xc,yc);ctx.lineTo(xd,yd);ctx.fill();
+    for(let z=1.1;z<6;z+=.9){const [a0,a1]=P(600,-250,z),[b0,b1]=P(600,-250,z+.7),[c0,c1]=P(600,60,z+.7),[d0,d1]=P(600,60,z);ctx.fillStyle=`rgba(255,180,90,${.9})`;ctx.beginPath();ctx.moveTo(a0,a1);ctx.lineTo(b0,b1);ctx.lineTo(c0,c1);ctx.lineTo(d0,d1);ctx.fill();
+      ctx.save();ctx.globalCompositeOperation='lighter';const [e0,e1]=P(-200,300,z+.5),[g0,g1]=P(-200,300,z+1.3);const lg=ctx.createLinearGradient(d0,d1,e0,e1);lg.addColorStop(0,'rgba(255,170,80,.22)');lg.addColorStop(1,'rgba(255,170,80,0)');ctx.fillStyle=lg;ctx.beginPath();ctx.moveTo(d0,d1);ctx.lineTo(c0,c1);ctx.lineTo(g0,g1);ctx.lineTo(e0,e1);ctx.fill();ctx.restore()}}
+  // ceiling speaker and sound rings
+  {const [sx,sy]=P(0,-290,1.7);ctx.fillStyle='#d8d2c0';ctx.beginPath();ctx.ellipse(sx,sy+8,40,14,0,0,TAU);ctx.fill();ctx.fillStyle='#8a8478';ctx.beginPath();ctx.ellipse(sx,sy+8,30,10,0,0,TAU);ctx.fill();
+    for(let i=0;i<3;i++){const q=((p*8+i/3)%1);ctx.strokeStyle=`rgba(255,240,200,${(1-q)*.45})`;ctx.lineWidth=2;ctx.beginPath();ctx.ellipse(sx,sy+14,30+q*160,10+q*60,0,0,Math.PI);ctx.stroke()}}
+  ctx.restore();dust(ctx,p,46,19,'255,210,150',[300,80,760,420]);finish(f,p,.55)};
+
+// ---------- ch5: rainy night outside a 1995 cinema; chasing marquee bulbs, blank poster frames, a booth lamp, puddles ----------
+S.ch5=(p,f)=>{let g=ctx.createLinearGradient(0,0,0,H);g.addColorStop(0,'#06070c');g.addColorStop(1,'#101218');ctx.fillStyle=g;ctx.fillRect(0,0,W,H);
+  // facade
+  ctx.fillStyle='#1c1a22';ctx.fillRect(140,60,1000,420);ctx.fillStyle='#2a2630';ctx.fillRect(140,60,1000,40);
+  // marquee with chasing bulbs
+  const ph=Math.floor(f/5)%3;ctx.fillStyle='#f0e6c8';ctx.fillRect(300,110,680,110);ctx.fillStyle='#d8c8a0';ctx.fillRect(316,124,648,82);
+  for(let i=0;i<34;i++){const on=(i+ph)%3===0;ctx.fillStyle=on?'#fff2c0':'#4a4030';ctx.beginPath();ctx.arc(312+i*20,108,5,0,TAU);ctx.fill();ctx.beginPath();ctx.arc(312+i*20,222,5,0,TAU);ctx.fill();if(on){glow(ctx,312+i*20,108,16,'255,230,160',.6);glow(ctx,312+i*20,222,16,'255,230,160',.6)}}
+  for(let i=0;i<5;i++){const on=(i+ph)%3===0;ctx.fillStyle=on?'#fff2c0':'#4a4030';ctx.beginPath();ctx.arc(298,120+i*22,5,0,TAU);ctx.fill();ctx.beginPath();ctx.arc(982,120+i*22,5,0,TAU);ctx.fill()}
+  glow(ctx,640,165,520,'255,220,150',.35);
+  // blank poster frames (lit)
+  for(let i=0;i<3;i++){const x=180+i*120;ctx.fillStyle='#3a3640';ctx.fillRect(x,260,96,150);ctx.fillStyle=`rgba(${[180,90,60],[60,80,160],[150,60,80][i]}`;ctx.fillStyle=['#8a3a30','#2a3a7a','#7a3050'][i];ctx.fillRect(x+8,268,80,134);ctx.fillStyle='rgba(255,240,220,.08)';ctx.fillRect(x+8,268,80,60)}
+  // ticket booth with a warm lamp
+  const la=flick(f,53,0.6);ctx.fillStyle='#2e2a34';ctx.fillRect(760,250,260,230);ctx.fillStyle=`rgba(255,200,120,${.75*la})`;ctx.fillRect(790,280,200,110);ctx.fillStyle='#1a1820';ctx.fillRect(840,330,100,40);glow(ctx,890,335,260,'255,190,110',.45*la);ctx.fillStyle='#2e2a34';for(let i=0;i<4;i++)ctx.fillRect(790+i*50,280,6,110);
+  // doors
+  ctx.fillStyle='#14121a';ctx.fillRect(560,300,180,180);ctx.fillStyle='rgba(255,220,160,.5)';ctx.fillRect(576,316,66,120);ctx.fillRect(658,316,66,120);
+  // wet street with reflections
+  g=ctx.createLinearGradient(0,480,0,H);g.addColorStop(0,'#1a1c24');g.addColorStop(1,'#0a0b10');ctx.fillStyle=g;ctx.fillRect(0,480,W,H-480);
+  ctx.save();ctx.globalCompositeOperation='lighter';for(let i=0;i<34;i+=2){const x=312+i*20,on=(i+ph)%3===0;if(!on)continue;const o=4*cyc(p,3,i*.1);ctx.fillStyle='rgba(255,230,160,.10)';ctx.fillRect(x-4+o,484,8,120)}ctx.fillStyle=`rgba(255,200,120,${.12*la})`;ctx.fillRect(820,484,140,160);ctx.restore();
+  ripples(420,560,120,20,p,4,'200,210,230',3);ripples(900,610,90,16,p,4,'200,210,230',2);
+  // rain streaks (integer periods)
+  const r=rng(57);ctx.strokeStyle='rgba(200,215,235,.35)';ctx.lineWidth=1.2;for(let i=0;i<160;i++){const x0=r()*W,y0=r(),sp=2+Math.floor(r()*2);const y=((y0+p*sp*2)%1)*(H+60)-30;ctx.beginPath();ctx.moveTo(x0-6,y);ctx.lineTo(x0-2,y+18);ctx.stroke()}
+  finish(f,p,.6)};
+
+// ---------- ch5b: a modern bright school lavatory; LED panels blink on, a sensor tap pulses, the third door closed, a clock ----------
+S.ch5b=(p,f)=>{const z=1.05-0.05*ease(p);ctx.save();ctx.translate(640,330);ctx.scale(z,z);ctx.translate(-640,-330);
+  ctx.fillStyle='#a6abb1';ctx.fillRect(-100,-100,W+200,H+200);tiles(-100,0,W+200,470,'#b5babf','rgba(0,0,0,.10)',80,80);tiles(-100,470,W+200,H+100,'#9aa0a8','rgba(0,0,0,.14)',90,40);
+  // ceiling LED panels: 4 panels blink on in sequence (period 1 loop), lit pools below
+  for(let i=0;i<4;i++){const q=((p-i*.12)%1+1)%1;const on=q<.08?q/.08:1;const x=140+i*280;ctx.fillStyle=`rgba(255,255,250,${.5+.5*on})`;ctx.fillRect(x,16,200,26);if(on>.5)glow(ctx,x+100,30,200,'255,255,240',.10*on)}
+  // window with daylight
+  ctx.fillStyle='#bfe0f4';ctx.fillRect(40,70,220,150);ctx.strokeStyle='#8a9098';ctx.lineWidth=6;ctx.strokeRect(40,70,220,150);ctx.beginPath();ctx.moveTo(150,70);ctx.lineTo(150,220);ctx.stroke();glow(ctx,150,145,260,'230,245,255',.14);
+  // doors (light grey), the third closed with a small "使用中" red indicator
+  for(let i=0;i<3;i++){const x=440+i*270;door(x,170,220,300,0,'#b9bfc6','#dde1e5',true);ctx.fillStyle='#9aa0a8';ctx.fillRect(x-12,160,12,320);plate(x+110,194,i+1);ctx.fillStyle=i===2?'#d83a3a':'#3ab86a';ctx.beginPath();ctx.arc(x+184,194,6,0,TAU);ctx.fill()}
+  ctx.fillStyle='#9aa0a8';ctx.fillRect(1238,160,12,320);
+  // sensor tap and basin on the left with a pulsing blue LED
+  ctx.fillStyle='#f6f7f8';ctx.beginPath();ctx.ellipse(230,340,110,30,0,0,TAU);ctx.fill();ctx.fillStyle='#c8ccd2';ctx.beginPath();ctx.ellipse(230,342,90,20,0,0,TAU);ctx.fill();
+  ctx.fillStyle='#b8bcc4';ctx.fillRect(224,262,12,60);ctx.fillRect(224,262,44,10);const bl=.5+.5*cyc(p,8);ctx.fillStyle=`rgba(60,160,255,${.5+.5*bl})`;ctx.beginPath();ctx.arc(262,278,3.5,0,TAU);ctx.fill();glow(ctx,262,278,30,'80,170,255',.8*bl);
+  // the clock
+  ctx.fillStyle='#ffffff';ctx.beginPath();ctx.arc(330,120,34,0,TAU);ctx.fill();ctx.strokeStyle='#2a2e34';ctx.lineWidth=3;ctx.stroke();ctx.lineWidth=2;ctx.beginPath();ctx.moveTo(330,120);ctx.lineTo(330+24*Math.sin(TAU*p),120-24*Math.cos(TAU*p));ctx.moveTo(330,120);ctx.lineTo(330+14*Math.sin(TAU*.33),120-14*Math.cos(TAU*.33));ctx.stroke();
+  // soft floor reflection of the LEDs
+  ctx.save();ctx.globalCompositeOperation='lighter';for(let i=0;i<4;i++){const x=140+i*280;ctx.fillStyle='rgba(255,255,255,.08)';ctx.fillRect(x+20,480,160,200)}ctx.restore();
+  ctx.restore();finish(f,p,.6,0.2)};
+
+const SC=0.84,OX=72,OY=-12;   // keep the picture inside the area not covered by subtitles / speaker
+function draw(key,f){ctx.setTransform(1,0,0,1,0,0);ctx.globalAlpha=1;ctx.filter='none';ctx.globalCompositeOperation='source-over';ctx.fillStyle='#070608';ctx.fillRect(0,0,1920,1080);
+  const jx=[0,1,-1,0][f%4]*1.2,jy=[0,-1,0,1][f%4]*0.8;   // 8mm gate weave
+  ctx.setTransform(1.5*SC,0,0,1.5*SC,1.5*OX+jx,1.5*OY+jy);ctx.save();ctx.beginPath();ctx.rect(0,0,W,H);ctx.clip();S[key](f/N,f);ctx.restore();
+  for(const [x0,y0,x1,y1,rx,ry,rw,rh] of [[0,0,70,0,0,0,70,H],[W,0,W-70,0,W-70,0,70,H],[0,0,0,50,0,0,W,50],[0,H,0,H-70,0,H-70,W,70]]){const g=ctx.createLinearGradient(x0,y0,x1,y1);g.addColorStop(0,'rgba(7,6,8,1)');g.addColorStop(1,'rgba(7,6,8,0)');ctx.fillStyle=g;ctx.fillRect(rx,ry,rw,rh)}}
+function frame(key,f,q){draw(key,f);return cv.toDataURL('image/jpeg',q||0.9).slice(23)}
+window.KEYS=Object.keys(S);
+</script></body></html>
