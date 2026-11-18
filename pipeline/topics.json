@@ -198,7 +198,7 @@
       "genre": "都市伝説",
       "angle": "学校の三階の女子トイレ三番目。昭和の学校怪談がなぜ全国で同じ手順になったのか",
       "date": "2026-11-18",
-      "note": "全自動（本編9分51秒・ショート30秒・6章・55行・出典8件・アニメーション 11/11 場面（コード描画、8mm 学校フィルムの質感、Runway・Canva 不使用）・サムネ auto（Mac bot の thumb.jpg は未着。到着後 save_thumb.py→--thumb-only で差し替え）・テロップ16・エフェクト15・結論まで約13秒）。**未投稿**: Drive の youtube_oauth.json が失効（invalid_grant、11-10 取得分）。再認証後に `cd pipeline && python3 upload_youtube.py --dir out/mimei_hanako_20261118 --publish-at 2026-11-19T20:00:00+09:00` →（成功したら）`--short` を同じ --publish-at で。本編 520MB（8mm のフレーム揺れで肥大）→ 納品は _small（crf27・148MB）、Mac の out/ には crf23 版"
+      "note": "全自動（本編9分51秒・ショート30秒・6章・55行・出典8件・アニメーション 11/11 場面（コード描画、8mm 学校フィルムの質感、Runway・Canva 不使用）・サムネ auto（Mac bot の thumb.jpg は未着。到着後 save_thumb.py→--thumb-only で差し替え可）・テロップ16・エフェクト15・結論まで約13秒）本編 https://youtu.be/_QH327xN8Ik ／ ショート https://youtu.be/cLSSs_5isu4（2026-11-19 20:00 JST 予約公開。11-18 はタマム・シュッドのため。Drive の youtube_oauth.json が失効していたため Shu 在席時にデバイス認証で再取得（ブラウザパネルで「スマホシアター」ブランドアカウントを選択）して投稿。本編 520MB＝8mm のフレーム揺れで肥大）"
     }
   ]
 }
