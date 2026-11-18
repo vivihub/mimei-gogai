@@ -170,6 +170,11 @@ def wrap(text, font, max_w, d):
     NO_HEAD = "、。」』）…―ー"
     for ch in text:
         if d.textlength(cur + ch, font=font) > max_w and ch not in NO_HEAD:
+            if ch.isdigit() and cur and cur[-1].isdigit():   # 数字列の途中で折り返さない（「194｜8年」対策 2026-11-18）
+                i = len(cur)
+                while i > 0 and cur[i - 1].isdigit(): i -= 1
+                if i > 0:
+                    lines.append(cur[:i]); cur = cur[i:] + ch; continue
             lines.append(cur); cur = ch
         else:
             cur += ch
