@@ -1,0 +1,380 @@
+{
+  "id": "mothman",
+  "title": "モスマン",
+  "subtitle": "赤い目の怪物と46人の死者を結んだのは、一冊の本だった",
+  "thumb_text": "なぜ橋の崩落を／予言できたのか？",
+  "category": "怪異新聞",
+  "summary": "1966年11月、アメリカ・ウェストバージニア州ポイント・プレザントで、二組の夫婦が「赤い目と翼を持つ人型の怪物」に車で追われた。13か月後、町の橋が崩落して46人が亡くなり、怪物は「災いを予言したモスマン」として世界に広まった。地元紙が付けた名前、1970年と1975年の本、カナダヅルとフクロウの説、橋を落とした深さ2.5ミリの亀裂、そして怪物が観光になった町のいままで。予言の怪談がどう組み立てられるかを、部品ごとに分解します。本編の映像は使用せず、場面は当チャンネルのイメージアニメーションです。",
+  "sources": [
+    "Wikipedia (en)「Mothman」 https://en.wikipedia.org/wiki/Mothman",
+    "Wikipedia (ja)「モスマン」 https://ja.wikipedia.org/wiki/モスマン",
+    "Wikipedia (en)「Silver Bridge」 https://en.wikipedia.org/wiki/Silver_Bridge",
+    "Gerald W. Sutphin「Silver Bridge」e-WV: The West Virginia Encyclopedia https://www.wvencyclopedia.org/entries/391",
+    "Eric Douglas「From Mothman To The Silver Bridge: 13 Months In The Life Of A Local Journalist」West Virginia Public Broadcasting 2025-10-20 https://wvpublic.org/story/arts-culture/from-mothman-to-the-silver-bridge-13-months-in-the-life-of-a-local-journalist/",
+    "Asher Elbein「Is the Mothman of West Virginia an Owl?」Audubon 2018-10-26 https://www.audubon.org/magazine/mothman-of-west-virginia-owl",
+    "Brian Dunning「The Mothman Cometh」Skeptoid #159 2009-06-23 https://skeptoid.com/episodes/159",
+    "Laura Studarus「How Mothman Became an American Folk Legend」HISTORY 2026-10-15 https://www.history.com/articles/mothman-legend",
+    "Gwen Mallow「Mothman: Point Pleasant, West Virginia」Smithsonian Center for Folklife and Cultural Heritage https://folklife.si.edu/magazine/mothman-point-pleasant-west-virginia",
+    "NPR「Devotees of the mysterious Mothman descend on its West Virginia hometown」2025-10-01 https://www.npr.org/2025/10/01/g-s1-90648/mothman-festival-point-pleasant-west-virginia",
+    "Wikipedia (en)「Indrid Cold」 https://en.wikipedia.org/wiki/Indrid_Cold"
+  ],
+  "scenes": {
+    "hook": "Code-drawn animation, faded 1960s color-film texture: a night road through the abandoned TNT area, concrete storage domes and bare trees along the road, headlight beams lighting the asphalt, a pair of red eyes glowing above a dark building, a winged shadow gliding over the road. No people.",
+    "ch1": "Code-drawn animation: the TNT area at dusk, a row of grass-covered concrete domes in a field, a chain-link fence, a tall power-plant chimney, low orange sun, crows crossing. No people.",
+    "ch1b": "Code-drawn animation: a 1966 newsroom desk at night, a typewriter typing the headline letter by letter onto a sheet, a desk lamp, a rotary phone, a coffee cup, a wall calendar. No people.",
+    "ch2": "Code-drawn animation: a night newsroom with a teletype machine printing a paper strip, a wall map of the United States on which lights spread outward from one town, a hanging lamp. No people.",
+    "ch2b": "Code-drawn animation: a dark room with a film projector casting a cone of light onto a screen, two red eyes slowly forming on the screen, a paperback book on a table, dust in the beam. No people.",
+    "ch3": "Code-drawn animation: a red sandstone cliff at dusk with a thunderbird petroglyph, storm clouds with lightning, large birds circling, a low sun. No people.",
+    "ch3b": "Code-drawn animation: a rural interstate at night, a pale glowing oval of light resting over the road ahead, mist, headlight beams, reflective lane markers. No people.",
+    "ch4": "Code-drawn animation: the eyebar-chain suspension bridge over the Ohio River at 5 p.m. in December, car headlights crossing, town lights reflected in the river, one chain link glowing faintly red. No people, no collapse.",
+    "ch4b": "Code-drawn animation: a blueprint-style engineering drawing of an eyebar, a magnifier revealing a hairline crack of 0.1 inch inside the eye, measurement lines drawing themselves, a lamp sweeping across. No people.",
+    "ch5": "Code-drawn animation: the town square at night during a festival, a winged silhouette statue on a pedestal, swaying string lights, a faceless crowd of head-and-shoulder shadows, camera flashes, a banner. No faces.",
+    "ch5b": "Code-drawn animation: a riverside memorial plaza at dusk, 46 small candle lights flickering along a low wall, the new bridge far away, the river and the evening sky, a memorial stone. No people."
+  },
+  "motion": {
+    "hook": "Slow dolly forward along the road; the headlight pool slides on the asphalt; the red eyes pulse and blink; the winged shadow glides across the road twice per loop; fog drifts.",
+    "ch1": "Slow pan across the domes; grass sways; crows cross the sky in integer loops; the low sun flickers through haze.",
+    "ch1b": "The headline types itself letter by letter and resets; the lamp flickers; the phone bell trembles twice; steam rises from the cup.",
+    "ch2": "The teletype strip scrolls out; lights on the map spread from one point then fade; the hanging lamp sways.",
+    "ch2b": "The projector beam flickers; dust drifts in the cone; the red eyes on the screen fade in and out; the book page lifts.",
+    "ch3": "Lightning flashes a few frames twice per loop; clouds drift; birds circle in integer orbits; the petroglyph glows after each flash.",
+    "ch3b": "The oval light breathes and tilts slightly; mist rolls; lane markers stream toward the camera; the beam cones flicker.",
+    "ch4": "Headlight dots cross the bridge; river reflections wobble; town lights flicker; one eyebar link pulses red.",
+    "ch4b": "Lines of the drawing extend progressively; the magnifier slides over the eye; the crack grows and resets; the lamp sweeps.",
+    "ch5": "String lights sway; the crowd shadows shift; camera flashes pop at fixed frames; the banner ripples.",
+    "ch5b": "Candle lights flicker individually; the sky darkens slightly and returns; the river surface ripples; the far bridge lights blink."
+  },
+  "lines": [
+    {
+      "c": "mimei",
+      "bgm": "ominous",
+      "scene": "hook",
+      "telop": "1966年11月",
+      "t": "赤い目が、車を追ってきた。",
+      "fx": "pulse,flicker"
+    },
+    {
+      "c": "mimei",
+      "bgm": "ominous",
+      "t": "深夜のウェストバージニア、廃工場の道。時速160キロで逃げる車の真上を、翼のある影が音もなく滑っていた。"
+    },
+    {
+      "c": "hasu",
+      "bgm": "ominous",
+      "t": "……橋が……落ちる……",
+      "fx": "pulse,red"
+    },
+    {
+      "c": "mimei",
+      "bgm": "normal",
+      "telop": "1967年12月",
+      "t": "先に結論。モスマンは橋の崩落を予言していない。1966年の目撃と1967年の事故を結んだのは1970年の一冊の本で、崩落の本当の原因は、鉄の部品に入った深さ2.5ミリの亀裂だった。",
+      "fx": "zoom"
+    },
+    {
+      "c": "mimei",
+      "bgm": "normal",
+      "scene": "",
+      "t": "未明新聞のミメイです。今日は「モスマン」を部品ごとに分解します。"
+    },
+    {
+      "c": "mimei",
+      "bgm": "normal",
+      "chapter": "目撃：赤い目と、翼",
+      "scene": "ch1",
+      "telop": "ポイント・プレザント",
+      "t": "第一面。まず出来事です。舞台はアメリカ東部、ウェストバージニア州の小さな町、ポイント・プレザント。オハイオ川のほとりにある、人口5,000人足らずの町です。",
+      "fx": "fog"
+    },
+    {
+      "c": "mimei",
+      "bgm": "normal",
+      "t": "1966年11月15日の夜。町の北にある「TNTエリア」、第二次大戦中の火薬工場の跡地を、二組の若い夫婦が車で走っていた。廃屋の陰に、二つの赤い光が見えた。"
+    },
+    {
+      "c": "mimei",
+      "bgm": "normal",
+      "telop": "身長2メートル",
+      "t": "それは立ち上がった。身長はおよそ2メートル。灰色の体に、背中には大きな翼。顔は見えない。目だけが、車のライトを受けて赤く光っていた、と四人は証言しました。"
+    },
+    {
+      "c": "yomi",
+      "bgm": "normal",
+      "t": "四人とも、同じものを見たんですか？"
+    },
+    {
+      "c": "mimei",
+      "bgm": "normal",
+      "t": "そう、四人全員です。車は時速100マイル、約160キロで町へ逃げた。怪物は羽ばたかずに、その真上を滑るように追ってきて、町の境で消えた。四人はその夜のうちに、警察に駆け込みました。"
+    },
+    {
+      "c": "mimei",
+      "bgm": "normal",
+      "scene": "ch1b",
+      "telop": "11月16日",
+      "t": "翌16日、地元紙ポイント・プレザント・レジスターが報じます。見出しは「夫婦二組が人間大の鳥を……生き物を……何かを見た」。記者も、何と呼べばいいか分からなかった。",
+      "fx": "flicker"
+    },
+    {
+      "c": "mimei",
+      "bgm": "normal",
+      "t": "実はその3日前、クレンデニンという町の墓地で、墓掘りの男たちが木々の上を飛ぶ巨大な影を見ていた、ともされる。15日のあとも証言は続いたが、新聞に残る目撃は、11月だけで数件から十件ほどです。"
+    },
+    {
+      "c": "hasu",
+      "bgm": "ominous",
+      "t": "……見られているのは……どっち……",
+      "fx": "flicker,red"
+    },
+    {
+      "c": "mimei",
+      "bgm": "normal",
+      "chapter": "名付け親は、新聞だった",
+      "scene": "ch2",
+      "telop": "モスマン",
+      "t": "第二面。初出と広まり方です。「モスマン」という名は、目撃者が付けたものではない。隣のオハイオ州の新聞、アセンズ・メッセンジャーの編集者が、人気だったバットマンの敵役「キラーモス」をもじって付けた、とされる。",
+      "fx": "flicker"
+    },
+    {
+      "c": "mimei",
+      "bgm": "normal",
+      "t": "その新聞で町を担当していたのが、記者のメアリー・ハイアー。16日の記事「翼と赤い目の『何か』が夫婦を追う」から年末まで十本の記事で怪物を追い、11月20日には「正体は風船か鶴か」と、自ら疑いも書いた。"
+    },
+    {
+      "c": "yomi",
+      "bgm": "normal",
+      "t": "記者が追いかけたから、広まった？"
+    },
+    {
+      "c": "mimei",
+      "bgm": "normal",
+      "t": "それが一つ目の部品です。地元紙が連日書き、全米の報道が拾い、「モスマン」という覚えやすい名前が付いた。名前が付くと、噂は保存される。ここまでは、ただの「赤い目の鳥騒ぎ」でした。"
+    },
+    {
+      "c": "mimei",
+      "bgm": "normal",
+      "scene": "ch2b",
+      "telop": "1975年",
+      "t": "二つ目の部品は、本です。1970年、UFO研究家グレイ・バーカーの『シルバー・ブリッジ』が、初めて怪物と橋の事故を一つの物語にした。そして1975年、ジョン・キールの『モスマンの黙示』が決定版になります。",
+      "fx": "flicker"
+    },
+    {
+      "c": "mimei",
+      "bgm": "normal",
+      "t": "キールは目撃談に、UFO、黒服の男たち、住民の予知夢を混ぜ、「橋が落ちる前に怪物が現れ、落ちたあと消えた」と書いた。2002年にリチャード・ギア主演で映画化され、世界中が「予言する怪物」と覚えました。"
+    },
+    {
+      "c": "hasu",
+      "bgm": "ominous",
+      "t": "……先に……知っていた……",
+      "fx": "flicker,red"
+    },
+    {
+      "c": "mimei",
+      "bgm": "normal",
+      "chapter": "予兆の鳥という古い型",
+      "scene": "ch3",
+      "telop": "サンダーバード",
+      "t": "第三面。古い部品を探します。「巨大な翼のある人型」は、北米の先住民の伝承にいる「サンダーバード」、雷を呼ぶ巨鳥の姿と重なる、と指摘する研究者がいます。",
+      "fx": "fog"
+    },
+    {
+      "c": "mimei",
+      "bgm": "normal",
+      "t": "もう一つは「災いの前に現れる獣」の型。日本では、この番組でも扱った「件（くだん）」が、生まれてすぐ予言を残して死ぬ。黒い犬、カラス、彗星。人は大きな不幸のあとに、必ず前触れを探します。"
+    },
+    {
+      "c": "mimei",
+      "bgm": "normal",
+      "scene": "ch3b",
+      "telop": "11月2日",
+      "t": "三つ目は、同じ秋の別の事件。1966年11月2日、ウッドロー・デレンバーガーという男が、州間高速77号で円盤に道をふさがれ、「コールド」と名乗る男から心の声で話しかけられたと届け出た。",
+      "fx": "fog,flicker"
+    },
+    {
+      "c": "mimei",
+      "bgm": "normal",
+      "t": "キールはこの「インドリッド・コールド」も黒服の男たちも、モスマンと同じ現象の一部だとまとめた。別々の噂を一枚の地図に貼ると、点が線になる。線になれば、人は意味を読む。怪談の基本動作です。"
+    },
+    {
+      "c": "yomi",
+      "bgm": "normal",
+      "t": "でも、本当に何かを見た人はいたんですよね？"
+    },
+    {
+      "c": "mimei",
+      "bgm": "normal",
+      "telop": "カナダヅル",
+      "t": "いました。だから正体の説も多い。ウェストバージニア大学の生物学者ロバート・スミスは、渡りの経路を外れた「カナダヅル」だと説明した。立つと1メートルを超え、翼を広げると2メートル近い、頭に赤い部分のある鳥です。"
+    },
+    {
+      "c": "mimei",
+      "bgm": "normal",
+      "t": "事件の直後には、地元の男が翼幅1.5メートル近いシロフクロウを撃ち、新聞は「巨大なフクロウ」と報じた。目撃者たちは「あれではない」と否定したが、その剥製はいま、町の博物館に飾られています。"
+    },
+    {
+      "c": "mimei",
+      "bgm": "normal",
+      "telop": "フクロウの目",
+      "t": "懐疑派のジョー・ニッケルは、森にすむ「アメリカフクロウ」説を取る。夜、ライトを浴びたその目は、血管のせいで真っ赤に輝く。"
+    },
+    {
+      "c": "mimei",
+      "bgm": "normal",
+      "t": "暗い道、速度、恐怖。距離が分からなければ、人は物を大きく見る。夜道に人形を置く実験でも、多くの人が大きさを見誤りました。"
+    },
+    {
+      "c": "hasu",
+      "bgm": "ominous",
+      "t": "……目が……合った……",
+      "fx": "fog,red"
+    },
+    {
+      "c": "mimei",
+      "bgm": "normal",
+      "chapter": "橋を落としたのは何か",
+      "scene": "ch4",
+      "telop": "12月15日",
+      "t": "第四面。決め手です。1967年12月15日、金曜日、午後5時ごろ。年の瀬の帰宅ラッシュで、オハイオ川にかかるシルバー・ブリッジは、渋滞の車で埋まっていた。",
+      "fx": "flicker"
+    },
+    {
+      "c": "mimei",
+      "bgm": "normal",
+      "t": "一本の鉄の部品が、音を立てて割れた。橋は川に落ち、30台余りの車が沈んだ。死者46人。うち2人は、今も見つかっていません。",
+      "fx": "flicker,shake"
+    },
+    {
+      "c": "yomi",
+      "bgm": "normal",
+      "t": "怪物が出た町の橋が落ちた。やっぱり、関係があるんじゃ？",
+      "fx": "flicker"
+    },
+    {
+      "c": "mimei",
+      "bgm": "normal",
+      "telop": "アイバー330",
+      "t": "ここが決め手です。連邦の調査は三年かけて原因を突き止めた。1928年に開通したこの橋は、ワイヤーでなく「アイバー」という鉄の板を鎖のように繋いで吊る、アメリカで初めての方式だった。"
+    },
+    {
+      "c": "mimei",
+      "bgm": "normal",
+      "t": "その鎖の一枚、330番のアイバーの穴の内側に、深さ約2.5ミリ、0.1インチの亀裂があった。40年のあいだ水と力でじわじわ育ち、ある日、鉄が一気に割れた。外から見ても分からない場所です。"
+    },
+    {
+      "c": "yomi",
+      "bgm": "normal",
+      "t": "2.5ミリで、橋が落ちるんですか。"
+    },
+    {
+      "c": "mimei",
+      "bgm": "normal",
+      "scene": "ch4b",
+      "telop": "2.5ミリ",
+      "t": "落ちた。つまり橋は怪物ではなく、見えない亀裂と、点検の仕組みが無かったことで落ちた。翌1968年、アメリカは初めて全国の橋を定期点検する制度を作り、同じ構造の双子の橋も直ちに閉鎖されました。",
+      "fx": "scan"
+    },
+    {
+      "c": "mimei",
+      "bgm": "normal",
+      "t": "そして時間と距離。目撃は1966年11月、事故は1967年12月。13か月の空白がある。1970年の本が出るまで、二つを結んだ記事は見つからない。予言は、事故の「あと」に、本の中で生まれたのです。"
+    },
+    {
+      "c": "hasu",
+      "bgm": "ominous",
+      "t": "……あとから……繋いだのは……あなた……",
+      "fx": "scan,red"
+    },
+    {
+      "c": "mimei",
+      "bgm": "normal",
+      "chapter": "怪物が、町を食べさせた",
+      "scene": "ch5",
+      "t": "第五面。その後の展開です。2002年、映画の公開と同じ年に、町は第一回「モスマン・フェスティバル」を開きました。初回は、一日だけの小さな催しです。",
+      "fx": "pulse"
+    },
+    {
+      "c": "mimei",
+      "bgm": "normal",
+      "t": "翌2003年、町の広場に高さ12フィート、約3.6メートルの銀色のモスマン像が立った。2006年には新聞記事や証言を集めた「モスマン博物館」が開館。目撃者のリンダ・スカーベリーさんも、長く取材に応じ続けました。"
+    },
+    {
+      "c": "yomi",
+      "bgm": "normal",
+      "t": "怖い話が、観光になったんですね。"
+    },
+    {
+      "c": "mimei",
+      "bgm": "normal",
+      "telop": "2万人",
+      "t": "人口5,000人足らずの町に、2025年の祭りには約2万人が来た。地元の観光担当者は「この三日間が、私たちのクリスマスだ」と言う。空き店舗は埋まり、怪物の顔がTシャツになった。"
+    },
+    {
+      "c": "mimei",
+      "bgm": "normal",
+      "t": "一方で目撃は続く。1976年にはイギリスで「オウルマン」が出た。2017年にはシカゴで55件の報告が集まったが、心理学者は「自ら申告した人だけの偏った標本」だと指摘した。有名になった怪物は、見える人の目の中に住みつく。"
+    },
+    {
+      "c": "mimei",
+      "bgm": "normal",
+      "scene": "ch5b",
+      "telop": "メアリー・ハイアー",
+      "t": "最後に、記者ハイアーの話を。彼女は橋の事故の二年後、「記者は、自分の最大の記事を悔やむ」という追悼記事を書き、1970年に亡くなった。怪物より、落ちた橋の記憶を残したかったのだと、私は思います。",
+      "fx": "fog"
+    },
+    {
+      "c": "hasu",
+      "bgm": "ominous",
+      "t": "……次は……どの橋……",
+      "fx": "fog,red"
+    },
+    {
+      "c": "mimei",
+      "bgm": "normal",
+      "chapter": "予言が作られる条件",
+      "scene": "",
+      "t": "第六面。まとめます。予言の怪談ができる条件は三つ。一つ、名前の付いた怪物がいる。二つ、同じ土地で大きな不幸が起きる。三つ、両方を知る語り手が、あとから順番を入れ替える。",
+      "fx": ""
+    },
+    {
+      "c": "mimei",
+      "bgm": "normal",
+      "t": "モスマンには、新聞が名前を付け、橋が落ち、本が入れ替えた。黒服の男たちも円盤も、同じ地図に貼られて線になった。線は意味に見える。でも、鉄の亀裂は本を読まない。"
+    },
+    {
+      "c": "yomi",
+      "bgm": "normal",
+      "t": "じゃあ、モスマンは嘘だったんですか？"
+    },
+    {
+      "c": "mimei",
+      "bgm": "normal",
+      "t": "嘘ではない。四人は本当に何かを見た。鳥だったとしても、恐怖は本物です。嘘なのは「予言」の部分だけ。そしてその嘘が、橋の事故で傷ついた町を、半世紀後に食べさせている。それが物語の仕事です。"
+    },
+    {
+      "c": "mimei",
+      "bgm": "ending",
+      "t": "今日の結論。モスマンは橋の崩落を予言していない。1966年の目撃と1967年の事故を結んだのは1970年の本で、崩落の原因は、見えない場所に入った深さ2.5ミリの亀裂でした。"
+    },
+    {
+      "c": "mimei",
+      "bgm": "ending",
+      "t": "もし今夜、赤い目と目が合ったら。予言を探すより、近くの橋の点検記録を調べたほうが、たぶん命は助かります。"
+    },
+    {
+      "c": "mimei",
+      "bgm": "ending",
+      "t": "次回は「ロアノーク植民地の消失」。1590年、北米の入植者百人余りが消え、残されたのは柱に刻まれた「クロアトアン」の文字。四百年の謎を分解します。"
+    },
+    {
+      "c": "yomi",
+      "bgm": "ending",
+      "t": "……選ばれたのは、あなたです。チャンネル登録、お願いします。"
+    },
+    {
+      "c": "hasu",
+      "bgm": "ending",
+      "t": "……後ろの席に……翼……"
+    }
+  ]
+}
