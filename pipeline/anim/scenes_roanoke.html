@@ -253,7 +253,7 @@ S.ch4=(p,f)=>{const pan=-22+44*ease(p);const dk=.5+.5*cyc(p,1);ctx.save();ctx.tr
   ctx.restore();finish(f,p,.5)};
 
 // ---------- ch4b: 1937 study. The Dare stone under a desk lamp whose beam sweeps the carved letters, a loupe zooming a line, a stack of stones in shadow, a newspaper with a red year stamp ----------
-S.ch4b=(p,f)=>{let g=ctx.createLinearGradient(0,0,0,H);g.addColorStop(0,'#14181a');g.addColorStop(1,'#0a0c0c');ctx.fillStyle=g;ctx.fillRect(0,0,W,H);
+S.ch4b=(p,f)=>{ctx.save();ctx.translate(40,34);let g=ctx.createLinearGradient(0,0,0,H);g.addColorStop(0,'#14181a');g.addColorStop(1,'#0a0c0c');ctx.fillStyle=g;ctx.fillRect(0,0,W,H);
   g=ctx.createLinearGradient(0,200,0,H);g.addColorStop(0,'#2a3a2c');g.addColorStop(1,'#101812');ctx.fillStyle=g;ctx.fillRect(0,200,W,H);
   // lamp (right-top) with arm; beam target sweeps across the stone
   const lx=450+330*ease(p);ctx.strokeStyle='#5a5a52';ctx.lineWidth=6;ctx.beginPath();ctx.moveTo(1180,480);ctx.lineTo(1120,230);ctx.lineTo(930,150);ctx.stroke();ctx.fillStyle='#3a3a36';ctx.beginPath();ctx.moveTo(880,150);ctx.lineTo(980,150);ctx.lineTo(1010,205);ctx.lineTo(850,205);ctx.closePath();ctx.fill();glow(ctx,930,205,120,'255,230,180',.5);
@@ -275,7 +275,7 @@ S.ch4b=(p,f)=>{let g=ctx.createLinearGradient(0,0,0,H);g.addColorStop(0,'#14181a
   // newspaper (left-lower) with a red stamp of the year that fades in and out
   ctx.save();ctx.translate(230,430);ctx.rotate(-.12);ctx.fillStyle='#d8d2c0';ctx.fillRect(-120,-70,240,160);ctx.fillStyle='rgba(40,40,40,.7)';ctx.fillRect(-105,-58,210,14);for(let i=0;i<9;i++){ctx.fillRect(-105,-34+i*12,100-(i%3)*10,3);ctx.fillRect(5,-34+i*12,100-(i%2)*14,3)}
   const st=Math.max(0,ease(p)*1.6-.6);ctx.strokeStyle=`rgba(180,30,30,${st})`;ctx.lineWidth=4;ctx.strokeRect(-70,-20,140,56);ctx.font=`bold 36px ${SERIF}`;ctx.textAlign='center';ctx.textBaseline='middle';ctx.fillStyle=`rgba(180,30,30,${st})`;ctx.fillText('1941',0,8);ctx.restore();
-  finish(f,p,.62)};
+  ctx.restore();finish(f,p,.62)};
 
 // ---------- ch5: John White's map on a light table. The backlight brightens and a fort symbol appears beneath the paper patch; a loupe slides; rivers glow in turn ----------
 S.ch5=(p,f)=>{ctx.fillStyle='#0b0c10';ctx.fillRect(0,0,W,H);
