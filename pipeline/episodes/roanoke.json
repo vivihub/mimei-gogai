@@ -1,0 +1,375 @@
+{
+  "id": "roanoke",
+  "title": "ロアノーク植民地の消失",
+  "subtitle": "消えたのではない。行き先は柱に書いてあった",
+  "thumb_text": "百人は本当に／消えたのか？",
+  "category": "怪異新聞",
+  "summary": "1587年、北米ロアノーク島に渡ったおよそ115人のイングランド人入植者が、三年後の1590年、総督ジョン・ホワイトが戻ると一人もいなかった。残っていたのは柵の柱に刻まれた「CROATOAN」と木の「CRO」の文字だけ。なぜホワイトは三年も戻れなかったのか、文字は何を意味したのか、「失われた植民地」という呼び名はいつ生まれたのか。偽物とされた石板、地図の下に隠された砦の印、ハッテラス島の鉄の屑まで、四百年の謎を部品ごとに分解します。場面は当チャンネルのイメージアニメーションです。",
+  "sources": [
+    "Wikipedia (en)「Roanoke Colony」 https://en.wikipedia.org/wiki/Roanoke_Colony",
+    "Wikipedia (ja)「ロアノーク植民地」 https://ja.wikipedia.org/wiki/ロアノーク植民地",
+    "National Park Service「Major Theories of the Lost Colony」Fort Raleigh National Historic Site 2026-11-02更新 https://home.nps.gov/fora/learn/historyculture/major-theories-of-the-lost-colony.htm",
+    "National Park Service「1587 - The Lost Colony」「1590 - Rescue Voyage」Fort Raleigh National Historic Site https://www.nps.gov/fora/learn/historyculture/1587-the-lost-colony.htm",
+    "Encyclopaedia Britannica「Lost Colony」 https://www.britannica.com/print/article/348394",
+    "History.com Staff「What Happened to the 'Lost Colony' of Roanoke?」HISTORY 2012-10-03（2026-10-28更新） https://www.history.com/articles/what-happened-to-the-lost-colony-of-roanoke",
+    "Andrew Lawler「Newfound survivor camp may explain fate of the famed Lost Colony of Roanoke」National Geographic 2020-11-05 https://www.nationalgeographic.com/history/article/newfound-survivor-camp-may-explain-lost-colony-roanoke",
+    "Kristina Killgrove「Lost Colony of Roanoke may have assimilated into Indigenous society, archaeologist claims — but not everyone is convinced」Live Science 2025-06-10 https://www.livescience.com/archaeology/lost-colony-of-roanoke-may-have-assimilated-into-indigenous-society-archaeologist-claims-but-not-everyone-is-convinced",
+    "NCpedia「Dare Stones」State Library of North Carolina https://www.ncpedia.org/dare-stones"
+  ],
+  "scenes": {
+    "hook": "Code-drawn animation, aged-vellum ink-and-watercolor texture: night on Roanoke Island in 1590, a palisade of sharpened posts, one post in the foreground with the letters CROATOAN carved into it, a swinging lantern light sweeping across the carving, dismantled house frames behind, moonlit water with ripples, a ship's sail far out on the sound. No people.",
+    "ch1": "Code-drawn animation: July 1587, three Elizabethan ships at anchor in a shallow sound at dusk, a rowboat crossing to a low sandy island with pines, a palisade fort on the shore, gulls, low sun. No people.",
+    "ch1b": "Code-drawn animation: inside a thatched cottage in the settlement, a wooden cradle rocking by a small window, a candle, an open ledger on a table where ink handwriting appears line by line (a date in August 1587), moths around the candle. No people.",
+    "ch2": "Code-drawn animation: a 1588 navigation chart of the Atlantic on parchment, a compass rose turning, an inked route drawing from England toward the American coast and stopped by red marks, an hourglass with falling sand, a brass divider. No people.",
+    "ch2b": "Code-drawn animation: inside the abandoned fort at night, August 1590: dismantled house frames, an open chest dug up from the sand with spilled rusted armor and ruined books, moonlight and a lantern glow, a dark tree with CRO carved into the bark, drifting cloud over the moon. No people.",
+    "ch3": "Code-drawn animation: a Jamestown-era scribe's desk in 1612, a quill writing lines of ink across parchment (the word RITANOE), a candle, a sheet of beaten copper catching the light, a small window with night sky. No people.",
+    "ch3b": "Code-drawn animation: a 1930s outdoor amphitheatre on the waterside at night, empty wooden benches, a stage with a wooden fort set, two stage spotlights sweeping, the moon over the sound, strings of bulbs. No people.",
+    "ch4": "Code-drawn animation: the Croatoan village on Hatteras Island at dusk, rounded reed longhouses, a fishing weir of stakes in the shallows, a cook fire with embers, pine trees, calm water with ripples, a canoe pulled up on the sand. No people.",
+    "ch4b": "Code-drawn animation: a 1937 museum study, a rough grey stone tablet under a desk lamp whose light sweeps across carved letters and a year 1591, a magnifying glass, a stack of similar stones in the shadow, a newspaper page. No people.",
+    "ch5": "Code-drawn animation: John White's watercolor map on a light table, a paper patch glued over one spot; the backlight brightens and a fort symbol appears beneath the patch, a ruler and a loupe, the river lines of Albemarle Sound. No people.",
+    "ch5b": "Code-drawn animation: an archaeological trench on Hatteras Island in afternoon light, grid strings, a sieve, a brush, tiny iron flakes glinting in the dark soil, a sword hilt in a finds tray, dunes and sea beyond, gulls. No people."
+  },
+  "motion": {
+    "hook": "Slow dolly in on the carved post; the lantern swings so its light sweeps across the letters and they appear and fade; ripples cross the water; the distant sail drifts; the moon's halo breathes.",
+    "ch1": "Slow pan along the shore; the rowboat crosses once per loop; waves roll in; gulls cross in integer loops; the sun flickers through haze.",
+    "ch1b": "The cradle rocks; the candle flame sways and the shadows move; ink lines write themselves on the ledger and reset; moths circle the flame.",
+    "ch2": "The compass rose turns once per loop; the route line draws itself from England and is cut by red marks; sand falls in the hourglass; the parchment is lit by a sweeping lamp.",
+    "ch2b": "Clouds cross the moon changing the light; the lantern glow pulses; pages of the ruined book flutter; a loose board swings in the wind.",
+    "ch3": "The quill writes a line, the line fades and it begins again; the candle flame sways; the copper sheet glints as the light passes; stars drift in the window.",
+    "ch3b": "Two spotlights sweep the stage; the bulb strings sway; the moon's reflection ripples; a canvas backdrop stirs.",
+    "ch4": "Slow pan; smoke rises from the fire; embers drift up; ripples spread in the shallows; the sky darkens and lightens once per loop.",
+    "ch4b": "The lamp beam sweeps across the stone so the carved letters catch the light in turn; the magnifying glass slides; a red stamp appears on the newspaper and fades.",
+    "ch5": "The backlight brightens once per loop and the hidden fort symbol fades in and out under the patch; the loupe slides over the map; the river lines glow in turn.",
+    "ch5b": "The brush moves across the soil; iron flakes glint one after another; a sieve shakes; gulls cross; the sun lowers slightly."
+  },
+  "lines": [
+    {
+      "c": "mimei",
+      "bgm": "ominous",
+      "scene": "hook",
+      "telop": "1590年8月18日",
+      "t": "百人余りが、文字だけを残して消えた。",
+      "fx": "pulse,flicker"
+    },
+    {
+      "c": "mimei",
+      "bgm": "ominous",
+      "t": "三年ぶりに島へ戻った総督が見たのは、壊された家と、柵の柱に刻まれた「クロアトアン」の七文字。"
+    },
+    {
+      "c": "hasu",
+      "bgm": "ominous",
+      "t": "……読めたのに……行かなかった……",
+      "fx": "pulse,red"
+    },
+    {
+      "c": "mimei",
+      "bgm": "normal",
+      "telop": "CROATOAN",
+      "t": "先に結論。入植者は「消えた」のではない。柱の文字は約束どおり行き先を告げる伝言で、それを追えなくしたのは嵐と戦争、そして「謎」を欲しがった後の時代でした。",
+      "fx": "zoom"
+    },
+    {
+      "c": "mimei",
+      "bgm": "normal",
+      "scene": "",
+      "t": "未明新聞のミメイです。今日は「ロアノーク植民地の消失」を部品ごとに分解します。"
+    },
+    {
+      "c": "mimei",
+      "bgm": "normal",
+      "chapter": "1587年、百十五人の島",
+      "scene": "ch1",
+      "telop": "1587年7月",
+      "t": "第一面。まず出来事です。舞台は北アメリカ、いまのノースカロライナ州の沖に浮かぶ細長い島、ロアノーク島。1587年7月、イングランドから三隻の船が、およそ115人を乗せて着きました。",
+      "fx": "fog"
+    },
+    {
+      "c": "mimei",
+      "bgm": "normal",
+      "t": "出資者は女王の寵臣ウォルター・ローリー。率いたのは画家でもあった総督ジョン・ホワイト。兵士ではなく、女性と子どもを含む「暮らすための」一団で、人数は資料により112人から121人と幅があります。"
+    },
+    {
+      "c": "yomi",
+      "bgm": "normal",
+      "t": "初めての入植だったんですか？"
+    },
+    {
+      "c": "mimei",
+      "bgm": "normal",
+      "t": "いえ、二度目です。1585年にも百人ほどの男たちが同じ島に砦を築いたが、先住民との関係が壊れ、翌年、寄港したドレイクの船で引き揚げた。残されたわずかな見張りも、1587年には影も形もなかった。"
+    },
+    {
+      "c": "mimei",
+      "bgm": "normal",
+      "t": "島には、先住民クロアトアン族の男マンテオがいた。前の航海でイングランドまで渡って英語を覚え、入植者の通訳をした人物です。彼の母は、南の島クロアトアンの首長だった、とされる。"
+    },
+    {
+      "c": "mimei",
+      "bgm": "normal",
+      "scene": "ch1b",
+      "telop": "8月18日",
+      "t": "到着からまもなく、入植者の一人が殺される事件が起きた。それでも8月18日、ホワイトの娘エレノアが女の子を産む。ヴァージニア・デア。アメリカで生まれた最初のイングランド人の子です。",
+      "fx": "flicker"
+    },
+    {
+      "c": "mimei",
+      "bgm": "normal",
+      "t": "ところが食料が足りない。8月の末、ホワイトは補給を頼むため、一人で船に乗りイングランドへ戻った。娘と、生後十日の孫を島に残して。すぐ戻るつもりだった。これが最後の別れになります。"
+    },
+    {
+      "c": "hasu",
+      "bgm": "ominous",
+      "t": "……置いていったのは……あなた……",
+      "fx": "flicker,red"
+    },
+    {
+      "c": "mimei",
+      "bgm": "normal",
+      "chapter": "三年の空白と、柱の文字",
+      "scene": "ch2",
+      "telop": "1588年",
+      "t": "第二面。なぜ三年も空いたのか。ホワイトが本国に着いた直後、スペインとの戦争が本格化します。1588年、無敵艦隊が迫り、女王は使える船をすべて国に留めた。",
+      "fx": "flicker"
+    },
+    {
+      "c": "mimei",
+      "bgm": "normal",
+      "t": "春にやっと出た小さな救援船も、途中で襲われて引き返した、とされる。艦隊を撃退したあとも出航禁止は続き、ホワイトが許しを得たのは1590年。しかも乗れたのは私掠船、つまり略奪を本業にする船でした。"
+    },
+    {
+      "c": "yomi",
+      "bgm": "normal",
+      "t": "三年も放置されたら、普通は食べ物が尽きますよね。"
+    },
+    {
+      "c": "mimei",
+      "bgm": "normal",
+      "telop": "干ばつ3年",
+      "t": "そこも部品です。木の年輪の研究で、1587年からの三年間、この地方はひどい干ばつだったと分かっている。先住民にも分け与える食料が無い年に、百人余りが海辺の小島に取り残された。"
+    },
+    {
+      "c": "yomi",
+      "bgm": "normal",
+      "t": "そして三年後、やっと島に着くわけですね。"
+    },
+    {
+      "c": "mimei",
+      "bgm": "normal",
+      "scene": "ch2b",
+      "telop": "CRO",
+      "t": "1590年8月18日。孫娘の三歳の誕生日に、ホワイトは島に上陸した。前日、島に煙が上がるのを見ていた。だが、人はいない。家は壊されて柵だけが残り、木の幹に「CRO」の三文字。そして柵の柱に「CROATOAN」。",
+      "fx": "flicker"
+    },
+    {
+      "c": "mimei",
+      "bgm": "normal",
+      "t": "埋めておいた三つの箱は掘り返され、地図も絵も鎧も雨で駄目になっていた。争った跡は無く、墓も無く、入植者の小舟も見当たらない。人だけが、きれいに居なかった。",
+      "fx": "flicker,shake"
+    },
+    {
+      "c": "hasu",
+      "bgm": "ominous",
+      "t": "……十字が……無い……",
+      "fx": "flicker,red"
+    },
+    {
+      "c": "mimei",
+      "bgm": "normal",
+      "chapter": "「失われた植民地」の誕生",
+      "scene": "ch3",
+      "telop": "1609年",
+      "t": "第三面。初出と広まり方です。実はホワイトの時代、この話は「謎」ではなかった。17世紀の初めには「先住民の村に入ったのだろう」と書かれ、1607年に北で始まったジェームズタウンの入植者も、生存者の噂を追っている。",
+      "fx": "flicker"
+    },
+    {
+      "c": "mimei",
+      "bgm": "normal",
+      "t": "1609年、植民地の評議会は「入植者はポウハタン王に殺された」と報告した。一方で1612年の記録には、川の上流の村で数人のイングランド人が銅を打って暮らしている、という伝聞も残る。殺された説と生きている説が、最初から並んでいた。"
+    },
+    {
+      "c": "yomi",
+      "bgm": "normal",
+      "t": "じゃあ「失われた」って、誰が言い出したんですか？"
+    },
+    {
+      "c": "mimei",
+      "bgm": "normal",
+      "scene": "ch3b",
+      "telop": "1937年",
+      "t": "19世紀です。建国の物語が求められた時代に、歴史書と小説が「ロスト・コロニー」と名付け、島で生まれた赤ん坊ヴァージニア・デアが国の始まりの象徴になった。そして1937年、生誕350年。",
+      "fx": "pulse"
+    },
+    {
+      "c": "mimei",
+      "bgm": "normal",
+      "t": "ロアノーク島に野外劇場が建ち、劇作家ポール・グリーンの歴史劇「ザ・ロスト・コロニー」が初演される。8月18日の公演には大統領ルーズベルトも座った。この劇はいまも毎夏、同じ島で上演されています。"
+    },
+    {
+      "c": "yomi",
+      "bgm": "normal",
+      "t": "大統領が見に来るほどの、国の物語になっていたんですね。"
+    },
+    {
+      "c": "mimei",
+      "bgm": "normal",
+      "t": "そう。ここが二つ目の部品。「行き先を書き残して移った人々」が、国の神話に組み込まれる段階で「謎のまま消えた人々」に書き換えられた。消えたほうが、舞台になるからです。"
+    },
+    {
+      "c": "hasu",
+      "bgm": "ominous",
+      "t": "……消えたほうが……売れる……",
+      "fx": "pulse,red"
+    },
+    {
+      "c": "mimei",
+      "bgm": "normal",
+      "chapter": "クロアトアンという答え",
+      "scene": "ch4",
+      "telop": "ハッテラス島",
+      "t": "第四面。古い部品と決め手です。クロアトアンとは、ロアノークの南にあった島の名であり、そこに住む人々の名でもあった。マンテオの故郷です。入り江が砂で閉じた今は、ハッテラス島と呼ばれる。",
+      "fx": "fog"
+    },
+    {
+      "c": "mimei",
+      "bgm": "normal",
+      "t": "ホワイトは出発前、入植者と約束していた。「移るときは行き先を木に刻め。危険があれば、その上に十字を刻め」。1590年、十字は無かった。つまり文字は、追われて逃げた印ではなく、落ち着いて移った、という知らせでした。"
+    },
+    {
+      "c": "yomi",
+      "bgm": "normal",
+      "t": "それなら、なぜホワイトはクロアトアンへ行かなかったんですか？"
+    },
+    {
+      "c": "mimei",
+      "bgm": "normal",
+      "telop": "錨の綱",
+      "t": "行こうとした。だが翌日、嵐で船の錨の綱が次々に切れ、残りは一本。船長は難破を恐れて沖へ出ざるを得ず、船は大西洋を流されてイングランドへ帰ってしまう。ホワイトは二度と島に戻れなかった。"
+    },
+    {
+      "c": "mimei",
+      "bgm": "normal",
+      "t": "決め手になりそうな記録は、ずっと後に現れる。1709年、旅行家ジョン・ローソンがハッテラスの先住民を訪ね、「祖先に白人がいる」と語る人々と、灰色の目をした人を見た、と書き残した、とされる。"
+    },
+    {
+      "c": "yomi",
+      "bgm": "normal",
+      "t": "それが本当なら、入植者の子孫ということですよね？"
+    },
+    {
+      "c": "mimei",
+      "bgm": "normal",
+      "scene": "ch4b",
+      "telop": "1937年の石板",
+      "t": "そう考える研究者は多い。一方、偽の決め手もあった。1937年、ノースカロライナの川沿いで旅行者が大人が抱えるほどの石を拾う。表面には「エレノア・デア」の署名と、夫と娘が1591年に天に召された、と刻まれていた。",
+      "fx": "scan"
+    },
+    {
+      "c": "mimei",
+      "bgm": "normal",
+      "t": "大学の教授が本物と信じ、懸賞金を出すと、ジョージア州の石工が次々と「新しい石」を持ち込み、石板は数十枚に膨れ上がった。"
+    },
+    {
+      "c": "mimei",
+      "bgm": "normal",
+      "t": "1941年、雑誌「サタデー・イブニング・ポスト」の記者が、言葉遣いの時代錯誤と石工の前歴を暴き、大半は偽造と断じられた。ただ最初の一枚だけは、いまも議論が残っています。"
+    },
+    {
+      "c": "hasu",
+      "bgm": "ominous",
+      "t": "……拾ったのは……誰……",
+      "fx": "scan,red"
+    },
+    {
+      "c": "mimei",
+      "bgm": "normal",
+      "chapter": "四百年後、土の中から",
+      "scene": "ch5",
+      "telop": "2012年",
+      "t": "第五面。その後の展開です。2012年、大英博物館にあるホワイト自筆の地図を調べた研究者が、紙の継ぎ当てに気づいた。光を当てると、その下に砦の印があった。ロアノークから西へ約80キロ、湾の奥です。",
+      "fx": "flicker"
+    },
+    {
+      "c": "mimei",
+      "bgm": "normal",
+      "t": "ホワイトが入植者に与えた指示も「内陸へ80キロ移れ」だった。その場所を掘った調査団は、16世紀のイングランドの陶器の破片を見つけ、「数家族が先住民の村のそばで救援を待っていた」と考えています。"
+    },
+    {
+      "c": "yomi",
+      "bgm": "normal",
+      "t": "それで解決、じゃないんですか？"
+    },
+    {
+      "c": "mimei",
+      "bgm": "normal",
+      "scene": "ch5b",
+      "telop": "鉄の屑",
+      "t": "慎重な研究者は首を振る。同じ型の陶器は17世紀にも作られ、後の商人が持ち込んだ可能性が消えない。墓も建物も出ていないからです。そして2024年、クロアトアンのハッテラス島でも新しい手がかりが出た。",
+      "fx": "fog"
+    },
+    {
+      "c": "mimei",
+      "bgm": "normal",
+      "t": "考古学者マーク・ホートンの調査団が、貝塚の下の層から「鍛冶の屑」、鉄を打つときに飛ぶ小さな鉄の薄片を見つけた。交易で運ばれる品ではなく、その場で鉄を打った証拠。先住民には無い技術です。"
+    },
+    {
+      "c": "mimei",
+      "bgm": "normal",
+      "t": "ただし、鉄を打つなら炉があるはず。それがまだ出ていない、と批判する研究者もいる。査読を通った論文もまだ無い。四百年の謎は、いま「ほぼ答えが見えているが、確定していない」段階にあります。"
+    },
+    {
+      "c": "hasu",
+      "bgm": "ominous",
+      "t": "……砂の下で……誰かが……待ってる……",
+      "fx": "fog,red"
+    },
+    {
+      "c": "mimei",
+      "bgm": "normal",
+      "chapter": "謎が作られる条件",
+      "scene": "",
+      "t": "第六面。まとめます。「集団が消える」怪談ができる条件は三つ。一つ、伝言を読む側が、その場に留まれない。二つ、空白の時間が長く、記録が途切れる。三つ、後の時代が「答え」より「謎」を必要とする。",
+      "fx": ""
+    },
+    {
+      "c": "mimei",
+      "bgm": "normal",
+      "t": "ロアノークでは、嵐が総督を追い返し、戦争が三年を奪い、建国の神話が「消えた人々」を欲しがった。柱の七文字は最初から答えを言っていた。誰もそれを答えとして受け取らなかっただけです。"
+    },
+    {
+      "c": "yomi",
+      "bgm": "normal",
+      "t": "じゃあ、115人はみんな生きていたんですか？"
+    },
+    {
+      "c": "mimei",
+      "bgm": "normal",
+      "t": "分かりません。干ばつと衝突で、多くが亡くなった可能性は高い。でも「全員が跡形もなく消えた」は、史料が言っていないことです。言っているのは「クロアトアンへ」。それだけ。それで十分だったはずなんです。"
+    },
+    {
+      "c": "mimei",
+      "bgm": "ending",
+      "t": "今日の結論。ロアノークの入植者は「消えた」のではない。柱の文字は約束どおり行き先を告げる伝言で、読めなかったのは文字ではなく、嵐と戦争と、四百年の物語が「謎」のほうを選んだからでした。"
+    },
+    {
+      "c": "mimei",
+      "bgm": "ending",
+      "t": "もし誰かが行き先を書き残して居なくなったら。謎を楽しむ前に、まず書いてある場所へ行ってみてください。四百年、誰もそうしなかったのが、この事件です。"
+    },
+    {
+      "c": "mimei",
+      "bgm": "ending",
+      "t": "次回は「This Man」。2008年、世界中の人の夢に現れたとされる男の似顔絵。仕掛け人が明かした、バイラルの作り方を分解します。"
+    },
+    {
+      "c": "yomi",
+      "bgm": "ending",
+      "t": "……選ばれたのは、あなたです。チャンネル登録、お願いします。"
+    },
+    {
+      "c": "hasu",
+      "bgm": "ending",
+      "t": "……あなたの家の柱にも……何か……"
+    }
+  ]
+}
