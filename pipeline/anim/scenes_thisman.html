@@ -1,0 +1,386 @@
+<!doctype html><html><head><meta charset="utf-8"><style>html,body{margin:0;background:#000}canvas{display:block}</style></head><body>
+<canvas id="c" width="1920" height="1080"></canvas>
+<script>
+const W=1280,H=720,L=16,FPS=30,N=L*FPS,TAU=Math.PI*2;
+const cv=document.getElementById('c'),ctx=cv.getContext('2d');
+function rng(seed){let s=seed>>>0;return()=>{s=(s*1664525+1013904223)>>>0;return s/4294967296}}
+function mk(w,h){const c=document.createElement('canvas');c.width=w;c.height=h;return c}
+const cyc=(p,k=1,ph=0)=>Math.sin(TAU*(k*p+ph));           // periodic in p
+const ease=(p,k=1,ph=0)=>(1-Math.cos(TAU*(k*p+ph)))/2;     // 0..1..0
+// ---- noise frames — kept for compatibility, NOT used (grain 0 is the standard since 2026-11-20) ----
+const NOISE=[];(()=>{const r=rng(7);for(let i=0;i<8;i++){const c=mk(320,180),x=c.getContext('2d'),d=x.createImageData(320,180);
+ for(let j=0;j<d.data.length;j+=4){const v=r()*255|0;d.data[j]=d.data[j+1]=d.data[j+2]=v;d.data[j+3]=255}x.putImageData(d,0,0);NOISE.push(c)}})();
+function grain(c,f,a){if(a<=0)return;c.save();c.globalAlpha=a*0.6;c.globalCompositeOperation='overlay';c.imageSmoothingEnabled=false;c.drawImage(NOISE[f%8],0,0,W,H);c.restore()}
+function vignette(c,a=0.75,col='0,0,0'){const g=c.createRadialGradient(W/2,H/2,H*0.25,W/2,H/2,H*0.85);g.addColorStop(0,`rgba(${col},0)`);g.addColorStop(1,`rgba(${col},${a})`);c.fillStyle=g;c.fillRect(0,0,W,H)}
+function glow(c,x,y,r,col,a){const g=c.createRadialGradient(x,y,0,x,y,r);g.addColorStop(0,`rgba(${col},${a})`);g.addColorStop(1,`rgba(${col},0)`);c.save();c.globalCompositeOperation='lighter';c.fillStyle=g;c.fillRect(x-r,y-r,2*r,2*r);c.restore()}
+function rr(c,x,y,w,h,r){c.beginPath();c.roundRect(x,y,w,h,r)}
+function flick(f,seed,lo=0.6){const r=rng(seed+ (f%N)*131);const v=r();return v<0.08?lo:(v<0.2?0.85:1)}
+function dust(c,p,n,seed,col,box=[0,0,W,H]){const r=rng(seed);c.save();c.globalCompositeOperation='lighter';for(let i=0;i<n;i++){const x0=r(),y0=r(),vx=(Math.floor(r()*3)-1),vy=-(1+Math.floor(r()*2)),s=1+r()*2.2,a=0.15+r()*0.45;
+ let x=((x0+vx*p+0.03*Math.sin(TAU*(2*p+r())))%1+1)%1,y=((y0+vy*p)%1+1)%1;c.fillStyle=`rgba(${col},${a})`;c.beginPath();c.arc(box[0]+x*box[2],box[1]+y*box[3],s,0,TAU);c.fill()}c.restore()}
+
+// ================= THIS MAN (2026-11-21): photocopied flyer / 2009 screen texture. grain 0, no fog bands, no per-frame specks. One experiment: dust() 6 particles in ch3 only (file-size delta test) =================
+const S={};
+const SC=0.84,OX=72,OY=-12;   // keep the picture inside the area not covered by subtitles / speaker
+const SERIF='"Noto Serif CJK JP","Noto Serif","Times New Roman",serif';
+const SANS='"Noto Sans CJK JP","Noto Sans","Helvetica Neue",Arial,sans-serif';
+const MONO='"DejaVu Sans Mono","Noto Sans Mono",Menlo,monospace';
+// ---- texture: cool photocopy overlay + faint screen in shadows. Static. ----
+function copyTex(a=1){ctx.save();ctx.setTransform(1.5*SC,0,0,1.5*SC,1.5*OX,1.5*OY);
+  ctx.globalCompositeOperation='overlay';ctx.fillStyle=`rgba(175,190,220,${.09*a})`;ctx.fillRect(0,0,W,H);
+  ctx.globalCompositeOperation='screen';ctx.fillStyle=`rgba(18,26,44,${.05*a})`;ctx.fillRect(0,0,W,H);
+  ctx.restore()}
+function finish(f,p,vig=0.6){copyTex();vignette(ctx,vig)}
+function stars(seed,n,p,box,dx=0){const r=rng(seed);for(let i=0;i<n;i++){const x=box[0]+((r()*box[2]+dx)%box[2]+box[2])%box[2],y=box[1]+r()*box[3],tw=.4+.6*Math.abs(cyc(p,2+(i%3),r()));ctx.fillStyle=`rgba(230,235,255,${.55*tw})`;ctx.fillRect(x,y,2,2)}}
+// faceless head-and-shoulders silhouette (the portrait area of the flyer). Never a face.
+function silhouette(x,y,s,col='rgba(22,20,26,.96)',wf=1){ctx.fillStyle=col;ctx.beginPath();ctx.ellipse(x,y-s*.42,s*.30*wf,s*.36,0,0,TAU);ctx.fill();ctx.beginPath();ctx.moveTo(x-s*.62*wf,y+s*.55);ctx.quadraticCurveTo(x-s*.60*wf,y-s*.02,x-s*.22*wf,y-s*.08);ctx.lineTo(x+s*.22*wf,y-s*.08);ctx.quadraticCurveTo(x+s*.60*wf,y-s*.02,x+s*.62*wf,y+s*.55);ctx.closePath();ctx.fill()}
+// a photocopied flyer: paper, headline, silhouette, small text lines. (w,h) size, centred at (x,y), rotated ang
+function flyer(x,y,w,h,ang,a=1,seed=1,txt='EVER DREAM THIS MAN?'){ctx.save();ctx.translate(x,y);ctx.rotate(ang);ctx.globalAlpha=a;
+  ctx.fillStyle='rgba(0,0,0,.35)';ctx.fillRect(-w/2+5,-h/2+6,w,h);
+  const g=ctx.createLinearGradient(-w/2,-h/2,w/2,h/2);g.addColorStop(0,'#e9e6dc');g.addColorStop(1,'#cfcbbf');ctx.fillStyle=g;ctx.fillRect(-w/2,-h/2,w,h);
+  ctx.fillStyle='#16141a';ctx.font=`bold ${Math.round(w*.1)}px ${SANS}`;ctx.textAlign='center';ctx.textBaseline='middle';ctx.fillText(txt,0,-h/2+w*.12,w*.9);
+  silhouette(0,-h*.02,w*.42,'rgba(22,20,26,.95)');
+  const r=rng(seed);ctx.fillStyle='rgba(30,28,34,.55)';for(let i=0;i<4;i++){const lw=w*(.45+r()*.4);ctx.fillRect(-lw/2,h/2-w*.26+i*w*.055,lw,w*.02)}
+  ctx.strokeStyle='rgba(60,56,60,.5)';ctx.lineWidth=1;ctx.strokeRect(-w/2+w*.04,-h/2+w*.04,w-w*.08,h-w*.08);
+  ctx.restore()}
+function quad(a,b,c,d,fill,stroke){ctx.beginPath();ctx.moveTo(a[0],a[1]);ctx.lineTo(b[0],b[1]);ctx.lineTo(c[0],c[1]);ctx.lineTo(d[0],d[1]);ctx.closePath();if(fill){ctx.fillStyle=fill;ctx.fill()}if(stroke){ctx.strokeStyle=stroke;ctx.stroke()}}
+function ripples(x,y,rx,ry,p,k,col,n=3){for(let i=0;i<n;i++){const q=((p*k+i/n)%1);const a=(1-q)*.7;ctx.strokeStyle=`rgba(${col},${a})`;ctx.lineWidth=1.5;ctx.beginPath();ctx.ellipse(x,y,rx*(.1+q),ry*(.1+q),0,0,TAU);ctx.stroke()}}
+// rain streaks inside a box, integer cycles per loop
+function rain(box,p,n,seed,k=3,col='rgba(200,215,240,.35)'){const r=rng(seed);ctx.save();ctx.beginPath();ctx.rect(box[0],box[1],box[2],box[3]);ctx.clip();ctx.strokeStyle=col;ctx.lineWidth=1.2;ctx.beginPath();for(let i=0;i<n;i++){const x=box[0]+r()*box[2],y0=r(),len=18+r()*30;const y=box[1]+(((y0+p*k)%1))*box[3];ctx.moveTo(x,y);ctx.lineTo(x-3,y+len)}ctx.stroke();ctx.restore()}
+// scanlines inside a box
+function scanlines(box,a=.18){ctx.save();ctx.beginPath();ctx.rect(box[0],box[1],box[2],box[3]);ctx.clip();ctx.fillStyle=`rgba(0,0,0,${a})`;for(let y=box[1];y<box[1]+box[3];y+=3){ctx.fillRect(box[0],y,box[2],1)}ctx.restore()}
+function steam(x,y,p,seed){const r=rng(seed);ctx.strokeStyle='rgba(240,240,250,.35)';ctx.lineWidth=2;for(let i=0;i<3;i++){const ph=r(),q=((p*2+ph)%1);ctx.globalAlpha=(1-q)*.8;ctx.beginPath();const xx=x-10+i*10;ctx.moveTo(xx,y-q*60);ctx.quadraticCurveTo(xx+10*Math.sin(TAU*(q+ph)),y-q*60-20,xx,y-q*60-40);ctx.stroke()}ctx.globalAlpha=1}
+const pad=(n,w)=>String(n).padStart(w,'0');
+
+// ---------- hook: a New York psychiatrist's desk at night, 2006. Green lamp, the sketch with a faceless portrait, rain on the window, city lights ----------
+S.hook=(p,f)=>{const z=1+0.07*ease(p);ctx.save();ctx.translate(640,330);ctx.scale(z,z);ctx.translate(-640,-330);
+  let g=ctx.createLinearGradient(0,0,0,H);g.addColorStop(0,'#141a2a');g.addColorStop(.6,'#1a1c26');g.addColorStop(1,'#0d0e14');ctx.fillStyle=g;ctx.fillRect(-200,-200,W+400,H+400);
+  // window (upper right) with city lights and rain
+  const wx=850,wy=120,ww=330,wh=250;ctx.fillStyle='#0a1020';ctx.fillRect(wx,wy,ww,wh);
+  {const r=rng(21);const br=.75+.25*cyc(p,1);for(let i=0;i<40;i++){const bx=wx+10+r()*(ww-20),by=wy+60+r()*(wh-80),bw=4+r()*5,bh=6+r()*8;ctx.fillStyle=`rgba(${230+r()*20},${190+r()*40},${120+r()*60},${(.35+r()*.5)*br})`;ctx.fillRect(bx,by,bw,bh)}
+   // building silhouettes
+   ctx.fillStyle='#070a14';for(let i=0;i<9;i++){const bx=wx+i*38,bh=60+((i*37)%90);ctx.fillRect(bx,wy+wh-bh,30,bh)}
+   // lit windows on buildings (shared breathing)
+   ctx.fillStyle=`rgba(255,220,150,${.5+.2*cyc(p,2)})`;for(let i=0;i<9;i++){for(let j=0;j<3;j++){if((i*7+j*3)%4===0)continue;ctx.fillRect(wx+i*38+6+j*8,wy+wh-40+j*10,4,5)}}
+   rain([wx,wy,ww,wh],p,70,5,3);
+   ctx.strokeStyle='#2a2a30';ctx.lineWidth=12;ctx.strokeRect(wx,wy,ww,wh);ctx.lineWidth=5;ctx.beginPath();ctx.moveTo(wx+ww/2,wy);ctx.lineTo(wx+ww/2,wy+wh);ctx.moveTo(wx,wy+wh*.45);ctx.lineTo(wx+ww,wy+wh*.45);ctx.stroke()}
+  // back wall shelves (left) with books
+  ctx.fillStyle='#1c1a22';ctx.fillRect(60,120,300,300);{const r=rng(9);for(let s=0;s<3;s++){ctx.fillStyle='#2a2630';ctx.fillRect(60,210+s*95,300,8);let x=70;while(x<340){const bw=10+r()*16,bh=50+r()*32;ctx.fillStyle=`hsl(${r()*360},${20+r()*25}%,${18+r()*18}%)`;ctx.fillRect(x,210+s*95-bh,bw,bh);x+=bw+2}}}
+  // desk
+  g=ctx.createLinearGradient(0,380,0,H);g.addColorStop(0,'#4a3326');g.addColorStop(1,'#241812');ctx.fillStyle=g;ctx.fillRect(-200,380,W+400,H);
+  ctx.fillStyle='#5a4030';ctx.fillRect(-200,380,W+400,6);
+  // green banker's lamp (left) — the light source
+  const lx=300,ly=245,lb=.85+.15*cyc(p,1);
+  glow(ctx,lx,ly+40,460,'255,220,160',.36*lb);glow(ctx,lx,ly+30,160,'255,235,190',.5*lb);
+  ctx.fillStyle='#2a2418';ctx.fillRect(lx-6,ly+40,12,140);ctx.beginPath();ctx.ellipse(lx,ly+180,60,14,0,0,TAU);ctx.fill();
+  ctx.fillStyle='#1f6a46';ctx.beginPath();ctx.moveTo(lx-120,ly+30);ctx.quadraticCurveTo(lx,ly-40,lx+120,ly+30);ctx.lineTo(lx+110,ly+46);ctx.quadraticCurveTo(lx,ly-20,lx-110,ly+46);ctx.closePath();ctx.fill();
+  ctx.fillStyle=`rgba(255,240,200,${.9*lb})`;ctx.beginPath();ctx.ellipse(lx,ly+48,96,10,0,0,TAU);ctx.fill();
+  // warm pool of light on the desk
+  ctx.save();ctx.globalCompositeOperation='lighter';{const gg=ctx.createRadialGradient(lx+200,420,10,lx+200,420,520);gg.addColorStop(0,`rgba(255,200,130,${.22*lb})`);gg.addColorStop(1,'rgba(255,200,130,0)');ctx.fillStyle=gg;ctx.fillRect(-200,380,W+400,400)}ctx.restore();
+  // notepad, pen, folders on desk
+  ctx.fillStyle='#3a3340';ctx.fillRect(880,400,260,60);ctx.fillStyle='#7a6a50';ctx.fillRect(900,392,220,12);
+  // the sketch sheet (centre), slightly tilted, portrait area is a featureless silhouette
+  ctx.save();ctx.translate(640,345);ctx.rotate(-0.06);
+  ctx.fillStyle='rgba(0,0,0,.4)';ctx.fillRect(-150+8,-130+10,300,260);
+  g=ctx.createLinearGradient(-150,-130,150,130);g.addColorStop(0,'#efebe0');g.addColorStop(1,'#d6d1c3');ctx.fillStyle=g;ctx.fillRect(-150,-130,300,260);
+  // pencil strokes (static) around the portrait
+  {const r=rng(44);ctx.strokeStyle='rgba(60,55,60,.35)';ctx.lineWidth=1;for(let i=0;i<22;i++){ctx.beginPath();const ax=-110+r()*220,ay=-100+r()*180;ctx.moveTo(ax,ay);ctx.lineTo(ax+r()*30-15,ay+r()*20-10);ctx.stroke()}}
+  const br2=1+0.025*cyc(p,2);ctx.save();ctx.translate(0,20);ctx.scale(br2,br2);silhouette(0,0,120,'rgba(40,36,44,.92)');ctx.restore();
+  ctx.fillStyle='rgba(50,46,52,.6)';ctx.font=`italic 15px ${SERIF}`;ctx.textAlign='left';ctx.fillText('Jan. 2006 — pt. described a man who gives advice in dreams',-135,-112,270);
+  ctx.restore();
+  // pencil
+  ctx.save();ctx.translate(850,470);ctx.rotate(-0.4);ctx.fillStyle='#d9a441';ctx.fillRect(-70,-4,140,8);ctx.fillStyle='#e8d8c0';ctx.beginPath();ctx.moveTo(70,-4);ctx.lineTo(84,0);ctx.lineTo(70,4);ctx.fill();ctx.restore();
+  ctx.restore();finish(f,p,.62)};
+
+// ---------- ch1: the consulting room by day. Corkboard with the sketch pinned, a fax machine spitting copies, a couch, bars of sunlight ----------
+S.ch1=(p,f)=>{const pan=-24+48*ease(p);ctx.save();ctx.translate(pan,0);
+  let g=ctx.createLinearGradient(0,0,0,H);g.addColorStop(0,'#cfc6b4');g.addColorStop(1,'#8a8070');ctx.fillStyle=g;ctx.fillRect(-200,0,W+400,H);
+  // floor
+  g=ctx.createLinearGradient(0,430,0,H);g.addColorStop(0,'#6a5a48');g.addColorStop(1,'#3a3026');ctx.fillStyle=g;ctx.fillRect(-200,430,W+400,H);
+  // sunlight bars drifting across the floor and wall
+  ctx.save();ctx.globalCompositeOperation='lighter';const sh=30*ease(p);for(let i=0;i<2;i++){const x0=120+i*260+sh;quad([x0,0],[x0+120,0],[x0+330,H],[x0+200,H],'rgba(255,230,170,.12)')}ctx.restore();
+  // couch (left)
+  ctx.fillStyle='#4a3b3a';rr(ctx,40,360,420,110,14);ctx.fill();ctx.fillStyle='#5a4848';rr(ctx,40,300,120,170,14);ctx.fill();ctx.fillStyle='#6a5656';rr(ctx,60,372,380,30,8);ctx.fill();
+  // filing cabinet (right)
+  ctx.fillStyle='#6a7078';ctx.fillRect(1080,220,150,250);for(let i=0;i<3;i++){ctx.fillStyle='#7c838c';ctx.fillRect(1090,232+i*80,130,68);ctx.fillStyle='#3a3f46';ctx.fillRect(1140,262+i*80,30,6)}
+  // fax machine on a side table (right-centre), copies sliding out
+  ctx.fillStyle='#4a3a2c';ctx.fillRect(880,392,200,14);ctx.fillRect(895,406,12,70);ctx.fillRect(1055,406,12,70);
+  ctx.fillStyle='#dcdcd4';rr(ctx,890,330,180,62,8);ctx.fill();ctx.fillStyle='#b8b8b0';ctx.fillRect(900,340,80,12);for(let i=0;i<6;i++){ctx.fillStyle='#8a8a84';ctx.fillRect(990+(i%3)*22,340+Math.floor(i/3)*14,16,10)}
+  ctx.fillStyle=`rgba(90,230,120,${.6+.4*cyc(p,4)})`;ctx.fillRect(1050,345,8,8);
+  // copies: 3 sheets at different phases slide out of the slot and down into a tray
+  for(let i=0;i<3;i++){const q=((p*3+i/3)%1);const yy=372+q*70,xx=980-q*20,al=q<.85?1:(1-q)/.15;ctx.save();ctx.globalAlpha=al;ctx.translate(xx,yy);ctx.rotate(-0.05-q*0.1);ctx.fillStyle='#f0eee6';ctx.fillRect(-45,-60,90,120);silhouette(0,-5,40,'rgba(30,28,34,.9)');ctx.fillStyle='#222';ctx.font=`bold 8px ${SANS}`;ctx.textAlign='center';ctx.fillText('EVER DREAM THIS MAN?',0,-48,80);ctx.restore()}
+  // pile of copies in a tray
+  for(let i=0;i<5;i++){ctx.save();ctx.translate(960+i*3,440-i*3);ctx.rotate(-0.08+i*0.03);ctx.fillStyle='#e8e6de';ctx.fillRect(-45,-30,90,60);ctx.restore()}
+  // corkboard (centre-top) with the pinned sketch and notes
+  ctx.fillStyle='#8a6a3c';ctx.fillRect(420,140,440,280);ctx.fillStyle='#b58a52';ctx.fillRect(432,152,416,256);
+  {const r=rng(13);for(let i=0;i<7;i++){const nx=440+r()*330,ny=165+r()*190,nw=60+r()*40,nh=50+r()*30;if(nx>540&&nx<760&&ny>170&&ny<380)continue;ctx.save();ctx.translate(nx,ny);ctx.rotate((r()-.5)*.2);ctx.fillStyle=['#f4e9a8','#e8f0f6','#f6d8d8'][i%3];ctx.fillRect(0,0,nw,nh);ctx.fillStyle='rgba(60,60,70,.5)';for(let k=0;k<3;k++)ctx.fillRect(6,8+k*9,nw-12-r()*20,2);ctx.fillStyle='#c33';ctx.beginPath();ctx.arc(nw/2,3,3,0,TAU);ctx.fill();ctx.restore()}}
+  // the sketch, pinned
+  ctx.save();ctx.translate(640,280);ctx.rotate(0.02+0.008*cyc(p,3));ctx.fillStyle='rgba(0,0,0,.3)';ctx.fillRect(-86+4,-104+5,172,208);ctx.fillStyle='#ece8dc';ctx.fillRect(-86,-104,172,208);silhouette(0,10,74,'rgba(40,36,44,.92)');ctx.fillStyle='#c33';ctx.beginPath();ctx.arc(0,-98,4,0,TAU);ctx.fill();ctx.fillStyle='rgba(50,46,52,.6)';ctx.font=`italic 11px ${SERIF}`;ctx.textAlign='center';ctx.fillText('who is this?',0,92);ctx.restore();
+  ctx.restore();finish(f,p,.5)};
+
+// ---------- ch1b: a dark world map; city dots light up and lines converge on New York; a counter counts up ----------
+const CONT=[ // very rough continent polygons in (lon,lat)
+ [[-168,66],[-140,70],[-95,72],[-60,60],[-55,47],[-80,30],[-97,22],[-105,20],[-90,14],[-80,8],[-78,0],[-82,-5],[-70,-20],[-72,-40],[-66,-55],[-60,-40],[-40,-22],[-35,-8],[-50,0],[-60,5],[-77,8],[-90,16],[-115,30],[-125,45],[-150,60]],
+ [[-10,36],[-5,43],[0,50],[10,56],[25,70],[60,70],[100,72],[140,72],[180,66],[160,60],[140,52],[122,40],[120,22],[108,10],[100,2],[104,-6],[95,5],[80,8],[72,20],[60,25],[50,27],[42,13],[35,30],[20,35],[0,36]],
+ [[-17,21],[-10,32],[10,37],[32,31],[42,13],[51,11],[40,-5],[35,-25],[20,-35],[12,-18],[8,4],[-10,5],[-17,14]],
+ [[113,-22],[130,-12],[142,-10],[150,-25],[146,-40],[130,-32],[116,-35]],
+ [[-50,62],[-30,82],[-20,70],[-44,60]]
+];
+const CITIES=[['New York',-74,40.7],['Los Angeles',-118,34],['Sao Paulo',-46.6,-23.5],['Berlin',13.4,52.5],['Rome',12.5,41.9],['Paris',2.3,48.9],['Barcelona',2.2,41.4],['Stockholm',18,59.3],['Moscow',37.6,55.8],['Tehran',51.4,35.7],['New Delhi',77.2,28.6],['Beijing',116.4,39.9],['Tokyo',139.7,35.7],['Sydney',151,-33.9],['Cairo',31.2,30],['Buenos Aires',-58.4,-34.6],['Lagos',3.4,6.5]];
+const LL=(lon,lat)=>[640+lon*3.3,330-lat*3.6];
+S.ch1b=(p,f)=>{const z=1+0.06*ease(p);ctx.save();ctx.translate(640,330);ctx.scale(z,z);ctx.translate(-640,-330);
+  let g=ctx.createRadialGradient(640,330,100,640,330,900);g.addColorStop(0,'#1a2030');g.addColorStop(1,'#07090f');ctx.fillStyle=g;ctx.fillRect(-200,-200,W+400,H+400);
+  // graticule
+  ctx.strokeStyle='rgba(120,140,180,.10)';ctx.lineWidth=1;for(let lon=-180;lon<=180;lon+=30){const [x]=LL(lon,0);ctx.beginPath();ctx.moveTo(x,-50);ctx.lineTo(x,H+50);ctx.stroke()}for(let lat=-60;lat<=80;lat+=30){const [,y]=LL(0,lat);ctx.beginPath();ctx.moveTo(-50,y);ctx.lineTo(W+50,y);ctx.stroke()}
+  // continents as dotted outlines + faint fill
+  for(const poly of CONT){ctx.beginPath();poly.forEach((pt,i)=>{const [x,y]=LL(pt[0],pt[1]);i?ctx.lineTo(x,y):ctx.moveTo(x,y)});ctx.closePath();ctx.fillStyle='rgba(90,110,140,.16)';ctx.fill();ctx.setLineDash([3,5]);ctx.strokeStyle='rgba(170,190,220,.55)';ctx.lineWidth=1.4;ctx.stroke();ctx.setLineDash([])}
+  // cities light up in order; lines converge on New York
+  const ny=LL(-74,40.7);const n=CITIES.length;const fade=p>5/6?1-(p-5/6)*6:1;
+  for(let i=1;i<n;i++){const t=Math.min(1,Math.max(0,(p*6/5)*n-i));if(t<=0)continue;const [x,y]=LL(CITIES[i][1],CITIES[i][2]);
+    ctx.save();ctx.globalAlpha=fade;ctx.strokeStyle='rgba(255,200,120,.35)';ctx.lineWidth=1;ctx.beginPath();ctx.moveTo(x,y);const mx=(x+ny[0])/2,my=Math.min(y,ny[1])-60;const tt=t;const bx=(1-tt)*(1-tt)*x+2*(1-tt)*tt*mx+tt*tt*ny[0],by=(1-tt)*(1-tt)*y+2*(1-tt)*tt*my+tt*tt*ny[1];
+    for(let s=0;s<=20;s++){const u=s/20*tt;const px=(1-u)*(1-u)*x+2*(1-u)*u*mx+u*u*ny[0],py=(1-u)*(1-u)*y+2*(1-u)*u*my+u*u*ny[1];ctx.lineTo(px,py)}ctx.stroke();
+    glow(ctx,x,y,26,'255,200,120',.5);ctx.fillStyle='#ffd080';ctx.beginPath();ctx.arc(x,y,3,0,TAU);ctx.fill();
+    ctx.fillStyle='rgba(230,225,210,.8)';ctx.font=`12px ${SANS}`;ctx.textAlign='left';ctx.fillText(CITIES[i][0],x+7,y-6);ctx.restore()}
+  // New York: the origin, always lit, breathing
+  glow(ctx,ny[0],ny[1],70,'255,160,90',.35+.15*cyc(p,2));ctx.fillStyle='#ffb070';ctx.beginPath();ctx.arc(ny[0],ny[1],5,0,TAU);ctx.fill();ctx.fillStyle='rgba(255,230,200,.9)';ctx.font=`bold 13px ${SANS}`;ctx.textAlign='left';ctx.fillText('New York, 2006',ny[0]+10,ny[1]-8);
+  // counter (right, y>=200) — counts up through the loop, rolls over at the seam
+  const cnt=2000+Math.floor(p*6000*fade+ (1-fade)*0);ctx.fillStyle='rgba(10,12,18,.7)';rr(ctx,960,200,250,56,6);ctx.fill();ctx.fillStyle='#ffd080';ctx.font=`bold 30px ${MONO}`;ctx.textAlign='right';ctx.fillText(String(Math.min(8000,cnt)).replace(/\B(?=(\d{3})+(?!\d))/g,','),1196,230);ctx.fillStyle='rgba(230,225,210,.7)';ctx.font=`11px ${SANS}`;ctx.textAlign='right';ctx.fillText('people who say they dreamed of him',1196,250);
+  ctx.restore();finish(f,p,.55)};
+
+// ---------- ch2: a 2009 CRT at night showing the stark white page; counter ticks, cursor blinks, forum tabs stack up ----------
+S.ch2=(p,f)=>{let g=ctx.createLinearGradient(0,0,0,H);g.addColorStop(0,'#0c0e16');g.addColorStop(1,'#141420');ctx.fillStyle=g;ctx.fillRect(0,0,W,H);
+  // desk
+  g=ctx.createLinearGradient(0,470,0,H);g.addColorStop(0,'#3a3028');g.addColorStop(1,'#1a1612');ctx.fillStyle=g;ctx.fillRect(0,470,W,H);
+  // screen glow on desk and wall
+  const sb=.9+.1*cyc(p,2);glow(ctx,640,330,520,'200,215,255',.16*sb);
+  // monitor body
+  ctx.fillStyle='#cfc9b8';rr(ctx,300,110,680,400,18);ctx.fill();ctx.fillStyle='#b9b3a2';rr(ctx,520,500,240,40,8);ctx.fill();ctx.fillStyle='#a8a292';ctx.fillRect(560,510,160,40);
+  ctx.fillStyle='#8a8478';ctx.fillRect(330,490,620,10);
+  // screen
+  const sx=340,sy=150,sw=600,sh=320;ctx.fillStyle='#0a0a0c';ctx.fillRect(sx-6,sy-6,sw+12,sh+12);
+  ctx.save();ctx.beginPath();ctx.rect(sx,sy,sw,sh);ctx.clip();
+  ctx.fillStyle=`rgb(${236*sb|0},${238*sb|0},${242*sb|0})`;ctx.fillRect(sx,sy,sw,sh);
+  // browser chrome
+  ctx.fillStyle='#d8dbe2';ctx.fillRect(sx,sy,sw,30);ctx.fillStyle='#ffffff';rr(ctx,sx+70,sy+6,sw-150,18,4);ctx.fill();ctx.fillStyle='#333';ctx.font=`11px ${SANS}`;ctx.textAlign='left';ctx.fillText('http://www.thisman.org/',sx+78,sy+19);
+  // page: headline + portrait (silhouette) + question
+  ctx.fillStyle='#111';ctx.font=`bold 34px ${SANS}`;ctx.textAlign='center';ctx.fillText('EVER DREAM THIS MAN?',sx+300,sy+72);
+  ctx.fillStyle='#f6f6f4';ctx.fillRect(sx+210,sy+95,180,200);ctx.strokeStyle='#999';ctx.lineWidth=1;ctx.strokeRect(sx+210,sy+95,180,200);silhouette(sx+300,sy+200,80,'rgba(30,28,34,.95)');
+  ctx.fillStyle='#333';ctx.font=`13px ${SANS}`;ctx.textAlign='center';ctx.fillText('every night throughout the world hundreds of people dream about this face',sx+300,sy+310,560);
+  // visitor counter (bottom-left of page)
+  const c=2000000+Math.floor(p*1000);ctx.fillStyle='#000';ctx.fillRect(sx+16,sy+270,120,20);ctx.fillStyle='#8f8';ctx.font=`bold 14px ${MONO}`;ctx.textAlign='left';ctx.fillText(pad(c,7),sx+22,sy+285);ctx.fillStyle='#333';ctx.font=`10px ${SANS}`;ctx.fillText('visitors',sx+16,sy+264);
+  // blinking cursor near a form field
+  ctx.fillStyle='#fff';ctx.fillRect(sx+420,sy+265,160,20);ctx.strokeStyle='#888';ctx.strokeRect(sx+420,sy+265,160,20);if(f%30<15){ctx.fillStyle='#111';ctx.fillRect(sx+426,sy+268,2,14)}ctx.fillStyle='#555';ctx.font=`10px ${SANS}`;ctx.fillText('tell us your dream',sx+420,sy+258);
+  // forum tabs stacking on the right of the screen (appear one by one, fade in the last 1/6)
+  const TABS=['4chan /x/','reddit','MetaFilter','io9','Yahoo! Answers','Facepunch','StraightDope'];const fade=p>5/6?1-(p-5/6)*6:1;
+  for(let i=0;i<TABS.length;i++){const t=Math.min(1,Math.max(0,(p*6/5)*TABS.length-i));if(t<=0)continue;ctx.save();ctx.globalAlpha=t*fade;ctx.fillStyle='#e8eaf0';ctx.fillRect(sx+sw-170,sy+92+i*26,160,22);ctx.strokeStyle='#8a90a0';ctx.strokeRect(sx+sw-170,sy+92+i*26,160,22);ctx.fillStyle='#223';ctx.font=`bold 11px ${SANS}`;ctx.textAlign='left';ctx.fillText(TABS[i]+'  ·  is this real?',sx+sw-162,sy+107+i*26,150);ctx.restore()}
+  scanlines([sx,sy,sw,sh],.16);
+  // soft rolling band (1 per loop)
+  {const by=sy+((p*1)%1)*sh;ctx.save();ctx.globalCompositeOperation='lighter';const gg=ctx.createLinearGradient(0,by-40,0,by+40);gg.addColorStop(0,'rgba(255,255,255,0)');gg.addColorStop(.5,'rgba(255,255,255,.08)');gg.addColorStop(1,'rgba(255,255,255,0)');ctx.fillStyle=gg;ctx.fillRect(sx,by-40,sw,80);ctx.restore()}
+  ctx.restore();
+  // screen glass reflection
+  ctx.save();ctx.globalCompositeOperation='lighter';g=ctx.createLinearGradient(sx,sy,sx+200,sy+sh);g.addColorStop(0,'rgba(255,255,255,.07)');g.addColorStop(.4,'rgba(255,255,255,0)');ctx.fillStyle=g;ctx.fillRect(sx,sy,sw,sh);ctx.restore();
+  // power LED, keyboard, mouse
+  ctx.fillStyle=`rgba(120,255,140,${.7+.3*cyc(p,4)})`;ctx.fillRect(930,495,10,5);
+  ctx.fillStyle='#d8d2c0';rr(ctx,420,540,440,36,6);ctx.fill();ctx.fillStyle='#c0bab0';for(let i=0;i<14;i++)for(let j=0;j<2;j++)ctx.fillRect(432+i*30,546+j*14,24,10);
+  ctx.fillStyle='#d8d2c0';rr(ctx,900,545,50,70,16);ctx.fill();
+  // post-it notes on the monitor bezel
+  ctx.fillStyle='#f4e98a';ctx.fillRect(950,160,26,26);ctx.fillRect(950,200,26,26);
+  finish(f,p,.6)};
+
+// ---------- ch2b: a wet city wall at night covered with flyers; a streetlamp, rain, puddles; a new flyer appears ----------
+S.ch2b=(p,f)=>{const pan=-20+40*ease(p);ctx.save();ctx.translate(pan,0);
+  // brick wall
+  let g=ctx.createLinearGradient(0,0,0,H);g.addColorStop(0,'#2a2628');g.addColorStop(1,'#1a1618');ctx.fillStyle=g;ctx.fillRect(-200,0,W+400,H);
+  {const r=rng(3);for(let y=60;y<470;y+=22){const off=(Math.floor(y/22)%2)*30;for(let x=-200+off;x<W+200;x+=62){ctx.fillStyle=`rgba(${70+r()*25},${55+r()*20},${50+r()*20},.9)`;ctx.fillRect(x,y,58,19)}}}
+  // pavement + puddle
+  g=ctx.createLinearGradient(0,470,0,H);g.addColorStop(0,'#1d1c22');g.addColorStop(1,'#0c0c10');ctx.fillStyle=g;ctx.fillRect(-200,470,W+400,H);
+  // streetlamp (right), the light source
+  const lx=1060,ly=120,lb=.9+.1*cyc(p,1);ctx.fillStyle='#1a1a1e';ctx.fillRect(lx+30,ly,10,360);ctx.fillRect(lx-10,ly-6,60,12);
+  glow(ctx,lx,ly+10,460,'255,215,160',.34*lb);glow(ctx,lx,ly+10,120,'255,235,200',.6*lb);ctx.fillStyle='#fff3d6';ctx.beginPath();ctx.ellipse(lx,ly+12,22,10,0,0,TAU);ctx.fill();
+  // cone of light on the wall
+  ctx.save();ctx.globalCompositeOperation='lighter';quad([lx-40,ly+20],[lx+40,ly+20],[lx+300,H],[lx-420,H],'rgba(255,200,140,.10)');ctx.restore();
+  // layered old flyers (static), various sizes/angles, some torn (darker)
+  {const r=rng(17);for(let i=0;i<14;i++){const x=120+r()*900,y=190+r()*230,w=90+r()*60;if(Math.abs(x-640)<120&&Math.abs(y-330)<120)continue;flyer(x,y,w,w*1.38,(r()-.5)*.5,.55+r()*.35,i+5)}}
+  // the new flyer appears (fades in and out once per loop) in the centre, flat and bright
+  flyer(640,330,210,290,-0.03,Math.min(1,ease(p)*1.6),99);
+  // puddle reflections and ripples
+  ctx.save();ctx.globalCompositeOperation='lighter';g=ctx.createLinearGradient(0,470,0,H);g.addColorStop(0,'rgba(255,210,150,.14)');g.addColorStop(1,'rgba(255,210,150,0)');ctx.fillStyle=g;ctx.fillRect(lx-300,470,600,250);ctx.restore();
+  ripples(500,500,120,16,p,2,'200,210,230',3);ripples(900,520,160,20,p,3,'255,220,170',3);
+  // rain (whole frame, 3 cycles)
+  rain([-200,0,W+400,H],p,120,8,3,'rgba(200,215,240,.28)');
+  ctx.restore();finish(f,p,.6)};
+
+// ---------- ch3: a wood-panelled study; a brass lamp; Jung's mandala on an open book slowly turning; five cards fan out; dust (6) in the lamplight — the file-size experiment ----------
+S.ch3=(p,f)=>{let g=ctx.createLinearGradient(0,0,0,H);g.addColorStop(0,'#2a1e14');g.addColorStop(1,'#120c08');ctx.fillStyle=g;ctx.fillRect(0,0,W,H);
+  // window with moon (left)
+  ctx.fillStyle='#0b1020';ctx.fillRect(90,120,200,230);stars(5,25,p,[95,125,190,150]);{const mx=150+40*ease(p),my=180;glow(ctx,mx,my,90,'220,225,245',.3);ctx.fillStyle='#e9edf5';ctx.beginPath();ctx.arc(mx,my,16,0,TAU);ctx.fill()}
+  ctx.strokeStyle='#3a2a1c';ctx.lineWidth=10;ctx.strokeRect(90,120,200,230);ctx.lineWidth=4;ctx.beginPath();ctx.moveTo(190,120);ctx.lineTo(190,350);ctx.moveTo(90,235);ctx.lineTo(290,235);ctx.stroke();
+  // bookshelf (right half of the back wall)
+  ctx.fillStyle='#2e2014';ctx.fillRect(760,100,440,330);{const r=rng(11);for(let s=0;s<4;s++){const yy=180+s*80;ctx.fillStyle='#4a3522';ctx.fillRect(760,yy,440,8);let x=772;while(x<1186){const bw=12+r()*18,bh=48+r()*26;ctx.fillStyle=`hsl(${20+r()*40},${30+r()*30}%,${22+r()*20}%)`;ctx.fillRect(x,yy-bh,bw,bh);ctx.fillStyle='rgba(255,220,160,.25)';ctx.fillRect(x+bw/2-1,yy-bh+8,2,bh-16);x+=bw+2}}}
+  // desk
+  g=ctx.createLinearGradient(0,400,0,H);g.addColorStop(0,'#5a3f2a');g.addColorStop(1,'#2a1c12');ctx.fillStyle=g;ctx.fillRect(0,400,W,H);ctx.fillStyle='#6a4a30';ctx.fillRect(0,400,W,5);
+  // brass lamp (right of desk) — the light source
+  const lx=940,ly=250,lb=.88+.12*cyc(p,1);glow(ctx,lx,ly+40,460,'255,205,140',.32*lb);glow(ctx,lx,ly+30,150,'255,230,180',.5*lb);
+  ctx.fillStyle='#8a6a2a';ctx.fillRect(lx-5,ly+40,10,150);ctx.beginPath();ctx.ellipse(lx,ly+190,50,12,0,0,TAU);ctx.fill();ctx.fillStyle='#2a5a3a';ctx.beginPath();ctx.moveTo(lx-100,ly+34);ctx.quadraticCurveTo(lx,ly-30,lx+100,ly+34);ctx.lineTo(lx+92,ly+48);ctx.quadraticCurveTo(lx,ly-14,lx-92,ly+48);ctx.closePath();ctx.fill();ctx.fillStyle=`rgba(255,240,200,${.9*lb})`;ctx.beginPath();ctx.ellipse(lx,ly+50,80,9,0,0,TAU);ctx.fill();
+  // pool of light on the desk
+  ctx.save();ctx.globalCompositeOperation='lighter';{const gg=ctx.createRadialGradient(700,430,10,700,430,480);gg.addColorStop(0,`rgba(255,200,130,${.2*lb})`);gg.addColorStop(1,'rgba(255,200,130,0)');ctx.fillStyle=gg;ctx.fillRect(0,400,W,400)}ctx.restore();
+  // open book with a mandala diagram (rotating once per loop)
+  ctx.fillStyle='#3a2a1a';rr(ctx,420,312,440,140,10);ctx.fill();g=ctx.createLinearGradient(430,0,850,0);g.addColorStop(0,'#e4d9bf');g.addColorStop(.5,'#cfc2a6');g.addColorStop(1,'#e4d9bf');ctx.fillStyle=g;ctx.fillRect(430,322,420,120);ctx.fillStyle='#8a7a5a';ctx.fillRect(638,322,4,120);
+  {const r=rng(5);ctx.fillStyle='rgba(60,50,40,.5)';for(let i=0;i<8;i++){ctx.fillRect(660,336+i*12,160*(.6+r()*.4),2)}}
+  ctx.save();ctx.translate(535,382);ctx.scale(1,.55);ctx.rotate(TAU*p);ctx.strokeStyle='rgba(60,40,30,.8)';ctx.lineWidth=1.5;for(let k=0;k<4;k++){ctx.beginPath();ctx.arc(0,0,20+k*14,0,TAU);ctx.stroke()}for(let i=0;i<12;i++){const a=i/12*TAU;ctx.beginPath();ctx.moveTo(0,0);ctx.lineTo(Math.cos(a)*62,Math.sin(a)*62);ctx.stroke()}ctx.beginPath();for(let i=0;i<8;i++){const a=i/8*TAU;ctx.lineTo(Math.cos(a)*62,Math.sin(a)*62)}ctx.closePath();ctx.stroke();ctx.restore();
+  // five theory cards fanning out (and back) on the desk, centre-left
+  const CARDS=['ARCHETYPE','RELIGIOUS','DREAM SURFER','DREAM IMITATION','DAYTIME RECOGNITION'];const fan=ease(p);
+  for(let i=0;i<5;i++){const ang=(-0.42+i*0.21)*fan,dx=(i-2)*34*fan;ctx.save();ctx.translate(250+dx,398);ctx.rotate(ang);ctx.fillStyle='rgba(0,0,0,.35)';ctx.fillRect(-44+4,-56+5,88,112);ctx.fillStyle='#efe7d2';ctx.fillRect(-44,-56,88,112);ctx.strokeStyle='#8a7a5a';ctx.strokeRect(-38,-50,76,100);ctx.fillStyle='#2a2420';ctx.font=`bold 10px ${SANS}`;ctx.textAlign='center';ctx.fillText(CARDS[i],0,-34,72);ctx.fillStyle='rgba(60,50,40,.45)';for(let k=0;k<4;k++)ctx.fillRect(-30,-18+k*13,60-(k%3)*12,2);ctx.restore()}
+  // the experiment: 6 dust motes in the lamplight only
+  dust(ctx,p,6,42,'255,220,170',[520,120,480,300]);
+  // armchair back (right foreground, dark)
+  ctx.fillStyle='#2a1a14';rr(ctx,1040,380,220,120,20);ctx.fill();
+  finish(f,p,.6)};
+
+// ---------- ch3b: a chalkboard diagram — five theory boxes light up in order and connect to a central silhouette; the fourth pulses ----------
+S.ch3b=(p,f)=>{let g=ctx.createLinearGradient(0,0,0,H);g.addColorStop(0,'#1f2a26');g.addColorStop(1,'#111a17');ctx.fillStyle=g;ctx.fillRect(0,0,W,H);
+  // board frame and faint eraser smudges (static)
+  ctx.strokeStyle='#5a4a30';ctx.lineWidth=14;ctx.strokeRect(40,90,1200,560);
+  {const r=rng(8);ctx.fillStyle='rgba(220,225,220,.035)';for(let i=0;i<9;i++){ctx.beginPath();ctx.ellipse(100+r()*1080,150+r()*420,120+r()*120,30+r()*30,(r()-.5),0,TAU);ctx.fill()}}
+  // soft chalk-dust haze near the bottom (static)
+  g=ctx.createLinearGradient(0,380,0,H);g.addColorStop(0,'rgba(220,225,220,0)');g.addColorStop(1,'rgba(220,225,220,.08)');ctx.fillStyle=g;ctx.fillRect(0,380,W,H);
+  const cx=640,cy=330;const BOX=[['ARCHETYPE','Jung: collective unconscious',640,178],['RELIGIOUS','a god in modern dress',985,218],['DREAM SURFER','a real person enters dreams',1010,425],['DREAM IMITATION','you dream him because you heard',640,440],['DAYTIME RECOGNITION','a vague face, matched afterwards',330,355]];
+  const fade=p>5/6?1-(p-5/6)*6:1;
+  // centre silhouette in a chalk circle
+  ctx.save();ctx.globalAlpha=.9;ctx.strokeStyle='rgba(235,238,235,.85)';ctx.lineWidth=2.5;ctx.beginPath();ctx.arc(cx,cy,78,0,TAU);ctx.stroke();silhouette(cx,cy+16,70,'rgba(235,238,235,.9)');ctx.fillStyle='rgba(235,238,235,.9)';ctx.font=`bold 14px ${SANS}`;ctx.textAlign='center';ctx.fillText('THIS MAN ?',cx,cy-94);ctx.restore();
+  for(let i=0;i<5;i++){const t=Math.min(1,Math.max(0,(p*6/5)*5.6-i*1.1));if(t<=0)continue;const [a,b,x,y]=BOX[i];const pulse=i===3?.75+.25*cyc(p,4):1;
+    ctx.save();ctx.globalAlpha=Math.min(1,t*1.5)*fade*pulse;
+    // chalk line from box toward the centre circle, drawn with t
+    const dx=cx-x,dy=cy-y,d=Math.hypot(dx,dy),ux=dx/d,uy=dy/d;const x0=x+ux*70,y0=y+uy*34;const x1=cx-ux*82,y1=cy-uy*82;ctx.strokeStyle='rgba(235,238,235,.75)';ctx.lineWidth=2;ctx.setLineDash([6,5]);ctx.beginPath();ctx.moveTo(x0,y0);ctx.lineTo(x0+(x1-x0)*t,y0+(y1-y0)*t);ctx.stroke();ctx.setLineDash([]);
+    // box
+    const bw=220,bh=58;ctx.strokeStyle=i===3?'rgba(255,214,130,.95)':'rgba(235,238,235,.85)';ctx.lineWidth=2.5;ctx.strokeRect(x-bw/2,y-bh/2,bw,bh);if(i===3){glow(ctx,x,y,180,'255,214,130',.25*pulse)}
+    ctx.fillStyle=i===3?'rgba(255,224,160,.95)':'rgba(235,238,235,.92)';ctx.font=`bold 17px ${SANS}`;ctx.textAlign='center';ctx.fillText(a,x,y-8);ctx.font=`12px ${SANS}`;ctx.fillStyle='rgba(235,238,235,.75)';ctx.fillText(b,x,y+14,bw-14);
+    ctx.fillStyle='rgba(235,238,235,.8)';ctx.font=`bold 13px ${SANS}`;ctx.fillText(String(i+1),x-bw/2+12,y-bh/2-8);
+    ctx.restore()}
+  // a chalk stick and eraser on the ledge (static)
+  ctx.fillStyle='#4a3a26';ctx.fillRect(40,650,1200,14);ctx.fillStyle='#f0f0ea';ctx.fillRect(900,642,40,7);ctx.fillStyle='#333';ctx.fillRect(980,636,70,14);
+  finish(f,p,.5)};
+
+// ---------- ch4: a terminal with a WHOIS lookup appearing line by line; two domains connect; Italy's outline pulses (left-bottom, under the telop) ----------
+const WHOIS=['$ whois thisman.org','Domain Name: THISMAN.ORG','Registrar: (redacted)','Creation Date: 2008','Name Server: ns1.(hosting).it','Name Server: ns2.(hosting).it','','$ whois guerrigliamarketing.it','Domain: guerrigliamarketing.it','Status: ok','Name Server: ns1.(hosting).it','Name Server: ns2.(hosting).it','','>> same host. same owner?'];
+const ITALY=[[0,0],[18,-6],[36,-2],[52,8],[60,26],[52,40],[58,56],[80,80],[104,104],[120,126],[128,150],[116,160],[100,146],[96,166],[84,182],[70,170],[76,150],[60,132],[48,112],[30,96],[12,80],[6,60],[-8,46],[-6,22],[-10,8]];
+S.ch4=(p,f)=>{let g=ctx.createLinearGradient(0,0,0,H);g.addColorStop(0,'#0b0d12');g.addColorStop(1,'#101218');ctx.fillStyle=g;ctx.fillRect(0,0,W,H);
+  // desk & monitor reflection
+  g=ctx.createLinearGradient(0,480,0,H);g.addColorStop(0,'#1c1a20');g.addColorStop(1,'#0a0a0e');ctx.fillStyle=g;ctx.fillRect(0,480,W,H);
+  const sb=.92+.08*cyc(p,2);glow(ctx,860,330,520,'120,255,160',.09*sb);
+  // terminal window (right of the telop area)
+  const tx=480,ty=150,tw=760,th=340;ctx.fillStyle='#2a2d36';rr(ctx,tx-8,ty-30,tw+16,th+38,8);ctx.fill();ctx.fillStyle='#ff5f57';ctx.beginPath();ctx.arc(tx+10,ty-16,6,0,TAU);ctx.fill();ctx.fillStyle='#febc2e';ctx.beginPath();ctx.arc(tx+30,ty-16,6,0,TAU);ctx.fill();ctx.fillStyle='#28c840';ctx.beginPath();ctx.arc(tx+50,ty-16,6,0,TAU);ctx.fill();ctx.fillStyle='#aab';ctx.font=`12px ${MONO}`;ctx.textAlign='center';ctx.fillText('terminal — 2009',tx+tw/2,ty-12);
+  ctx.fillStyle='#05080a';ctx.fillRect(tx,ty,tw,th);
+  ctx.save();ctx.beginPath();ctx.rect(tx,ty,tw,th);ctx.clip();
+  // two passes per loop: lines appear one by one, then the connection, then clear
+  const q=(p*2)%1;const nl=WHOIS.length;const shown=Math.floor(q*(nl+6));
+  ctx.font=`bold 18px ${MONO}`;ctx.textAlign='left';
+  for(let i=0;i<Math.min(nl,shown);i++){const y=ty+30+i*22;const hl=/thisman\.org|guerrigliamarketing\.it/i.test(WHOIS[i])&&i!==0&&i!==7;ctx.fillStyle=WHOIS[i].startsWith('$')?'#9fd':(WHOIS[i].startsWith('>>')?'#ffd080':(hl?'#fff':'#8fe39a'));
+    if(i===shown-1&&shown<=nl){ctx.fillText(WHOIS[i].slice(0,Math.floor((q*(nl+6)-i)*WHOIS[i].length)),tx+16,y)}else ctx.fillText(WHOIS[i],tx+16,y)}
+  // cursor
+  if(f%30<15){const cyy=ty+30+Math.min(nl,shown)*22;ctx.fillStyle='#8fe39a';ctx.fillRect(tx+16,cyy-14,10,18)}
+  // connection: highlight boxes around the two Name Server lines (same host) and draw a bracket between them
+  if(shown>nl){const t=Math.min(1,(shown-nl)/4+(q*(nl+6)-shown));ctx.save();ctx.globalAlpha=Math.min(1,t);ctx.strokeStyle='#ffd080';ctx.lineWidth=2;ctx.strokeRect(tx+12,ty+30+4*22-16,330,42);ctx.strokeRect(tx+12,ty+30+10*22-16,330,42);
+    const yA=ty+30+5*22+6,yB=ty+30+10*22-16;ctx.beginPath();ctx.moveTo(tx+350,yA);ctx.lineTo(tx+390,yA);ctx.lineTo(tx+390,yA+(yB-yA)*t);if(t>=1){ctx.lineTo(tx+350,yB)}ctx.stroke();glow(ctx,tx+390,yA+(yB-yA)*t,40,'255,214,130',.5);ctx.restore()}
+  scanlines([tx,ty,tw,th],.14);
+  ctx.restore();
+  // Italy outline (left-bottom), pulsing glow, with a dot near Rome
+  ctx.save();ctx.translate(270,290);ctx.scale(1.0,1.0);const ib=.4+.3*cyc(p,2);glow(ctx,60,90,160,'120,255,160',.18*ib);ctx.strokeStyle=`rgba(140,255,170,${.6+.3*ib})`;ctx.lineWidth=2;ctx.beginPath();ITALY.forEach((pt,i)=>i?ctx.lineTo(pt[0],pt[1]):ctx.moveTo(pt[0],pt[1]));ctx.closePath();ctx.stroke();ctx.fillStyle='rgba(120,255,160,.08)';ctx.fill();
+  // Sicily & Sardinia (rough)
+  ctx.beginPath();ctx.moveTo(86,196);ctx.lineTo(118,190);ctx.lineTo(126,206);ctx.lineTo(96,212);ctx.closePath();ctx.stroke();ctx.beginPath();ctx.moveTo(-6,110);ctx.lineTo(10,106);ctx.lineTo(14,150);ctx.lineTo(-4,152);ctx.closePath();ctx.stroke();
+  ctx.fillStyle='#ffd080';ctx.beginPath();ctx.arc(62,112,4,0,TAU);ctx.fill();ctx.font=`bold 12px ${MONO}`;ctx.fillStyle='rgba(200,255,210,.9)';ctx.textAlign='left';ctx.fillText('.it',140,120);ctx.fillText('IT',22,-16);ctx.restore();
+  // keyboard
+  ctx.fillStyle='#23242c';rr(ctx,560,505,600,40,8);ctx.fill();ctx.fillStyle='#34363f';for(let i=0;i<20;i++)for(let j=0;j<2;j++)ctx.fillRect(572+i*29,512+j*15,24,11);
+  finish(f,p,.6)};
+
+// ---------- ch4b: a small advertising office in Italy at night; a laptop running a face-composite tool (face area blank); sliders move; flyers on the wall; coffee steam ----------
+S.ch4b=(p,f)=>{let g=ctx.createLinearGradient(0,0,0,H);g.addColorStop(0,'#1a1a22');g.addColorStop(1,'#0e0e14');ctx.fillStyle=g;ctx.fillRect(0,0,W,H);
+  // wall of pinned flyers (top-right), one swaying
+  {const r=rng(23);for(let i=0;i<6;i++){const x=900+(i%3)*110,y=190+Math.floor(i/3)*150,sw=(i===4)?0.06*cyc(p,3):0;flyer(x,y,90,124,(r()-.5)*.12+sw,.85,i+30);ctx.fillStyle='#c33';ctx.beginPath();ctx.arc(x,y-58,3,0,TAU);ctx.fill()}}
+  // desk
+  g=ctx.createLinearGradient(0,420,0,H);g.addColorStop(0,'#3a3a44');g.addColorStop(1,'#1a1a22');ctx.fillStyle=g;ctx.fillRect(0,420,W,H);ctx.fillStyle='#4a4a56';ctx.fillRect(0,420,W,4);
+  // desk lamp (left), breathing
+  const lx=230,ly=170,lb=.9+.1*cyc(p,1);ctx.strokeStyle='#2a2a30';ctx.lineWidth=8;ctx.beginPath();ctx.moveTo(130,420);ctx.lineTo(150,290);ctx.lineTo(230,200);ctx.stroke();ctx.fillStyle='#2a2a30';ctx.beginPath();ctx.ellipse(130,420,40,10,0,0,TAU);ctx.fill();
+  glow(ctx,lx+20,ly+60,420,'255,225,175',.3*lb);glow(ctx,lx+20,ly+40,130,'255,240,200',.5*lb);ctx.fillStyle='#3a3a44';ctx.beginPath();ctx.moveTo(lx-60,ly+30);ctx.lineTo(lx+70,ly+40);ctx.lineTo(lx+40,ly-20);ctx.lineTo(lx-30,ly-20);ctx.closePath();ctx.fill();ctx.fillStyle=`rgba(255,240,210,${.9*lb})`;ctx.beginPath();ctx.ellipse(lx+5,ly+36,62,8,0,0,TAU);ctx.fill();
+  ctx.save();ctx.globalCompositeOperation='lighter';{const gg=ctx.createRadialGradient(450,460,10,450,460,480);gg.addColorStop(0,`rgba(255,210,150,${.18*lb})`);gg.addColorStop(1,'rgba(255,210,150,0)');ctx.fillStyle=gg;ctx.fillRect(0,420,W,400)}ctx.restore();
+  // laptop (centre)
+  const sx=450,sy=190,sw=380,sh=236;ctx.fillStyle='#8a8c94';rr(ctx,sx-14,sy-14,sw+28,sh+28,10);ctx.fill();ctx.fillStyle='#9a9ca4';ctx.beginPath();ctx.moveTo(sx-40,sy+sh+14);ctx.lineTo(sx+sw+40,sy+sh+14);ctx.lineTo(sx+sw+70,sy+sh+60);ctx.lineTo(sx-70,sy+sh+60);ctx.closePath();ctx.fill();ctx.fillStyle='#7a7c84';for(let i=0;i<14;i++)for(let j=0;j<2;j++)ctx.fillRect(sx+10+i*26,sy+sh+22+j*14,20,10);
+  const sb=.9+.1*cyc(p,2);glow(ctx,sx+sw/2,sy+sh/2,360,'200,215,255',.14*sb);
+  ctx.fillStyle='#e6e8ee';ctx.fillRect(sx,sy,sw,sh);
+  ctx.save();ctx.beginPath();ctx.rect(sx,sy,sw,sh);ctx.clip();
+  // app chrome
+  ctx.fillStyle='#3a4358';ctx.fillRect(sx,sy,sw,24);ctx.fillStyle='#dfe4f0';ctx.font=`bold 12px ${SANS}`;ctx.textAlign='left';ctx.fillText('facial composite — untitled.fce',sx+10,sy+16);
+  // preview panel with blank silhouette whose width follows a slider
+  ctx.fillStyle='#f7f7f5';ctx.fillRect(sx+14,sy+36,180,186);ctx.strokeStyle='#aab';ctx.strokeRect(sx+14,sy+36,180,186);
+  const s1=.5+.5*cyc(p,1),s2=.5+.5*cyc(p,2,.25),s3=.5+.5*cyc(p,3,.5);
+  ctx.save();ctx.translate(sx+104,sy+150);const wf=.9+.25*s1;silhouette(0,0,76,'rgba(40,36,44,.9)',wf);
+  // brow / lip / hairline guide lines (no features drawn — just guide marks)
+  ctx.strokeStyle='rgba(40,120,220,.7)';ctx.setLineDash([3,3]);ctx.lineWidth=1;ctx.beginPath();ctx.moveTo(-40,-56+8*s2);ctx.lineTo(40,-56+8*s2);ctx.moveTo(-40,-14+6*s3);ctx.lineTo(40,-14+6*s3);ctx.moveTo(-40,-82+6*s1);ctx.lineTo(40,-82+6*s1);ctx.stroke();ctx.setLineDash([]);ctx.restore();
+  // sliders
+  const SL=[['brow',s2],['lips',s3],['hairline',s1],['jaw',s1]];for(let i=0;i<4;i++){const y=sy+56+i*40;ctx.fillStyle='#333';ctx.font=`11px ${SANS}`;ctx.textAlign='left';ctx.fillText(SL[i][0],sx+214,y-4);ctx.fillStyle='#c6cad6';ctx.fillRect(sx+214,y+4,150,4);ctx.fillStyle='#3a6ad8';ctx.fillRect(sx+214,y+4,150*SL[i][1],4);ctx.fillStyle='#fff';ctx.strokeStyle='#3a6ad8';ctx.beginPath();ctx.arc(sx+214+150*SL[i][1],y+6,6,0,TAU);ctx.fill();ctx.stroke()}
+  // part thumbnails row (abstract grey blocks)
+  for(let i=0;i<6;i++){ctx.fillStyle=i===Math.floor(p*6)%6?'#9fb4e8':'#d6d9e2';ctx.fillRect(sx+14+i*58,sy+sh-34,50,26)}
+  ctx.restore();
+  // coffee cup with steam (right of laptop)
+  ctx.fillStyle='#eae6dc';rr(ctx,870,430,56,46,6);ctx.fill();ctx.strokeStyle='#eae6dc';ctx.lineWidth=5;ctx.beginPath();ctx.arc(934,452,12,-1.2,1.2);ctx.stroke();ctx.fillStyle='#3a2416';ctx.beginPath();ctx.ellipse(898,432,26,6,0,0,TAU);ctx.fill();steam(898,426,p,3);
+  // stack of printed flyers on the desk (left)
+  for(let i=0;i<4;i++){ctx.save();ctx.translate(330+i*2,452-i*3);ctx.rotate(-0.1+i*0.02);ctx.fillStyle='#e8e6de';ctx.fillRect(-50,-34,100,68);ctx.restore()}
+  finish(f,p,.6)};
+
+// ---------- ch5: an empty cinema from the back row; the projector beam; the screen shows only a huge faceless silhouette slowly growing; exit lights pulse ----------
+S.ch5=(p,f)=>{ctx.fillStyle='#07070b';ctx.fillRect(0,0,W,H);
+  // screen (top-centre) — light source
+  const sx=340,sy=140,sw=600,sh=270;const sb=.9+.1*cyc(p,2);glow(ctx,640,275,560,'200,205,230',.16*sb);
+  ctx.fillStyle='#111';ctx.fillRect(sx-10,sy-10,sw+20,sh+20);let g=ctx.createLinearGradient(0,sy,0,sy+sh);g.addColorStop(0,`rgb(${196*sb|0},${198*sb|0},${206*sb|0})`);g.addColorStop(1,`rgb(${160*sb|0},${162*sb|0},${172*sb|0})`);ctx.fillStyle=g;ctx.fillRect(sx,sy,sw,sh);
+  ctx.save();ctx.beginPath();ctx.rect(sx,sy,sw,sh);ctx.clip();const gs=1+0.08*ease(p);ctx.translate(640,sy+sh*.62);ctx.scale(gs,gs);silhouette(0,0,230,'rgba(28,26,32,.96)');ctx.restore();
+  ctx.fillStyle='rgba(28,26,32,.8)';ctx.font=`bold 13px ${SANS}`;ctx.textAlign='left';ctx.fillText('GHOST HOUSE · 2010 · unmade',sx+16,sy+22);
+  // curtains
+  ctx.fillStyle='#4a1a22';ctx.fillRect(sx-110,sy-40,110,sh+80);ctx.fillRect(sx+sw,sy-40,110,sh+80);ctx.fillStyle='rgba(0,0,0,.35)';for(let i=0;i<6;i++){ctx.fillRect(sx-110+i*18,sy-40,6,sh+80);ctx.fillRect(sx+sw+i*18,sy-40,6,sh+80)}
+  // projector beam from the booth (top-right, behind us) to the screen — soft static bands, no particles
+  ctx.save();ctx.globalCompositeOperation='lighter';quad([1180,100],[1210,100],[sx+sw,sy+sh],[sx,sy],`rgba(200,205,235,${.07*sb})`);quad([1180,100],[1210,100],[sx+sw,sy],[sx+sw*.6,sy],`rgba(200,205,235,${.05*sb})`);ctx.restore();
+  // booth window with a turning reel (2 turns per loop)
+  ctx.fillStyle='#111216';ctx.fillRect(1120,80,120,70);ctx.fillStyle=`rgba(255,240,210,${.8*sb})`;ctx.beginPath();ctx.arc(1195,112,10,0,TAU);ctx.fill();
+  ctx.save();ctx.translate(1150,112);ctx.rotate(TAU*2*p);ctx.strokeStyle='#777';ctx.lineWidth=2;ctx.beginPath();ctx.arc(0,0,18,0,TAU);ctx.stroke();for(let i=0;i<3;i++){const a=i/3*TAU;ctx.beginPath();ctx.moveTo(0,0);ctx.lineTo(Math.cos(a)*18,Math.sin(a)*18);ctx.stroke()}ctx.restore();
+  // exit lights (pulse together)
+  const eb=.6+.4*cyc(p,1);for(const ex of [150,1130]){glow(ctx,ex,300,60,'255,80,70',.3*eb);ctx.fillStyle=`rgba(255,90,80,${eb})`;ctx.fillRect(ex-24,292,48,16);ctx.fillStyle='#000';ctx.font=`bold 11px ${SANS}`;ctx.textAlign='center';ctx.fillText('EXIT',ex,304)}
+  // rows of empty seat backs (dark arcs), receding
+  for(let r=0;r<5;r++){const y=400+r*22,n=12+r*2,w=W/n;for(let i=0;i<n;i++){const x=i*w+w/2+(r%2)*w/2;ctx.fillStyle=`rgb(${30+r*6},${20+r*4},${26+r*5})`;rr(ctx,x-w*.42,y,w*.84,40,8);ctx.fill();ctx.fillStyle='rgba(255,255,255,.05)';ctx.fillRect(x-w*.36,y+4,w*.72,3)}}
+  // aisle floor lights (static)
+  for(let i=0;i<5;i++){ctx.fillStyle=`rgba(255,200,120,${.5+.1*cyc(p,2)})`;ctx.fillRect(100+i*5,420+i*24,6,3);ctx.fillRect(1180-i*5,420+i*24,6,3)}
+  finish(f,p,.55)};
+
+// ---------- ch5b: a late-night Tokyo train car; station lights pass; hanging ads sway; a phone on the seat scrolls a feed where the flyer repeats; a manga magazine ----------
+S.ch5b=(p,f)=>{ctx.save();ctx.translate(0,3*cyc(p,4));
+  let g=ctx.createLinearGradient(0,0,0,H);g.addColorStop(0,'#d9dbd6');g.addColorStop(.5,'#c9ccc8');g.addColorStop(1,'#9a9ea0');ctx.fillStyle=g;ctx.fillRect(0,-20,W,H+40);
+  // windows row (dark outside, passing lights)
+  const wy=175,wh=122;for(let i=0;i<4;i++){const wx=40+i*310,ww=270;ctx.fillStyle='#0a0c14';ctx.fillRect(wx,wy,ww,wh);
+    ctx.save();ctx.beginPath();ctx.rect(wx,wy,ww,wh);ctx.clip();
+    // passing lights: three tiers with integer cycles, moving right to left
+    for(const [k,yy,hh,col,sp] of [[2,26,16,'255,230,170',520],[3,60,10,'180,220,255',340],[1,96,20,'255,200,120',900]]){const off=((p*k*sp)%sp);for(let m=-1;m<4;m++){const x=wx+m*sp-off+(i*110)%sp;glow(ctx,x,wy+yy,hh*2.2,col,.5);ctx.fillStyle=`rgba(${col},.95)`;ctx.fillRect(x-hh/2,wy+yy-hh/2,hh,hh)}}
+    // distant skyline strip
+    ctx.fillStyle='#14161f';for(let b=0;b<12;b++){const bx=wx+b*24-((p*2*ww)%ww),bh=20+((b*37)%40);ctx.fillRect(bx,wy+wh-bh,20,bh);ctx.fillRect(bx+ww,wy+wh-bh,20,bh)}
+    ctx.restore();ctx.strokeStyle='#6a6e70';ctx.lineWidth=6;ctx.strokeRect(wx,wy,ww,wh);
+    // reflection of the car interior in the glass
+    ctx.save();ctx.globalCompositeOperation='lighter';g=ctx.createLinearGradient(wx,wy,wx+ww,wy+wh);g.addColorStop(0,'rgba(255,255,255,.06)');g.addColorStop(1,'rgba(255,255,255,0)');ctx.fillStyle=g;ctx.fillRect(wx,wy,ww,wh);ctx.restore()}
+  // hanging ads (from the ceiling line; top is hidden by the masthead)
+  for(let i=0;i<4;i++){const x=200+i*300,sw=0.05*cyc(p,3,i*.13);ctx.save();ctx.translate(x,60);ctx.rotate(sw);ctx.strokeStyle='#777';ctx.lineWidth=2;ctx.beginPath();ctx.moveTo(-40,0);ctx.lineTo(-40,70);ctx.moveTo(40,0);ctx.lineTo(40,70);ctx.stroke();ctx.fillStyle=['#f2e7c8','#dfe9f6','#f6d9d9','#e8f0dc'][i];ctx.fillRect(-60,70,120,80);ctx.fillStyle='rgba(40,40,50,.5)';for(let k=0;k<3;k++)ctx.fillRect(-48,82+k*18,96-(k*20),4);ctx.restore()}
+  // seats (long bench), blue-green
+  g=ctx.createLinearGradient(0,330,0,H);g.addColorStop(0,'#2f5c6a');g.addColorStop(1,'#1d3a44');ctx.fillStyle=g;ctx.fillRect(0,330,W,H);ctx.fillStyle='#3a6d7c';ctx.fillRect(0,330,W,14);for(let i=0;i<8;i++){ctx.fillStyle='rgba(0,0,0,.18)';ctx.fillRect(i*160+156,330,6,120)}
+  // handrails (vertical poles) left & right
+  ctx.fillStyle='#d0d2d6';ctx.fillRect(28,120,8,360);ctx.fillRect(1244,120,8,360);
+  // a manga magazine on the seat (right of the phone)
+  ctx.save();ctx.translate(860,400);ctx.rotate(0.12);ctx.fillStyle='#f0ead8';ctx.fillRect(-70,-50,140,100);ctx.fillStyle='#c62828';ctx.fillRect(-70,-50,140,22);ctx.fillStyle='#222';ctx.fillRect(-56,-16,112,54);silhouette(0,14,30,'rgba(240,235,220,.9)');ctx.fillStyle='#fff';ctx.font=`bold 10px ${SANS}`;ctx.textAlign='center';ctx.fillText('WEEKLY',0,-34);ctx.restore();
+  // the phone (centre), screen scrolling a feed of flyer images (seamless: offset = integer tiles)
+  ctx.save();ctx.translate(600,382);ctx.rotate(-0.18);const pw=116,ph=200;ctx.fillStyle='#111';rr(ctx,-pw/2-6,-ph/2-6,pw+12,ph+12,16);ctx.fill();
+  glow(ctx,0,0,200,'200,215,255',.22);ctx.save();ctx.beginPath();rr(ctx,-pw/2,-ph/2,pw,ph,10);ctx.clip();ctx.fillStyle='#fafafa';ctx.fillRect(-pw/2,-ph/2,pw,ph);
+  const tile=110,off=(p*2*tile*3)%(tile*3);for(let i=-1;i<5;i++){const y=-ph/2+i*tile-off+((i%3)===0?0:0);ctx.fillStyle='#fff';ctx.fillRect(-pw/2+6,y+6,pw-12,tile-12);ctx.strokeStyle='#ddd';ctx.strokeRect(-pw/2+6,y+6,pw-12,tile-12);
+    if(((i+9)%3)!==1){flyer(0,y+tile/2,52,70,0,1,i+60,'EVER DREAM')}else{ctx.fillStyle='#ccd';for(let k=0;k<4;k++)ctx.fillRect(-pw/2+16,y+22+k*16,pw-32-(k%2)*20,6)}
+    ctx.fillStyle='#999';ctx.fillRect(-pw/2+16,y+tile-18,40,4);ctx.fillRect(-pw/2+62,y+tile-18,24,4)}
+  ctx.restore();ctx.fillStyle='#222';ctx.fillRect(-pw/2+30,-ph/2-2,60,4);ctx.restore();
+  ctx.restore();finish(f,p,.45)};
+
+function draw(key,f){ctx.setTransform(1,0,0,1,0,0);ctx.globalAlpha=1;ctx.filter='none';ctx.globalCompositeOperation='source-over';ctx.fillStyle='#070608';ctx.fillRect(0,0,1920,1080);
+  ctx.setTransform(1.5*SC,0,0,1.5*SC,1.5*OX,1.5*OY);ctx.save();ctx.beginPath();ctx.rect(0,0,W,H);ctx.clip();S[key](f/N,f);ctx.restore();
+  for(const [x0,y0,x1,y1,rx,ry,rw,rh] of [[0,0,70,0,0,0,70,H],[W,0,W-70,0,W-70,0,70,H],[0,0,0,50,0,0,W,50],[0,H,0,H-70,0,H-70,W,70]]){const g=ctx.createLinearGradient(x0,y0,x1,y1);g.addColorStop(0,'rgba(7,6,8,1)');g.addColorStop(1,'rgba(7,6,8,0)');ctx.fillStyle=g;ctx.fillRect(rx,ry,rw,rh)}}
+function frame(key,f,q){draw(key,f);return cv.toDataURL('image/jpeg',q||0.9).slice(23)}
+window.KEYS=Object.keys(S);
+</script></body></html>

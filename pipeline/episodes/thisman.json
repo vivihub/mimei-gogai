@@ -1,0 +1,369 @@
+{
+ "id": "thisman",
+ "title": "This Man（この男を知っていますか）",
+ "subtitle": "夢の男の正体は、広告屋の実験だった",
+ "thumb_text": "夢に出る男は／誰が作った？",
+ "category": "怪異新聞",
+ "summary": "2006年、ニューヨークの精神科医の机に置かれた一枚の似顔絵。別の患者が「この人、私の夢にも出る」と指さし、やがて世界で2,000人以上が同じ男の夢を見たとされた——。サイト「EVER DREAM THIS MAN?」が語ったこの物語を、イタリアの社会学者で広告マンのアンドレア・ナテッラが2010年に「自分が作った」と認めるまでの経緯、2009年10月の爆発的な拡散、サイト自身が並べた五つの説、WHOIS が暴いた決め手、映画化の頓挫、そして日本で「見たら死ぬ」という部品が足されるまでを、研究者と報道の記録をもとに部品ごとに分解します。本編の映像は使用せず、場面は当チャンネルのイメージアニメーションです。似顔絵そのものは再現していません。",
+ "sources": [
+  "Wikipedia (en)「This Man」 https://en.wikipedia.org/wiki/This_Man",
+  "Wikipedia (ja)「This Man」 https://ja.wikipedia.org/wiki/This_Man",
+  "Annalee Newitz「Why Are Thousands of People Dreaming About This Man?」io9/Gizmodo 2009-10-23 https://gizmodo.com/why-are-thousands-of-people-dreaming-about-this-man-5388286",
+  "Blake Butler「The Face Everyone Dreams About」Vice 2015-01-15 https://www.vice.com/en/article/have-you-ever-dreamed-of-this-man-111/",
+  "VICE Staff「Ugh, We Just Got Hoaxed: The Real Story About the ‘This Man’ Dream Face」Vice 2015-01-15 https://www.vice.com/en/article/we-got-hoaxed-about-that-this-man-dream-haunter-979/",
+  "Il Post「«Hai mai sognato quest’uomo?»」2023-11-27 https://www.ilpost.it/2023/11/27/this-man/",
+  "Sakshi Sanjeevkumar「Have You Seen ‘This Man?’ The Strange Face Many People Report Having Seen In Their Dreams Explained」Know Your Meme 2023-08-01 https://knowyourmeme.com/editorials/have-you-seen-this-man-the-strange-face-many-people-report-having-seen-in-their-dreams-explained",
+  "サンクレイオ翼「この顔を見たら死ぬ…!?夢に出てくる太眉おじさんの都市伝説、覚えてる？」MOVIE WALKER PRESS 2024-06-08 https://press.moviewalker.jp/news/article/1201577/",
+  "Ever Dream This Man?「THEORIES」thisman.org https://www.thisman.org/theories/",
+  "Mike Fleming Jr.「‘The Strangers’ Director Bryan Bertino Scares Up Ghost House Dream Job」Deadline 2010-05-05 https://deadline.com/2010/05/the-strangers-director-bryan-bertino-scares-up-ghost-house-dream-job-38350/"
+ ],
+ "scenes": {
+  "hook": "Code-drawn animation, texture of a photocopied flyer and a 2009 web page on a dim monitor: a psychiatrist's desk at night in New York, a green-shaded lamp, a sketch sheet lying on the desk whose portrait area is only a dark featureless head-shaped shadow (no face drawn), a pencil, a window with rain and city lights. No people.",
+  "ch1": "Code-drawn animation: the same consulting room in daytime, a couch, a filing cabinet, the sketch pinned on a corkboard among notes, copies of the sketch sliding out of a fax machine one after another; each copy shows only a faceless silhouette head. No people.",
+  "ch1b": "Code-drawn animation: a dark world map drawn as dotted outlines; city dots light up one by one (Los Angeles, Berlin, Sao Paulo, Tehran, Beijing, Rome, Paris, New Delhi, Moscow) with thin lines converging on New York; a counter at the top right counts up. No people.",
+  "ch2": "Code-drawn animation: a 2009 CRT monitor on a cluttered desk at night, the browser shows a stark white page with the words EVER DREAM THIS MAN? and a faceless silhouette portrait; a visitor counter ticks up; a cursor blinks; tabs of forum threads stack up on the right. No people.",
+  "ch2b": "Code-drawn animation: a wet city wall at night covered with layered photocopied flyers, each with a faceless silhouette and the words EVER DREAM THIS MAN?; a streetlamp, rain, puddles reflecting the lamp; new flyers appear over old ones. No people.",
+  "ch3": "Code-drawn animation: a wood-panelled study with a tall bookshelf, a brass lamp, an open book with a mandala-like diagram (Jung's collective unconscious) on the desk, five labelled cards fanned out, dust in the lamplight, a window with a moon. No people.",
+  "ch3b": "Code-drawn animation: a dark chalkboard-like surface where five theory boxes (ARCHETYPE, RELIGIOUS, DREAM SURFER, DREAM IMITATION, DAYTIME RECOGNITION) light up one after another and connect to a central faceless silhouette with chalk lines; the fourth box pulses longest. No people.",
+  "ch4": "Code-drawn animation: a black terminal screen filling line by line with a WHOIS lookup; two domain names appear and a bright line connects them; a small Italy outline glows at the right; the monitor's reflection on a desk. No people.",
+  "ch4b": "Code-drawn animation: a small advertising office at night in Italy, a desk lamp, a laptop showing a face-composite tool whose face area is a blank silhouette while sliders for brow/lip/hairline move; a wall of pinned flyers; a coffee cup steaming. No people.",
+  "ch5": "Code-drawn animation: an empty cinema seen from the back, a projector beam cutting through dust toward a screen that shows only a huge faceless silhouette; rows of empty seats; a reel turning; exit lights. No people.",
+  "ch5b": "Code-drawn animation: a late-night Tokyo train interior, dark windows with passing station lights, hanging ads, a phone screen on a seat scrolling a feed where flyer images (faceless silhouette) repeat; a manga magazine on the seat. No people."
+ },
+ "motion": {
+  "hook": "Slow push-in toward the sketch on the desk; the lamp glow breathes; rain streaks run down the window; the silhouette on the sketch darkens and lifts slightly as if breathing; city lights flicker.",
+  "ch1": "Fax copies slide out one after another and pile up; the corkboard notes flutter; sunlight bars drift across the floor; the camera pans slowly left.",
+  "ch1b": "City dots light up in sequence; thin lines draw themselves toward New York; the counter counts up and the map slowly zooms in.",
+  "ch2": "The visitor counter ticks up; the cursor blinks; forum tabs stack up on the right; the CRT scanlines roll and the screen brightness flickers.",
+  "ch2b": "Rain falls; the streetlamp halo breathes; puddles ripple; new flyers appear over old ones, layer by layer; slow pan right.",
+  "ch3": "Dust drifts in the lamplight; the mandala diagram slowly rotates; the five cards fan out one by one; the moon drifts behind the window.",
+  "ch3b": "Theory boxes light up in order; chalk lines draw themselves to the center; the fourth box pulses; a chalk dust haze drifts.",
+  "ch4": "Text appears line by line; the two domains highlight and a line draws between them; Italy's outline pulses; the cursor blinks.",
+  "ch4b": "Sliders move and the silhouette's outline reshapes; the desk lamp flickers; coffee steam rises; a flyer on the wall sways.",
+  "ch5": "The projector beam flickers with dust; the reel turns; the silhouette on the screen slowly grows; exit lights pulse.",
+  "ch5b": "Station lights pass outside the windows; hanging ads sway; the phone feed scrolls and the flyer image repeats; the car rocks gently."
+ },
+ "lines": [
+  {
+   "c": "mimei",
+   "bgm": "ominous",
+   "scene": "hook",
+   "telop": "2006年 NY",
+   "t": "この男を、夢で見たことはありませんか。",
+   "fx": "pulse,flicker"
+  },
+  {
+   "c": "mimei",
+   "bgm": "ominous",
+   "t": "精神科医の机に置かれた患者の似顔絵を、別の患者が指さした。この人、私の夢にも出ます。"
+  },
+  {
+   "c": "hasu",
+   "bgm": "ominous",
+   "t": "……今夜も……会いに行く……",
+   "fx": "pulse,red"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "telop": "2008年",
+   "t": "先に結論。夢の男は実在しない。イタリアの広告マン、アンドレア・ナテッラが2008年に作った「都市伝説の実験」で、本人が2010年に認めている。",
+   "fx": "zoom"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "scene": "",
+   "t": "未明新聞のミメイです。今日は「This Man」を部品ごとに分解します。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "chapter": "サイトが語った物語",
+   "scene": "ch1",
+   "telop": "2006年1月",
+   "t": "第一面。まずサイトが語った物語です。2006年1月、ニューヨーク。著名な精神科医の患者が、夢に繰り返し現れて助言をくれる男の顔を描いた。会ったことは一度もない、と彼女は言った。",
+   "fx": "flicker"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "数日後、別の患者がその絵を見て言う。この男、私の夢にもよく来る。医師が同業者に絵を送ると、数か月で四人が同じ顔を認めた。全員がその男を、THIS MAN と呼んだ。"
+  },
+  {
+   "c": "yomi",
+   "bgm": "normal",
+   "t": "名前も住所も分からないのに、顔だけが一致した、ということですか。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "そう語られていた。2008年、この話を集めるサイトが立ち上がる。名前は「EVER DREAM THIS MAN?」。この男の夢を見たことは？ と問いかけ、白黒の似顔絵が一枚だけ載っていた。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "scene": "ch1b",
+   "telop": "2,000人以上",
+   "t": "サイトは、2006年以降に少なくとも2,000人がこの男の夢を見たと書いた。ロサンゼルス、ベルリン、サンパウロ、テヘラン、北京、ローマ、パリ、モスクワ。この数字は、のちに8,000人以上へ書き換えられる。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "夢の中身も載っていた。人のいないショッピングモールで追われ、最後に出口を教えられて目が覚める。一緒に空を飛んだ、慰められた、恋に落ちた、という人までいる。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "そしてサイトには、印刷できるビラがあった。各国語で「この男の夢を見たことは？」。見た人は、自分の街の壁に貼れた。噂が自分で歩く仕掛けが、最初から組み込まれていた。"
+  },
+  {
+   "c": "hasu",
+   "bgm": "normal",
+   "t": "……貼ったのは……あなた……",
+   "fx": "flicker,red"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "chapter": "初出と広まり方：2009年10月",
+   "scene": "ch2",
+   "t": "第二面。初出と広まり方です。サイトは2008年に作られたとされますが、火が付いたのは2009年10月。10月12日、アメリカのコメディアンが似顔絵を投稿すると、アクセスが跳ねた。",
+   "fx": "scan,flicker"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "telop": "200万アクセス",
+   "t": "翌13日には広告業界誌が「この男は誰だ」と書き、23日には科学系サイト io9 が記事にした。12月にはドイツの大衆紙ビルトも続く。200万を超えるアクセスと、1万通以上のメールが届いたという。"
+  },
+  {
+   "c": "yomi",
+   "bgm": "normal",
+   "t": "テレビでも新聞でもなく、ひとりの投稿から、なんですね。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "scene": "ch2b",
+   "telop": "4chan",
+   "t": "そう、入口は掲示板とブログでした。4chan、Reddit、MetaFilter で「本物か、広告か」の議論が始まり、ビラは実際に街に貼られた。似顔絵は、見た人の数だけコピーされていく。",
+   "fx": "fog"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "日本にも2010年前後に届く。「この男を知っていますか」として掲示板やまとめで広まり、2014年のドラマ『MOZU』には、この男を元にした「だるま」という人物まで登場した。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "面白いのは、記事の多くが最初から「仕掛け人がいる」と書いていたことです。io9 の記事は、サイトの作者の名前まで載せていた。それでも、顔だけが先に走った。"
+  },
+  {
+   "c": "hasu",
+   "bgm": "normal",
+   "t": "……名前なんて……誰も読まない……",
+   "fx": "fog,red"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "chapter": "古い部品：夢に現れる同じ人",
+   "scene": "ch3",
+   "telop": "ユングの元型",
+   "t": "第三面。古い部品です。サイト自身が、この現象の説明を五つ並べていた。一つ目は元型説。ユングの言う集合的無意識にある人類共通のイメージが、追い詰められたときに人の姿で現れる、という考え。",
+   "fx": "flicker"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "二つ目は宗教説。神か創造主が、現代に姿を見せた。三つ目は「ドリームサーファー説」。実在の人物が特殊な能力で他人の夢に入ってくる。背後に大企業の精神操作計画がある、とまで書かれていた。"
+  },
+  {
+   "c": "yomi",
+   "bgm": "normal",
+   "t": "映画みたいな話ですね。サイトはそれを本気で書いていたんですか。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "サイトはこの説に「最も面白いが、最も科学的な信用がない」と自分で注釈を付けていた。否定する余地を自分で用意しておくと、読む側はかえって「選んで信じる」ことができる。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "scene": "ch3b",
+   "telop": "夢の模倣説",
+   "t": "そして四つ目、夢の模倣説。この話を知った人が、影響されて同じ男の夢を見るようになる。五つ目は日中認識説。夢の顔は正確に覚えていないので、起きてから見た絵を当てはめているだけ、というもの。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "この二つは、都市伝説の研究者が普通に使う説明です。人は、聞いた話の通りに体験を作る。口裂け女の目撃談も、同じ仕組みで増えた。サイトは、自分を解体する道具まで同梱していた。"
+  },
+  {
+   "c": "hasu",
+   "bgm": "normal",
+   "t": "……見たから……見える……",
+   "fx": "flicker,red"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "chapter": "決め手：WHOISと広告屋の告白",
+   "scene": "ch4",
+   "telop": "WHOIS",
+   "t": "第四面。決め手です。2009年の時点で、掲示板の利用者が一つの調べ方をした。ドメインの登録情報、WHOIS です。",
+   "fx": "scan"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "thisman.org を置くサーバーの持ち主が、guerrigliamarketing.it という、イタリアの「ゲリラ・マーケティング」を名乗るサイトと同じだった。運営者は、社会学者で広告マンのアンドレア・ナテッラ。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "ナテッラは1990年代から、集団で偽のニュースを仕掛ける活動に関わり、「転覆的な悪ふざけ」を仕事にしていた。io9 は2009年10月の記事で、すでにこの名前を書いている。",
+   "telop": "ナテッラ"
+  },
+  {
+   "c": "yomi",
+   "bgm": "normal",
+   "t": "本人は、認めたんですか。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "telop": "2010年1月",
+   "t": "2010年1月、自分の会社 KOOK のサイトに「This Man は自分が作った」と投稿した。1万通を超えるメールが届いたこと、企画は宣伝のための仕掛けだったことを書いている。",
+   "fx": "scan,shake"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "scene": "ch4b",
+   "t": "顔の作り方も、後に語っている。ネットで最初に見つけた顔合成ソフトで、丸い輪郭、太い眉、薄い唇、後退した生え際を選んだ。若い頃の父親の写真が元だ、とも述べた。実在の誰かではない。",
+   "fx": "flicker"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "2012年には「Viral K Marketing」という論考で、この企画を、インターネットがどう都市伝説を作るかの実験だったと説明する。ただし、何の広告だったのかは、今も明かしていない。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "telop": "2015年 Vice",
+   "t": "しかも、おまけがある。2015年1月、米メディア Vice がナテッラを取材し、本人は夢の男を本物として語った。記事は公開から数時間で「我々は騙された」と訂正される。種明かしの5年後に、もう一度だまされた。"
+  },
+  {
+   "c": "hasu",
+   "bgm": "normal",
+   "t": "……嘘だと知っても……夢は見る……",
+   "fx": "flicker,red"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "chapter": "その後：映画になれなかった男",
+   "scene": "ch5",
+   "telop": "2010年5月",
+   "t": "第五面。その後です。2010年5月、サム・ライミの製作会社ゴーストハウス・ピクチャーズが映画化を発表した。『ストレンジャーズ』のブライアン・ベルティノが脚本と監督。サイトも買い取った、とされた。",
+   "fx": "flicker"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "だが映画は作られなかった。権利の期限が切れ、企画は消えた。一方で顔は勝手に旅を続ける。2017年の韓国映画『ルシッド・ドリーム』、翌年の『X-ファイル』新シリーズに、よく似た似顔絵が現れた。"
+  },
+  {
+   "c": "yomi",
+   "bgm": "normal",
+   "t": "日本だと、どこまで来ましたか。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "scene": "ch5b",
+   "telop": "2017年 夢男",
+   "t": "2017年、『世にも奇妙な物語』春の特別編に「夢男」。2018年からは『週刊少年マガジン』で漫画『This Man その顔を見た者には死を』が連載された。ここで「見たら死ぬ」という部品が足された。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "2024年には日本映画『THIS MAN』が公開される。海外発の都市伝説を日本で初めて映画化、と宣伝された。夢に男を見た人が次々に変死する筋で、元のサイトには無かった「死」が中心になった。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "telop": "2023年",
+   "t": "そして2023年、ニコラス・ケイジ主演の『ドリーム・シナリオ』。何千人もの夢に同じ男が現れる映画で、評者はこぞって This Man を引いた。広告屋の実験は15年かけて映画になった。ただし、別の人の手で。"
+  },
+  {
+   "c": "hasu",
+   "bgm": "normal",
+   "t": "……あなたの街にも……貼ってある……",
+   "fx": "fog,red"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "chapter": "まとめ：一般化できる条件",
+   "scene": "",
+   "t": "第六面。まとめです。This Man が広まった条件を、部品ごとに並べます。一つ目、誰でも自分で確かめられる体験を題材にしたこと。夢は毎晩見るし、顔はよく覚えていない。",
+   "fx": ""
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "二つ目、断定ではなく問いの形にしたこと。「この男を見たか」と聞かれると、人は記憶を探す。三つ目、匿名の権威。ニューヨークの著名な精神科医、という肩書きだけで名前は無い。確認も否定もできない。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "四つ目、複製の道具を同梱したこと。印刷できるビラと、体験談を送るフォーム。噂を広める作業を読者に任せた。五つ目、反論まで自分で用意したこと。夢の模倣説が載っているから、批判が新しくならない。"
+  },
+  {
+   "c": "yomi",
+   "bgm": "normal",
+   "t": "種明かしをしても止まらなかったのは、なぜでしょう。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "顔が、名前より先に届いたからです。似顔絵には言葉が要らない。作者の名前は英語の記事を読まないと出てこない。顔だけが国境を越え、日本では「見たら死ぬ」という部品まで付いた。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "都市伝説は、作者の手を離れた瞬間に本物になる。This Man は、作者が最初から最後まで分かっているのに、それでも本物になった、珍しい標本です。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "ending",
+   "t": "今日の結論。夢の男は実在しない。イタリアの広告マン、アンドレア・ナテッラが2008年に作った「都市伝説の実験」で、本人が2010年に認めている。それでも顔は、今も人の夢に出ている。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "ending",
+   "t": "もし今夜、太い眉の男の夢を見たら。それはあなたの記憶が、今日の話の通りに動いただけです。たぶん。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "ending",
+   "t": "次回は「D.B.クーパー事件」。1971年、旅客機をハイジャックして20万ドルと共にパラシュートで消えた男。FBI が45年追って閉じた、唯一の未解決空中強盗を分解します。"
+  },
+  {
+   "c": "yomi",
+   "bgm": "ending",
+   "t": "……選ばれたのは、あなたです。チャンネル登録、お願いします。"
+  },
+  {
+   "c": "hasu",
+   "bgm": "ending",
+   "t": "……今夜……出口を教えてあげる……"
+  }
+ ]
+}
