@@ -1,0 +1,435 @@
+<!doctype html><html><head><meta charset="utf-8"><style>html,body{margin:0;background:#000}canvas{display:block}</style></head><body>
+<canvas id="c" width="1920" height="1080"></canvas>
+<script>
+const W=1280,H=720,L=16,FPS=30,N=L*FPS,TAU=Math.PI*2;
+const cv=document.getElementById('c'),ctx=cv.getContext('2d');
+function rng(seed){let s=seed>>>0;return()=>{s=(s*1664525+1013904223)>>>0;return s/4294967296}}
+function mk(w,h){const c=document.createElement('canvas');c.width=w;c.height=h;return c}
+const cyc=(p,k=1,ph=0)=>Math.sin(TAU*(k*p+ph));           // periodic in p
+const ease=(p,k=1,ph=0)=>(1-Math.cos(TAU*(k*p+ph)))/2;     // 0..1..0
+const clamp=(v,a=0,b=1)=>Math.max(a,Math.min(b,v));
+// ---- noise frames — kept for compatibility, NOT used (grain 0 is the standard since 2026-11-20) ----
+const NOISE=[];(()=>{const r=rng(7);for(let i=0;i<8;i++){const c=mk(320,180),x=c.getContext('2d'),d=x.createImageData(320,180);
+ for(let j=0;j<d.data.length;j+=4){const v=r()*255|0;d.data[j]=d.data[j+1]=d.data[j+2]=v;d.data[j+3]=255}x.putImageData(d,0,0);NOISE.push(c)}})();
+function grain(c,f,a){if(a<=0)return;c.save();c.globalAlpha=a*0.6;c.globalCompositeOperation='overlay';c.imageSmoothingEnabled=false;c.drawImage(NOISE[f%8],0,0,W,H);c.restore()}
+function vignette(c,a=0.75,col='0,0,0'){const g=c.createRadialGradient(W/2,H/2,H*0.25,W/2,H/2,H*0.85);g.addColorStop(0,`rgba(${col},0)`);g.addColorStop(1,`rgba(${col},${a})`);c.fillStyle=g;c.fillRect(0,0,W,H)}
+function glow(c,x,y,r,col,a){const g=c.createRadialGradient(x,y,0,x,y,r);g.addColorStop(0,`rgba(${col},${a})`);g.addColorStop(1,`rgba(${col},0)`);c.save();c.globalCompositeOperation='lighter';c.fillStyle=g;c.fillRect(x-r,y-r,2*r,2*r);c.restore()}
+function rr(c,x,y,w,h,r){c.beginPath();c.roundRect(x,y,w,h,r)}
+function flick(f,seed,lo=0.6){const r=rng(seed+ (f%N)*131);const v=r();return v<0.08?lo:(v<0.2?0.85:1)}
+function dust(c,p,n,seed,col,box=[0,0,W,H]){const r=rng(seed);c.save();c.globalCompositeOperation='lighter';for(let i=0;i<n;i++){const x0=r(),y0=r(),vx=(Math.floor(r()*3)-1),vy=-(1+Math.floor(r()*2)),s=1+r()*2.2,a=0.15+r()*0.45;
+ let x=((x0+vx*p+0.03*Math.sin(TAU*(2*p+r())))%1+1)%1,y=((y0+vy*p)%1+1)%1;c.fillStyle=`rgba(${col},${a})`;c.beginPath();c.arc(box[0]+x*box[2],box[1]+y*box[3],s,0,TAU);c.fill()}c.restore()}
+
+// ================= D.B. COOPER (2026-11-22): cold microfilm / FBI case-photo texture. grain 0, no fog bands, no per-frame specks, no dust().
+// One experiment: FULL-SCREEN rain (120 streaks) in the hook ONLY — to measure the file-size cost of full-screen rain in isolation. =================
+const S={};
+const SC=0.84,OX=72,OY=-12;   // keep the picture inside the area not covered by subtitles / speaker
+const SERIF='"Noto Serif CJK JP","Noto Serif","Times New Roman",serif';
+const SANS='"Noto Sans CJK JP","Noto Sans","Helvetica Neue",Arial,sans-serif';
+const MONO='"DejaVu Sans Mono","Noto Sans Mono",Menlo,monospace';
+// ---- texture: cool microfilm overlay + faint teal screen in shadows. Static. ----
+function micro(a=1){ctx.save();ctx.setTransform(1.5*SC,0,0,1.5*SC,1.5*OX,1.5*OY);
+  ctx.globalCompositeOperation='overlay';ctx.fillStyle=`rgba(170,195,215,${.10*a})`;ctx.fillRect(0,0,W,H);
+  ctx.globalCompositeOperation='screen';ctx.fillStyle=`rgba(14,30,40,${.05*a})`;ctx.fillRect(0,0,W,H);
+  ctx.restore()}
+function finish(f,p,vig=0.6){micro();vignette(ctx,vig)}
+function quad(a,b,c,d,fill,stroke){ctx.beginPath();ctx.moveTo(a[0],a[1]);ctx.lineTo(b[0],b[1]);ctx.lineTo(c[0],c[1]);ctx.lineTo(d[0],d[1]);ctx.closePath();if(fill){ctx.fillStyle=fill;ctx.fill()}if(stroke){ctx.strokeStyle=stroke;ctx.stroke()}}
+// rain streaks inside a box, integer cycles per loop
+function rain(box,p,n,seed,k=3,col='rgba(200,215,240,.35)'){const r=rng(seed);ctx.save();ctx.beginPath();ctx.rect(box[0],box[1],box[2],box[3]);ctx.clip();ctx.strokeStyle=col;ctx.lineWidth=1.2;ctx.beginPath();for(let i=0;i<n;i++){const x=box[0]+r()*box[2],y0=r(),len=18+r()*30;const y=box[1]+(((y0+p*k)%1))*box[3];ctx.moveTo(x,y);ctx.lineTo(x-3,y+len)}ctx.stroke();ctx.restore()}
+// scanlines inside a box
+function scanlines(box,a=.18){ctx.save();ctx.beginPath();ctx.rect(box[0],box[1],box[2],box[3]);ctx.clip();ctx.fillStyle=`rgba(0,0,0,${a})`;for(let y=box[1];y<box[1]+box[3];y+=3){ctx.fillRect(box[0],y,box[2],1)}ctx.restore()}
+// waves inside a band: n lines, each flows an integer number of its own period per loop
+function waves(box,p,k,col,n=9,seed=3){const r=rng(seed);ctx.save();ctx.beginPath();ctx.rect(box[0],box[1],box[2],box[3]);ctx.clip();ctx.strokeStyle=col;ctx.lineWidth=1.3;for(let i=0;i<n;i++){const y=box[1]+(i+.5)*box[3]/n,sp=60+r()*80,amp=2+r()*3,dir=r()<.5?1:-1,ph=r();ctx.beginPath();for(let x=box[0];x<=box[0]+box[2];x+=6){ctx.lineTo(x,y+amp*Math.sin(TAU*((x+dir*p*k*sp)/sp+ph)))}ctx.stroke()}ctx.restore()}
+function flame(x,y,s,p,f,seed){const r=rng(seed+Math.floor(f/3)%160);const w=s*(.9+.2*r()),h=s*(1.9+.5*cyc(p,6,r())+.3*r());ctx.save();ctx.globalCompositeOperation='lighter';let g=ctx.createRadialGradient(x,y-h*.3,0,x,y-h*.3,h);g.addColorStop(0,'rgba(255,200,110,.95)');g.addColorStop(.5,'rgba(255,120,40,.55)');g.addColorStop(1,'rgba(255,80,20,0)');ctx.fillStyle=g;ctx.beginPath();ctx.moveTo(x-w,y);ctx.quadraticCurveTo(x-w*.8,y-h*.55,x+ (r()-.5)*8,y-h);ctx.quadraticCurveTo(x+w*.8,y-h*.55,x+w,y);ctx.closePath();ctx.fill();ctx.restore()}
+function pine(x,y,h,col){ctx.fillStyle=col;ctx.beginPath();ctx.moveTo(x,y-h);for(let i=0;i<4;i++){const yy=y-h+(i+1)*h/4,w=h*.14*(i+1);ctx.lineTo(x+w,yy);ctx.lineTo(x+w*.45,yy)}ctx.lineTo(x,y);for(let i=3;i>=0;i--){const yy=y-h+(i+1)*h/4,w=h*.14*(i+1);ctx.lineTo(x-w*.45,yy);ctx.lineTo(x-w,yy)}ctx.closePath();ctx.fill()}
+function gull(x,y,s,ph){ctx.strokeStyle='rgba(230,235,240,.8)';ctx.lineWidth=1.5;const fl=Math.sin(TAU*ph)*s*.5;ctx.beginPath();ctx.moveTo(x-s,y+fl*.3);ctx.quadraticCurveTo(x-s*.5,y-fl,x,y);ctx.quadraticCurveTo(x+s*.5,y-fl,x+s,y+fl*.3);ctx.stroke()}
+// one-point perspective projection (cabin aisle)
+const P=(xw,yw,z)=>[640+xw/z,330+yw/z];
+// a gauge: round dial with ticks and a needle at angle a (radians, 0 = up)
+function gauge(x,y,r,a,label,col='#e8e4d8',a2=null){ctx.fillStyle='#0e0f12';ctx.beginPath();ctx.arc(x,y,r+6,0,TAU);ctx.fill();ctx.fillStyle='#1a1c22';ctx.beginPath();ctx.arc(x,y,r,0,TAU);ctx.fill();ctx.strokeStyle='rgba(230,230,220,.75)';ctx.lineWidth=1.5;for(let i=0;i<24;i++){const t=i/24*TAU,l=i%3===0?r*.18:r*.09;ctx.beginPath();ctx.moveTo(x+Math.sin(t)*(r-4),y-Math.cos(t)*(r-4));ctx.lineTo(x+Math.sin(t)*(r-4-l),y-Math.cos(t)*(r-4-l));ctx.stroke()}
+  if(a2!==null){ctx.strokeStyle='rgba(230,230,220,.6)';ctx.lineWidth=2;ctx.beginPath();ctx.moveTo(x,y);ctx.lineTo(x+Math.sin(a2)*r*.55,y-Math.cos(a2)*r*.55);ctx.stroke()}
+  ctx.strokeStyle=col;ctx.lineWidth=3;ctx.beginPath();ctx.moveTo(x-Math.sin(a)*r*.15,y+Math.cos(a)*r*.15);ctx.lineTo(x+Math.sin(a)*r*.82,y-Math.cos(a)*r*.82);ctx.stroke();ctx.fillStyle='#ddd';ctx.beginPath();ctx.arc(x,y,4,0,TAU);ctx.fill();
+  ctx.fillStyle='rgba(220,220,210,.7)';ctx.font=`bold ${Math.round(r*.22)}px ${SANS}`;ctx.textAlign='center';ctx.textBaseline='middle';ctx.fillText(label,x,y+r*.45)}
+const pad=(n,w)=>String(n).padStart(w,'0');
+
+// ---------- hook: the tail of a 727 at 10,000 ft on a moonless, rainy night — aft airstair lowered, cabin light spilling down the steps. FULL-SCREEN rain (the experiment). ----------
+S.hook=(p,f)=>{const z=1+0.07*ease(p);ctx.save();ctx.translate(820,400);ctx.scale(z,z);ctx.translate(-820,-400);
+  let g=ctx.createLinearGradient(0,0,0,H);g.addColorStop(0,'#0b1020');g.addColorStop(.55,'#121a2c');g.addColorStop(1,'#1a2232');ctx.fillStyle=g;ctx.fillRect(-200,-200,W+400,H+400);
+  // cloud deck below, sliding right→left (integer tiles)
+  {const tile=420,off=(p*tile*1)%tile;const r=rng(31);ctx.fillStyle='rgba(60,72,95,.85)';for(let i=-1;i<5;i++){const x=i*tile-off;for(let j=0;j<5;j++){const cx=x+r()*tile,cy=560+r()*120,rx=90+r()*120,ry=26+r()*22;ctx.beginPath();ctx.ellipse(cx,cy,rx,ry,0,0,TAU);ctx.fill()}}
+   g=ctx.createLinearGradient(0,520,0,H);g.addColorStop(0,'rgba(70,82,105,0)');g.addColorStop(1,'rgba(90,100,125,.9)');ctx.fillStyle=g;ctx.fillRect(-200,520,W+400,H)}
+  ctx.translate(0,60);
+  // far wing (left, behind) with a red nav light; the aircraft recedes to the left
+  ctx.fillStyle='#232a38';quad([-60,318],[560,300],[600,318],[-60,352],'#232a38');
+  const nav=(f%60)<6?1:0;if(nav){glow(ctx,-40,330,60,'255,60,60',.8);ctx.fillStyle='#ff5050';ctx.fillRect(-44,326,8,8)}
+  // fuselage (side view, slightly from below). nose off to the left, tail cone at right
+  g=ctx.createLinearGradient(0,230,0,400);g.addColorStop(0,'#3a4252');g.addColorStop(.45,'#5a6274');g.addColorStop(.7,'#2e3442');g.addColorStop(1,'#171b26');ctx.fillStyle=g;
+  ctx.beginPath();ctx.moveTo(-200,236);ctx.lineTo(760,236);ctx.quadraticCurveTo(960,246,1010,300);ctx.quadraticCurveTo(1000,360,900,378);ctx.lineTo(-200,392);ctx.closePath();ctx.fill();
+  // cheat line (Northwest-style red stripe, generic)
+  ctx.fillStyle='#8a2a2e';ctx.beginPath();ctx.moveTo(-200,300);ctx.lineTo(820,300);ctx.lineTo(840,312);ctx.lineTo(-200,312);ctx.closePath();ctx.fill();
+  // windows: warm, breathing softly together
+  {const wb=.55+.15*cyc(p,1);ctx.fillStyle=`rgba(255,220,160,${wb})`;for(let i=0;i<22;i++){const x=-180+i*42;if(x>700)break;rr(ctx,x,262,14,20,5);ctx.fill()}}
+  // side engine pod (727 has pods either side of the tail)
+  g=ctx.createLinearGradient(0,330,0,400);g.addColorStop(0,'#4a5262');g.addColorStop(1,'#1e2330');ctx.fillStyle=g;rr(ctx,640,336,210,66,30);ctx.fill();ctx.fillStyle='#0c0e14';ctx.beginPath();ctx.ellipse(640,369,16,33,0,0,TAU);ctx.fill();
+  // vertical fin + T-tail
+  g=ctx.createLinearGradient(760,0,960,0);g.addColorStop(0,'#4a5262');g.addColorStop(1,'#2a3040');ctx.fillStyle=g;quad([760,240],[870,80],[990,80],[985,246],g);
+  ctx.fillStyle='#3a4252';quad([700,96],[1060,96],[1030,112],[740,112],'#3a4252');
+  ctx.fillStyle='#1a2030';quad([880,160],[930,160],[1010,240],[985,246],'#1a2030');   // centre engine duct shade
+  // red anti-collision beacon on the fin: 8 blinks per loop (f-based, 6 frames each)
+  if((f%60)<6){glow(ctx,930,78,110,'255,70,60',.9);ctx.fillStyle='#ff6a5a';ctx.beginPath();ctx.arc(930,78,6,0,TAU);ctx.fill()}
+  // the aft airstair, lowered under the tail cone — the light source
+  const lb=.82+.18*cyc(p,1);
+  ctx.save();ctx.globalCompositeOperation='lighter';const sg=ctx.createLinearGradient(900,380,990,560);sg.addColorStop(0,`rgba(255,215,150,${.72*lb})`);sg.addColorStop(1,'rgba(255,215,150,0)');quad([880,380],[950,380],[1040,560],[880,560],sg);ctx.restore();
+  glow(ctx,915,392,260,'255,210,150',.58*lb);
+  // opening (bright)
+  ctx.fillStyle=`rgba(255,228,180,${.95*lb})`;quad([884,374],[948,372],[942,390],[888,392],null);ctx.fill();
+  // steps descending aft and down
+  for(let i=0;i<8;i++){const t=i/8,x=890+t*120,y=392+t*150;ctx.fillStyle=`rgba(${120+70*(1-t)},${120+60*(1-t)},${130+40*(1-t)},.95)`;ctx.fillRect(x,y,52,7);ctx.fillStyle='rgba(20,22,30,.9)';ctx.fillRect(x,y+7,52,12)}
+  // stair rails
+  ctx.strokeStyle='rgba(150,150,160,.8)';ctx.lineWidth=3;ctx.beginPath();ctx.moveTo(886,360);ctx.lineTo(1006,520);ctx.moveTo(944,360);ctx.lineTo(1062,520);ctx.stroke();
+  // full-screen rain — THE EXPERIMENT (120 streaks, 3 cycles)
+  rain([-200,-200,W+400,H+400],p,120,5,3,'rgba(200,215,240,.30)');
+  ctx.restore();finish(f,p,.6)};
+
+// ---------- ch1: the rear cabin, aisle view. Seat rows receding, one near seat with the briefcase, the note, a glass of bourbon ----------
+S.ch1=(p,f)=>{const pan=-16+32*ease(p);ctx.save();ctx.translate(pan,0);
+  let g=ctx.createLinearGradient(0,0,0,H);g.addColorStop(0,'#d8d2c4');g.addColorStop(1,'#6d665c');ctx.fillStyle=g;ctx.fillRect(-200,0,W+400,H);
+  // ceiling panels + floor (one-point perspective toward the back of the cabin)
+  quad(P(-330,-330,1),P(330,-330,1),P(330,-330,6),P(-330,-330,6),'#cfc8ba');
+  quad(P(-330,330,1),P(330,330,1),P(330,330,6),P(-330,330,6),'#3a3540');
+  // aisle carpet
+  quad(P(-70,330,1),P(70,330,1),P(70,330,6),P(-70,330,6),'#5a2a2e');
+  // walls / overhead bins
+  quad(P(-330,-330,1),P(-330,-80,1),P(-330,-80,6),P(-330,-330,6),'#b8b0a2');quad(P(330,-330,1),P(330,-80,1),P(330,-80,6),P(330,-330,6),'#aaa294');
+  // reading lamps along the ceiling — breathing together
+  const lb=.75+.25*cyc(p,1);for(let i=0;i<8;i++){const z=1.15+i*.7;for(const s of[-1,1]){const [x,y]=P(s*160,-300,z);glow(ctx,x,y,60/z+18,'255,230,180',.35*lb);ctx.fillStyle=`rgba(255,240,210,${.9*lb})`;ctx.beginPath();ctx.ellipse(x,y,16/z+3,6/z+1,0,0,TAU);ctx.fill()}}
+  // seat rows (back to front so near ones overlap), blue-green 1971 upholstery
+  for(let i=9;i>=0;i--){const z=1.25+i*.52;for(const s of[-1,1]){for(let k=0;k<3;k++){const xw=s*(90+k*75),w=68/z,hh=190/z;const [x,y]=P(xw,120,z);
+    ctx.fillStyle=`rgb(${40+i*4},${90+i*6},${100+i*6})`;rr(ctx,x-w/2,y-hh,w,hh,8/z);ctx.fill();ctx.fillStyle=`rgba(230,230,235,${.6})`;rr(ctx,x-w*.35,y-hh+6/z,w*.7,34/z,6/z);ctx.fill()}}}
+  // call light (blinks: 4 frames every 48)
+  if((f%48)<4){const [x,y]=P(150,-300,1.4);glow(ctx,x,y,70,'255,120,90',.9);ctx.fillStyle='#ff8a70';ctx.beginPath();ctx.arc(x,y,6,0,TAU);ctx.fill()}
+  // the near seat (right foreground): seatback of the row ahead with a lowered tray table
+  g=ctx.createLinearGradient(0,330,0,470);g.addColorStop(0,'#2a5a66');g.addColorStop(1,'#163840');ctx.fillStyle=g;rr(ctx,860,200,330,300,16);ctx.fill();
+  ctx.fillStyle='#d8d4cc';rr(ctx,880,356,290,16,4);ctx.fill();ctx.fillStyle='#bfb9ae';rr(ctx,880,372,290,70,6);ctx.fill();   // tray table
+  // the note (corner lifts in the air current)
+  ctx.save();ctx.translate(960,388);ctx.rotate(-0.08);ctx.fillStyle='rgba(0,0,0,.25)';ctx.fillRect(3,4,120,52);ctx.fillStyle='#f0ebdf';ctx.fillRect(0,0,120,52);
+  ctx.fillStyle='rgba(50,48,56,.75)';ctx.font=`bold 9px ${SANS}`;ctx.textAlign='left';ctx.fillText('MISS — I HAVE A BOMB',6,16,108);ctx.fillText('IN MY BRIEFCASE',6,30,108);ctx.fillText('AND WANT YOU TO SIT BY ME',6,44,108);
+  const lift=4*ease(p,2);ctx.fillStyle='#e6e0d2';ctx.beginPath();ctx.moveTo(120,52);ctx.lineTo(120-26,52);ctx.lineTo(120-4,52-26-lift);ctx.closePath();ctx.fill();ctx.restore();
+  // the glass of bourbon (surface tilts gently)
+  ctx.fillStyle='rgba(220,230,240,.35)';rr(ctx,1105,352,40,52,4);ctx.fill();ctx.fillStyle='rgba(190,120,40,.85)';ctx.save();ctx.beginPath();rr(ctx,1105,352,40,52,4);ctx.clip();ctx.translate(1125,390);ctx.rotate(0.05*cyc(p,3));ctx.fillRect(-30,-14,60,40);ctx.restore();ctx.strokeStyle='rgba(240,245,250,.6)';ctx.lineWidth=1.5;rr(ctx,1105,352,40,52,4);ctx.stroke();
+  // the black briefcase on the near seat (bottom right, partly in frame)
+  g=ctx.createLinearGradient(0,440,0,560);g.addColorStop(0,'#2a2a30');g.addColorStop(1,'#0e0e12');ctx.fillStyle=g;rr(ctx,900,448,250,110,10);ctx.fill();ctx.fillStyle='#8a7a40';ctx.fillRect(1000,448,50,10);ctx.fillStyle='#1a1a20';rr(ctx,990,436,70,16,6);ctx.fill();
+  // window (right wall) — night, nothing outside but a faint wing light
+  ctx.fillStyle='#0a1020';rr(ctx,1195,200,70,100,24);ctx.fill();if((f%60)<6){ctx.fillStyle='#ff6a5a';ctx.fillRect(1240,262,5,5)}
+  ctx.restore();finish(f,p,.5)};
+
+// ---------- ch1b: the 727 cockpit panel at night — altimeter, airspeed, flaps 15, gear down, the AFT STAIR lamp, the clock at 8:13. One jolt per loop (f=240..247). ----------
+S.ch1b=(p,f)=>{const jolt=(f>=240&&f<248)?(rng(f)()-.5)*14:0;const jy=(f>=240&&f<248)?(rng(f+9)()-.5)*10:0;ctx.save();ctx.translate(jolt,jy);
+  ctx.fillStyle='#070a12';ctx.fillRect(-200,-200,W+400,H+400);
+  // windshield: black sky, cloud wisps, faint horizon glow
+  let g=ctx.createLinearGradient(0,100,0,260);g.addColorStop(0,'#04060c');g.addColorStop(1,'#0e1424');ctx.fillStyle=g;quad([120,110],[1160,110],[1200,262],[80,262],g);
+  {const r=rng(12);ctx.fillStyle='rgba(60,70,95,.35)';const tile=400,off=(p*tile)%tile;for(let i=-1;i<5;i++){for(let j=0;j<3;j++){const cx=i*tile-off+r()*tile,cy=200+r()*60;ctx.beginPath();ctx.ellipse(cx,cy,70+r()*60,10+r()*8,0,0,TAU);ctx.fill()}}}
+  // windshield frame and centre post
+  ctx.strokeStyle='#2a2e38';ctx.lineWidth=14;ctx.beginPath();ctx.moveTo(120,110);ctx.lineTo(1160,110);ctx.lineTo(1200,262);ctx.lineTo(80,262);ctx.closePath();ctx.stroke();ctx.fillStyle='#22262f';ctx.fillRect(630,104,22,160);
+  // glareshield
+  g=ctx.createLinearGradient(0,262,0,300);g.addColorStop(0,'#2e3038');g.addColorStop(1,'#15171d');ctx.fillStyle=g;ctx.fillRect(-200,262,W+400,40);
+  // panel
+  g=ctx.createLinearGradient(0,300,0,H);g.addColorStop(0,'#1c1f27');g.addColorStop(1,'#0d0f14');ctx.fillStyle=g;ctx.fillRect(-200,300,W+400,H);
+  // panel lighting (warm instrument flood)
+  glow(ctx,640,380,560,'255,200,140',.10);
+  // gauges — needles jitter slightly during the jolt
+  const jt=(f>=240&&f<252)?(rng(f+3)()-.5)*.5:0;
+  gauge(300,400,78,TAU*(.0+.03*cyc(p,2))+jt,'ALT',"#e8e4d8",TAU*.83);            // 10,000 ft (short hand at 10)
+  gauge(470,400,70,TAU*.28+jt+.01*cyc(p,3),'IAS');                                 // low speed
+  gauge(640,410,56,TAU*.125,'FLAPS');                                               // 15°
+  gauge(810,400,70,TAU*.0+jt*.5,'VSI');
+  // gear lights: three green
+  for(let i=0;i<3;i++){const x=950+i*48;glow(ctx,x,392,34,'80,255,120',.5);ctx.fillStyle='#4cff7a';ctx.beginPath();ctx.arc(x,392,9,0,TAU);ctx.fill()}
+  ctx.fillStyle='rgba(220,220,210,.7)';ctx.font=`bold 12px ${SANS}`;ctx.textAlign='center';ctx.fillText('GEAR DOWN',998,424);
+  // AFT STAIR amber warning lamp — blinking (20 on / 20 off)
+  const on=(f%40)<20;ctx.fillStyle='#2a2a30';rr(ctx,920,440,160,44,6);ctx.fill();if(on){glow(ctx,1000,462,120,'255,170,60',.75);ctx.fillStyle='#ffb347'}else{ctx.fillStyle='#5a4a30'}rr(ctx,928,446,144,32,4);ctx.fill();
+  ctx.fillStyle=on?'#2a1a08':'#a08a60';ctx.font=`bold 15px ${SANS}`;ctx.fillText('AFT STAIR',1000,467);
+  // the clock (lower centre-left): hands at 8:13, second hand one turn per loop
+  const cx=160,cy=410;ctx.fillStyle='#0e0f12';ctx.beginPath();ctx.arc(cx,cy,56,0,TAU);ctx.fill();ctx.fillStyle='#e8e4d8';ctx.beginPath();ctx.arc(cx,cy,50,0,TAU);ctx.fill();
+  ctx.fillStyle='#222';ctx.font=`bold 11px ${SANS}`;for(let i=1;i<=12;i++){const t=i/12*TAU;ctx.fillText(String(i),cx+Math.sin(t)*40,cy-Math.cos(t)*40+4)}
+  ctx.strokeStyle='#222';ctx.lineWidth=4;const ha=TAU*(8/12+13/720),ma=TAU*(13/60);ctx.beginPath();ctx.moveTo(cx,cy);ctx.lineTo(cx+Math.sin(ha)*26,cy-Math.cos(ha)*26);ctx.stroke();ctx.lineWidth=3;ctx.beginPath();ctx.moveTo(cx,cy);ctx.lineTo(cx+Math.sin(ma)*40,cy-Math.cos(ma)*40);ctx.stroke();
+  ctx.strokeStyle='#c0392b';ctx.lineWidth=1.5;const sa=TAU*p;ctx.beginPath();ctx.moveTo(cx,cy);ctx.lineTo(cx+Math.sin(sa)*44,cy-Math.cos(sa)*44);ctx.stroke();
+  // switches row and the yoke silhouettes (bottom)
+  for(let i=0;i<10;i++){ctx.fillStyle='#3a3d46';rr(ctx,330+i*52,470,22,34,4);ctx.fill();ctx.fillStyle=(i*7)%3?'#b0b0a8':'#d0a040';ctx.fillRect(337+i*52,476+((i%2)*14),8,10)}
+  ctx.fillStyle='#0b0c10';ctx.beginPath();ctx.ellipse(300,560,150,40,0,0,TAU);ctx.fill();ctx.beginPath();ctx.ellipse(980,560,150,40,0,0,TAU);ctx.fill();
+  ctx.restore();finish(f,p,.55)};
+
+// ---------- ch2: a 1971 newsroom desk at night — the typewriter types the headline twice per loop, DAN gets struck out and D.B. typed over; the teletype scrolls; the lamp breathes ----------
+S.ch2=(p,f)=>{let g=ctx.createLinearGradient(0,0,0,H);g.addColorStop(0,'#1a1a1e');g.addColorStop(1,'#2b2620');ctx.fillStyle=g;ctx.fillRect(0,0,W,H);
+  // back wall: a clock and a pinboard of clippings
+  ctx.fillStyle='#2a2622';ctx.fillRect(0,0,W,330);{const r=rng(8);for(let i=0;i<10;i++){const x=420+r()*440,y=150+r()*120,w=40+r()*50,h=50+r()*40;ctx.fillStyle=`rgba(${220+r()*20},${215+r()*20},${200+r()*20},.85)`;ctx.save();ctx.translate(x,y);ctx.rotate((r()-.5)*.2);ctx.fillRect(-w/2,-h/2,w,h);ctx.fillStyle='rgba(40,40,44,.5)';for(let k=0;k<5;k++)ctx.fillRect(-w/2+4,-h/2+8+k*8,w-8-(k%2)*10,2);ctx.restore()}}
+  // wall clock (near 11 pm; second hand one turn per loop)
+  {const cx=1090,cy=190;ctx.fillStyle='#e9e4d6';ctx.beginPath();ctx.arc(cx,cy,42,0,TAU);ctx.fill();ctx.strokeStyle='#222';ctx.lineWidth=3;ctx.beginPath();ctx.moveTo(cx,cy);ctx.lineTo(cx+Math.sin(TAU*(11/12))*22,cy-Math.cos(TAU*(11/12))*22);ctx.moveTo(cx,cy);ctx.lineTo(cx+Math.sin(TAU*.1)*34,cy-Math.cos(TAU*.1)*34);ctx.stroke();ctx.strokeStyle='#c0392b';ctx.lineWidth=1.5;ctx.beginPath();ctx.moveTo(cx,cy);ctx.lineTo(cx+Math.sin(TAU*p)*36,cy-Math.cos(TAU*p)*36);ctx.stroke()}
+  // desk
+  g=ctx.createLinearGradient(0,330,0,H);g.addColorStop(0,'#5a4634');g.addColorStop(1,'#2a2018');ctx.fillStyle=g;ctx.fillRect(0,330,W,H);ctx.fillStyle='#6a553f';ctx.fillRect(0,330,W,6);
+  // desk lamp (right) — light source, breathing
+  const lx=230,ly=292,lb=.85+.15*cyc(p,1);glow(ctx,lx+80,ly+60,480,'255,215,160',.34*lb);glow(ctx,lx+40,ly+40,180,'255,235,200',.5*lb);
+  ctx.fillStyle='#1e1a16';ctx.fillRect(lx-40,ly+20,10,130);ctx.beginPath();ctx.ellipse(lx-35,ly+150,50,12,0,0,TAU);ctx.fill();ctx.fillStyle='#3a5a3a';ctx.beginPath();ctx.moveTo(lx+110,ly+40);ctx.quadraticCurveTo(lx+20,ly-50,lx-90,ly+20);ctx.lineTo(lx-70,ly+46);ctx.quadraticCurveTo(lx+10,ly-10,lx+100,ly+56);ctx.closePath();ctx.fill();
+  // teletype machine (left) with paper scrolling up by integer tiles of lines
+  ctx.save();ctx.translate(870,0);
+  ctx.fillStyle='#4a4a50';rr(ctx,70,300,260,170,10);ctx.fill();ctx.fillStyle='#3a3a40';rr(ctx,90,280,220,40,8);ctx.fill();
+  ctx.save();ctx.beginPath();ctx.rect(110,150,180,150);ctx.clip();ctx.fillStyle='#ece6d4';ctx.fillRect(110,150,180,170);const lh=14,off=(p*lh*10)%(lh*10);{const r=rng(5);ctx.fillStyle='rgba(50,50,56,.7)';for(let i=-1;i<14;i++){const y=300-i*lh+off;const w=60+((i*53)%100);ctx.fillRect(122,y,w,3)}}ctx.restore();
+  ctx.fillStyle='#2a2a30';ctx.fillRect(100,296,200,10);
+  // teletype's green ready LED (steady) and a blinking receive LED
+  ctx.fillStyle='#4cff7a';ctx.fillRect(120,330,10,6);if((f%24)<12){ctx.fillStyle='#ffb347';ctx.fillRect(140,330,10,6)}
+  ctx.restore();
+  // the typewriter (centre) with the sheet
+  ctx.fillStyle='#2b2d33';rr(ctx,460,372,380,110,14);ctx.fill();ctx.fillStyle='#1c1e24';rr(ctx,500,352,300,36,8);ctx.fill();
+  {const r=rng(2);for(let i=0;i<4;i++)for(let j=0;j<12;j++){ctx.fillStyle='#d8d4ca';ctx.beginPath();ctx.arc(500+j*27+(i%2)*13,400+i*20,7,0,TAU);ctx.fill()}}
+  // the sheet, rising out of the platen
+  ctx.fillStyle='rgba(0,0,0,.3)';ctx.fillRect(556,196,230,170);ctx.fillStyle='#f1ecdf';ctx.fillRect(550,190,230,170);
+  // typing: two passes per loop. headline typed letter by letter, then DAN struck out and D.B. typed above it
+  {const q=(p*2)%1;const HEAD=["NORTHWEST 727 HIJACKED","$200,000 AND 4 CHUTES","JUMPER: 'DAN COOPER'"];const total=HEAD.join('').length+16;const n=Math.floor(q*total);
+   ctx.fillStyle='#1a1a1e';ctx.font=`bold 15px ${MONO}`;ctx.textAlign='left';let used=0;for(let i=0;i<3;i++){const s=HEAD[i].slice(0,Math.max(0,n-used));ctx.fillText(s,566,228+i*30);used+=HEAD[i].length}
+   const after=n-HEAD.join('').length;   // 0..16 frames-equivalent after the headline is complete
+   if(after>4){const dx=566+ctx.measureText("JUMPER: '").width,dw=ctx.measureText('DAN').width;ctx.strokeStyle='#b03030';ctx.lineWidth=3;ctx.beginPath();ctx.moveTo(dx,282);ctx.lineTo(dx+dw*clamp((after-4)/4),282);ctx.stroke();
+     if(after>8){ctx.fillStyle='#b03030';ctx.font=`bold 15px ${MONO}`;ctx.fillText('D.B.'.slice(0,Math.min(4,after-8)),dx-4,268)}}
+   // cursor
+   if((f%20)<10){ctx.fillStyle='#1a1a1e';ctx.fillRect(566+ (n%26)*9,296,9,3)}
+   ctx.fillStyle='rgba(60,60,66,.55)';ctx.font=`12px ${MONO}`;ctx.fillText('PORTLAND — Nov. 24 (UPI) —',566,212)}
+  // telephone (right of typewriter), coffee cup, folded newspapers
+  ctx.fillStyle='#111';rr(ctx,880,392,110,58,10);ctx.fill();ctx.fillStyle='#222';rr(ctx,874,380,124,24,10);ctx.fill();ctx.fillStyle='#ccc';ctx.beginPath();ctx.arc(935,428,16,0,TAU);ctx.fill();
+  ctx.fillStyle='#e8e2d4';for(let i=0;i<3;i++){ctx.fillRect(150,470-i*10,170,10)}ctx.fillStyle='#222';ctx.fillRect(160,464,80,3);ctx.fillRect(160,454,120,3);
+  finish(f,p,.55)};
+
+// ---------- ch2b: blueprint — 727 tail with the aft airstair and the Cooper vane; airflow lines stream; 1972 calendar with red marks appearing in sequence ----------
+S.ch2b=(p,f)=>{ctx.fillStyle='#0f2a4a';ctx.fillRect(0,0,W,H);
+  ctx.strokeStyle='rgba(180,210,240,.12)';ctx.lineWidth=1;for(let x=0;x<W;x+=40){ctx.beginPath();ctx.moveTo(x,0);ctx.lineTo(x,H);ctx.stroke()}for(let y=0;y<H;y+=40){ctx.beginPath();ctx.moveTo(0,y);ctx.lineTo(W,y);ctx.stroke()}
+  // drafting lamp band sweeping across (light source)
+  const sx=200+880*ease(p);ctx.save();ctx.globalCompositeOperation='lighter';{const g=ctx.createLinearGradient(sx-220,0,sx+220,0);g.addColorStop(0,'rgba(255,240,200,0)');g.addColorStop(.5,'rgba(255,240,200,.16)');g.addColorStop(1,'rgba(255,240,200,0)');ctx.fillStyle=g;ctx.fillRect(sx-220,0,440,H)}ctx.restore();
+  // tail drawing (left-centre). side view
+  ctx.strokeStyle='rgba(225,240,255,.92)';ctx.lineWidth=2;
+  ctx.beginPath();ctx.moveTo(60,300);ctx.lineTo(520,300);ctx.quadraticCurveTo(680,312,740,370);ctx.quadraticCurveTo(730,420,640,436);ctx.lineTo(60,448);ctx.stroke();
+  ctx.beginPath();ctx.moveTo(520,300);ctx.lineTo(620,140);ctx.lineTo(740,140);ctx.lineTo(735,318);ctx.stroke();ctx.beginPath();ctx.moveTo(560,150);ctx.lineTo(800,150);ctx.stroke();
+  ctx.setLineDash([6,5]);ctx.beginPath();ctx.moveTo(60,374);ctx.lineTo(600,374);ctx.stroke();ctx.setLineDash([]);
+  // engine pod outline
+  ctx.strokeStyle='rgba(225,240,255,.6)';rr(ctx,420,392,180,50,24);ctx.stroke();
+  // airstair: hinged at (600,436), swings down by ease(p) between 0 (closed) and ~40° (lowered) — then the vane blocks it: show the vane paddle deflected by airflow
+  const open=ease(p);const ang=open*0.72;
+  ctx.save();ctx.translate(612,438);ctx.rotate(ang);ctx.strokeStyle='rgba(255,210,120,.95)';ctx.lineWidth=2.5;ctx.strokeRect(0,-6,150,12);for(let i=1;i<6;i++){ctx.beginPath();ctx.moveTo(i*25,-6);ctx.lineTo(i*25,6);ctx.stroke()}ctx.restore();
+  // the Cooper vane: a small paddle under the tail just forward of the stair, pivoting with airflow (opposite phase: as the air pushes it, the latch plate slides)
+  ctx.save();ctx.translate(585,452);ctx.rotate(-0.9*open);ctx.fillStyle='rgba(255,120,90,.95)';quad([0,0],[46,-10],[52,0],[0,10],'rgba(255,120,90,.95)');ctx.restore();
+  ctx.fillStyle='rgba(255,120,90,.95)';ctx.beginPath();ctx.arc(585,452,4,0,TAU);ctx.fill();
+  // airflow lines streaming past (dashes, integer tiles)
+  {ctx.strokeStyle='rgba(120,200,255,.55)';ctx.lineWidth=1.5;const tile=60,off=(p*tile*4)%tile;for(let j=0;j<7;j++){const y=466+j*18;ctx.beginPath();for(let x=-60-off;x<800;x+=tile){ctx.moveTo(x,y+Math.sin((x+j*30)*.02)*3);ctx.lineTo(x+30,y+Math.sin((x+30+j*30)*.02)*3)}ctx.stroke()}}
+  // label with leader (right of x=480, below y=300 to avoid the telop)
+  ctx.strokeStyle='rgba(255,170,120,.9)';ctx.lineWidth=1.5;ctx.beginPath();ctx.moveTo(600,450);ctx.lineTo(700,520);ctx.lineTo(820,520);ctx.stroke();
+  ctx.fillStyle='rgba(255,210,170,.95)';ctx.font=`bold 20px ${SANS}`;ctx.textAlign='left';ctx.fillText('COOPER VANE',826,526);ctx.font=`13px ${SANS}`;ctx.fillStyle='rgba(200,225,250,.85)';ctx.fillText('aerodynamic latch · FAA order, 1972',826,546);
+  ctx.fillStyle='rgba(200,225,250,.75)';ctx.font=`bold 16px ${SANS}`;ctx.fillText('B-727 AFT AIRSTAIR — MODIFICATION',520,620);
+  // 1972 calendar (right): 12 small months, 13 red marks appearing in sequence then fading in the last sixth
+  const cx0=880,cy0=180;ctx.fillStyle='rgba(235,240,248,.92)';ctx.fillRect(cx0,cy0,340,300);ctx.fillStyle='#1b2a44';ctx.fillRect(cx0,cy0,340,34);ctx.fillStyle='#fff';ctx.font=`bold 20px ${SANS}`;ctx.textAlign='center';ctx.fillText('1972',cx0+170,cy0+25);
+  const MON=['JAN','FEB','MAR','APR','MAY','JUN','JUL','AUG','SEP','OCT','NOV','DEC'];for(let m=0;m<12;m++){const mx=cx0+14+(m%4)*82,my=cy0+48+Math.floor(m/4)*84;ctx.fillStyle='#1b2a44';ctx.font=`bold 11px ${SANS}`;ctx.textAlign='left';ctx.fillText(MON[m],mx,my+10);ctx.fillStyle='rgba(27,42,68,.35)';for(let r=0;r<5;r++)for(let c=0;c<7;c++){ctx.fillRect(mx+c*10,my+18+r*9,6,5)}}
+  // marks: month index, day cell (row,col) for the 13 copycat hijackings of 1972 (approximate cells)
+  const MK=[[0,1,3],[0,2,4],[0,3,3],[3,0,5],[3,1,1],[4,0,4],[5,0,4],[5,3,4],[5,4,4],[6,0,3],[6,1,3],[6,1,4],[10,0,0]];const n=MK.length;const fade=clamp((1-p)*6);
+  for(let i=0;i<n;i++){const t=clamp(p*6/5*(n+1)-i)*fade;if(t<=0)continue;const [m,r,c]=MK[i];const mx=cx0+14+(m%4)*82+c*10+3,my=cy0+48+Math.floor(m/4)*84+18+r*9+2;ctx.save();ctx.globalAlpha=t;ctx.strokeStyle='#d03030';ctx.lineWidth=2.5;ctx.beginPath();ctx.arc(mx,my,7*(.6+.4*t),0,TAU);ctx.stroke();ctx.restore()}
+  ctx.fillStyle='#d03030';ctx.font=`bold 14px ${SANS}`;ctx.textAlign='center';ctx.globalAlpha=fade;ctx.fillText('copycat skyjackings',cx0+170,cy0+292);ctx.globalAlpha=1;
+  // title block
+  ctx.strokeStyle='rgba(225,240,255,.6)';ctx.strokeRect(40,560,420,100);ctx.fillStyle='rgba(225,240,255,.8)';ctx.font=`12px ${MONO}`;ctx.textAlign='left';ctx.fillText('DWG  B727-AFT-STAIR-LATCH',52,582);ctx.fillText('REV  A   SCALE  NTS',52,602);ctx.fillText('FEDERAL AVIATION ADMINISTRATION',52,642);
+  finish(f,p,.5)};
+
+// ---------- ch3: a reading room — shelf of Franco-Belgian albums, one open on the desk: a jet panel and a descending parachute (no person), pages turning, a green lamp ----------
+S.ch3=(p,f)=>{let g=ctx.createLinearGradient(0,0,0,H);g.addColorStop(0,'#2a1e14');g.addColorStop(1,'#120c08');ctx.fillStyle=g;ctx.fillRect(0,0,W,H);
+  // shelf of albums (back wall, upper half) — left side, above/left of nothing important
+  ctx.fillStyle='#3a2a1c';ctx.fillRect(40,120,560,16);ctx.fillRect(40,258,560,16);{const r=rng(17);const cols=['#c62828','#1565c0','#f9a825','#2e7d32','#6a1b9a','#ef6c00','#00838f','#ad1457'];let x=52;while(x<580){const w=16+r()*20,h=100+r()*20;ctx.fillStyle=cols[Math.floor(r()*cols.length)];ctx.fillRect(x,258-h,w,h);ctx.fillStyle='rgba(255,255,255,.5)';ctx.fillRect(x+3,258-h+8,w-6,3);x+=w+2}
+   x=52;while(x<580){const w=16+r()*20,h=100+r()*20;ctx.fillStyle=cols[Math.floor(r()*cols.length)];ctx.fillRect(x,120-h+120,w,h-120+120-120+120);x+=w+2}}
+  // top shelf row again (simplified): draw spines between y 20..120
+  {const r=rng(23);const cols=['#c62828','#1565c0','#f9a825','#2e7d32','#6a1b9a','#ef6c00'];let x=52;while(x<580){const w=16+r()*20,h=80+r()*30;ctx.fillStyle=cols[Math.floor(r()*cols.length)];ctx.fillRect(x,120-h,w,h);x+=w+2}}
+  // desk
+  g=ctx.createLinearGradient(0,330,0,H);g.addColorStop(0,'#5a3e2a');g.addColorStop(1,'#2a1c12');ctx.fillStyle=g;ctx.fillRect(0,330,W,H);ctx.fillStyle='#6a4a32';ctx.fillRect(0,330,W,6);
+  // green banker's lamp (right) — light source
+  const lx=1060,ly=230,lb=.86+.14*cyc(p,1);glow(ctx,lx-60,ly+70,480,'255,220,160',.36*lb);glow(ctx,lx-30,ly+40,170,'255,240,200',.5*lb);
+  ctx.fillStyle='#2a2418';ctx.fillRect(lx-6,ly+40,12,120);ctx.beginPath();ctx.ellipse(lx,ly+160,60,14,0,0,TAU);ctx.fill();ctx.fillStyle='#1f6a46';ctx.beginPath();ctx.moveTo(lx-120,ly+30);ctx.quadraticCurveTo(lx,ly-40,lx+120,ly+30);ctx.lineTo(lx+110,ly+46);ctx.quadraticCurveTo(lx,ly-20,lx-110,ly+46);ctx.closePath();ctx.fill();ctx.fillStyle=`rgba(255,240,200,${.9*lb})`;ctx.beginPath();ctx.ellipse(lx,ly+48,96,10,0,0,TAU);ctx.fill();
+  // the open album (centre-right, x>=480)
+  const bx=720,by=400;ctx.save();ctx.translate(bx,by);ctx.scale(1.25,1.25);ctx.fillStyle='rgba(0,0,0,.4)';ctx.fillRect(-250+8,-120+10,500,240);
+  ctx.fillStyle='#f3eee2';ctx.fillRect(-250,-120,250,240);ctx.fillStyle='#ece6d8';ctx.fillRect(0,-120,250,240);ctx.fillStyle='#2a1c12';ctx.fillRect(-2,-120,4,240);
+  // left page: three panels — a jet in the sky, a radar scope, a bundle with a strap
+  ctx.strokeStyle='#222';ctx.lineWidth=2;ctx.strokeRect(-236,-104,222,110);ctx.strokeRect(-236,14,106,92);ctx.strokeRect(-120,14,106,92);
+  {ctx.save();ctx.beginPath();ctx.rect(-236,-104,222,110);ctx.clip();g=ctx.createLinearGradient(0,-104,0,6);g.addColorStop(0,'#7fb4e8');g.addColorStop(1,'#d8e8f8');ctx.fillStyle=g;ctx.fillRect(-236,-104,222,110);
+   // jet silhouette moving slowly right (go-and-return within panel)
+   const jx=-200+90*ease(p);ctx.fillStyle='#223';ctx.beginPath();ctx.moveTo(jx,-50);ctx.lineTo(jx+70,-50);ctx.lineTo(jx+86,-44);ctx.lineTo(jx+70,-40);ctx.lineTo(jx,-40);ctx.closePath();ctx.fill();ctx.beginPath();ctx.moveTo(jx+10,-50);ctx.lineTo(jx+30,-66);ctx.lineTo(jx+42,-66);ctx.lineTo(jx+30,-50);ctx.fill();ctx.beginPath();ctx.moveTo(jx+30,-45);ctx.lineTo(jx+56,-30);ctx.lineTo(jx+70,-30);ctx.lineTo(jx+50,-45);ctx.fill();
+   ctx.fillStyle='rgba(255,255,255,.8)';for(let i=0;i<3;i++){ctx.beginPath();ctx.ellipse(-220+i*80,-20+i*8,30,8,0,0,TAU);ctx.fill()}ctx.restore()}
+  {ctx.save();ctx.beginPath();ctx.rect(-236,14,106,92);ctx.clip();ctx.fillStyle='#0a2a1a';ctx.fillRect(-236,14,106,92);ctx.strokeStyle='rgba(80,255,140,.6)';ctx.lineWidth=1;for(let i=1;i<4;i++){ctx.beginPath();ctx.arc(-183,60,i*14,0,TAU);ctx.stroke()}const sa=TAU*p*2;ctx.strokeStyle='rgba(120,255,160,.9)';ctx.lineWidth=2;ctx.beginPath();ctx.moveTo(-183,60);ctx.lineTo(-183+Math.sin(sa)*44,60-Math.cos(sa)*44);ctx.stroke();ctx.restore()}
+  {ctx.fillStyle='#c9a86a';ctx.fillRect(-100,46,60,40);ctx.fillStyle='#3a2a1a';ctx.fillRect(-100,62,60,6);ctx.fillStyle='#222';ctx.font=`bold 10px ${SANS}`;ctx.textAlign='center';ctx.fillText('$',-70,78)}
+  // right page: one tall panel — night sky, a parachute descending slowly (canopy + lines + a small case; no person)
+  ctx.strokeRect(14,-104,222,210);
+  {ctx.save();ctx.beginPath();ctx.rect(14,-104,222,210);ctx.clip();g=ctx.createLinearGradient(0,-104,0,106);g.addColorStop(0,'#101a3a');g.addColorStop(1,'#2a3a60');ctx.fillStyle=g;ctx.fillRect(14,-104,222,210);
+   {const r=rng(3);ctx.fillStyle='rgba(255,255,255,.8)';for(let i=0;i<30;i++)ctx.fillRect(14+r()*222,-104+r()*150,2,2)}
+   const py=-60+90*ease(p),px=125+8*cyc(p,2);ctx.fillStyle='#e8e0cc';ctx.beginPath();ctx.moveTo(px-60,py);ctx.quadraticCurveTo(px,py-70,px+60,py);ctx.quadraticCurveTo(px,py+14,px-60,py);ctx.fill();ctx.strokeStyle='#ddd';ctx.lineWidth=1;for(let i=-2;i<=2;i++){ctx.beginPath();ctx.moveTo(px+i*28,py+2);ctx.lineTo(px,py+58);ctx.stroke()}ctx.fillStyle='#4a3a2a';ctx.fillRect(px-10,py+56,20,14);
+   ctx.fillStyle='rgba(255,255,255,.9)';ctx.fillRect(20,80,210,22);ctx.fillStyle='#222';ctx.font=`bold 11px ${SANS}`;ctx.textAlign='center';ctx.fillText('...et la nuit avala le parachute.',125,96);ctx.restore()}
+  // a page turning (2 turns per loop) — a curling sheet from the right page toward the left
+  {const q=(p*2)%1;if(q<0.28){const a=q/0.28*Math.PI;const w=250*Math.cos(a);if(Math.abs(w)>2){ctx.fillStyle=w>0?'#f7f3ea':'#e4ded0';ctx.beginPath();ctx.moveTo(0,-120);ctx.lineTo(w,-120-30*Math.sin(a));ctx.lineTo(w,120-30*Math.sin(a));ctx.lineTo(0,120);ctx.closePath();ctx.fill()}}}
+  ctx.fillStyle='#8a1a1a';ctx.font=`bold 13px ${SANS}`;ctx.textAlign='left';ctx.fillText('DAN COOPER',-236,-130);ctx.fillStyle='rgba(60,50,40,.7)';ctx.font=`11px ${SANS}`;ctx.fillText('Weinberg · Lombard',-150,-130);
+  ctx.restore();
+  // a stack of albums (right, by the lamp) and a pencil
+  for(let i=0;i<4;i++){ctx.fillStyle=['#c62828','#1565c0','#2e7d32','#f9a825'][i];ctx.fillRect(1010-i*2,470-i*12,160,12)}
+  finish(f,p,.55)};
+
+// ---------- ch3b: the general store in the woods of Ariel, WA at night — festival bulbs breathing, a banner swaying, a bonfire, paper parachutes on a wire. Slow pan ----------
+S.ch3b=(p,f)=>{const pan=-20+40*ease(p);ctx.save();ctx.translate(pan,0);
+  let g=ctx.createLinearGradient(0,0,0,H);g.addColorStop(0,'#0a1020');g.addColorStop(.6,'#111a2a');g.addColorStop(1,'#0c1018');ctx.fillStyle=g;ctx.fillRect(-200,0,W+400,H);
+  {const r=rng(41);ctx.fillStyle='rgba(230,235,255,.6)';for(let i=0;i<40;i++)ctx.fillRect(-200+r()*(W+400),r()*200,2,2)}
+  // pines (dark), two layers
+  for(let i=0;i<9;i++){pine(-150+i*180,470,260+((i*53)%90),'#0a1410')}for(let i=0;i<7;i++){pine(-60+i*230,480,200+((i*37)%70),'#0e1a14')}
+  // ground
+  g=ctx.createLinearGradient(0,460,0,H);g.addColorStop(0,'#2a2a22');g.addColorStop(1,'#101008');ctx.fillStyle=g;ctx.fillRect(-200,460,W+400,H);
+  // the store: a long low wooden building with a porch roof, warm windows
+  const bx=440,bw=560;g=ctx.createLinearGradient(0,200,0,470);g.addColorStop(0,'#5a4a3a');g.addColorStop(1,'#2e261e');ctx.fillStyle=g;ctx.fillRect(bx,250,bw,220);
+  ctx.fillStyle='#3a2e24';ctx.beginPath();ctx.moveTo(bx-20,250);ctx.lineTo(bx+bw/2,190);ctx.lineTo(bx+bw+20,250);ctx.closePath();ctx.fill();
+  ctx.fillStyle='#2a2018';ctx.fillRect(bx-30,300,bw+60,14);for(let i=0;i<6;i++){ctx.fillRect(bx-20+i*(bw+40)/5,314,10,156)}  // porch roof + posts
+  const wb=.75+.25*cyc(p,1);for(let i=0;i<4;i++){const x=bx+50+i*130;glow(ctx,x+40,380,110,'255,200,120',.3*wb);ctx.fillStyle=`rgba(255,210,140,${.9*wb})`;ctx.fillRect(x,340,80,80);ctx.fillStyle='#2a2018';ctx.fillRect(x+38,340,4,80);ctx.fillRect(x,378,80,4)}
+  ctx.fillStyle='#4a3a2a';ctx.fillRect(bx+230,330,100,140);ctx.fillStyle='#d0a040';ctx.fillRect(bx+312,400,8,8);   // door
+  // sign board
+  ctx.fillStyle='#e8e0c8';ctx.fillRect(bx+140,258,280,34);ctx.fillStyle='#222';ctx.font=`bold 20px ${SERIF}`;ctx.textAlign='center';ctx.fillText('ARIEL GENERAL STORE',bx+280,283);
+  // banner across the porch, swaying (edge waves), text rides the wave
+  {const y0=224;ctx.save();ctx.fillStyle='#c62828';ctx.beginPath();for(let x=0;x<=bw;x+=10){ctx.lineTo(bx+x,y0+6*Math.sin(TAU*(x/bw*1.5+p*2)))}for(let x=bw;x>=0;x-=10){ctx.lineTo(bx+x,y0+40+6*Math.sin(TAU*(x/bw*1.5+p*2)))}ctx.closePath();ctx.fill();
+   ctx.fillStyle='#fff';ctx.font=`bold 24px ${SANS}`;ctx.textAlign='center';const T='D.B. COOPER DAY';let tx=bx+bw/2-ctx.measureText(T).width/2;for(const ch of T){const w=ctx.measureText(ch).width;ctx.fillText(ch,tx+w/2,y0+28+6*Math.sin(TAU*((tx-bx)/bw*1.5+p*2)));tx+=w}ctx.restore()}
+  // festival bulbs: two catenaries from the porch to a post on the right, bulbs breathe together on one cycle
+  const bb=.7+.3*cyc(p,1);for(let s=0;s<2;s++){ctx.strokeStyle='rgba(30,30,30,.9)';ctx.lineWidth=1.5;ctx.beginPath();const x0=bx+bw,y0=300+s*24,x1=1240,y1=260+s*30;for(let t=0;t<=1;t+=.05){const x=x0+(x1-x0)*t,y=y0+(y1-y0)*t+60*Math.sin(Math.PI*t);ctx.lineTo(x,y)}ctx.stroke();
+   for(let i=1;i<9;i++){const t=i/9,x=x0+(x1-x0)*t,y=y0+(y1-y0)*t+60*Math.sin(Math.PI*t)+6;const col=['255,200,80','255,100,90','120,200,255','120,255,160'][(i+s)%4];glow(ctx,x,y,26,col,.5*bb);ctx.fillStyle=`rgba(${col},${.95*bb})`;ctx.beginPath();ctx.arc(x,y,4,0,TAU);ctx.fill()}}
+  ctx.fillStyle='#2a2018';ctx.fillRect(1236,250,8,230);
+  // paper parachutes hanging from a wire under the porch (swing with different integer phases)
+  ctx.strokeStyle='rgba(200,200,200,.5)';ctx.lineWidth=1;ctx.beginPath();ctx.moveTo(bx,318);ctx.lineTo(bx+bw,318);ctx.stroke();
+  for(let i=0;i<5;i++){const x=bx+70+i*110,sw=0.12*cyc(p,2+(i%2),i*.2);ctx.save();ctx.translate(x,318);ctx.rotate(sw);ctx.strokeStyle='rgba(220,220,220,.7)';ctx.beginPath();ctx.moveTo(0,0);ctx.lineTo(0,12);ctx.stroke();ctx.fillStyle='rgba(240,236,224,.95)';ctx.beginPath();ctx.moveTo(-18,24);ctx.quadraticCurveTo(0,0,18,24);ctx.quadraticCurveTo(0,30,-18,24);ctx.fill();for(let k=-1;k<=1;k++){ctx.beginPath();ctx.moveTo(k*14,26);ctx.lineTo(0,46);ctx.stroke()}ctx.fillStyle='#6a5a3a';ctx.fillRect(-3,46,6,6);ctx.restore()}
+  // bonfire (right foreground) — flame + glow on the ground
+  glow(ctx,1120,440,220,'255,150,60',.35);for(let i=0;i<3;i++){ctx.fillStyle='#3a2a18';ctx.save();ctx.translate(1120,452);ctx.rotate(-.6+i*.6);ctx.fillRect(-40,-5,80,10);ctx.restore()}flame(1120,448,22,p,f,61);flame(1108,450,14,p,f,62);
+  ctx.restore();finish(f,p,.55)};
+
+// ---------- ch4: Tena Bar on the Columbia River at dawn — grey water, wet sand, three bundles of rotted $20s uncovered by a drift of sand, evidence flags, gulls ----------
+S.ch4=(p,f)=>{const br=.5+.5*ease(p);const z4=1+0.05*ease(p);ctx.save();ctx.translate(640,400);ctx.scale(z4,z4);ctx.translate(-640,-400);   // dawn brightens and dims once per loop
+  let g=ctx.createLinearGradient(0,0,0,300);g.addColorStop(0,`rgb(${40+30*br},${50+40*br},${70+50*br})`);g.addColorStop(1,`rgb(${160+60*br},${130+50*br},${110+40*br})`);ctx.fillStyle=g;ctx.fillRect(0,0,W,300);
+  // low sun behind haze
+  glow(ctx,960,250,300,'255,200,140',.35*br);glow(ctx,960,250,80,'255,230,190',.5*br);
+  // far tree line (Oregon side) and the river
+  ctx.fillStyle='#2a3630';for(let i=0;i<40;i++){const x=i*34,h=22+((i*29)%26);ctx.fillRect(x,262-h,34,h)}
+  g=ctx.createLinearGradient(0,262,0,340);g.addColorStop(0,`rgb(${90+40*br},${100+40*br},${120+40*br})`);g.addColorStop(1,`rgb(${70+30*br},${85+30*br},${100+30*br})`);ctx.fillStyle=g;ctx.fillRect(0,262,W,80);
+  waves([0,266,W,74],p,2,'rgba(220,230,240,.35)',10,7);
+  // sun reflection on the water
+  ctx.save();ctx.globalCompositeOperation='lighter';{const gg=ctx.createLinearGradient(0,262,0,340);gg.addColorStop(0,`rgba(255,220,170,${.35*br})`);gg.addColorStop(1,'rgba(255,220,170,0)');quad([930,262],[990,262],[1050,340],[870,340],gg)}ctx.restore();
+  // sand (foreground), wet near the water
+  g=ctx.createLinearGradient(0,340,0,H);g.addColorStop(0,'#6a645a');g.addColorStop(.3,'#8a826f');g.addColorStop(1,'#a89c84');ctx.fillStyle=g;ctx.fillRect(0,340,W,H);
+  {const r=rng(19);ctx.fillStyle='rgba(60,55,50,.25)';for(let i=0;i<80;i++){ctx.beginPath();ctx.ellipse(r()*W,360+r()*300,3+r()*6,1+r()*2,0,0,TAU);ctx.fill()}
+   ctx.strokeStyle='rgba(120,110,95,.4)';ctx.lineWidth=1;for(let i=0;i<6;i++){ctx.beginPath();ctx.moveTo(0,380+i*40);ctx.quadraticCurveTo(W/2,370+i*40+10*Math.sin(i),W,384+i*40);ctx.stroke()}}
+  // the three bundles (centre), rotted $20s banded with rubber bands — revealed by a sweep of sand (alpha by distance to the sweep front), re-buried on the return
+  const sx=420+440*ease(p);const bundles=[[520,418,-0.2],[660,436,0.15],[800,414,-0.05]];
+  for(const [bx,by,ang] of bundles){const a=clamp((sx-bx+40)/90);if(a<=0)continue;ctx.save();ctx.globalAlpha=a;ctx.translate(bx,by);ctx.rotate(ang);ctx.scale(1.7,1.7);
+    ctx.fillStyle='rgba(0,0,0,.25)';ctx.fillRect(-38+3,-18+4,76,36);for(let k=0;k<6;k++){ctx.fillStyle=`rgb(${110+k*8},${118+k*8},${90+k*6})`;ctx.fillRect(-38,-18+k*5.5,76,5)}
+    ctx.fillStyle='#9aa08a';ctx.fillRect(-38,-18,76,34);ctx.fillStyle='rgba(60,70,50,.5)';ctx.fillRect(-30,-10,20,8);ctx.fillRect(10,-10,20,8);ctx.fillStyle='rgba(40,50,40,.8)';ctx.font=`bold 10px ${SERIF}`;ctx.textAlign='center';ctx.fillText('20',0,8);
+    ctx.strokeStyle='#5a3a2a';ctx.lineWidth=3;ctx.beginPath();ctx.moveTo(-6,-18);ctx.lineTo(-10,16);ctx.stroke();ctx.restore();
+    // torn edges / rot (dark nibbles)
+    ctx.save();ctx.globalAlpha=a*.7;ctx.fillStyle='#6a645a';for(let k=0;k<5;k++){ctx.beginPath();ctx.arc(bx-58+k*29,by-30,8,0,TAU);ctx.fill()}ctx.restore()}
+  // the drift of sand: a soft band ahead of the sweep front
+  ctx.save();{const gg=ctx.createLinearGradient(sx-60,0,sx+60,0);gg.addColorStop(0,'rgba(170,160,135,0)');gg.addColorStop(.5,'rgba(190,180,150,.22)');gg.addColorStop(1,'rgba(170,160,135,0)');ctx.fillStyle=gg;ctx.fillRect(sx-60,340,120,260)}ctx.restore();
+  // evidence flags (orange) and a string grid
+  for(const [fx,fy] of [[500,452],[800,448]]){ctx.strokeStyle='#ddd';ctx.lineWidth=2;ctx.beginPath();ctx.moveTo(fx,fy);ctx.lineTo(fx,fy-40);ctx.stroke();ctx.fillStyle='#ff7a20';quad([fx,fy-40],[fx+22,fy-34],[fx,fy-28],[fx,fy-40],'#ff7a20')}
+  ctx.strokeStyle='rgba(255,255,255,.45)';ctx.lineWidth=1;ctx.beginPath();ctx.moveTo(500,452);ctx.lineTo(800,448);ctx.moveTo(500,452);ctx.lineTo(520,520);ctx.moveTo(800,448);ctx.lineTo(830,516);ctx.stroke();
+  // gulls (integer cycles)
+  for(let i=0;i<3;i++){const x=((p*(1+i%2)+i*.33)%1)*(W+200)-100,y=120+i*40+10*cyc(p,3,i*.3);gull(x,y,12,p*8+i*.3)}
+  ctx.restore();finish(f,p,.45)};
+
+// ---------- ch4b: a forensics bench — the clip-on tie on a tray under a sweeping lamp; particles glow as the light passes; a monitor shows the spectrum peaks (Ti, Bi) rising ----------
+S.ch4b=(p,f)=>{let g=ctx.createLinearGradient(0,0,0,H);g.addColorStop(0,'#0e1116');g.addColorStop(1,'#1a1d24');ctx.fillStyle=g;ctx.fillRect(0,0,W,H);
+  // bench
+  g=ctx.createLinearGradient(0,330,0,H);g.addColorStop(0,'#3a3e46');g.addColorStop(1,'#1c1f26');ctx.fillStyle=g;ctx.fillRect(0,330,W,H);ctx.fillStyle='#4a4e58';ctx.fillRect(0,330,W,5);
+  // microscope (left) silhouette with a small lit stage
+  ctx.fillStyle='#14161c';rr(ctx,170,420,180,30,8);ctx.fill();ctx.fillRect(250,250,22,180);ctx.save();ctx.translate(262,250);ctx.rotate(.5);ctx.fillRect(-14,0,28,110);ctx.restore();ctx.fillStyle='#22252c';rr(ctx,200,392,120,14,4);ctx.fill();glow(ctx,260,400,40,'200,230,255',.5);ctx.fillStyle='rgba(220,240,255,.9)';ctx.fillRect(248,396,24,4);
+  // the lamp arm (top centre) and its band sweeping across the tray
+  const lx=560+280*ease(p);ctx.fillStyle='#1a1c22';ctx.fillRect(lx-30,150,60,16);ctx.fillRect(lx-4,100,8,60);
+  ctx.save();ctx.globalCompositeOperation='lighter';{const gg=ctx.createLinearGradient(lx-200,0,lx+200,0);gg.addColorStop(0,'rgba(255,245,220,0)');gg.addColorStop(.5,'rgba(255,245,220,.22)');gg.addColorStop(1,'rgba(255,245,220,0)');ctx.fillStyle=gg;quad([lx-120,166],[lx+120,166],[lx+260,480],[lx-260,480],gg)}ctx.restore();
+  glow(ctx,lx,170,120,'255,245,220',.5);
+  // the tray and the black clip-on tie (long tapered shape, lying diagonally)
+  ctx.fillStyle='#8a8e96';rr(ctx,420,352,560,120,10);ctx.fill();ctx.fillStyle='#a0a4ac';rr(ctx,428,360,544,104,8);ctx.fill();
+  ctx.save();ctx.translate(700,412);ctx.rotate(-0.06);g=ctx.createLinearGradient(-250,0,250,0);g.addColorStop(0,'#15151a');g.addColorStop(.5,'#26262c');g.addColorStop(1,'#15151a');ctx.fillStyle=g;ctx.beginPath();ctx.moveTo(-250,-14);ctx.lineTo(60,-26);ctx.lineTo(230,-30);ctx.lineTo(255,0);ctx.lineTo(230,30);ctx.lineTo(60,26);ctx.lineTo(-250,14);ctx.closePath();ctx.fill();
+  // knot (clip-on) at the left end and the gold tie clip
+  ctx.fillStyle='#2e2e36';rr(ctx,-282,-20,44,40,8);ctx.fill();ctx.fillStyle='#c9a24a';ctx.fillRect(-60,-6,70,8);ctx.fillStyle='#f0e6d0';ctx.beginPath();ctx.arc(-25,-2,4,0,TAU);ctx.fill();
+  // particles on the tie: glow when the lamp band is near (distance → alpha)
+  {const r=rng(77);for(let i=0;i<26;i++){const px=-230+r()*470,py=(r()-.5)*36,wx=700+px;const a=clamp(1-Math.abs(lx-wx)/150);if(a>0.02){glow(ctx,px,py,10+8*a,'200,230,255',.9*a);ctx.fillStyle=`rgba(230,245,255,${a})`;ctx.fillRect(px-1,py-1,2,2)}}}
+  ctx.restore();
+  // monitor (right): spectrum with Ti and Bi peaks rising; scanlines inside the screen only
+  const mx=960,my=160,mw=290,mh=200;ctx.fillStyle='#1a1c22';rr(ctx,mx-10,my-10,mw+20,mh+20,10);ctx.fill();ctx.fillStyle='#061018';ctx.fillRect(mx,my,mw,mh);
+  ctx.save();ctx.beginPath();ctx.rect(mx,my,mw,mh);ctx.clip();glow(ctx,mx+mw/2,my+mh/2,220,'60,160,220',.18);
+  ctx.strokeStyle='rgba(90,160,200,.35)';ctx.lineWidth=1;for(let i=1;i<6;i++){ctx.beginPath();ctx.moveTo(mx,my+i*mh/6);ctx.lineTo(mx+mw,my+i*mh/6);ctx.stroke()}
+  const rise=ease(p);ctx.strokeStyle='rgba(120,230,255,.95)';ctx.lineWidth=2;ctx.beginPath();for(let x=0;x<=mw;x+=2){const u=x/mw;let y=12*Math.exp(-((u-.08)**2)/.002)*rise;y+=110*Math.exp(-((u-.36)**2)/.0012)*rise;y+=70*Math.exp(-((u-.63)**2)/.0015)*rise;y+=30*Math.exp(-((u-.85)**2)/.001)*rise;y+=6+4*Math.sin(x*.7);ctx.lineTo(mx+x,my+mh-20-y)}ctx.stroke();
+  ctx.fillStyle='rgba(200,240,255,.95)';ctx.font=`bold 14px ${MONO}`;ctx.textAlign='center';ctx.globalAlpha=clamp(rise*1.5-.3);ctx.fillText('Ti',mx+mw*.36,my+mh-20-118*rise-8);ctx.fillText('Bi',mx+mw*.63,my+mh-20-78*rise-8);ctx.globalAlpha=1;
+  ctx.fillStyle='rgba(160,200,220,.8)';ctx.font=`11px ${MONO}`;ctx.textAlign='left';ctx.fillText('EDS  keV',mx+8,my+16);ctx.fillText('unalloyed Ti · Bi',mx+8,my+mh-6);
+  scanlines([mx,my,mw,mh],.16);ctx.restore();
+  // monitor stand and a specimen label
+  ctx.fillStyle='#1a1c22';ctx.fillRect(mx+mw/2-30,my+mh+10,60,20);ctx.fillRect(mx+mw/2-80,my+mh+30,160,8);
+  ctx.fillStyle='#e8e4d8';ctx.fillRect(1010,420,120,36);ctx.fillStyle='#222';ctx.font=`bold 10px ${SANS}`;ctx.textAlign='left';ctx.fillText('ITEM 18-E · NECKTIE',1016,434);ctx.fillText('NORJAK · 1971',1016,448);
+  finish(f,p,.5)};
+
+// ---------- ch5: an FBI evidence room — shelves of NORJAK binders, a bare bulb, a case box; a red CLOSED stamp appears once per loop; the spines catch the light in sequence ----------
+S.ch5=(p,f)=>{const pan=-18+36*ease(p);ctx.save();ctx.translate(pan,0);
+  let g=ctx.createLinearGradient(0,0,0,H);g.addColorStop(0,'#15171c');g.addColorStop(1,'#0a0b0e');ctx.fillStyle=g;ctx.fillRect(-200,0,W+400,H);
+  // bare bulb (top centre) — light source breathing
+  const lb=.85+.15*cyc(p,1);ctx.strokeStyle='#333';ctx.lineWidth=2;ctx.beginPath();ctx.moveTo(640,0);ctx.lineTo(640,120);ctx.stroke();glow(ctx,640,140,520,'255,225,170',.30*lb);glow(ctx,640,140,120,'255,240,200',.6*lb);ctx.fillStyle=`rgba(255,240,210,${.95*lb})`;ctx.beginPath();ctx.ellipse(640,142,16,22,0,0,TAU);ctx.fill();ctx.fillStyle='#444';ctx.fillRect(632,112,16,14);
+  // shelving unit (three shelves) with binders; a highlight slides along the spines (ease)
+  const hx=120+1040*ease(p);
+  for(let s=0;s<3;s++){const y=200+s*120;ctx.fillStyle='#2a2d34';ctx.fillRect(40,y+92,1200,10);ctx.fillStyle='#1c1e24';ctx.fillRect(40,y-4,10,106);ctx.fillRect(1230,y-4,10,106);
+    for(let i=0;i<22;i++){const x=60+i*53,w=48;const d=clamp(1-Math.abs(hx-x-24)/180);const base=s===1?[70,60,52]:[48,56,70];ctx.fillStyle=`rgb(${base[0]+40*d},${base[1]+36*d},${base[2]+30*d})`;ctx.fillRect(x,y,w,92);
+      ctx.fillStyle=`rgba(230,225,210,${.75+.25*d})`;ctx.fillRect(x+8,y+10,w-16,30);ctx.fillStyle='#222';ctx.font=`bold 9px ${SANS}`;ctx.textAlign='center';ctx.fillText('NORJAK',x+w/2,y+22);ctx.fillText('VOL '+(s*22+i+1),x+w/2,y+34);
+      ctx.fillStyle=`rgba(200,60,50,${.6+.4*d})`;ctx.fillRect(x+10,y+60,w-20,6)}}
+  // the case box on the floor table (centre-right, x>=480), with the file folder and the stamp
+  ctx.fillStyle='#2a2420';ctx.fillRect(560,500,520,40);g=ctx.createLinearGradient(0,400,0,500);g.addColorStop(0,'#8a7a5a');g.addColorStop(1,'#5a4e3a');ctx.fillStyle=g;ctx.fillRect(600,420,300,84);ctx.fillStyle='#6a5e46';ctx.fillRect(600,412,300,12);
+  ctx.fillStyle='#e8e0cc';ctx.fillRect(640,440,90,30);ctx.fillStyle='#222';ctx.font=`bold 11px ${SANS}`;ctx.textAlign='left';ctx.fillText('164-81 NORJAK',646,459);
+  // a tie and a parachute harness strap peeking from the box
+  ctx.fillStyle='#15151a';ctx.beginPath();ctx.moveTo(760,430);ctx.lineTo(880,424);ctx.lineTo(884,436);ctx.lineTo(764,444);ctx.fill();ctx.fillStyle='#4a5a3a';ctx.fillRect(780,440,120,10);ctx.fillStyle='#aaa';ctx.fillRect(840,436,14,18);
+  // the file folder in front with the stamp
+  ctx.save();ctx.translate(960,470);ctx.rotate(0.06);ctx.fillStyle='#d8c9a0';ctx.fillRect(-110,-70,220,140);ctx.fillStyle='#c9b98c';ctx.fillRect(-110,-70,220,18);ctx.fillStyle='#333';ctx.font=`bold 12px ${SANS}`;ctx.textAlign='left';ctx.fillText('D.B. COOPER — CASE FILE',-100,-56);
+  ctx.fillStyle='rgba(60,60,66,.5)';for(let k=0;k<5;k++)ctx.fillRect(-96,-30+k*14,160-(k%2)*40,3);
+  const st=ease(p);const sa=clamp(st*1.6-.3);ctx.save();ctx.globalAlpha=sa;ctx.translate(0,10);ctx.rotate(-0.22);ctx.scale(1.2-.2*sa,1.2-.2*sa);ctx.strokeStyle='#c0392b';ctx.lineWidth=4;ctx.strokeRect(-92,-26,184,52);ctx.fillStyle='#c0392b';ctx.font=`bold 22px ${SANS}`;ctx.textAlign='center';ctx.textBaseline='middle';ctx.fillText('CLOSED · JULY 8, 2016',0,0);ctx.restore();ctx.restore();
+  // floor
+  g=ctx.createLinearGradient(0,540,0,H);g.addColorStop(0,'#1e2026');g.addColorStop(1,'#0c0d10');ctx.fillStyle=g;ctx.fillRect(-200,540,W+400,H);
+  ctx.restore();finish(f,p,.6)};
+
+// ---------- ch5b: an old outbuilding in North Carolina — the door swings open once per loop and daylight sweeps across the floor and the hanging parachute rig; canopy fabric stirs; a logbook page lifts ----------
+S.ch5b=(p,f)=>{const z=1+0.06*ease(p);ctx.save();ctx.translate(700,360);ctx.scale(z,z);ctx.translate(-700,-360);
+  const op=ease(p);   // door open amount 0..1..0
+  // walls: vertical boards
+  let g=ctx.createLinearGradient(0,0,0,H);g.addColorStop(0,'#2a2016');g.addColorStop(1,'#15100a');ctx.fillStyle=g;ctx.fillRect(-200,-200,W+400,H+400);
+  {const r=rng(55);for(let x=-200;x<W+200;x+=28){const v=r();ctx.fillStyle=`rgb(${64+v*24},${52+v*18},${36+v*12})`;ctx.fillRect(x,-200,26,H+400)}}
+  // floor
+  g=ctx.createLinearGradient(0,470,0,H);g.addColorStop(0,'#3a2e20');g.addColorStop(1,'#1a140c');ctx.fillStyle=g;ctx.fillRect(-200,470,W+400,H);
+  // daylight: the door at left (x 140..330). light wedge from the door across the floor and up the far wall, scaled by op
+  ctx.fillStyle='#0a0c10';ctx.fillRect(140,160,190,320);   // doorway (dark exterior base)
+  // outside: pale daylight sky visible through the opening (as the door opens)
+  ctx.save();ctx.beginPath();ctx.rect(140,160,190*op,320);ctx.clip();g=ctx.createLinearGradient(0,160,0,480);g.addColorStop(0,'#cfe0ee');g.addColorStop(.7,'#a8c0a0');g.addColorStop(1,'#6a7a50');ctx.fillStyle=g;ctx.fillRect(140,160,190,320);pine(220,420,120,'#2a4a2a');pine(300,430,90,'#2f5230');ctx.restore();
+  // the door itself (swings inward toward the camera: drawn as a narrowing quad)
+  {const dw=190*(1-op*.92);ctx.fillStyle='#4a3a26';quad([140,160],[140+dw,150+op*30],[140+dw,490+op*30],[140,480],'#4a3a26');ctx.fillStyle='#2a2016';for(let i=1;i<4;i++){const x=140+dw*i/4;ctx.fillRect(x,156,2,330)}}
+  // light wedge on the floor and far wall
+  ctx.save();ctx.globalCompositeOperation='lighter';{const gg=ctx.createLinearGradient(330,0,1000,0);gg.addColorStop(0,`rgba(230,240,230,${.42*op})`);gg.addColorStop(1,'rgba(230,240,230,0)');quad([330,480],[330+40,470],[330+700*op+80,470],[330+700*op+200,620],gg);
+    const gw=ctx.createLinearGradient(330,0,330+600*op,0);gw.addColorStop(0,`rgba(230,240,230,${.20*op})`);gw.addColorStop(1,'rgba(230,240,230,0)');quad([330,160],[330+600*op,250],[330+600*op,470],[330,470],gw)}ctx.restore();
+  glow(ctx,240,330,360,'220,235,230',.35*op);glow(ctx,760,300,420,'255,230,190',.12);
+  // crossbeam and a nail with the parachute rig hanging at centre-right
+  ctx.fillStyle='#2a2016';ctx.fillRect(-200,150,W+400,22);ctx.fillStyle='#999';ctx.fillRect(748,172,6,16);
+  const lit=.62+.38*op;   // the rig brightens as the light reaches it
+  ctx.save();ctx.translate(750,190);ctx.rotate(0.02*cyc(p,2));
+  // harness straps
+  ctx.strokeStyle=`rgba(${60*lit+20},${70*lit+20},${40*lit+10},1)`;ctx.lineWidth=10;ctx.beginPath();ctx.moveTo(0,0);ctx.lineTo(-60,120);ctx.lineTo(-70,260);ctx.moveTo(0,0);ctx.lineTo(60,120);ctx.lineTo(70,260);ctx.moveTo(-60,120);ctx.lineTo(60,120);ctx.stroke();
+  // the backpack container (olive drab, military NB-type)
+  g=ctx.createLinearGradient(-90,0,90,0);g.addColorStop(0,`rgb(${50*lit+10},${62*lit+10},${38*lit+8})`);g.addColorStop(.5,`rgb(${78*lit+14},${92*lit+14},${58*lit+10})`);g.addColorStop(1,`rgb(${50*lit+10},${62*lit+10},${38*lit+8})`);ctx.fillStyle=g;rr(ctx,-90,110,180,150,18);ctx.fill();
+  ctx.strokeStyle=`rgba(0,0,0,.45)`;ctx.lineWidth=2;rr(ctx,-74,126,148,118,12);ctx.stroke();ctx.fillStyle=`rgb(${140*lit+30},${120*lit+30},${80*lit+20})`;ctx.fillRect(-60,180,120,6);
+  // ripcord handle + D-rings
+  ctx.fillStyle='#b8b8b8';rr(ctx,-96,150,22,30,6);ctx.fill();ctx.fillStyle='#999';for(const x of[-70,70]){ctx.beginPath();ctx.arc(x,118,8,0,TAU);ctx.fill()}
+  // folded canopy fabric below, stirring in the draft (edge waves)
+  ctx.fillStyle=`rgb(${200*lit+30},${196*lit+30},${182*lit+28})`;ctx.beginPath();ctx.moveTo(-80,256);for(let x=-80;x<=80;x+=10){ctx.lineTo(x,256+70+8*Math.sin(TAU*(x/160+p*2))+6*Math.sin(TAU*(x/80-p*3)))}ctx.lineTo(80,256);ctx.closePath();ctx.fill();
+  ctx.strokeStyle='rgba(120,110,100,.5)';ctx.lineWidth=1;for(let i=0;i<4;i++){ctx.beginPath();ctx.moveTo(-70+i*40,258);ctx.lineTo(-60+i*40,320);ctx.stroke()}
+  ctx.restore();
+  // a crate (right) with the pilot logbook; the page lifts on an integer cycle
+  ctx.fillStyle='#4a3a26';ctx.fillRect(960,400,220,90);ctx.fillStyle='#2a2016';for(let i=0;i<3;i++)ctx.fillRect(960,410+i*30,220,3);
+  ctx.save();ctx.translate(1070,392);ctx.rotate(-0.1);ctx.fillStyle='#2a3a4a';ctx.fillRect(-60,-40,120,80);ctx.fillStyle=`rgb(${230*lit+20},${226*lit+20},${212*lit+18})`;ctx.fillRect(-56,-36,112,72);ctx.fillStyle='rgba(60,60,70,.6)';for(let k=0;k<5;k++)ctx.fillRect(-46,-24+k*12,80-(k%2)*20,2);
+  {const lift=ease(p,2)*26;ctx.fillStyle=`rgb(${236*lit+16},${232*lit+16},${220*lit+14})`;ctx.beginPath();ctx.moveTo(56,36);ctx.lineTo(56-40,36);ctx.quadraticCurveTo(56-10,36-lift,56,36-lift*1.4);ctx.closePath();ctx.fill()}
+  ctx.fillStyle='#333';ctx.font=`bold 9px ${SANS}`;ctx.textAlign='left';ctx.fillText('PILOT LOG',-50,-26);ctx.restore();
+  // dusty haze in the light (static soft gradient, no particles)
+  ctx.save();ctx.globalCompositeOperation='lighter';{const gg=ctx.createRadialGradient(400,330,20,400,330,420);gg.addColorStop(0,`rgba(220,230,225,${.10*op})`);gg.addColorStop(1,'rgba(220,230,225,0)');ctx.fillStyle=gg;ctx.fillRect(0,0,W,H)}ctx.restore();
+  ctx.restore();finish(f,p,.6)};
+
+function draw(key,f){ctx.setTransform(1,0,0,1,0,0);ctx.globalAlpha=1;ctx.filter='none';ctx.globalCompositeOperation='source-over';ctx.fillStyle='#070608';ctx.fillRect(0,0,1920,1080);
+  ctx.setTransform(1.5*SC,0,0,1.5*SC,1.5*OX,1.5*OY);ctx.save();ctx.beginPath();ctx.rect(0,0,W,H);ctx.clip();S[key](f/N,f);ctx.restore();
+  for(const [x0,y0,x1,y1,rx,ry,rw,rh] of [[0,0,70,0,0,0,70,H],[W,0,W-70,0,W-70,0,70,H],[0,0,0,50,0,0,W,50],[0,H,0,H-70,0,H-70,W,70]]){const g=ctx.createLinearGradient(x0,y0,x1,y1);g.addColorStop(0,'rgba(7,6,8,1)');g.addColorStop(1,'rgba(7,6,8,0)');ctx.fillStyle=g;ctx.fillRect(rx,ry,rw,rh)}}
+function frame(key,f,q){draw(key,f);return cv.toDataURL('image/jpeg',q||0.9).slice(23)}
+window.KEYS=Object.keys(S);
+</script></body></html>
