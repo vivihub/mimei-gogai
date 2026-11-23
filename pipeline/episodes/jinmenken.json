@@ -1,0 +1,369 @@
+{
+  "id": "jinmenken",
+  "title": "人面犬",
+  "subtitle": "「ほっといてくれ」は雑誌が書いた台詞だった",
+  "thumb_text": "誰が人面犬を／作ったのか？",
+  "category": "怪異新聞",
+  "summary": "1989年から1990年にかけて、日本中の小中学生が語った「人の顔を持つ犬」。深夜の高速道路を時速100キロで車に追いすがり、繁華街のゴミ箱を漁っては「ほっといてくれ」と言い返す。この回では、噂の中身と地域差、雑誌の投稿欄とラジオから全国へ広まった経路、1810年に江戸の両国で見世物になった「人面の子犬」や1970年代の漫画・映画という古い部品、そして1993年に雑誌ライターが自ら明かした「仕組まれた物語」の告白と、消しゴムから『妖怪ウォッチ』までのその後を、公的な記録と研究者・作家の記事をもとに部品ごとに分解します。本編の映像や実在の似顔絵は使用せず、場面は当チャンネルのイメージアニメーションで、人や犬の顔は描いていません。",
+  "sources": [
+    "Wikipedia（日本語版）「人面犬」 https://ja.wikipedia.org/wiki/人面犬",
+    "黒史郎「「人面犬」はいかにメディアに愛され、増殖したか？ その噂や原型を辿る／妖怪補遺々々」webムー 2024-01-21（2021-10-06 記事の再編集） https://web-mu.jp/history/33820/",
+    "北村泰介「「人面犬」は生きている！ブームから30年…今もSNSの噂話に継承、株価に影響も」デイリースポーツ online 2021-04-06 https://www.daily.co.jp/gossip/subculture/2021/04/06/0014217531.shtml",
+    "Nagi Yuki「人面犬とは? 都市伝説の内容や特徴、江戸時代のルーツ、ブームの理由に迫る」マイナビニュース 2023-07-28 https://news.mynavi.jp/article/20230728-2499462/",
+    "パルモ「日本の都市伝説：『人面犬』のルーツ」カラパイア 2010-03-24 https://karapaia.com/archives/51661721.html",
+    "ゾゾゾ「【シリーズ・都市伝説】人間の顔を持ち言葉を操る「人面犬」」zozozo.jp https://zozozo.jp/rumor/urban-legend-15",
+    "Wikipedia（英語版）「Japanese urban legends — Jinmenken」（Michael Dylan Foster『The Book of Yokai』2015 を引用） https://en.wikipedia.org/wiki/Jinmenken",
+    "Oona McGee「In search of the fish with a human face in Japan」SoraNews24 2025-05-20 https://soranews24.com/2025/05/20/in-search-of-the-fish-with-a-human-face-in-japan/"
+  ],
+  "scenes": {
+    "hook": "Code-drawn animation, texture of a 1990 home-VHS recording of a late-night news show: an empty expressway at night under orange sodium lamps, lane lines streaming toward the camera, tail lamps of a car receding ahead, a guardrail and a green exit sign, and in the passing lane a black four-legged silhouette running beside the car, its head a blank pale oval with no features. No people, no faces.",
+    "ch1": "Code-drawn animation: a back alley behind restaurants at night, a row of plastic bins and garbage bags, a bare bulb over a kitchen door, steam from a vent, a cat-eye pair of reflections in the dark, a low black dog silhouette with its head buried in a torn bag, a vending machine glow. No people, no faces.",
+    "ch1b": "Code-drawn animation: a 1990 elementary school classroom after class, a chalk map of Japan on the blackboard with pins lighting up, a chalk list of rumour rules (100 km/h, bites turn you into one, leave me alone), a notebook on a desk, a curtain moving in the window light. No people.",
+    "ch2": "Code-drawn animation: a 1989 teen-magazine editorial desk at night, a heap of reader postcards sliding one by one, a galley proof with red handwritten additions appearing line by line, a desk lamp, a rotary phone trembling, a wall calendar. No people.",
+    "ch2b": "Code-drawn animation: a late-night radio booth, an ON AIR lamp blinking, VU meter needles swinging, a microphone, through the window a dark city where windows light up one after another as radio-wave rings expand from the antenna. No people.",
+    "ch3": "Code-drawn animation, texture of an old woodblock print: a 1810 sideshow tent at Ryogoku in Edo, paper lanterns swaying, a tall cloth banner reading 人面狗 rippling, warm light leaking from the tent flap, a wooden fee box where coins drop in, a willow tree and the river beyond. No people, no faces.",
+    "ch3b": "Code-drawn animation: a 1970s tatami room, a low table with an open boys' weekly manga magazine whose page flips, a panel showing a dog outline with a blank face, a 14-inch CRT television with scanlines showing a dog silhouette, a pull-cord fluorescent light swaying, a movie flyer. No people, no faces.",
+    "ch4": "Code-drawn animation: a 1993 magazine page laid on a desk as a flow diagram: boxes labelled 読者投稿 → ライターの肉付け → ラジオ → テレビ・新聞 → 「見た」という子ども light up in order with dashed arrows, the central box 物語（ウソ） pulsing amber, a desk lamp. No people.",
+    "ch4b": "Code-drawn animation: a cram-school corridor at night, fluorescent tubes flickering, a bulletin board with a ranked mock-exam list of numbers, rows of lockers, and through the end window a dark street where a four-legged silhouette runs past twice per loop. No people, no faces.",
+    "ch5": "Code-drawn animation: a 1990 candy-store front at dusk, a capsule-toy machine whose knob turns and drops a capsule, a rack of sticker cards, an eraser label reading 人面犬, a video-rental shelf behind the window, a hanging shop lamp breathing. No people.",
+    "ch5b": "Code-drawn animation: a present-day convenience store front at night, a bench with a smartphone whose screen scrolls a short-video feed repeating a dog silhouette, a garbage bin, the store's white light, and far down the street a four-legged silhouette crossing once per loop. No people, no faces."
+  },
+  "motion": {
+    "hook": "Lane lines and lamp posts stream toward the camera on an integer cycle; the car's tail lamps recede; the dog silhouette bobs as it runs and its blank head turns toward the camera once per loop; sodium lamps breathe; slow 7% push-in.",
+    "ch1": "The garbage bag twitches on an integer cycle; the bare bulb sways and its shadow ellipse moves; steam rises in loops; the vending-machine glow breathes; slow pan.",
+    "ch1b": "Pins on the chalk map light up in sequence with chalk lines drawn to Tokyo; the chalk list writes itself; the curtain sways; the window light band drifts.",
+    "ch2": "Postcards slide off the heap one at a time; red handwritten lines appear on the proof in order; the phone trembles twice per loop; the lamp breathes.",
+    "ch2b": "ON AIR lamp blinks; VU needles swing; radio-wave rings expand from the antenna once per loop and city windows light up where the ring passes, fading in the last sixth.",
+    "ch3": "Lanterns sway; the banner ripples with its letters; coins drop into the fee box on an ease cycle; tent light flickers; slow pan.",
+    "ch3b": "The magazine page flips quickly in a short window twice per loop; the CRT silhouette fades in and out with scanlines; the fluorescent cord swings; the TV glow breathes.",
+    "ch4": "Flow boxes light up one after another and dashed arrows extend between them; the central box pulses; the lamp band sweeps once per loop; fade in the last sixth.",
+    "ch4b": "Fluorescent tubes flicker on a shared cycle; the dog silhouette crosses the window twice per loop; a loose paper on the board lifts.",
+    "ch5": "The capsule machine knob turns and a capsule drops and rolls on an ease cycle; the shop lamp breathes; the sticker rack glints in sequence; slow push-in.",
+    "ch5b": "The smartphone feed scrolls by integer tiles; the store light breathes; the far silhouette crosses once per loop; slow pan."
+  },
+  "lines": [
+    {
+      "c": "mimei",
+      "bgm": "ominous",
+      "scene": "hook",
+      "telop": "時速100キロ",
+      "t": "深夜の高速道路、追い抜かれた。",
+      "fx": "pulse,flicker"
+    },
+    {
+      "c": "mimei",
+      "bgm": "ominous",
+      "t": "時速100キロで並んできた犬が、こちらを振り向く。その顔は、犬ではなかった。"
+    },
+    {
+      "c": "hasu",
+      "bgm": "ominous",
+      "t": "……ほっといてくれ……",
+      "fx": "pulse,red"
+    },
+    {
+      "c": "mimei",
+      "bgm": "normal",
+      "telop": "1993年の告白",
+      "t": "先に結論。人面犬は、一人が作った嘘ではない。江戸の見世物と70年代の漫画や映画の像に、雑誌ライターが投稿を肉付けし、ラジオとテレビが運んだ。「ほっといてくれ」は書き手の台詞です。",
+      "fx": "zoom"
+    },
+    {
+      "c": "mimei",
+      "bgm": "normal",
+      "scene": "",
+      "t": "未明新聞のミメイです。今日は「人面犬」を部品ごとに分解します。"
+    },
+    {
+      "c": "mimei",
+      "bgm": "normal",
+      "chapter": "噂の中身：高速道路とゴミ箱",
+      "scene": "ch1",
+      "telop": "1989〜90年",
+      "t": "第一面。噂の中身です。1989年から1990年にかけて、主に小中学生の間で語られた。体は犬、顔は人間。目撃例は大きく二つの型に分かれます。",
+      "fx": "flicker"
+    },
+    {
+      "c": "mimei",
+      "bgm": "normal",
+      "t": "一つは繁華街の型。夜、店の裏のゴミ箱を漁っている犬に店員が声をかけると、人間の顔で振り向いて「ほっといてくれ」と言い返し、立ち去る。「勝手だろ」「うるせえ」「なんだ、人間か」という台詞の変種もある。"
+    },
+    {
+      "c": "yomi",
+      "bgm": "normal",
+      "t": "怖いというより、態度が悪いですね。"
+    },
+    {
+      "c": "mimei",
+      "bgm": "normal",
+      "t": "そこがこの怪異の顔です。もう一つは高速道路の型。深夜、時速100キロで走る車に四本足で追いすがり、追い抜かれた車は事故を起こす。顔は中年の男性だとされ、六メートル跳ぶ、噛まれた人も人面犬になる、という付け足しもあった。"
+    },
+    {
+      "c": "mimei",
+      "bgm": "normal",
+      "scene": "ch1b",
+      "telop": "T市の実験",
+      "t": "正体の説も子どもの数だけあった。遺伝子操作の生物兵器、「T市」という土地の実験から逃げた動物、環境汚染の突然変異、犬を連れて車にはねられた人の霊。強い霊感の持ち主にしか見えない、という設定まで付いた。"
+    },
+    {
+      "c": "mimei",
+      "bgm": "normal",
+      "t": "地域差も記録されている。作家の黒史郎さんの記事によると、1992年の山形の小学校のアンケートでは、人面犬は東京で騒がれすぎて山形に逃げてきた、体が小さくて動作も鈍い、市内の七日町一帯に出る、と答えが並んだ。"
+    },
+    {
+      "c": "yomi",
+      "bgm": "normal",
+      "t": "ご当地の人面犬がいたんですか。"
+    },
+    {
+      "c": "mimei",
+      "bgm": "normal",
+      "t": "噂は土地に着くと、その土地の形になる。これは後で効いてくる部品です。"
+    },
+    {
+      "c": "hasu",
+      "bgm": "ominous",
+      "t": "……北へ……逃げたの……",
+      "fx": "flicker,red"
+    },
+    {
+      "c": "mimei",
+      "bgm": "normal",
+      "chapter": "初出：投稿欄とラジオ",
+      "scene": "ch2",
+      "telop": "読者投稿",
+      "t": "第二面。初出です。民俗学者マイケル・ディラン・フォスターの『The Book of Yokai』は、現代の形の人面犬が日本中に広まったのは1989年とする。入口は、少年少女雑誌の投稿欄でした。",
+      "fx": "flicker"
+    },
+    {
+      "c": "mimei",
+      "bgm": "normal",
+      "t": "黒さんの記事によれば、『微笑』や『ポップティーン』が取り上げると、私も見た、友達が追いかけられた、という報告が手紙と電話で毎日何十件も編集部に届くようになった。"
+    },
+    {
+      "c": "mimei",
+      "bgm": "normal",
+      "scene": "ch2b",
+      "telop": "TBSラジオ",
+      "t": "次にラジオ。TBSのラジオ番組で目撃情報を募ると、とんでもない数の報告が寄せられたという。1990年には勁文社から『緊急レポート 人面犬を追え！』という一冊が出る。人面犬だけで一冊になった本は、これだけだとされる。",
+      "fx": "flicker"
+    },
+    {
+      "c": "yomi",
+      "bgm": "normal",
+      "t": "その本には何が書いてあったんですか。"
+    },
+    {
+      "c": "mimei",
+      "bgm": "normal",
+      "t": "目撃者50人へのアンケートがある。誰の顔に似ていたか。最も多かった答えは、当時の元首相。次が演歌歌手。顔の持ち主までテレビの顔だった。",
+      "telop": "1990年"
+    },
+    {
+      "c": "mimei",
+      "bgm": "normal",
+      "t": "同じ年にはビデオ作品も作られ、今よく知られる人面犬の姿は、このビデオの造形に由来するといわれる。噂が先、絵が後です。"
+    },
+    {
+      "c": "mimei",
+      "bgm": "normal",
+      "t": "そして同じ1990年前後、山形県鶴岡市の善宝寺の池では「人面魚」が話題になり、多い日には1日1万人が訪れた。人の顔を持つ動物が、犬と魚で同時に全国を回っていた。"
+    },
+    {
+      "c": "hasu",
+      "bgm": "ominous",
+      "t": "……魚も……こっちを見た……",
+      "fx": "flicker,red"
+    },
+    {
+      "c": "mimei",
+      "bgm": "normal",
+      "chapter": "古い部品：江戸の見世物",
+      "scene": "ch3",
+      "telop": "1810年6月8日",
+      "t": "第三面。古い部品です。石塚豊芥子の『街談文々集要』には、文化七年、1810年の6月8日、江戸の田所町の紺屋の裏で生まれた子犬のうち一匹の顔が人に似ていた、とある。",
+      "fx": "fog"
+    },
+    {
+      "c": "mimei",
+      "bgm": "normal",
+      "t": "興行師がこれを東両国で見世物に出すと、見物人が大群衆になった。木戸銭は一人十二文。人面の犬は、二百年近く前に、すでに商品だった。"
+    },
+    {
+      "c": "yomi",
+      "bgm": "normal",
+      "t": "江戸の人は、どう説明したんですか。"
+    },
+    {
+      "c": "mimei",
+      "bgm": "normal",
+      "t": "当時、梅毒は牝犬と交われば治るという迷信があり、それで生まれた子だと噂された。もちろん根拠はない。ただ、人と犬の境目が曖昧になる不安が、噂の下にあった。1819年にも日本橋の近くで人面の子犬が評判になった、と書き残した人がいる。"
+    },
+    {
+      "c": "mimei",
+      "bgm": "normal",
+      "scene": "ch3b",
+      "telop": "1973年の漫画",
+      "t": "もっと近い部品もある。1973年に連載が始まった、つのだじろうさんの漫画『うしろの百太郎』には、話すときだけ顔が人間になる霊能犬のゼロが出る。1978年のアメリカ映画『SF/ボディ・スナッチャー』には、人の顔を持つ犬が一瞬映る。",
+      "fx": "scan"
+    },
+    {
+      "c": "mimei",
+      "bgm": "normal",
+      "t": "黒さんはこの映画を、都市伝説の人面犬にいちばん近いイメージだと書いている。さらに古くは、中国の『山海経』に、犬の姿で人の顔、人を見ると笑う、という山の怪が載っているとされる。像は、ずっと前からあった。"
+    },
+    {
+      "c": "hasu",
+      "bgm": "ominous",
+      "t": "……笑って……見てる……",
+      "fx": "scan,red"
+    },
+    {
+      "c": "mimei",
+      "bgm": "normal",
+      "chapter": "決め手：仕組まれた「物語」",
+      "scene": "ch4",
+      "telop": "1993年8月",
+      "t": "第四面。決め手です。1993年8月、サブカルチャー誌『クイック・ジャパン』の創刊準備号に、一本のレポートが載る。書いたのは『ポップティーン』のライターだった石丸元章さん。人面犬は、僕が作り出した物語、嘘だ、と。",
+      "fx": "flicker"
+    },
+    {
+      "c": "mimei",
+      "bgm": "normal",
+      "t": "石丸さんによれば、編集部とともに仕組んだ実験だった。テーマは、事件はメディアと書き手が作れるのか。読者の投稿を面白いと思い、130キロで高速道路を走っていた、「勝手だろ」と捨て台詞を残した、と肉付けしていった。",
+      "fx": "flicker,shake"
+    },
+    {
+      "c": "yomi",
+      "bgm": "normal",
+      "t": "じゃあ、やっぱり一人の作り話じゃないですか。",
+      "fx": "flicker"
+    },
+    {
+      "c": "mimei",
+      "bgm": "normal",
+      "t": "ここが決め手です。石丸さん自身が、まったくのゼロからではない、と書いている。当時の投稿欄の噂の中に「人面犬」という言葉はすでにあった。彼が足したのは、速度と、台詞と、態度です。"
+    },
+    {
+      "c": "mimei",
+      "bgm": "normal",
+      "scene": "ch4b",
+      "telop": "管理社会への反発",
+      "t": "そして台詞には設計があった。評論家が分析しやすいように、管理社会への反発や子どもの自我という要素を入れた、という。実際、山口直樹さんの『怪奇 人面の呪い』は、「ほっといてくれ」を偏差値で将来が決まる若者の叫びと読んだ。",
+      "fx": "flicker"
+    },
+    {
+      "c": "mimei",
+      "bgm": "normal",
+      "t": "仕掛けた側の狙いどおりに、読む側が読んだ。しかし予定外のことも起きた。実際に見た、という子どもが続出した。石丸さんは後に、噂が勝手に歩き出す感があった、と語っている。"
+    },
+    {
+      "c": "yomi",
+      "bgm": "normal",
+      "t": "自分が広めた、と言う人は他にもいたんですよね。"
+    },
+    {
+      "c": "mimei",
+      "bgm": "normal",
+      "t": "いる。俳優の的場浩司さんは、仲間内の野良犬の冗談を知人のDJが放送で広めたとテレビで語り、放送作家の仲間が小学生に声をかけて実験した、という話もある。全員が正しくてもおかしくない。入口が複数ある噂だからです。"
+    },
+    {
+      "c": "hasu",
+      "bgm": "ominous",
+      "t": "……誰が……作ったの……",
+      "fx": "flicker,red"
+    },
+    {
+      "c": "mimei",
+      "bgm": "normal",
+      "chapter": "その後：消しゴムと妖怪ウォッチ",
+      "scene": "ch5",
+      "telop": "人面犬消しゴム",
+      "t": "第五面。その後です。ブームは商品になった。ガチャガチャの「人面犬消しゴム」が出て、シールやカードにも登場した。黒さんによれば、あまり人気は出なかった。本物の噂に比べて、商品は遅かった。",
+      "fx": "flicker"
+    },
+    {
+      "c": "mimei",
+      "bgm": "normal",
+      "t": "ブームは1991年ごろには冷め、人面犬は口裂け女と同じように、世間の関心から遠い場所へ行った。ただし消えてはいない。都市伝説の本には定番として残り、研究者の資料になった。"
+    },
+    {
+      "c": "yomi",
+      "bgm": "normal",
+      "t": "いまの子どもも、人面犬を知ってますよね。"
+    },
+    {
+      "c": "mimei",
+      "bgm": "normal",
+      "scene": "ch5b",
+      "telop": "妖怪ウォッチ",
+      "t": "知っている。ゲームとアニメの『妖怪ウォッチ』に「じんめん犬」として登場し、元は会社員だった、口癖は「チクショー」という設定になった。2016年の映画版では、実写で俳優が顔を演じている。",
+      "fx": ""
+    },
+    {
+      "c": "mimei",
+      "bgm": "normal",
+      "t": "2021年、石丸さんは取材に、妖怪ウォッチで人面犬が出てきたときはうれしかった、噂に著作権はない、と答えている。そして今、SNSには姿を変えた「人面犬的なもの」が毎日流れている、とも。"
+    },
+    {
+      "c": "hasu",
+      "bgm": "ominous",
+      "t": "……著作権は……ない……",
+      "fx": "flicker,red"
+    },
+    {
+      "c": "mimei",
+      "bgm": "normal",
+      "chapter": "まとめ：一般化できる条件",
+      "scene": "",
+      "telop": "三つの条件",
+      "t": "第六面。人面犬から取り出せる条件を三つ。一つ、像が先にあること。江戸の見世物、漫画の霊犬、映画の犬。人の顔を持つ犬の絵は、噂の前からみんなの頭にあった。",
+      "fx": ""
+    },
+    {
+      "c": "mimei",
+      "bgm": "normal",
+      "t": "二つ、噂に声と態度があること。「ほっといてくれ」は怖い台詞ではない。だから真似しやすく、笑いながら広められた。恐怖だけの怪異より、口にしやすい怪異のほうが速い。"
+    },
+    {
+      "c": "mimei",
+      "bgm": "normal",
+      "t": "三つ、入口が複数あること。投稿欄、ラジオ、テレビ、学校。誰が最初かを決められないほど入口が多いと、噂は誰のものでもなくなり、土地ごとの形に育つ。山形の、小さくて鈍い人面犬のように。"
+    },
+    {
+      "c": "yomi",
+      "bgm": "normal",
+      "t": "結局、人面犬を作ったのは誰なんでしょう。"
+    },
+    {
+      "c": "mimei",
+      "bgm": "normal",
+      "t": "全員です。江戸の興行師、70年代の漫画家と映画、投稿した子ども、肉付けしたライター、放送したDJ、そして見たと言った子どもたち。一人の嘘が噂になったのではない。みんなの頭にあった像に、一人が台詞を付けただけです。"
+    },
+    {
+      "c": "mimei",
+      "bgm": "ending",
+      "t": "今日の結論。人面犬は、一人が作った嘘ではない。江戸の見世物と70年代の漫画や映画の像に、雑誌ライターが投稿を肉付けし、ラジオとテレビが運んだ。「ほっといてくれ」は、書き手が入れた台詞でした。"
+    },
+    {
+      "c": "mimei",
+      "bgm": "ending",
+      "t": "深夜の高速道路で何かに追い抜かれたら、振り向かなくていい。向こうも、ほっといてほしいのですから。"
+    },
+    {
+      "c": "mimei",
+      "bgm": "ending",
+      "t": "次回は「ジェヴォーダンの獣」。1764年からの三年間、フランス南部で百人前後を襲ったとされる獣。軍隊まで出た「怪物」の正体をめぐる二百五十年を分解します。"
+    },
+    {
+      "c": "yomi",
+      "bgm": "ending",
+      "t": "……選ばれたのは、あなたです。チャンネル登録、お願いします。"
+    },
+    {
+      "c": "hasu",
+      "bgm": "ending",
+      "t": "……後ろの車……顔が……犬じゃない……"
+    }
+  ]
+}
