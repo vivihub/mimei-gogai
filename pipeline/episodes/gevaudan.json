@@ -1,0 +1,373 @@
+{
+ "id": "gevaudan",
+ "title": "ジェヴォーダンの獣",
+ "subtitle": "正体は「大きなオオカミたち」と、新聞が作った怪物",
+ "thumb_text": "百人を襲った獣は／何だったのか？",
+ "category": "怪異新聞",
+ "summary": "1764年から1767年にかけて、フランス南部ジェヴォーダン地方の高原で百人前後の人が「獣」に殺されたとされる事件。14歳の羊飼いの少女から始まり、子どもたちの反撃、「ジェヴォーダンの乙女」の槍、国王ルイ15世が送った狩人、ヴェルサイユに運ばれた大オオカミ、そして1767年6月の猟師ジャン・シャステルの一発まで、三年間の出来事を追います。さらに、七年戦争の直後に記事に飢えていた新聞と版画がどう「怪物」を作ったか、タラスクや狼男という古い部品、ハイエナ・ライオン・雑種・人間という正体の諸説、歴史家の「オオカミの群れ」説と2001年の映画や記念像までを、公的な記録と研究者の記事をもとに部品ごとに分解します。場面は当チャンネルのイメージアニメーションで、人物や遺体は描いていません。",
+ "sources": [
+  "Wikipedia（英語版）「Beast of Gévaudan」 https://en.wikipedia.org/wiki/Beast_of_G%C3%A9vaudan",
+  "Wikipedia（日本語版）「ジェヴォーダンの獣」 https://ja.wikipedia.org/wiki/ジェヴォーダンの獣",
+  "Smithsonian Magazine「When the Beast of Gévaudan Terrorized France」 https://www.smithsonianmag.com/history/beast-gevaudan-terrorized-france-countryside-180963820/",
+  "Juan José Sánchez Arreseigor「Did a 'werewolf' really terrorize France in the 1700s?」National Geographic 2021-10-21 https://www.nationalgeographic.com/history/history-magazine/article/did-a-werewolf-really-terrorize-france-in-the-1700s",
+  "Joseph A. Williams「The Beast of Gévaudan: 8 Theories…」HISTORY 2020-05-28 https://www.history.com/articles/beast-gevaudan-france-theories",
+  "Pierre-Yves Garcin「The Beast of Gevaudan: a zoological mystery?」betedugevaudan.com 2015-12 https://betedugevaudan.com/en/documents/the-beast-of-gevaudan-a-zoological-mystery.html",
+  "Harvey Shepherd「Monstrous Ecology: Regional Iconographies and Bourbon Authority in Depictions of the Beast of Gévaudan, 1764-5」Courtauld Books Online https://courtauld.ac.uk/?p=66554",
+  "Atlas Obscura「Marie-Jeanne Valet vs. the Beast of Gevaudan」 https://atlasobscura.com/places/marie-jeanne-valet-vs-the-beast-of-gevaudan",
+  "松本ミゾレ「18世紀フランスを恐怖に陥れたジェヴォーダンの獣、正体は犬？」@DIME 2020-10-21 https://dime.jp/genre/1336752/"
+ ],
+ "scenes": {
+  "hook": "Code-drawn animation, texture of an 18th-century copper-plate engraving on old paper: a high upland pasture of the Margeride at dusk in June 1764, low cloud rolling over a ridge, a flock of sheep as pale blobs drifting apart, an abandoned shepherd's crook stuck in the grass, and on the ridge against the last orange light a huge four-legged black silhouette with a long tufted tail and a dark stripe, crossing slowly. No people, no faces.",
+  "ch1": "Code-drawn animation: a village chapel register on a wooden lectern by candlelight, a quill, the burial line of 1 July 1764 being written in brown ink, the words 'la bette feroce' appearing, a small window with rain and the dark Margeride hills. No people.",
+  "ch1b": "Code-drawn animation: a narrow wooden footbridge over the river Desges in August 1765, grey water flowing under it, a home-made spear (a bayonet lashed to a pole) leaning on the rail, ripples spreading where something fell into the water, dark woods on the far bank, mist. No people, no blood.",
+  "ch2": "Code-drawn animation: an Avignon print shop in 1764-65, a wooden hand press, a lamp, a stack of broadsheets, and a large woodcut of the 'beast' on the wall drawn as a spiny dragon-like monster with a scaly tail (the Tarasque type), ink pots, a drying line of prints swaying. No people, no faces.",
+  "ch2b": "Code-drawn animation: a parchment map of France on a desk, the Gévaudan highland marked in red, rings of news spreading from it to Avignon, Paris and across the Channel to London, with small points lighting up in order and the royal seal at Versailles pulsing; a candle, a wax seal, a magnifying glass. No people.",
+  "ch3": "Code-drawn animation: a night procession street in a Provençal town, a Tarasque effigy (a dragon-tortoise with a spiny shell and long tail) on a cart with paper lanterns swaying, a stone archway, banners, lantern light on cobbles. No people, no faces.",
+  "ch3b": "Code-drawn animation: a historian's archive table, a long chart of wolf attacks in France drawn as a bar timeline from the 16th to the 19th century, one bar for 1764-67 glowing red, a stack of parish registers, a desk lamp sweeping its beam, a brass pointer. No people.",
+  "ch4": "Code-drawn animation: a gallery of Versailles in October 1765, a huge grey wolf stuffed on a pedestal under a chandelier, a measuring rod beside it marked 1.7 m, a velvet rope, tall windows with autumn light, courtiers absent. No people, no faces.",
+  "ch4b": "Code-drawn animation: a dawn forest clearing on Mont Mouchet, 19 June 1767, beater torches moving between pine trunks, a long flintlock musket leaning on a rock, a thread of gunsmoke rising, a notary's lantern on a stump with the Marin report. No people, no carcass, no blood.",
+  "ch5": "Code-drawn animation: a modern museum lightbox comparing silhouettes of a wolf, a striped hyena, a young lion and a wolf-dog hybrid, each outlined in white, one at a time glowing as a caption appears, a display case with an old engraving. No people.",
+  "ch5b": "Code-drawn animation: a small village square in Lozère at dusk today, a bronze statue of the beast on a stone pedestal (a crouching quadruped, no face detail), a plane tree, a café awning, a lamp coming on, a film poster frame (blank), swallows. No people, no faces."
+ },
+ "motion": {
+  "hook": "Low cloud rolls over the ridge on an integer cycle; the sheep blobs drift apart and the crook tilts; the black beast silhouette crosses the ridge once per loop and its eyes glint when it passes the sun; the last light breathes; slow 7% push-in.",
+  "ch1": "The quill writes the burial line stroke by stroke twice per loop; the candle flame flickers on an integer cycle; rain runs down the window; the page edge lifts.",
+  "ch1b": "The river flows under the bridge on integer tiles; ripples spread once per loop; the spear sways; mist drifts; the far woods darken and brighten.",
+  "ch2": "The press lever pulls down and a fresh sheet slides out once per loop; the drying line sways; the lamp breathes; the woodcut's eyes glint.",
+  "ch2b": "Rings expand from Gévaudan once per loop and the cities light up as the ring passes; the royal seal pulses; the candle flickers; fade in the last sixth.",
+  "ch3": "The cart rolls across the street on an ease cycle; the lanterns swing; the effigy's tail sways; the lantern glow breathes; slow pan.",
+  "ch3b": "The lamp beam sweeps across the chart and each bar lights as the beam passes; the 1764 bar pulses red; the brass pointer slides; pages lift.",
+  "ch4": "The chandelier candles breathe; dust-free light shafts drift across the floor; the measuring rod rises along the wolf once per loop; the pedestal label glows; slow pan.",
+  "ch4b": "Torches move between the trunks on integer cycles; gunsmoke rises and dissolves once per loop; dawn light grows then fades; the lantern flickers.",
+  "ch5": "Each silhouette glows in turn with its caption and dims; the lightbox breathes; the display case reflection slides; slow push-in.",
+  "ch5b": "The lamp comes on and breathes; the awning ripples; swallows cross the sky on integer cycles; the sky shifts from amber to blue once per loop; slow pan."
+ },
+ "lines": [
+  {
+   "c": "mimei",
+   "bgm": "ominous",
+   "scene": "hook",
+   "telop": "1764年6月30日",
+   "t": "羊飼いの少女が、帰ってこなかった。",
+   "fx": "pulse,flicker"
+  },
+  {
+   "c": "mimei",
+   "bgm": "ominous",
+   "t": "1764年6月、フランス南部の高原。翌日の教会の記録にはこう書かれた。「獰猛な獣に殺された」。"
+  },
+  {
+   "c": "hasu",
+   "bgm": "ominous",
+   "t": "……まだ、一人目……",
+   "fx": "pulse,red"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "telop": "獣は一匹ではない",
+   "t": "先に結論。ジェヴォーダンの獣は、一匹の怪物ではない。人を襲う大きなオオカミが複数いた。それを、戦争に負けた直後の新聞と版画と王宮が「獣」という一つの名前にまとめたのです。",
+   "fx": "zoom"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "scene": "",
+   "t": "未明新聞のミメイです。今日は「ジェヴォーダンの獣」を部品ごとに分解します。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "chapter": "出来事：三年間の高原",
+   "scene": "ch1",
+   "telop": "ジェヴォーダン",
+   "t": "第一面。出来事の詳細です。舞台はフランス中南部、いまのロゼール県にあたるジェヴォーダン地方。標高千メートル級の高原と森が続く、羊飼いの土地です。",
+   "fx": "flicker"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "1764年6月30日、14歳の羊飼いジャンヌ・ブレが殺された。埋葬の記録に「獰猛な獣」と書かれた、公式には最初の犠牲者です。それより前の6月にも、牛の群れに守られて助かった女性がいたとされる。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "襲われたのは、家畜の番をする子どもと女性が中心だった。獣は牛馬をほとんど狙わず、人を狙う。目撃者の言葉は揃っている。子牛ほど大きく、赤茶色の毛、背中に黒い筋、オオカミより長い尾。",
+   "telop": "子牛ほどの大きさ"
+  },
+  {
+   "c": "yomi",
+   "bgm": "normal",
+   "t": "何人が犠牲になったんですか。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "記録の数え方で変わる。死者はおよそ90人から110人、襲われた人は200人から300人、という推計が並ぶ。1767年6月までの三年間、範囲は東西80キロ、南北90キロほどの高原に集中した。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "scene": "ch1b",
+   "telop": "1765年8月11日",
+   "t": "反撃した人もいる。1765年1月12日、ヴィラレ村の少年ジャック・ポルトフェと仲間の子どもたちが、固まって棒で獣を追い払った。国王ルイ15世は褒賞金と、少年の教育費を与えた。",
+   "fx": "fog"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "同じ年の8月11日、デージュ川の小さな橋で、20歳前後のマリー・ジャンヌ・ヴァレが、銃剣を棒に縛った手製の槍で獣の胸を突いた。獣は川に落ちて森へ消えた。王の狩人は彼女を「ジェヴォーダンの乙女」と呼んだ。"
+  },
+  {
+   "c": "hasu",
+   "bgm": "ominous",
+   "t": "……槍に、血が……",
+   "fx": "fog,red"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "chapter": "初出：新聞と版画と王",
+   "scene": "ch2",
+   "telop": "アヴィニョン通信",
+   "t": "第二面。初出と広まり方です。事件を全国に運んだのは『クーリエ・ダヴィニョン』という新聞だった。編集者フランソワ・モレナスは、1763年に七年戦争が終わって、載せる記事に困っていたとされる。",
+   "fx": "flicker"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "そこへ届いた高原の怪物。通信員の報告は、豹、山猫、ライオン、と毎回違う動物に喩えた。秋には王宮まで話が届き、年末には地元の司教が「神の鞭」と呼ぶ教書を出した。"
+  },
+  {
+   "c": "yomi",
+   "bgm": "normal",
+   "t": "みんな、本物の獣を見ていないのに。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "scene": "ch2b",
+   "telop": "1765年2月17日",
+   "t": "だから絵が先に走った。美術史家ハーヴィー・シェパードの分析では、南仏で刷られた最初の版画は、背に棘、鱗の尾、まるで竜。パリの版画は王宮を背景に「倒せる動物」として描いた。地域ごとに別の獣がいた。",
+   "fx": "flicker"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "版画は刷るのが速く、安かった。記事より先に、絵が村に着いた。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "王も動いた。竜騎兵のデュアメル大尉が数千人の村人を勢子に狩りを繰り返し、1765年2月17日にはノルマンディーのオオカミ狩り専門家ダンヌヴァル父子が、猟犬8頭を連れて到着した。四か月、オオカミを狩った。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "それでも襲撃は止まらない。4月にはイギリスの新聞まで、王の無力を笑った。獣は、政治の話になっていた。",
+   "telop": "王の無力"
+  },
+  {
+   "c": "hasu",
+   "bgm": "ominous",
+   "t": "……刷れば、増える……",
+   "fx": "flicker,red"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "chapter": "古い部品：竜と狼男と本物の狼",
+   "scene": "ch3",
+   "telop": "タラスク",
+   "t": "第三面。古い部品です。南仏の版画が描いた棘と鱗の獣には、元がある。プロヴァンスの町タラスコンで祭りのたびに担ぎ出される竜、タラスク。聖女マルタが鎮めたという伝説の怪物です。",
+   "fx": "fog"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "見たことのない獣は、知っている怪物の形で描かれる。当時の人々は狼男、神罰、魔法使いが呼び出した魔物、とも噂した。「背中に棘がある」という目撃は、絵が目撃を作った例だと考えられる。"
+  },
+  {
+   "c": "yomi",
+   "bgm": "normal",
+   "t": "でも、本物のオオカミもいたんですよね。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "scene": "ch3b",
+   "telop": "約9千件",
+   "t": "いた。歴史家ジャン・マルク・モリソーは、16世紀から19世紀のフランスでオオカミが人を襲った記録を集め、死者を数千人、推計でおよそ9千と見積もる。人を食うオオカミは、当時の田舎では珍しくなかった。",
+   "fx": "scan"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "狼男の伝承も同じ土壌です。中世以来、フランスには人がオオカミに変わるとして裁かれた記録さえある。獣が「立ち上がった」「弾を受けても死なない」という証言は、この古い恐怖の言葉で語られた。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "しかも1765年の春には、パリの北東のソワソンでも、オオカミが二日で数人を殺した記録が残る。ジェヴォーダンだけが特別だったのではない。特別だったのは、新聞がそこを見ていたことです。"
+  },
+  {
+   "c": "hasu",
+   "bgm": "ominous",
+   "t": "……珍しく、ない……",
+   "fx": "scan,red"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "chapter": "決め手：二つの死体",
+   "scene": "ch4",
+   "telop": "1765年9月20日",
+   "t": "第四面。決め手です。1765年6月、王は専属の銃持ちフランソワ・アントワーヌを送り込む。9月20日、シャズの修道院の近くで、彼は巨大な灰色のオオカミを仕留めた。体長1.7メートル、体高80センチ、体重60キロ。",
+   "fx": "flicker"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "生き残った人たちが、傷跡を見て「あの獣だ」と証言した。剥製はヴェルサイユへ運ばれ、アントワーヌは称号と多額の褒賞を受ける。王は宣言した。獣は死んだ、と。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "ところが12月、高原でまた子どもが襲われる。翌1766年の初めから、王はこの話を聞くことを拒み、新聞も書かなくなった。それから一年半、襲撃は続いた。この時期だけで30人前後が死んだとされる。",
+   "fx": "flicker,shake"
+  },
+  {
+   "c": "yomi",
+   "bgm": "normal",
+   "t": "王が「終わった」と決めたあとの方が、長いんですか。",
+   "fx": "flicker"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "scene": "ch4b",
+   "telop": "1767年6月19日",
+   "t": "そうです。終わらせたのは地元の人でした。1767年6月19日、アプシェ侯爵が組織した狩りで、猟師ジャン・シャステルがムーシェ山の斜面で獣を撃った。公証人マランが翌日、死体を調べた報告書を残している。",
+   "fx": "fog"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "報告書は、この土地のオオカミとは違う異様な動物、と書く。死体は見世物にされ、ヴェルサイユへ運ばれたが、夏の暑さで腐り、王は受け取らなかったと伝わる。シャステルの褒賞は、アントワーヌのものとは比べものにならないほど小さかった。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "ここが決め手です。獣の死体は二つある。王が認めた方は、襲撃を止めなかった。王が認めなかった方で、襲撃は止まった。「獣」の正体を決めたのは、動物ではなく、誰が認めたかだった。",
+   "telop": "死体は二つ"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "なお、シャステルが祈りながら待ち、獣は祈りが終わるまで動かなかった、という話は1889年の神父プルシェの本に出る伝承で、同時代の記録にはない。聖母のメダルを溶かした銀の弾も、後の作家の創作とされる。"
+  },
+  {
+   "c": "hasu",
+   "bgm": "ominous",
+   "t": "……銀の弾は、無い……",
+   "fx": "fog,red"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "chapter": "その後：正体をめぐる二百五十年",
+   "scene": "ch5",
+   "telop": "ハイエナ説",
+   "t": "第五面。その後です。正体の説は、当時から並んでいた。地元の役人は長い毛からハイエナを疑い、デュアメル大尉は「父親はライオン」の雑種だと書いた。19世紀には、パリの博物館にシマハイエナの剥製があったという話も出る。",
+   "fx": "flicker"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "現代の説も多い。生物学者カール・ハンス・ターケは、見世物から逃げた若い雄のライオンだと言う。たてがみが無く、背に筋が出るからです。研究者ガルサンは、オオカミと犬の雑種が二匹いたと考える。"
+  },
+  {
+   "c": "yomi",
+   "bgm": "normal",
+   "t": "人間が犯人、という説もありましたよね。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "ある。首を切られた犠牲者が複数いたとされ、動物を使った連続殺人犯、鎧を着せた犬、という説が生まれた。2001年の映画『ジェヴォーダンの獣』は、鎧を着せたライオンという設定にした。ただ、専門家の多くは根拠が薄いと見る。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "scene": "ch5b",
+   "telop": "2011年",
+   "t": "歴史家ジェイ・M・スミスは2011年の本で、最もありそうな説明として、この地方に大きなオオカミが多数いたこと、つまり一匹ではなく「群れ」を挙げる。研究者の多くも、死の大半はオオカミによると見る。",
+   "fx": ""
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "いま、ジェヴォーダンでは乙女と獣の像が村に立ち、獣の彫刻が町の広場にある。獣は観光の顔になった。19世紀にこの地を旅した作家スティーヴンソンは、獣を「オオカミのナポレオン」と呼んでいる。"
+  },
+  {
+   "c": "hasu",
+   "bgm": "ominous",
+   "t": "……まだ、丘に……",
+   "fx": "flicker,red"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "chapter": "まとめ：一般化できる条件",
+   "scene": "",
+   "telop": "三つの条件",
+   "t": "第六面。ジェヴォーダンから取り出せる条件を三つ。一つ、本物の被害があること。百人前後が死んだ。これは噂ではない。だから否定できず、物語の土台になった。",
+   "fx": ""
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "二つ、名前が一つに揃うこと。複数のオオカミの仕業でも、「ラ・ベート」という一つの名で呼ばれた瞬間、一匹の怪物になる。新聞も王も、一匹を倒す物語の方が売れて、締めやすかった。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "三つ、権威が「終わり」を決めること。王が剥製を認めて終わりを宣言し、本当の終わりを認めなかった。だから謎が残った。認められた死体と認められなかった死体の差が、二百五十年の論争を作った。"
+  },
+  {
+   "c": "yomi",
+   "bgm": "normal",
+   "t": "結局、獣は何だったんでしょう。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "おそらく、人を襲う大きなオオカミが複数。そして、それを一匹の怪物にした記事と版画と王宮です。高原には本物の牙があり、都には本物の活字があった。その二つが噛み合ったとき、獣は生まれた。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "ending",
+   "t": "今日の結論。ジェヴォーダンの獣は、一匹の怪物ではない。人を襲う大きなオオカミが複数いて、戦争に負けた直後の新聞と版画と王宮が、それを「獣」という一つの名前にまとめた。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "ending",
+   "t": "誰かが「もう終わった」と宣言したら、それを疑ってください。終わりを決めた人は、たいてい現場にいない。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "ending",
+   "t": "次回は「ベルメスの顔」。1971年、スペインの民家の床に浮かび出た人の顔。消しても現れる染みと、研究者の調査を分解します。"
+  },
+  {
+   "c": "yomi",
+   "bgm": "ending",
+   "t": "……選ばれたのは、あなたです。チャンネル登録、お願いします。"
+  },
+  {
+   "c": "hasu",
+   "bgm": "ending",
+   "t": "……丘の上で、何かが……こっちを見てる……"
+  }
+ ]
+}

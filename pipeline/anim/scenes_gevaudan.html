@@ -1,0 +1,394 @@
+<!doctype html><html><head><meta charset="utf-8"><style>html,body{margin:0;background:#000}canvas{display:block}</style></head><body>
+<canvas id="c" width="1920" height="1080"></canvas>
+<script>
+const W=1280,H=720,L=16,FPS=30,N=L*FPS,TAU=Math.PI*2;
+const cv=document.getElementById('c'),ctx=cv.getContext('2d');
+function rng(seed){let s=seed>>>0;return()=>{s=(s*1664525+1013904223)>>>0;return s/4294967296}}
+function mk(w,h){const c=document.createElement('canvas');c.width=w;c.height=h;return c}
+const cyc=(p,k=1,ph=0)=>Math.sin(TAU*(k*p+ph));           // periodic in p
+const ease=(p,k=1,ph=0)=>(1-Math.cos(TAU*(k*p+ph)))/2;     // 0..1..0
+const clamp=(v,a=0,b=1)=>Math.max(a,Math.min(b,v));
+// ---- noise frames — kept for compatibility, NOT used (grain 0 is the standard since 2026-11-20) ----
+const NOISE=[];(()=>{const r=rng(7);for(let i=0;i<8;i++){const c=mk(320,180),x=c.getContext('2d'),d=x.createImageData(320,180);
+ for(let j=0;j<d.data.length;j+=4){const v=r()*255|0;d.data[j]=d.data[j+1]=d.data[j+2]=v;d.data[j+3]=255}x.putImageData(d,0,0);NOISE.push(c)}})();
+function grain(c,f,a){if(a<=0)return;c.save();c.globalAlpha=a*0.6;c.globalCompositeOperation='overlay';c.imageSmoothingEnabled=false;c.drawImage(NOISE[f%8],0,0,W,H);c.restore()}
+function vignette(c,a=0.75,col='0,0,0'){const g=c.createRadialGradient(W/2,H/2,H*0.25,W/2,H/2,H*0.85);g.addColorStop(0,`rgba(${col},0)`);g.addColorStop(1,`rgba(${col},${a})`);c.fillStyle=g;c.fillRect(0,0,W,H)}
+function glow(c,x,y,r,col,a){const g=c.createRadialGradient(x,y,0,x,y,r);g.addColorStop(0,`rgba(${col},${a})`);g.addColorStop(1,`rgba(${col},0)`);c.save();c.globalCompositeOperation='lighter';c.fillStyle=g;c.fillRect(x-r,y-r,2*r,2*r);c.restore()}
+function rr(c,x,y,w,h,r){c.beginPath();c.roundRect(x,y,w,h,r)}
+function flick(f,seed,lo=0.6){const r=rng(seed+ (f%N)*131);const v=r();return v<0.08?lo:(v<0.2?0.85:1)}
+function dust(c,p,n,seed,col,box=[0,0,W,H]){const r=rng(seed);c.save();c.globalCompositeOperation='lighter';for(let i=0;i<n;i++){const x0=r(),y0=r(),vx=(Math.floor(r()*3)-1),vy=-(1+Math.floor(r()*2)),s=1+r()*2.2,a=0.15+r()*0.45;
+ let x=((x0+vx*p+0.03*Math.sin(TAU*(2*p+r())))%1+1)%1,y=((y0+vy*p)%1+1)%1;c.fillStyle=`rgba(${col},${a})`;c.beginPath();c.arc(box[0]+x*box[2],box[1]+y*box[3],s,0,TAU);c.fill()}c.restore()}
+
+
+// ================= ジェヴォーダンの獣 GÉVAUDAN (2026-11-24): texture of an 18th-century copper-plate engraving on old paper (warm sepia overlay + faint cool screen). Static only.
+// grain 0, no fog bands, no per-frame specks, no dust(), no full-screen rain. Experiment of the day: keep every pattern coarse; the beast is always a black faceless quadruped silhouette (no victims, no carcass, no blood). =================
+const S={};
+const SC=0.84,OX=72,OY=-12;
+const SERIF='"Noto Serif CJK JP","Noto Serif","Times New Roman",serif';
+const SANS='"Noto Sans CJK JP","Noto Sans","Helvetica Neue",Arial,sans-serif';
+function plate(a=1){ctx.save();ctx.setTransform(1.5*SC,0,0,1.5*SC,1.5*OX,1.5*OY);
+  ctx.globalCompositeOperation='overlay';ctx.fillStyle=`rgba(225,190,140,${.10*a})`;ctx.fillRect(0,0,W,H);
+  ctx.globalCompositeOperation='screen';ctx.fillStyle=`rgba(28,24,40,${.05*a})`;ctx.fillRect(0,0,W,H);
+  ctx.restore()}
+function finish(f,p,vig=0.6){plate();vignette(ctx,vig)}
+function quad(a,b,c,d,fill,stroke){ctx.beginPath();ctx.moveTo(a[0],a[1]);ctx.lineTo(b[0],b[1]);ctx.lineTo(c[0],c[1]);ctx.lineTo(d[0],d[1]);ctx.closePath();if(fill){ctx.fillStyle=fill;ctx.fill()}if(stroke){ctx.strokeStyle=stroke;ctx.stroke()}}
+// wavy lines flowing inside a band (integer cycles): x0..x1, y0..y1, n lines, k cycles per loop, dir ±1
+function waves(x0,x1,y0,y1,p,k,n,col,seed,dir=1,amp=2.5){const r=rng(seed);ctx.save();ctx.strokeStyle=col;ctx.lineWidth=1.5;for(let i=0;i<n;i++){const y=y0+(y1-y0)*(i+.5)/n,sp=70+r()*70,ph=r();ctx.beginPath();for(let x=x0;x<=x1;x+=8)ctx.lineTo(x,y+amp*Math.sin(TAU*((x+dir*p*k*sp)/sp+ph)));ctx.stroke()}ctx.restore()}
+// candle / lamp flame with a periodic wobble
+function flame(x,y,s,p,col='255,200,120'){const w=cyc(p,8)*.12+cyc(p,13)*.08;glow(ctx,x,y-s*.6,s*4,col,.55+.1*cyc(p,8));ctx.save();ctx.translate(x,y);ctx.rotate(w*.6);ctx.fillStyle='#ffd27a';ctx.beginPath();ctx.ellipse(0,-s*.55,s*.28*(1+w),s*.6,0,0,TAU);ctx.fill();ctx.fillStyle='#fff3c8';ctx.beginPath();ctx.ellipse(0,-s*.4,s*.12,s*.3,0,0,TAU);ctx.fill();ctx.restore()}
+function script(x,y,w,rows,t,seed,col='rgba(200,40,40,.9)',lh=16){const r=rng(seed);ctx.save();ctx.strokeStyle=col;ctx.lineWidth=1.8;ctx.lineCap='round';const total=rows*w,done=t*total;let acc=0;for(let j=0;j<rows;j++){const yy=y+j*lh;ctx.beginPath();for(let xx=0;xx<w;xx+=6){if(acc>done)break;const sy=yy+(r()-.5)*6*(xx%30<18?1:.3);if(xx===0)ctx.moveTo(x,sy);else ctx.lineTo(x+xx,sy);acc+=6}ctx.stroke()}ctx.restore()}
+function pine(x,y,h,w,col){ctx.fillStyle=col;for(let i=0;i<3;i++){const t=y-h*(i/3);const ww=w*(1-i*.22);ctx.beginPath();ctx.moveTo(x-ww,t);ctx.lineTo(x+ww,t);ctx.lineTo(x,t-h*.42);ctx.closePath();ctx.fill()}ctx.fillRect(x-w*.08,y-4,w*.16,h*.12)}
+// the beast: a black wolf-like quadruped silhouette with a long tufted tail and a pale dorsal stripe. ph = gait phase 0..1 (walk), dir ±1 (1 faces right). No face is ever drawn; eyes = optional amber glints.
+function beast(x,y,s,ph,col='#0b0a0c',dir=1,eyes=0,stripe='rgba(150,110,80,.55)'){ctx.save();ctx.translate(x,y);ctx.scale(dir*s,s);ctx.fillStyle=col;ctx.strokeStyle=col;ctx.lineCap='round';
+  const bob=Math.sin(TAU*ph*2)*.025;ctx.translate(0,bob);
+  // body (long, deep chest)
+  ctx.beginPath();ctx.ellipse(0,0,1.25,.46,0,0,TAU);ctx.fill();ctx.beginPath();ctx.ellipse(.75,-.05,.62,.5,0,0,TAU);ctx.fill();
+  // legs: two pairs in opposition, long
+  for(let i=0;i<4;i++){const a=Math.sin(TAU*(ph+(i%2)*.5+(i<2?0:.12)))*.45;const lx=i<2?.82:-.86;ctx.save();ctx.translate(lx,.22);ctx.rotate(a);ctx.fillRect(-.1,0,.2,.78);ctx.beginPath();ctx.ellipse(0,.8,.16,.08,0,0,TAU);ctx.fill();ctx.restore()}
+  // tail: long, raised, tufted
+  ctx.lineWidth=.16;ctx.beginPath();ctx.moveTo(-1.15,-.12);ctx.quadraticCurveTo(-1.9,-.3+.1*Math.sin(TAU*ph*2),-2.05,-.95);ctx.stroke();ctx.beginPath();ctx.ellipse(-2.05,-.98,.2,.14,-.6,0,TAU);ctx.fill();
+  // neck + head (wedge), ears
+  ctx.beginPath();ctx.moveTo(1.0,-.35);ctx.lineTo(1.55,-.72);ctx.lineTo(1.3,-.1);ctx.closePath();ctx.fill();
+  const hx=1.72,hy=-.74;ctx.beginPath();ctx.ellipse(hx,hy,.45,.27,-.18,0,TAU);ctx.fill();ctx.beginPath();ctx.moveTo(hx+.2,hy+.02);ctx.lineTo(hx+.86,hy+.1);ctx.lineTo(hx+.25,hy+.25);ctx.closePath();ctx.fill();
+  ctx.beginPath();ctx.moveTo(hx-.3,hy-.18);ctx.lineTo(hx-.36,hy-.46);ctx.lineTo(hx-.1,hy-.3);ctx.closePath();ctx.fill();ctx.beginPath();ctx.moveTo(hx-.06,hy-.2);ctx.lineTo(hx-.08,hy-.46);ctx.lineTo(hx+.16,hy-.28);ctx.closePath();ctx.fill();
+  // dorsal stripe
+  if(stripe){ctx.strokeStyle=stripe;ctx.lineWidth=.08;ctx.beginPath();ctx.moveTo(-1.05,-.3);ctx.quadraticCurveTo(0,-.55,1.05,-.5);ctx.stroke()}
+  if(eyes>0){ctx.fillStyle=`rgba(255,190,90,${eyes})`;ctx.beginPath();ctx.arc(hx+.2,hy-.04,.05,0,TAU);ctx.fill()}
+  ctx.restore()}
+function sheep(x,y,s,col='#ddd3c0'){ctx.fillStyle=col;ctx.beginPath();ctx.ellipse(x,y,s,s*.6,0,0,TAU);ctx.fill();ctx.fillStyle='#2a2420';ctx.beginPath();ctx.ellipse(x+s*.9,y-s*.2,s*.3,s*.22,0,0,TAU);ctx.fill();ctx.fillRect(x-s*.5,y+s*.4,s*.12,s*.4);ctx.fillRect(x+s*.3,y+s*.4,s*.12,s*.4)}
+function lantern(x,y,w,h,p,col='255,170,90',a=.5){glow(ctx,x,y+h*.5,w*3.2,col,a);ctx.fillStyle='#e0a050';rr(ctx,x-w/2,y,w,h,w*.25);ctx.fill();ctx.fillStyle='rgba(60,30,20,.8)';ctx.fillRect(x-w/2-2,y-4,w+4,5);ctx.fillRect(x-w/2-2,y+h-1,w+4,5)}
+
+// ---------- hook: the Margeride upland at dusk, June 1764. Cloud rolls over the ridge; sheep drift apart; a shepherd's crook stands alone; the beast crosses the ridge against the last light once per loop ----------
+S.hook=(p,f)=>{const z=1+0.07*ease(p);ctx.save();ctx.translate(640,420);ctx.scale(z,z);ctx.translate(-640,-420);
+  let g=ctx.createLinearGradient(0,0,0,H);g.addColorStop(0,'#2a2234');g.addColorStop(.35,'#6a4a3c');g.addColorStop(.52,'#c8783c');g.addColorStop(.6,'#5a3a30');g.addColorStop(1,'#1c1a1a');ctx.fillStyle=g;ctx.fillRect(-200,-200,W+400,H+400);
+  // the last light: a low sun behind the ridge, breathing
+  const lb=.85+.15*cyc(p,1);glow(ctx,900,330,420,'255,160,70',.42*lb);glow(ctx,900,330,160,'255,220,150',.5*lb);ctx.fillStyle='#ffd9a0';ctx.beginPath();ctx.ellipse(900,330,34,30,0,0,TAU);ctx.fill();
+  // far hills
+  ctx.fillStyle='#3e2e34';ctx.beginPath();ctx.moveTo(-200,350);ctx.quadraticCurveTo(200,290,480,340);ctx.quadraticCurveTo(700,300,1000,345);ctx.quadraticCurveTo(1300,320,1500,360);ctx.lineTo(1500,500);ctx.lineTo(-200,500);ctx.closePath();ctx.fill();
+  // low cloud rolling along the ridge (integer tiles: 2 big soft blobs per tile, tile width 640, 1 tile per loop)
+  ctx.save();ctx.globalCompositeOperation='lighter';for(let i=-2;i<4;i++){const x=((i*640+p*640)%(640*3))-640;for(const [dx,dy,rx,ry,a] of [[160,312,230,26,.10],[430,326,280,30,.08],[300,342,200,18,.07]]){const gg=ctx.createRadialGradient(x+dx,dy,0,x+dx,dy,rx);gg.addColorStop(0,`rgba(255,200,160,${a})`);gg.addColorStop(1,'rgba(255,200,160,0)');ctx.fillStyle=gg;ctx.save();ctx.translate(x+dx,dy);ctx.scale(1,ry/rx);ctx.beginPath();ctx.arc(0,0,rx,0,TAU);ctx.fill();ctx.restore()}}ctx.restore();
+  // the ridge: a dark crest from left to right (the beast walks on it)
+  ctx.fillStyle='#1a1416';ctx.beginPath();ctx.moveTo(-200,400);ctx.quadraticCurveTo(300,372,640,378);ctx.quadraticCurveTo(900,382,1500,372);ctx.lineTo(1500,560);ctx.lineTo(-200,560);ctx.closePath();ctx.fill();
+  // the beast crossing the ridge right→left, once per loop, big; eyes glint when it passes in front of the sun
+  {const bx=1250-760*p;const ey=clamp(1-Math.abs(bx-900)/120)*.95;beast(bx,346,58,(p*9)%1,'#0a0809',-1,ey,'rgba(170,120,80,.5)');
+   // its long shadow down the slope
+   ctx.fillStyle='rgba(0,0,0,.35)';ctx.beginPath();ctx.ellipse(bx-20,396,110,12,0,0,TAU);ctx.fill()}
+  // pasture: a darker meadow, grass tufts coarse (static)
+  g=ctx.createLinearGradient(0,380,0,720);g.addColorStop(0,'#2a2a22');g.addColorStop(1,'#1a1a14');ctx.fillStyle=g;ctx.fillRect(-200,392,W+400,400);
+  ctx.strokeStyle='rgba(90,100,60,.5)';ctx.lineWidth=2;ctx.beginPath();for(let i=0;i<24;i++){const x=-100+i*60,y=430+(i%3)*40;ctx.moveTo(x,y+14);ctx.lineTo(x+4,y);ctx.moveTo(x+8,y+14);ctx.lineTo(x+14,y+2)}ctx.stroke();
+  // the flock drifting apart (ease): 8 sheep
+  {const r=rng(31);const sp=ease(p);for(let i=0;i<8;i++){const ox=560+r()*300,oy=418+r()*48;const dx=(r()-.5)*160*sp,dy=(r()-.5)*30*sp;sheep(ox+dx,oy+dy,13+r()*5)}}
+  // the abandoned crook, tilting slowly
+  ctx.save();ctx.translate(520,470);ctx.rotate(-.12-.08*ease(p));ctx.strokeStyle='#8a6a44';ctx.lineWidth=5;ctx.lineCap='round';ctx.beginPath();ctx.moveTo(0,0);ctx.lineTo(0,-150);ctx.quadraticCurveTo(2,-182,-22,-176);ctx.stroke();ctx.restore();
+  // moonlight-free ground glow from the sunset on the meadow
+  glow(ctx,900,420,360,'255,150,70',.12*lb);
+  ctx.restore();finish(f,p,.55)};
+
+// ---------- ch1: the chapel register by candlelight — the burial line of 1 July 1764 being written; rain on the small window ----------
+S.ch1=(p,f)=>{let g=ctx.createLinearGradient(0,0,0,H);g.addColorStop(0,'#241c18');g.addColorStop(1,'#120e0c');ctx.fillStyle=g;ctx.fillRect(0,0,W,H);
+  // stone wall blocks (coarse)
+  ctx.strokeStyle='rgba(120,100,80,.18)';ctx.lineWidth=2;for(let y=60;y<720;y+=70){ctx.beginPath();ctx.moveTo(0,y);ctx.lineTo(W,y);ctx.stroke();for(let x=((y/70)%2)*70;x<W;x+=140){ctx.beginPath();ctx.moveTo(x,y);ctx.lineTo(x,y+70);ctx.stroke()}}
+  // small window top-right: rain inside the box, dark hills
+  {const bx=1010,by=150,bw=150,bh=120;ctx.fillStyle='#1a2030';ctx.fillRect(bx,by,bw,bh);ctx.fillStyle='#0d1018';ctx.beginPath();ctx.moveTo(bx,by+80);ctx.quadraticCurveTo(bx+60,by+50,bx+150,by+78);ctx.lineTo(bx+150,by+120);ctx.lineTo(bx,by+120);ctx.closePath();ctx.fill();
+   ctx.save();ctx.beginPath();ctx.rect(bx,by,bw,bh);ctx.clip();ctx.strokeStyle='rgba(200,210,230,.35)';ctx.lineWidth=1.5;const r=rng(5);ctx.beginPath();for(let i=0;i<22;i++){const x0=r()*bw,ph=r();const q=((p*3+ph)%1);const y=q*bh;ctx.moveTo(bx+x0,by+y);ctx.lineTo(bx+x0-3,by+y+16)}ctx.stroke();ctx.restore();
+   ctx.strokeStyle='#5a4a3a';ctx.lineWidth=8;ctx.strokeRect(bx,by,bw,bh);ctx.lineWidth=4;ctx.beginPath();ctx.moveTo(bx+bw/2,by);ctx.lineTo(bx+bw/2,by+bh);ctx.moveTo(bx,by+bh/2);ctx.lineTo(bx+bw,by+bh/2);ctx.stroke()}
+  // lectern (sloped desk) center-right
+  quad([520,470],[1080,470],[1060,330],[540,330],'#3a2a1e');quad([540,330],[1060,330],[1040,300],[560,300],'#4a3626');ctx.fillStyle='#2a1e16';ctx.fillRect(760,470,80,160);
+  // the open register: two pages
+  const cf=.9+.1*(cyc(p,8)*.5+cyc(p,13)*.5);
+  ctx.save();ctx.translate(0,0);ctx.fillStyle='#e6d8b8';quad([580,322],[800,318],[806,454],[582,462],'#e2d2ae');quad([800,318],[1020,324],[1018,460],[806,454],'#ece0c2');
+  ctx.strokeStyle='rgba(90,60,30,.35)';ctx.lineWidth=1;ctx.beginPath();ctx.moveTo(800,318);ctx.lineTo(806,454);ctx.stroke();
+  // older entries (static brown lines) on the left page
+  script(600,340,180,6,1,41,'rgba(80,50,20,.55)',18);
+  // the new line being written on the right page, 2 passes per loop: real text first, then jittery strokes under it
+  {const q=(p*2)%1;const TXT='Le 1er juillet 1764 a été enterrée Jeanne Boulet, agée de 14 ans, tuée par la bette feroce.';const n=Math.floor(clamp(q*1.25)*TXT.length);const fade=q>.9?(1-q)/.1:1;
+   ctx.globalAlpha=fade;ctx.fillStyle='#4a2c12';ctx.font=`italic 15px ${SERIF}`;ctx.textAlign='left';
+   const parts=[TXT.slice(0,44),TXT.slice(44)];let left=n;for(let j=0;j<2;j++){const s=parts[j].slice(0,Math.max(0,left));ctx.fillText(s,826,352+j*24);left-=parts[j].length}
+   script(826,392,170,3,clamp(q*1.25),77,'rgba(80,50,20,.5)',18);ctx.globalAlpha=1;
+   // the quill at the writing head
+   const tot=TXT.length;const headIdx=Math.min(n,tot);const line=headIdx>44?1:0;const col=line?headIdx-44:headIdx;ctx.font=`italic 15px ${SERIF}`;const hx=826+ctx.measureText(parts[line].slice(0,col)).width,hy=352+line*24;
+   ctx.save();ctx.translate(hx,hy);ctx.rotate(-.9);ctx.fillStyle='#e8e0d0';ctx.beginPath();ctx.moveTo(0,0);ctx.quadraticCurveTo(14,-60,26,-120);ctx.quadraticCurveTo(10,-70,0,0);ctx.fill();ctx.strokeStyle='#8a8070';ctx.lineWidth=1.5;ctx.beginPath();ctx.moveTo(0,0);ctx.lineTo(22,-118);ctx.stroke();ctx.restore()}
+  // page corner lifting on the right page (ease, 2/loop)
+  {const lift=ease(p,2)*14;ctx.fillStyle='#d8c8a0';ctx.beginPath();ctx.moveTo(1018,460);ctx.lineTo(1018-40-lift,460);ctx.lineTo(1018,420-lift);ctx.closePath();ctx.fill()}
+  ctx.restore();
+  // candle on the right of the lectern
+  ctx.fillStyle='#e8e0c8';ctx.fillRect(1086,300,16,60);ctx.fillStyle='#8a7a40';ctx.beginPath();ctx.ellipse(1094,362,22,6,0,0,TAU);ctx.fill();flame(1094,300,22,p);
+  glow(ctx,1094,330,330,'255,190,110',.26*cf);
+  // ink pot and sand shaker low-left on the desk
+  ctx.fillStyle='#1a1410';rr(ctx,600,440,26,22,3);ctx.fill();ctx.fillStyle='#6a6050';rr(ctx,640,436,18,26,3);ctx.fill();
+  finish(f,p,.6)};
+
+// ---------- ch1b: the footbridge over the Desges, August 1765 — the river flows, the home-made spear leans on the rail, ripples spread where the beast fell in ----------
+S.ch1b=(p,f)=>{let g=ctx.createLinearGradient(0,0,0,H);g.addColorStop(0,'#8a8f9a');g.addColorStop(.4,'#b8b2a4');g.addColorStop(1,'#5a6058');ctx.fillStyle=g;ctx.fillRect(0,0,W,H);
+  // far bank woods: coarse pines, lower on the left (telop corner), taller to the right
+  ctx.fillStyle='#2e3a30';ctx.fillRect(0,300,W,90);
+  for(let i=0;i<16;i++){const x=20+i*84;const h=(i<6?70:120)+((i*37)%40);pine(x,392,h,34,i%2?'#26332a':'#1e2a22')}
+  // mist drifting over the water (2 soft bands, integer tiles)
+  ctx.save();ctx.globalCompositeOperation='lighter';for(let i=-1;i<3;i++){const x=((i*640+p*640)%1920)-640;const gg=ctx.createLinearGradient(x,0,x+640,0);gg.addColorStop(0,'rgba(220,225,230,0)');gg.addColorStop(.5,'rgba(220,225,230,.16)');gg.addColorStop(1,'rgba(220,225,230,0)');ctx.fillStyle=gg;ctx.fillRect(x,360,640,120)}ctx.restore();
+  // the river band: flows left→right, 8 wavy lines, 2 cycles per loop
+  g=ctx.createLinearGradient(0,390,0,600);g.addColorStop(0,'#5a6a74');g.addColorStop(1,'#3a4a52');ctx.fillStyle=g;ctx.fillRect(0,392,W,330);
+  waves(0,W,405,590,p,2,8,'rgba(200,215,220,.35)',19,-1,3);
+  // ripples spreading once per loop where the beast fell (below the bridge, right of centre)
+  {ctx.save();ctx.strokeStyle='rgba(230,235,235,.7)';for(let i=0;i<4;i++){const q=((p+i/4)%1);const a=(1-q)*.7;ctx.globalAlpha=a;ctx.lineWidth=1.5;ctx.beginPath();ctx.ellipse(760,470,20+q*180,6+q*48,0,0,TAU);ctx.stroke()}ctx.restore()}
+  // the footbridge: planks from left bank to right, slightly arched, rails
+  ctx.fillStyle='#4a3a2a';for(let i=0;i<14;i++){const x=470+i*30;const y=352-Math.sin(Math.PI*(i/13))*10;quad([x,y],[x+26,y],[x+26,y+16],[x,y+16],'#5a4632')}
+  ctx.strokeStyle='#3a2c20';ctx.lineWidth=5;ctx.beginPath();ctx.moveTo(470,352);ctx.quadraticCurveTo(680,330,890,352);ctx.moveTo(470,320);ctx.quadraticCurveTo(680,298,890,320);ctx.stroke();for(let i=0;i<6;i++){const x=490+i*78;const y=352-Math.sin(Math.PI*((x-470)/420))*10;ctx.beginPath();ctx.moveTo(x,y);ctx.lineTo(x,y-32);ctx.stroke()}
+  // bridge posts into the water
+  ctx.fillStyle='#2e2418';ctx.fillRect(500,360,14,100);ctx.fillRect(850,360,14,100);ctx.fillStyle='rgba(40,35,30,.35)';ctx.fillRect(470,392,420,8);
+  // the spear (bayonet lashed to a pole) leaning on the rail, swaying
+  {const sw=cyc(p,2)*4;ctx.save();ctx.translate(868,340);ctx.rotate(-.35+sw*.01);ctx.strokeStyle='#6a5236';ctx.lineWidth=6;ctx.lineCap='round';ctx.beginPath();ctx.moveTo(0,40);ctx.lineTo(0,-150);ctx.stroke();ctx.fillStyle='#c8ccd0';ctx.beginPath();ctx.moveTo(-4,-150);ctx.lineTo(4,-150);ctx.lineTo(1,-205);ctx.lineTo(-1,-205);ctx.closePath();ctx.fill();ctx.strokeStyle='#2a2018';ctx.lineWidth=2;for(let i=0;i<4;i++){ctx.beginPath();ctx.moveTo(-5,-142+i*5);ctx.lineTo(5,-146+i*5);ctx.stroke()}ctx.restore()}
+  // near bank (bottom right) with reeds
+  ctx.fillStyle='#4a5a3a';ctx.beginPath();ctx.moveTo(900,440);ctx.quadraticCurveTo(1100,420,1300,470);ctx.lineTo(1300,720);ctx.lineTo(900,720);ctx.closePath();ctx.fill();ctx.strokeStyle='#6a7a44';ctx.lineWidth=2;for(let i=0;i<10;i++){const x=940+i*34,sw=cyc(p,2,i*.1)*5;ctx.beginPath();ctx.moveTo(x,470);ctx.quadraticCurveTo(x+sw,430,x+sw*2,400-(i%3)*12);ctx.stroke()}
+  // a pale sun through the mist, breathing
+  glow(ctx,760,200,260,'255,240,220',.22+.06*cyc(p,1));
+  finish(f,p,.5)};
+
+// ---------- ch2: the Avignon print shop — the hand press pulls once per loop and a sheet slides onto the stack; a dragon-type woodcut of the "beast" on the wall; prints sway on the drying line ----------
+S.ch2=(p,f)=>{let g=ctx.createLinearGradient(0,0,0,H);g.addColorStop(0,'#2a2018');g.addColorStop(1,'#15100c');ctx.fillStyle=g;ctx.fillRect(0,0,W,H);
+  // the hanging lamp above the press, breathing
+  const lb=.85+.15*cyc(p,1);ctx.strokeStyle='#3a3028';ctx.lineWidth=2;ctx.beginPath();ctx.moveTo(640,0);ctx.lineTo(640,150);ctx.stroke();ctx.fillStyle='#4a3a28';ctx.beginPath();ctx.moveTo(610,150);ctx.lineTo(670,150);ctx.lineTo(690,178);ctx.lineTo(590,178);ctx.closePath();ctx.fill();glow(ctx,640,190,420,'255,190,110',.40*lb);ctx.fillStyle='#ffe0a0';ctx.beginPath();ctx.ellipse(640,180,22,8,0,0,TAU);ctx.fill();
+  // floorboards (coarse)
+  ctx.fillStyle='#2e2418';ctx.fillRect(0,470,W,260);ctx.strokeStyle='rgba(0,0,0,.35)';ctx.lineWidth=2;for(let i=0;i<8;i++){ctx.beginPath();ctx.moveTo(0,500+i*30);ctx.lineTo(W,500+i*30);ctx.stroke()}
+  // drying line with 5 prints (behind), swaying on the same sine with phase
+  ctx.strokeStyle='#6a5a44';ctx.lineWidth=2;ctx.beginPath();ctx.moveTo(480,172);ctx.quadraticCurveTo(900,196,1230,170);ctx.stroke();
+  for(let i=0;i<5;i++){const x=560+i*150;const sw=cyc(p,2,i*.17)*6;ctx.fillStyle='#e2d6b6';quad([x,182],[x+70,182],[x+70+sw,262],[x+sw,262],'#e2d6b6');ctx.strokeStyle='rgba(70,40,20,.6)';ctx.lineWidth=1.5;ctx.beginPath();ctx.moveTo(x+12+sw*.5,210);ctx.lineTo(x+58+sw*.5,210);ctx.moveTo(x+12+sw*.7,222);ctx.lineTo(x+58+sw*.7,222);ctx.moveTo(x+12+sw*.9,234);ctx.lineTo(x+58+sw*.9,234);ctx.stroke();ctx.fillStyle='#3a2a1a';ctx.beginPath();ctx.ellipse(x+35+sw*.3,222,10,8,0,0,TAU);ctx.fill()}
+  // the big woodcut on the wall (right): a Tarasque-type "beast" — spines, scaly tail, claws; brown ink on cream
+  {const bx=820,by=268,bw=340,bh=200;ctx.fillStyle='#e8dcbc';ctx.fillRect(bx,by,bw,bh);ctx.strokeStyle='#3a2410';ctx.lineWidth=3;ctx.strokeRect(bx+8,by+8,bw-16,bh-16);
+   ctx.fillStyle='#3a2410';ctx.font=`bold 15px ${SERIF}`;ctx.textAlign='center';ctx.fillText('FIGURE DE LA BÊTE FÉROCE',bx+bw/2,by+32);ctx.font=`italic 11px ${SERIF}`;ctx.fillText('qui désole le Gévaudan · 1765',bx+bw/2,by+bh-16);
+   ctx.save();ctx.translate(bx+170,by+120);ctx.fillStyle='#4a2c14';ctx.strokeStyle='#4a2c14';ctx.lineWidth=2;
+   // body with a spiny back
+   ctx.beginPath();ctx.ellipse(0,0,78,30,0,0,TAU);ctx.fill();for(let i=0;i<9;i++){const x=-60+i*15;ctx.beginPath();ctx.moveTo(x,-26);ctx.lineTo(x+7,-48);ctx.lineTo(x+14,-26);ctx.closePath();ctx.fill()}
+   // scaly tail
+   ctx.beginPath();ctx.moveTo(-70,-6);ctx.quadraticCurveTo(-130,-20,-140,-60);ctx.lineWidth=8;ctx.stroke();ctx.lineWidth=2;for(let i=0;i<5;i++){ctx.beginPath();ctx.arc(-84-i*11,-14-i*8,6,0,TAU);ctx.stroke()}
+   // legs with claws
+   for(const lx of [-40,-10,30,60]){ctx.fillRect(lx,20,9,34);for(let c=0;c<3;c++){ctx.beginPath();ctx.moveTo(lx+2+c*3,54);ctx.lineTo(lx-2+c*5,66);ctx.stroke()}}
+   // head: a wedge with open jaws (no realistic face), eye as a glint
+   ctx.beginPath();ctx.moveTo(60,-22);ctx.lineTo(118,-36);ctx.lineTo(112,-8);ctx.lineTo(70,2);ctx.closePath();ctx.fill();ctx.fillStyle='#e8dcbc';ctx.beginPath();ctx.moveTo(90,-20);ctx.lineTo(112,-26);ctx.lineTo(108,-12);ctx.closePath();ctx.fill();
+   const eg=.5+.5*cyc(p,3);ctx.fillStyle=`rgba(255,200,100,${.4+.5*eg})`;ctx.beginPath();ctx.arc(84,-28,3,0,TAU);ctx.fill();ctx.restore()}
+  // the wooden hand press (centre-left): frame, platen, lever pulling once per loop; a sheet slides out and drops onto the stack
+  {const q=p;const pull=q<.35?ease(clamp(q/.35)*.5)*2:0; // 0..1..0 within the first 35% of the loop
+   ctx.fillStyle='#3e2e1e';ctx.fillRect(500,250,22,220);ctx.fillRect(700,250,22,220);ctx.fillRect(500,250,222,20);ctx.fillRect(540,300,142,14);
+   // screw + platen
+   ctx.fillStyle='#2a1e12';ctx.fillRect(604,270,14,40+30*pull);ctx.fillStyle='#5a4630';ctx.fillRect(548,316+30*pull,126,16);
+   // the bed with the forme (type block)
+   ctx.fillStyle='#4a3a28';ctx.fillRect(530,380,180,20);ctx.fillStyle='#1e1810';ctx.fillRect(556,364,120,16);
+   // lever
+   ctx.save();ctx.translate(716,290);ctx.rotate(-.9+1.1*pull);ctx.fillStyle='#6a5236';ctx.fillRect(0,-5,120,10);ctx.fillStyle='#2a1e12';ctx.beginPath();ctx.arc(120,0,8,0,TAU);ctx.fill();ctx.restore();
+   // the printed sheet: after the pull (q .38..1) it slides from the bed to the stack at right-front, then rests
+   {const s=clamp((q-.38)/.3);const x=560+s*170,y=360+s*90;const a=q>.38?1:0;ctx.globalAlpha=a;ctx.fillStyle='#ece0c0';ctx.fillRect(x,y,120,70);ctx.strokeStyle='rgba(60,30,10,.5)';ctx.lineWidth=1.5;for(let j=0;j<3;j++){ctx.beginPath();ctx.moveTo(x+12,y+18+j*14);ctx.lineTo(x+108,y+18+j*14);ctx.stroke()}ctx.globalAlpha=1}
+   // stack of broadsheets (front, right of press)
+   for(let i=0;i<5;i++){ctx.fillStyle=i%2?'#e2d6b6':'#d8ccaa';ctx.fillRect(730-i,452-i*3,120,6)}ctx.fillStyle='#ece0c0';ctx.fillRect(730,436,120,14)}
+  // ink pots low-left (x<470 but y≥420, below the telop)
+  ctx.fillStyle='#1a1410';rr(ctx,420,430,30,34,4);ctx.fill();ctx.fillStyle='#2a2018';rr(ctx,456,444,22,20,3);ctx.fill();ctx.fillStyle='#8a6a40';ctx.fillRect(400,464,100,8);
+  // ink balls (two leather dabbers) leaning
+  ctx.fillStyle='#3a2a1a';ctx.beginPath();ctx.arc(470,410,16,0,TAU);ctx.fill();ctx.fillRect(468,410,5,50);
+  finish(f,p,.6)};
+
+// ---------- ch2b: the map of France on a desk — news rings spread from Gévaudan to Avignon, Lyon, Paris and London; the royal seal pulses; candle ----------
+const LL=(lon,lat)=>[446+(lon+5)*52,140+(52-lat)*38];
+const FR=[[-4.8,48.4],[-1.6,48.7],[1.6,50.9],[2.5,51.1],[4.2,49.9],[6.1,49.5],[8.2,48.9],[7.6,47.6],[6.0,46.2],[7.0,45.4],[7.6,43.8],[6.0,43.0],[3.0,43.3],[3.2,42.4],[-1.8,43.3],[-1.2,46.0],[-2.2,47.3],[-4.5,47.8]];
+const CITIES=[['Avignon',4.8,43.95],['Montpellier',3.9,43.6],['Lyon',4.84,45.76],['Clermont',3.08,45.78],['Toulouse',1.44,43.6],['Bordeaux',-0.58,44.84],['Paris',2.35,48.86],['Versailles',2.12,48.8],['Nantes',-1.55,47.2],['Strasbourg',7.75,48.58],['Londres',-0.13,51.5],['Marseille',5.37,43.3]];
+S.ch2b=(p,f)=>{let g=ctx.createLinearGradient(0,0,0,H);g.addColorStop(0,'#1e1812');g.addColorStop(1,'#0f0c0a');ctx.fillStyle=g;ctx.fillRect(0,0,W,H);
+  // the parchment map
+  ctx.fillStyle='#d9c79a';ctx.fillRect(430,128,760,440);ctx.fillStyle='#c9b58a';ctx.fillRect(430,128,760,10);ctx.fillRect(430,558,760,10);
+  g=ctx.createRadialGradient(810,350,80,810,350,520);g.addColorStop(0,'rgba(255,245,210,.25)');g.addColorStop(1,'rgba(120,80,30,.25)');ctx.fillStyle=g;ctx.fillRect(430,128,760,440);
+  // graticule (coarse)
+  ctx.strokeStyle='rgba(90,60,30,.18)';ctx.lineWidth=1;for(let lon=-4;lon<=8;lon+=2){const [x]=LL(lon,46);ctx.beginPath();ctx.moveTo(x,138);ctx.lineTo(x,558);ctx.stroke()}for(let lat=43;lat<=51;lat+=2){const [,y]=LL(0,lat);ctx.beginPath();ctx.moveTo(438,y);ctx.lineTo(1182,y);ctx.stroke()}
+  // sea tint + Channel + Britain's south coast (coarse)
+  ctx.fillStyle='rgba(120,150,150,.18)';ctx.fillRect(438,138,744,420);
+  ctx.beginPath();FR.forEach(([lo,la],i)=>{const [x,y]=LL(lo,la);i?ctx.lineTo(x,y):ctx.moveTo(x,y)});ctx.closePath();ctx.fillStyle='#e4d4a6';ctx.fill();ctx.strokeStyle='#5a3a1a';ctx.lineWidth=2;ctx.stroke();
+  ctx.beginPath();[[-5.5,50.1],[-2,50.6],[1.4,51.1],[1.8,52.5],[-1,53],[-3,52],[-5.5,51.6]].forEach(([lo,la],i)=>{const [x,y]=LL(lo,la);i?ctx.lineTo(x,y):ctx.moveTo(x,y)});ctx.closePath();ctx.fillStyle='#e0d0a4';ctx.fill();ctx.stroke();
+  ctx.fillStyle='#4a2c10';ctx.font=`italic 20px ${SERIF}`;ctx.textAlign='left';ctx.fillText('FRANCE',LL(0.2,46.6)[0],LL(0.2,46.6)[1]);ctx.font=`italic 13px ${SERIF}`;ctx.fillText('La Manche',LL(-2.2,49.8)[0],LL(-2.2,49.8)[1]);ctx.fillText('Méditerranée',LL(4.4,42.2)[0],LL(4.4,42.2)[1]);
+  // Gévaudan: a hatched red patch
+  const [gx,gy]=LL(3.5,44.6);ctx.fillStyle='rgba(180,40,30,.45)';ctx.beginPath();ctx.ellipse(gx,gy,22,16,0,0,TAU);ctx.fill();ctx.fillStyle='#7a1a10';ctx.font=`bold 12px ${SERIF}`;ctx.fillText('Gévaudan',gx+26,gy+4);
+  // the news ring expanding once per loop; cities light as the ring passes; fade in the last sixth
+  const R=p*720;const fade=p>5/6?(1-p)*6:1;
+  ctx.save();ctx.globalAlpha=fade;ctx.strokeStyle='rgba(180,40,30,.55)';ctx.lineWidth=2;ctx.beginPath();ctx.arc(gx,gy,R,0,TAU);ctx.stroke();ctx.strokeStyle='rgba(180,40,30,.25)';ctx.beginPath();ctx.arc(gx,gy,Math.max(0,R-40),0,TAU);ctx.stroke();
+  for(const [nm,lo,la] of CITIES){const [x,y]=LL(lo,la);const d=Math.hypot(x-gx,y-gy);const lit=d<R?clamp(1-(R-d)/320,.35,1):0;ctx.fillStyle='#3a2410';ctx.beginPath();ctx.arc(x,y,3,0,TAU);ctx.fill();
+   if(lit>0){glow(ctx,x,y,34,'255,120,60',.7*lit);ctx.fillStyle='#b8321e';ctx.beginPath();ctx.arc(x,y,4,0,TAU);ctx.fill();ctx.strokeStyle='rgba(180,40,30,.5)';ctx.lineWidth=1.2;ctx.beginPath();ctx.moveTo(gx,gy);ctx.lineTo(x,y);ctx.stroke()}
+   ctx.fillStyle='#3a2410';ctx.font=`${nm==='Paris'||nm==='Londres'?'bold ':''}12px ${SERIF}`;ctx.fillText(nm,x+6,y-4)}
+  ctx.restore();
+  // the royal seal at Versailles pulsing (red wax)
+  {const [vx,vy]=LL(2.12,48.8);const ps=1+.08*cyc(p,4);glow(ctx,vx-30,vy+30,70,'255,80,60',.25+.15*cyc(p,4));ctx.save();ctx.translate(vx-30,vy+30);ctx.scale(ps,ps);ctx.fillStyle='#a8281c';ctx.beginPath();ctx.arc(0,0,16,0,TAU);ctx.fill();ctx.fillStyle='#d44a36';ctx.beginPath();ctx.arc(0,0,11,0,TAU);ctx.fill();ctx.fillStyle='#7a1a10';ctx.font=`bold 11px ${SERIF}`;ctx.textAlign='center';ctx.fillText('L',0,4);ctx.restore()}
+  // candle at the right edge of the desk
+  ctx.fillStyle='#e8e0c8';ctx.fillRect(1206,300,16,70);ctx.fillStyle='#8a7a40';ctx.beginPath();ctx.ellipse(1214,372,22,6,0,0,TAU);ctx.fill();flame(1214,300,22,p);
+  // a brass divider at bottom-right of the map
+  ctx.strokeStyle='#b89040';ctx.lineWidth=3;ctx.beginPath();ctx.moveTo(1060,470);ctx.lineTo(1120,520);ctx.moveTo(1060,470);ctx.lineTo(1030,530);ctx.stroke();
+  finish(f,p,.55)};
+
+// ---------- ch3: a Provençal night procession — the Tarasque effigy on a cart, lanterns swinging; it rolls into the street and back once per loop ----------
+S.ch3=(p,f)=>{const pan=-14+28*ease(p);ctx.save();ctx.translate(pan,0);
+  let g=ctx.createLinearGradient(0,0,0,H);g.addColorStop(0,'#141224');g.addColorStop(1,'#2a2030');ctx.fillStyle=g;ctx.fillRect(-100,-100,W+200,H+200);
+  // house facades (left and right), warm windows breathing together
+  const wb=.8+.2*cyc(p,1);
+  for(const [x,w,h] of [[-60,330,330],[990,330,330]]){ctx.fillStyle='#2e2630';ctx.fillRect(x,120,w,h+20);ctx.fillStyle='#3a3038';ctx.fillRect(x,120,w,16);for(let r=0;r<3;r++)for(let c=0;c<3;c++){const wx=x+30+c*100,wy=160+r*90;if(r===0&&x<0)continue;ctx.fillStyle=`rgba(255,180,100,${.65*wb})`;ctx.fillRect(wx,wy,44,60);glow(ctx,wx+22,wy+30,70,'255,170,90',.18*wb)}}
+  // stone archway at right-centre
+  ctx.fillStyle='#3a3230';ctx.fillRect(900,150,110,320);ctx.fillRect(1180,150,100,320);ctx.beginPath();ctx.moveTo(1010,470);ctx.lineTo(1010,250);ctx.arc(1095,250,85,Math.PI,0);ctx.lineTo(1180,470);ctx.closePath();ctx.fillStyle='#0c0a10';ctx.fill();ctx.strokeStyle='#4a4240';ctx.lineWidth=6;ctx.beginPath();ctx.arc(1095,250,85,Math.PI,0);ctx.stroke();
+  // banners across the street
+  ctx.strokeStyle='#4a3a30';ctx.lineWidth=2;ctx.beginPath();ctx.moveTo(270,180);ctx.quadraticCurveTo(640,210,990,180);ctx.stroke();for(let i=0;i<9;i++){const x=320+i*80,sw=cyc(p,2,i*.11)*5;ctx.fillStyle=i%2?'#a83a30':'#d8c070';ctx.beginPath();ctx.moveTo(x,190+(i%2)*4);ctx.lineTo(x+26,190+(i%2)*4);ctx.lineTo(x+13+sw,224);ctx.closePath();ctx.fill()}
+  // cobbles (coarse)
+  ctx.fillStyle='#2a2628';ctx.fillRect(-100,470,W+200,300);ctx.strokeStyle='rgba(120,110,120,.18)';ctx.lineWidth=2;for(let y=486;y<720;y+=26){ctx.beginPath();ctx.moveTo(-100,y);ctx.lineTo(W+100,y);ctx.stroke()}
+  // the cart with the Tarasque, rolling in from the right and back (ease)
+  {const cx=980-420*ease(p);ctx.save();ctx.translate(cx,0);
+   // lantern light on the cobbles
+   ctx.save();ctx.globalCompositeOperation='lighter';ctx.fillStyle='rgba(255,170,90,.16)';ctx.beginPath();ctx.ellipse(0,470,230,34,0,0,TAU);ctx.fill();ctx.restore();
+   // cart bed + wheels (turn with position)
+   ctx.fillStyle='#4a3626';ctx.fillRect(-150,420,300,22);ctx.fillStyle='#3a2a1a';for(const wx of [-100,100]){ctx.beginPath();ctx.arc(wx,454,26,0,TAU);ctx.fill();ctx.strokeStyle='#8a7050';ctx.lineWidth=3;const rot=cx/26;for(let s=0;s<4;s++){ctx.beginPath();ctx.moveTo(wx,454);ctx.lineTo(wx+22*Math.cos(rot+s*Math.PI/2),454+22*Math.sin(rot+s*Math.PI/2));ctx.stroke()}}
+   // the effigy: a tortoise-dragon shell with spines, a long tail swaying, a short head with no detailed face
+   ctx.fillStyle='#2e5a3a';ctx.beginPath();ctx.ellipse(0,360,150,64,0,0,TAU);ctx.fill();ctx.fillStyle='#1e3e28';ctx.beginPath();ctx.ellipse(0,350,120,42,0,0,TAU);ctx.fill();
+   ctx.fillStyle='#d8c070';for(let i=0;i<7;i++){const x=-110+i*36;ctx.beginPath();ctx.moveTo(x,312);ctx.lineTo(x+12,278-(i%2)*8);ctx.lineTo(x+26,312);ctx.closePath();ctx.fill()}
+   const ts=cyc(p,2)*18;ctx.strokeStyle='#2e5a3a';ctx.lineWidth=16;ctx.lineCap='round';ctx.beginPath();ctx.moveTo(-140,370);ctx.quadraticCurveTo(-200,380+ts,-240,330+ts);ctx.stroke();ctx.fillStyle='#d8c070';ctx.beginPath();ctx.moveTo(-240,314+ts);ctx.lineTo(-262,300+ts);ctx.lineTo(-246,338+ts);ctx.closePath();ctx.fill();
+   ctx.fillStyle='#2e5a3a';ctx.beginPath();ctx.ellipse(170,350,46,30,0,0,TAU);ctx.fill();ctx.fillStyle='#a83a30';ctx.beginPath();ctx.moveTo(196,356);ctx.lineTo(236,372);ctx.lineTo(196,378);ctx.closePath();ctx.fill();ctx.fillStyle='#d8c070';ctx.beginPath();ctx.moveTo(150,326);ctx.lineTo(160,300);ctx.lineTo(174,326);ctx.closePath();ctx.fill();
+   // legs (stubby)
+   ctx.fillStyle='#1e3e28';for(const lx of [-90,-30,40,100]){ctx.fillRect(lx,400,22,22)}
+   // lantern poles (3) on the cart, lanterns swinging with phase
+   for(let i=0;i<3;i++){const x=-120+i*120,sw=cyc(p,2,i*.2)*12;ctx.strokeStyle='#5a4630';ctx.lineWidth=4;ctx.beginPath();ctx.moveTo(x,420);ctx.lineTo(x,250);ctx.lineTo(x+30,236);ctx.stroke();ctx.beginPath();ctx.moveTo(x+30,236);ctx.lineTo(x+30+sw,262);ctx.stroke();lantern(x+30+sw,262,26,40,p,'255,170,90',.5)}
+   ctx.restore()}
+  // a tall street lantern at the left house corner (static, breathing)
+  ctx.strokeStyle='#3a3028';ctx.lineWidth=6;ctx.beginPath();ctx.moveTo(300,470);ctx.lineTo(300,300);ctx.lineTo(330,290);ctx.stroke();lantern(330,292,22,34,p,'255,170,90',.42*wb);
+  ctx.restore();finish(f,p,.55)};
+
+// ---------- ch3b: the historian's table — a timeline chart of wolf attacks in France 1500–1900; the lamp beam sweeps and lights bars as it passes; the 1760s bar pulses red ----------
+S.ch3b=(p,f)=>{let g=ctx.createLinearGradient(0,0,0,H);g.addColorStop(0,'#1a1816');g.addColorStop(1,'#2a2622');ctx.fillStyle=g;ctx.fillRect(0,0,W,H);
+  // table top
+  ctx.fillStyle='#3a3026';ctx.fillRect(0,480,W,300);ctx.fillStyle='#4a3e30';ctx.fillRect(0,480,W,10);
+  // the desk lamp at left (base low, arm up, beam sweeping across the chart)
+  const lx=470+330*ease(p);
+  ctx.fillStyle='#2a2622';rr(ctx,330,440,80,24,6);ctx.fill();ctx.strokeStyle='#5a5048';ctx.lineWidth=8;ctx.beginPath();ctx.moveTo(370,440);ctx.lineTo(380,300);ctx.lineTo(lx,160);ctx.stroke();ctx.fillStyle='#2e5a3a';ctx.beginPath();ctx.moveTo(lx-40,160);ctx.lineTo(lx+40,160);ctx.lineTo(lx+24,190);ctx.lineTo(lx-24,190);ctx.closePath();ctx.fill();
+  ctx.save();ctx.globalCompositeOperation='lighter';g=ctx.createLinearGradient(0,190,0,480);g.addColorStop(0,'rgba(255,220,160,.26)');g.addColorStop(1,'rgba(255,220,160,.04)');ctx.fillStyle=g;ctx.beginPath();ctx.moveTo(lx-24,190);ctx.lineTo(lx+24,190);ctx.lineTo(lx+200,480);ctx.lineTo(lx-200,480);ctx.closePath();ctx.fill();ctx.restore();
+  // the chart paper
+  const cx0=470,cy0=150,cw=700,chh=320;ctx.fillStyle='#e6dcc2';ctx.fillRect(cx0,cy0,cw,chh);
+  ctx.fillStyle='#3a2a1a';ctx.font=`bold 16px ${SERIF}`;ctx.textAlign='left';ctx.fillText('Attaques de loups sur l’homme en France, 1500–1900',cx0+22,cy0+30);ctx.font=`italic 12px ${SERIF}`;ctx.fillText('d’après les registres paroissiaux (morts par décennie)',cx0+22,cy0+50);
+  // axes
+  const ax=cx0+40,ay=cy0+280,aw=620;ctx.strokeStyle='#5a4a3a';ctx.lineWidth=2;ctx.beginPath();ctx.moveTo(ax,cy0+70);ctx.lineTo(ax,ay);ctx.lineTo(ax+aw,ay);ctx.stroke();
+  ctx.fillStyle='#5a4a3a';ctx.font=`11px ${SERIF}`;for(let y=1500;y<=1900;y+=100){const x=ax+(y-1500)/400*aw;ctx.fillText(String(y),x-12,ay+16);ctx.beginPath();ctx.moveTo(x,ay);ctx.lineTo(x,ay+5);ctx.stroke()}
+  // bars: 40 decades, coarse (12px wide); heights from rng; lit by distance to the beam
+  {const r=rng(88);for(let i=0;i<40;i++){const x=ax+8+i*15.3;const h=40+r()*120+(i>=10&&i<28?40:0);const d=Math.abs(x-lx);const lit=clamp(1-d/260);const is1760=(i===26);
+    ctx.fillStyle=is1760?'#a8281c':`rgba(70,50,30,${.45+.45*lit})`;ctx.fillRect(x,ay-h,12,h);
+    if(lit>0.05&&!is1760){ctx.save();ctx.globalCompositeOperation='lighter';ctx.fillStyle=`rgba(255,220,160,${.35*lit})`;ctx.fillRect(x,ay-h,12,h);ctx.restore()}
+    if(is1760){const ps=.6+.4*cyc(p,4);glow(ctx,x+6,ay-h,60,'255,80,50',.45*ps);ctx.fillStyle='#7a1a10';ctx.font=`bold 12px ${SERIF}`;ctx.fillText('1764–67',x-14,ay-h-10)}}}
+  // brass pointer sliding with the beam, resting on the paper
+  ctx.strokeStyle='#b89040';ctx.lineWidth=4;ctx.lineCap='round';ctx.beginPath();ctx.moveTo(lx+60,470);ctx.lineTo(lx+10,ay+2);ctx.stroke();ctx.fillStyle='#d8b060';ctx.beginPath();ctx.arc(lx+60,470,6,0,TAU);ctx.fill();
+  // registers stacked at right-bottom, one page lifting (ease, 2/loop)
+  for(let i=0;i<4;i++){ctx.fillStyle=['#5a3a2a','#3a4a5a','#6a5a3a','#4a3a3a'][i];ctx.fillRect(1000,470-i*26,170,26);ctx.fillStyle='#d8c8a0';ctx.fillRect(1004,472-i*26,162,4)}
+  {const lift=ease(p,2);ctx.fillStyle='#e6dcc2';ctx.beginPath();ctx.moveTo(1000,366);ctx.lineTo(1170,366);ctx.lineTo(1170-20*lift,348-30*lift);ctx.lineTo(1000-10*lift,352-24*lift);ctx.closePath();ctx.fill()}
+  // a parish register open at left-bottom (x<470 but y≥430)
+  ctx.fillStyle='#e2d6b6';ctx.fillRect(330,500,130,60);script(340,512,110,3,1,9,'rgba(80,50,20,.5)',16);
+  finish(f,p,.55)};
+
+// ---------- ch4: a gallery of Versailles, October 1765 — the stuffed Wolf of Chazes on a pedestal under a chandelier; a measuring rod rises along it once per loop ----------
+S.ch4=(p,f)=>{const pan=-12+24*ease(p);ctx.save();ctx.translate(pan,0);
+  let g=ctx.createLinearGradient(0,0,0,H);g.addColorStop(0,'#3a2e22');g.addColorStop(1,'#2a2018');ctx.fillStyle=g;ctx.fillRect(-100,-100,W+200,H+200);
+  // back wall with three tall windows (autumn light), pilasters
+  ctx.fillStyle='#4a3a2a';ctx.fillRect(-100,120,W+200,360);
+  for(let i=0;i<3;i++){const x=330+i*300;ctx.fillStyle='#2e2418';ctx.fillRect(x-70,120,140,360);ctx.fillStyle='#d8b878';ctx.fillRect(x-60,150,120,300);ctx.fillStyle='#e8cc90';ctx.beginPath();ctx.arc(x,150,60,Math.PI,0);ctx.fill();ctx.strokeStyle='#5a4a3a';ctx.lineWidth=4;ctx.beginPath();ctx.moveTo(x,90);ctx.lineTo(x,450);ctx.stroke();for(let r=0;r<5;r++){ctx.beginPath();ctx.moveTo(x-60,200+r*60);ctx.lineTo(x+60,200+r*60);ctx.stroke()}
+   // a soft light shaft onto the floor, drifting with the slow cycle
+   ctx.save();ctx.globalCompositeOperation='lighter';const sx=x+30*cyc(p,1);g=ctx.createLinearGradient(0,450,0,700);g.addColorStop(0,'rgba(255,220,160,.16)');g.addColorStop(1,'rgba(255,220,160,0)');ctx.fillStyle=g;ctx.beginPath();ctx.moveTo(x-60,450);ctx.lineTo(x+60,450);ctx.lineTo(sx+140,700);ctx.lineTo(sx-140,700);ctx.closePath();ctx.fill();ctx.restore()}
+  // parquet floor (coarse diagonal blocks)
+  ctx.fillStyle='#5a4428';ctx.fillRect(-100,480,W+200,300);ctx.strokeStyle='rgba(0,0,0,.25)';ctx.lineWidth=2;for(let i=-4;i<14;i++){ctx.beginPath();ctx.moveTo(i*120-100,480);ctx.lineTo(i*120+100,720);ctx.stroke();ctx.beginPath();ctx.moveTo(i*120+100,480);ctx.lineTo(i*120-100,720);ctx.stroke()}
+  // chandelier (centre, y≥140): candles breathe on a shared cycle
+  const cb=.8+.2*cyc(p,1);ctx.strokeStyle='#8a7040';ctx.lineWidth=3;ctx.beginPath();ctx.moveTo(640,0);ctx.lineTo(640,150);ctx.stroke();ctx.fillStyle='#8a7040';ctx.beginPath();ctx.ellipse(640,190,110,22,0,0,TAU);ctx.fill();ctx.beginPath();ctx.ellipse(640,165,60,14,0,0,TAU);ctx.fill();
+  for(let i=0;i<8;i++){const a=i/8*TAU;const x=640+104*Math.cos(a),y=190+20*Math.sin(a)-18;ctx.fillStyle='#f0e6c8';ctx.fillRect(x-3,y-14,6,16);glow(ctx,x,y-18,40,'255,220,150',.6*cb);ctx.fillStyle='#fff0c0';ctx.beginPath();ctx.ellipse(x,y-18,3,6,0,0,TAU);ctx.fill()}
+  glow(ctx,640,200,380,'255,210,140',.22*cb);
+  // the pedestal + velvet rope
+  ctx.fillStyle='#6a5a4a';ctx.fillRect(540,440,260,34);ctx.fillStyle='#8a7a66';ctx.fillRect(530,436,280,8);ctx.fillStyle='#2a2018';ctx.fillRect(560,416,220,22);ctx.fillStyle='#e8d8a0';ctx.font=`bold 14px ${SERIF}`;ctx.textAlign='center';ctx.fillText('LE LOUP DE CHAZES · 20 SEPT. 1765',670,432);
+  // the stuffed wolf: grey, standing, head up (silhouette-style with a lighter belly)
+  beast(670,344,48,0,'#5a5a58',1,0,'rgba(30,30,30,.5)');beast(672,342,48,0,'#6e6e6a',1,0,null);ctx.fillStyle='rgba(200,200,190,.35)';ctx.beginPath();ctx.ellipse(680,364,46,12,0,0,TAU);ctx.fill();
+  // measuring rod rising along the wolf once per loop (1.7 m)
+  {const t=ease(p);const top=468-176*t;ctx.fillStyle='#d8b060';ctx.fillRect(828,top,6,468-top);ctx.strokeStyle='#3a2a10';ctx.lineWidth=1.5;for(let y=468;y>top;y-=22){ctx.beginPath();ctx.moveTo(828,y);ctx.lineTo(842,y);ctx.stroke()}ctx.fillStyle='#e8d8a0';ctx.font=`bold 13px ${SERIF}`;ctx.textAlign='left';ctx.fillText('1,7 m',848,top+6);ctx.fillText('80 cm',848,300);ctx.fillText('60 kg',848,322)}
+  // the velvet rope on brass posts, front
+  for(const x of [500,840]){ctx.fillStyle='#b89040';ctx.fillRect(x-4,470,8,40);ctx.beginPath();ctx.arc(x,468,7,0,TAU);ctx.fill()}ctx.strokeStyle='#8a2030';ctx.lineWidth=6;ctx.beginPath();ctx.moveTo(500,474);ctx.quadraticCurveTo(670,520,840,474);ctx.stroke();
+  // a gilt frame on the far left wall (no picture detail) and a console at right
+  ctx.strokeStyle='#b89040';ctx.lineWidth=5;ctx.strokeRect(80,330,120,110);ctx.fillStyle='#3a3028';ctx.fillRect(84,334,112,102);
+  ctx.fillStyle='#6a5a3a';ctx.fillRect(1080,380,150,20);ctx.fillRect(1090,400,10,80);ctx.fillRect(1210,400,10,80);
+  ctx.restore();finish(f,p,.5)};
+
+// ---------- ch4b: dawn in the forest of Mont Mouchet, 19 June 1767 — beater torches move between pines, a musket leans on a rock, a thread of gunsmoke rises once per loop, the notary's lantern flickers ----------
+S.ch4b=(p,f)=>{const dawn=ease(p);let g=ctx.createLinearGradient(0,0,0,H);g.addColorStop(0,`rgb(${30+40*dawn},${28+36*dawn},${48+30*dawn})`);g.addColorStop(.5,`rgb(${90+90*dawn},${60+60*dawn},${60+30*dawn})`);g.addColorStop(1,'#1c1a16');ctx.fillStyle=g;ctx.fillRect(0,0,W,H);
+  glow(ctx,760,330,380,'255,180,110',.22+.22*dawn);
+  // distant ridge
+  ctx.fillStyle='#2a2a30';ctx.beginPath();ctx.moveTo(0,360);ctx.quadraticCurveTo(300,320,640,350);ctx.quadraticCurveTo(900,330,1280,360);ctx.lineTo(1280,720);ctx.lineTo(0,720);ctx.closePath();ctx.fill();
+  // forest floor
+  g=ctx.createLinearGradient(0,380,0,720);g.addColorStop(0,'#2e3024');g.addColorStop(1,'#15170f');ctx.fillStyle=g;ctx.fillRect(0,380,W,340);
+  // torches of the beaters moving between the trunks (behind): 5 points, integer tiles, slow
+  ctx.save();for(let i=0;i<5;i++){const x=((i*256+p*640*(i%2?1:-1))%1280+1280)%1280;const y=372+(i%3)*10;glow(ctx,x,y,90,'255,150,70',.5);ctx.fillStyle='#ffd090';ctx.beginPath();ctx.ellipse(x,y,5,9,0,0,TAU);ctx.fill();ctx.fillStyle='#2a1e14';ctx.fillRect(x-2,y+6,4,26)}ctx.restore();
+  // pine trunks (10) across, with branch clumps high up; left ones keep the telop corner mostly clear (thin)
+  const TR=[[60,22],[150,14],[300,18],[520,30],[600,16],[760,34],[940,26],[1060,16],[1180,30],[1250,18]];
+  for(const [x,w] of TR){ctx.fillStyle='#1a1510';ctx.fillRect(x-w/2,0,w,480);ctx.fillStyle='rgba(255,180,110,.18)';ctx.fillRect(x+w/2-4,120,4,360);for(let b=0;b<4;b++){const y=110+b*90+(x%50);const ww=w*2.4;ctx.fillStyle='#15200f';ctx.beginPath();ctx.moveTo(x-ww,y+14);ctx.lineTo(x+ww,y+14);ctx.lineTo(x,y-ww*.9);ctx.closePath();ctx.fill()}}
+  // the rock and the musket (centre-right), gunsmoke rising once per loop from the muzzle
+  ctx.fillStyle='#4a4a44';ctx.beginPath();ctx.ellipse(840,470,110,48,0,0,TAU);ctx.fill();ctx.fillStyle='#5a5a52';ctx.beginPath();ctx.ellipse(820,452,70,28,0,0,TAU);ctx.fill();
+  ctx.save();ctx.translate(790,470);ctx.rotate(-1.05);ctx.fillStyle='#4a3420';ctx.fillRect(-8,0,16,80);ctx.fillStyle='#2a1c10';ctx.fillRect(-5,-200,10,200);ctx.fillStyle='#8a8a84';ctx.fillRect(-3,-210,6,30);ctx.fillStyle='#b89040';ctx.fillRect(-6,-40,12,8);ctx.restore();
+  {const q=p;const mx=790+Math.sin(1.05)*210*-1+0,my=470-Math.cos(1.05)*210; // muzzle approx
+   ctx.save();ctx.globalCompositeOperation='lighter';for(let i=0;i<4;i++){const t=clamp((q-i*.08)/.7);if(t<=0||t>=1)continue;const yy=my-t*150,xx=mx+18*Math.sin(TAU*(t*1.2+i*.25))+i*6;ctx.fillStyle=`rgba(230,225,215,${.28*(1-t)})`;ctx.beginPath();ctx.ellipse(xx,yy,8+t*26,6+t*14,0,0,TAU);ctx.fill()}ctx.restore()}
+  // the notary's lantern on a stump, flickering; the report beside it
+  ctx.fillStyle='#3a2a1a';ctx.fillRect(1000,420,70,60);ctx.fillStyle='#5a4630';ctx.beginPath();ctx.ellipse(1035,420,36,10,0,0,TAU);ctx.fill();
+  const lf=.85+.15*(cyc(p,8)*.5+cyc(p,13)*.5);glow(ctx,1035,392,170,'255,190,110',.42*lf);ctx.fillStyle='#2a2018';ctx.fillRect(1020,372,30,42);ctx.fillStyle=`rgba(255,220,150,${.95*lf})`;ctx.fillRect(1024,378,22,30);ctx.fillStyle='#2a2018';ctx.fillRect(1016,368,38,6);
+  ctx.fillStyle='#e6dcc2';quad([1070,426],[1150,420],[1156,470],[1076,476],'#e6dcc2');script(1082,434,56,3,1,21,'rgba(60,40,20,.6)',12);
+  // dew-free ground glow from the lantern
+  ctx.save();ctx.globalCompositeOperation='lighter';ctx.fillStyle=`rgba(255,180,100,${.14*lf})`;ctx.beginPath();ctx.ellipse(1035,486,120,22,0,0,TAU);ctx.fill();ctx.restore();
+  finish(f,p,.55)};
+
+// ---------- ch5: the museum lightbox — silhouettes of wolf, striped hyena, young lion and hybrid, each glowing in turn with its caption ----------
+S.ch5=(p,f)=>{const z=1+0.05*ease(p);ctx.save();ctx.translate(830,330);ctx.scale(z,z);ctx.translate(-830,-330);
+  ctx.fillStyle='#121216';ctx.fillRect(-100,-100,W+200,H+200);
+  // the lightbox panel
+  const lb=.9+.1*cyc(p,1);const bx=480,by=150,bw=700,bh=320;glow(ctx,bx+bw/2,by+bh/2,520,'200,220,255',.16*lb);ctx.fillStyle=`rgba(226,232,240,${.92*lb})`;ctx.fillRect(bx,by,bw,bh);ctx.fillStyle='#2a2a30';ctx.fillRect(bx-10,by-10,bw+20,10);ctx.fillRect(bx-10,by+bh,bw+20,10);
+  ctx.fillStyle='#2a2a30';ctx.font=`bold 15px ${SANS}`;ctx.textAlign='left';ctx.fillText('LA BÊTE — HYPOTHÈSES',bx+20,by+30);ctx.font=`11px ${SANS}`;ctx.fillText('silhouettes à l’échelle',bx+20,by+48);
+  // four animals in a row: each lit in turn (t windows), captions
+  const NM=['LOUP','HYÈNE RAYÉE','LION (jeune mâle)','HYBRIDE LOUP × CHIEN'];
+  for(let i=0;i<4;i++){const cx=bx+100+i*170,cy=by+230;const t=clamp(p*4.4-i*1.1);const lit=t>0&&t<1?Math.sin(Math.PI*t):0;
+    ctx.save();ctx.translate(cx,cy);
+    if(lit>0){glow(ctx,0,-40,120,'255,190,90',.5*lit)}
+    ctx.fillStyle=lit>0?`rgba(${60+120*lit},${40+60*lit},${30},1)`:'#3a3a40';ctx.strokeStyle='#f4f6f8';ctx.lineWidth=2;
+    ctx.beginPath();
+    if(i===0){ // wolf
+      ctx.ellipse(0,-30,54,20,0,0,TAU);ctx.fill();ctx.beginPath();ctx.ellipse(50,-50,20,12,-.3,0,TAU);ctx.fill();ctx.beginPath();ctx.moveTo(60,-56);ctx.lineTo(82,-52);ctx.lineTo(62,-44);ctx.closePath();ctx.fill();for(const lx of [-40,-20,22,40])ctx.fillRect(lx,-14,8,40);ctx.beginPath();ctx.moveTo(-52,-30);ctx.quadraticCurveTo(-84,-28,-90,-4);ctx.lineWidth=7;ctx.strokeStyle=ctx.fillStyle;ctx.stroke();for(const lx of [40,50])ctx.beginPath(),ctx.moveTo(lx,-60),ctx.lineTo(lx-4,-74),ctx.lineTo(lx+6,-62),ctx.fill()}
+    else if(i===1){ // striped hyena: sloping back, mane, stripes
+      ctx.beginPath();ctx.moveTo(-60,-10);ctx.quadraticCurveTo(-40,-56,20,-60);ctx.quadraticCurveTo(60,-60,70,-40);ctx.lineTo(60,-10);ctx.closePath();ctx.fill();ctx.beginPath();ctx.ellipse(66,-56,20,13,-.4,0,TAU);ctx.fill();for(const lx of [-50,-34,30,46]){ctx.fillRect(lx,-14,8,lx<0?30:40)}
+      for(let s=0;s<6;s++){ctx.fillStyle=lit>0?'rgba(20,10,5,.7)':'#222228';ctx.fillRect(-42+s*16,-42+s*2,5,22)}ctx.fillStyle=lit>0?`rgba(${60+120*lit},${40+60*lit},30,1)`:'#3a3a40';for(let m=0;m<7;m++){ctx.beginPath();ctx.moveTo(-40+m*14,-56+m*1);ctx.lineTo(-36+m*14,-70+m*1);ctx.lineTo(-30+m*14,-56+m*1);ctx.fill()}}
+    else if(i===2){ // young lion: long body, round head, tuft tail
+      ctx.beginPath();ctx.ellipse(0,-30,60,22,0,0,TAU);ctx.fill();ctx.beginPath();ctx.arc(60,-50,18,0,TAU);ctx.fill();ctx.beginPath();ctx.moveTo(72,-50);ctx.lineTo(86,-46);ctx.lineTo(72,-40);ctx.closePath();ctx.fill();for(const lx of [-44,-24,24,44])ctx.fillRect(lx,-14,10,40);ctx.beginPath();ctx.moveTo(-58,-30);ctx.quadraticCurveTo(-96,-30,-100,4);ctx.lineWidth=5;ctx.strokeStyle=ctx.fillStyle;ctx.stroke();ctx.beginPath();ctx.ellipse(-100,6,8,5,0,0,TAU);ctx.fill();ctx.beginPath();ctx.moveTo(-30,-52);ctx.quadraticCurveTo(10,-62,50,-54);ctx.lineWidth=4;ctx.stroke()}
+    else { // hybrid: between wolf and dog, thicker, curled tail
+      ctx.beginPath();ctx.ellipse(0,-30,56,22,0,0,TAU);ctx.fill();ctx.beginPath();ctx.ellipse(52,-50,22,14,-.2,0,TAU);ctx.fill();ctx.beginPath();ctx.moveTo(64,-54);ctx.lineTo(84,-50);ctx.lineTo(64,-42);ctx.closePath();ctx.fill();for(const lx of [-42,-20,22,42])ctx.fillRect(lx,-14,9,40);ctx.beginPath();ctx.moveTo(-54,-32);ctx.quadraticCurveTo(-84,-40,-74,-72);ctx.lineWidth=7;ctx.strokeStyle=ctx.fillStyle;ctx.stroke();ctx.beginPath();ctx.moveTo(42,-62);ctx.lineTo(36,-80);ctx.lineTo(50,-66);ctx.fill()}
+    // ground line and caption
+    ctx.strokeStyle='#8a8a94';ctx.lineWidth=1;ctx.beginPath();ctx.moveTo(-70,28);ctx.lineTo(70,28);ctx.stroke();
+    ctx.fillStyle=lit>0?'#8a3a10':'#3a3a44';ctx.font=`${lit>0?'bold ':''}11px ${SANS}`;ctx.textAlign='center';ctx.fillText(NM[i],0,48);
+    ctx.restore()}
+  // a display case at bottom-right with a small old engraving (no detail), reflection sliding
+  ctx.fillStyle='#2a2a30';ctx.fillRect(900,480,300,120);ctx.fillStyle='#1a1a20';ctx.fillRect(910,490,280,100);ctx.fillStyle='#d8ccaa';ctx.fillRect(960,506,180,70);ctx.strokeStyle='#5a4a3a';ctx.lineWidth=1.5;ctx.strokeRect(968,514,164,54);beast(1050,548,10,0,'#4a3420',1,0,null);
+  ctx.save();ctx.globalCompositeOperation='lighter';const rx=900+300*ease(p);ctx.fillStyle='rgba(200,210,230,.12)';ctx.beginPath();ctx.moveTo(rx-30,490);ctx.lineTo(rx+10,490);ctx.lineTo(rx-30,590);ctx.lineTo(rx-70,590);ctx.closePath();ctx.fill();ctx.restore();
+  // dark wall at left with a small spotlight on a label (x<470: only the pool of light low at y≥330)
+  glow(ctx,300,420,120,'255,220,180',.18);ctx.fillStyle='#d8ccaa';ctx.fillRect(260,400,80,30);
+  ctx.restore();finish(f,p,.5)};
+
+// ---------- ch5b: a village square in Lozère at dusk today — the bronze beast on its pedestal; a plane tree; a café awning rippling; a lamp coming on; swallows ----------
+S.ch5b=(p,f)=>{const pan=-14+28*ease(p);ctx.save();ctx.translate(pan,0);
+  const dk=ease(p); // 0 amber .. 1 blue
+  let g=ctx.createLinearGradient(0,0,0,H);g.addColorStop(0,`rgb(${40-10*dk},${40+10*dk},${80+40*dk})`);g.addColorStop(.5,`rgb(${200-120*dk},${120-40*dk},${90+30*dk})`);g.addColorStop(1,'#2a2a2e');ctx.fillStyle=g;ctx.fillRect(-100,-100,W+200,H+200);
+  // swallows crossing (3), integer cycles
+  ctx.strokeStyle='#1a1a22';ctx.lineWidth=2;for(let i=0;i<3;i++){const x=((i*430+p*1280*(i%2?1:-1))%1280+1280)%1280-100;const y=170+i*40+12*cyc(p,6,i*.3);ctx.beginPath();ctx.moveTo(x-10,y);ctx.quadraticCurveTo(x-4,y-6,x,y);ctx.quadraticCurveTo(x+4,y-6,x+10,y);ctx.stroke()}
+  // houses behind the square
+  ctx.fillStyle='#4a4046';ctx.fillRect(-100,260,W+200,230);ctx.fillStyle='#5a4e52';ctx.fillRect(-100,260,W+200,10);for(let i=0;i<9;i++){const x=-60+i*150;ctx.fillStyle='#3a3238';ctx.fillRect(x,230,120,30);ctx.fillStyle=`rgba(255,200,120,${.5*dk})`;ctx.fillRect(x+20,300,30,40);ctx.fillRect(x+70,300,30,40)}
+  // café awning at right (rippling edge) and a blank poster frame
+  ctx.fillStyle='#a83a30';ctx.beginPath();ctx.moveTo(900,290);ctx.lineTo(1240,290);ctx.lineTo(1240,330);for(let x=1240;x>=900;x-=20)ctx.lineTo(x,336+5*Math.sin(TAU*(x/120+p*2)));ctx.closePath();ctx.fill();ctx.fillStyle='#e8dcc0';ctx.font=`bold 14px ${SANS}`;ctx.textAlign='center';ctx.fillText('CAFÉ DE LA BÊTE',1070,316);
+  ctx.fillStyle='#2a2428';ctx.fillRect(1120,350,80,100);ctx.fillStyle='#d8ccaa';ctx.fillRect(1126,356,68,88);
+  // the square's ground
+  g=ctx.createLinearGradient(0,490,0,720);g.addColorStop(0,'#6a6260');g.addColorStop(1,'#3a3636');ctx.fillStyle=g;ctx.fillRect(-100,490,W+200,300);
+  // the plane tree at left (trunk and canopy blobs, coarse)
+  ctx.fillStyle='#6a6050';ctx.fillRect(360,330,36,170);ctx.fillStyle='#8a8070';ctx.fillRect(366,340,8,150);for(const [dx,dy,r] of [[-60,220,90],[40,200,100],[120,240,80],[-10,290,70],[90,300,60]]){ctx.fillStyle='#3e5a34';ctx.beginPath();ctx.arc(378+dx+3*cyc(p,2,dx/300),dy,r,0,TAU);ctx.fill()}
+  // the lamp post coming on and breathing
+  const lp=.3+.7*dk*(.85+.15*cyc(p,3));ctx.fillStyle='#2a2a2e';ctx.fillRect(976,260,8,240);ctx.fillRect(960,252,40,10);glow(ctx,980,246,220,'255,210,140',.5*lp);ctx.fillStyle=`rgba(255,230,170,${.3+.7*lp})`;ctx.beginPath();ctx.ellipse(980,246,14,18,0,0,TAU);ctx.fill();
+  // the statue: a bronze beast crouching on a stone pedestal, plaque
+  ctx.fillStyle='#8a8480';ctx.fillRect(590,420,240,70);ctx.fillStyle='#a8a29c';ctx.fillRect(580,414,260,10);ctx.fillStyle='#6a6460';ctx.fillRect(600,470,220,20);ctx.fillStyle='#4a4a46';ctx.fillRect(660,436,100,30);ctx.fillStyle='#d8ccaa';ctx.font=`bold 10px ${SERIF}`;ctx.textAlign='center';ctx.fillText('LA BÊTE DU GÉVAUDAN',710,448);ctx.fillText('1764 – 1767',710,460);
+  glow(ctx,710,380,160,'255,200,140',.14*lp);beast(708,372,36,0,'#5a4628',1,0,'rgba(200,160,100,.35)');beast(708,372,36,0,'rgba(120,96,60,.35)',1,0,null);
+  // a bench and a planter at the foot
+  ctx.fillStyle='#4a4a46';ctx.fillRect(880,470,120,12);ctx.fillRect(884,482,8,20);ctx.fillRect(988,482,8,20);ctx.fillStyle='#5a4a3a';ctx.fillRect(520,460,60,36);ctx.fillStyle='#3e5a34';ctx.beginPath();ctx.ellipse(550,456,36,16,0,0,TAU);ctx.fill();
+  // warm pool on the ground under the lamp
+  ctx.save();ctx.globalCompositeOperation='lighter';ctx.fillStyle=`rgba(255,200,120,${.14*lp})`;ctx.beginPath();ctx.ellipse(980,500,170,26,0,0,TAU);ctx.fill();ctx.restore();
+  ctx.restore();finish(f,p,.5)};
+function draw(key,f){ctx.setTransform(1,0,0,1,0,0);ctx.globalAlpha=1;ctx.filter='none';ctx.globalCompositeOperation='source-over';ctx.fillStyle='#070608';ctx.fillRect(0,0,1920,1080);
+  ctx.setTransform(1.5*SC,0,0,1.5*SC,1.5*OX,1.5*OY);ctx.save();ctx.beginPath();ctx.rect(0,0,W,H);ctx.clip();S[key](f/N,f);ctx.restore();
+  for(const [x0,y0,x1,y1,rx,ry,rw,rh] of [[0,0,70,0,0,0,70,H],[W,0,W-70,0,W-70,0,70,H],[0,0,0,50,0,0,W,50],[0,H,0,H-70,0,H-70,W,70]]){const g=ctx.createLinearGradient(x0,y0,x1,y1);g.addColorStop(0,'rgba(7,6,8,1)');g.addColorStop(1,'rgba(7,6,8,0)');ctx.fillStyle=g;ctx.fillRect(rx,ry,rw,rh)}}
+function frame(key,f,q){draw(key,f);return cv.toDataURL('image/jpeg',q||0.9).slice(23)}
+window.KEYS=Object.keys(S);
+</script></body></html>
