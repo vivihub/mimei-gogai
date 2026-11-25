@@ -6,6 +6,8 @@ from playwright.sync_api import sync_playwright
 eid, html, keys = sys.argv[1], os.path.abspath(sys.argv[2]), sys.argv[3].split(',')
 out = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), 'episodes', 'scenes', eid); os.makedirs(out, exist_ok=True)
 REP = {'hook': 230}   # 代表フレーム（hook は一番怖い瞬間）。それ以外は 200
+for kv in (sys.argv[4].split(',') if len(sys.argv) > 4 else []):  # 第4引数 key:frame,... で代表フレームを指定（2026-11-25）
+    k, v = kv.split(':'); REP[k] = int(v)
 with sync_playwright() as pw:
     b = pw.chromium.launch(); pg = b.new_page(viewport={'width': 1920, 'height': 1080}); pg.goto('file://' + html)
     for k in keys:

@@ -1,0 +1,376 @@
+{
+  "id": "belmez",
+  "title": "ベルメスの顔",
+  "subtitle": "消しても浮かぶ顔。決着しない検証が、家を五十年生かした",
+  "thumb_text": "消しても浮かぶ顔／誰が描いた？",
+  "category": "怪異新聞",
+  "summary": "1971年8月、スペイン南部ハエン県の小さな村ベルメス・デ・ラ・モラレーダ。農家の台所のセメントの床に、人の顔のような染みが浮かび出た。削っても、塗り直しても、顔は戻ってくる。「ラ・パバ」と呼ばれた最初の顔、復活祭の行列、床の下の人骨、ドイツの超心理学者、公証人の封印、銀の塩と亜鉛・鉛・クロムをめぐる分析、2004年の「新しい顔」と贋作疑惑、2014年のテレビ検証、そして今も家を開ける孫娘まで。半世紀たっても決着しない「家の顔」を、部品ごとに分解します。実在の写真は使用せず、場面は当チャンネルのイメージアニメーションです。",
+  "sources": [
+    "Wikipedia (en)「Bélmez Faces」 https://en.wikipedia.org/wiki/B%C3%A9lmez_Faces",
+    "Wikipedia (es)「Caras de Bélmez」 https://es.wikipedia.org/wiki/Caras_de_B%C3%A9lmez",
+    "Sinikka Tarvainen「Maria Gomez and the faces of Belmez」Mail & Guardian（Sapa-DPA） 2004-11-17 https://mg.co.za/article/2004-11-17-maria-gomez-and-the-faces-of-belmez/",
+    "Manuel Santas Pancorbo「La casa de Jaén que sigue dividiendo a España: el misterio que desafía toda explicación」El Debate 2026-06-03 https://www.eldebate.com/espana/andalucia/20260603/casa-jaen-sigue-dividiendo-espana-misterio-desafia-toda-explicacion_424242.html",
+    "Simon Gold「Haunted or Hoax? The Creepy Story of the Belmez Faces」Discovery UK 2025-11-10 https://www.discoveryuk.com/mysteries/haunted-or-hoax-the-creepy-story-of-the-belmez-faces/",
+    "Atlas Obscura「Bélmez Faces – Bélmez de la Moraleda, Spain」 https://www.atlasobscura.com/places/belmez-faces"
+  ],
+  "scenes": {
+    "hook": "A 1971 Andalusian farmhouse kitchen at night: whitewashed walls, a low hearth with breathing embers as the only light, a cement floor of rough slabs, and in the middle of the floor a dark ochre stain shaped vaguely like an oval head with no features, its edge slowly creeping outward. A broom leaning on the wall, a clay jug, a chair. No people, no faces drawn.",
+    "ch1": "The same kitchen by day: a window of hard southern light, a fresh pale rectangle of new cement in the floor, a pickaxe and a trowel leaning by the wall, a bucket. Through the pale patch the dark oval stain re-emerges slowly as if bleeding up from below. No people, no facial features.",
+    "ch1b": "A narrow white street of Bélmez de la Moraleda at Easter 1972: whitewashed houses, terracotta roofs, a blue sky, swallows, and a long queue of faceless head-and-shoulder silhouettes waiting in front of one door marked with a small sign. The camera pans along the queue.",
+    "ch2": "A 1971 Spanish newspaper office at night: a typewriter on the right typing the headline LAS CARAS DE BÉLMEZ letter by letter, a desk lamp, a stack of newspapers, a wire photo tray, a wall clock. Upper-left wall is plain. No people.",
+    "ch2b": "A dark 1970s television studio: a studio camera and monitor on the right, the monitor showing a hand-drawn map of Spain on which rings of light spread out from Bélmez and light up cities one by one (Madrid, Barcelona, Valencia, Sevilla, Bilbao), an ON AIR lamp blinking, a boom microphone. No people.",
+    "ch3": "A ruined medieval Andalusí cemetery at dusk on a hillside: low broken walls, a horseshoe arch, rows of small weathered stone markers, cypress trees, a lantern on the ground casting warm light, mist drifting low, the first stars. No people, no bones.",
+    "ch3b": "A blueprint cross-section of the house: the kitchen floor line at the top, a vertical shaft under the hearth with a measuring rod that extends downward to a 2.8 m mark, soil layers in different hatching, a dotted old wall line at the bottom labeled s. XIII, a lamp beam sweeping across the drawing. No people.",
+    "ch4": "A 1990s ceramics laboratory bench: a floor-slab sample under a lamp, a brass microscope, test tubes, and on the right a green monitor where a spectrum rises peak by peak with the labels Zn, Pb, Cr, Ag; a logbook; a pipette. No people.",
+    "ch4b": "A sealed room: a closed wooden door with a red ribbon across it and three wax seals that pulse, a notary's stamp and document on a small table, a wall calendar whose pages flip through three months, a lamp, and under the door a thin line of warm light that slowly brightens. No people.",
+    "ch5": "The interpretation centre of 2013: a dim exhibition room with a framed slab under glass on a pedestal lit by a spotlight (the stain is a featureless oval), faceless visitor silhouettes drifting past, text panels with blank lines, a window with the village at dusk. No facial features.",
+    "ch5b": "The house today at dusk: a white Andalusian facade with a wooden door, a blue ceramic street plate reading CALLE MARÍA GÓMEZ CÁMARA, a small visiting-hours sign, geranium pots, swallows crossing the orange sky, a street lamp that switches on and breathes. No people."
+  },
+  "motion": {
+    "hook": "The embers breathe; the stain's edge creeps outward and back once per loop; the broom's shadow sways; the camera slowly pushes in toward the stain.",
+    "ch1": "Window light slides across the floor; the stain fades up through the fresh cement and sinks again once per loop; dust in the light beam; the camera drifts sideways.",
+    "ch1b": "Silhouettes shuffle forward in the queue; swallows cross the sky in integer periods; laundry on a line sways; the camera pans along the street.",
+    "ch2": "The typewriter prints the headline in two passes per loop with a blinking cursor; the clock's second hand turns; the lamp breathes; a sheet in the tray lifts and settles.",
+    "ch2b": "Rings of light expand from Bélmez and cities light up in sequence then fade at the end of the loop; the ON AIR lamp blinks; the camera's tally light pulses.",
+    "ch3": "Mist drifts low across the markers; the lantern flame flickers; cypress tips sway; stars appear as the sky darkens slightly and returns.",
+    "ch3b": "The measuring rod extends from the floor line down to 2.8 m and retracts; the lamp beam sweeps left to right; the s. XIII wall line glows when the rod reaches it.",
+    "ch4": "Spectrum peaks rise one by one with labels appearing late; the lamp breathes; liquid in a test tube rises and falls; the monitor has scanlines inside only.",
+    "ch4b": "The wax seals pulse; calendar pages flip three times per loop; the light under the door brightens slowly, as if something is appearing inside; the lamp flickers.",
+    "ch5": "The spotlight breathes; visitor silhouettes drift slowly from left to right and fade at the edges; the glass reflects a slow highlight; the camera pushes in on the framed slab.",
+    "ch5b": "The sky shifts from orange to blue and back; the street lamp switches on and breathes; swallows cross; the geraniums sway; the camera pans slowly."
+  },
+  "lines": [
+    {
+      "c": "mimei",
+      "bgm": "ominous",
+      "scene": "hook",
+      "telop": "1971年8月23日",
+      "t": "台所の床に、顔が浮かんだ。",
+      "fx": "pulse,flicker"
+    },
+    {
+      "c": "mimei",
+      "bgm": "ominous",
+      "t": "スペイン南部の農家。削っても、セメントで塗り直しても、数日後には同じ場所に、同じ顔が戻ってくる。"
+    },
+    {
+      "c": "hasu",
+      "bgm": "ominous",
+      "t": "……こっちを、見てる……",
+      "fx": "pulse,red"
+    },
+    {
+      "c": "mimei",
+      "bgm": "normal",
+      "telop": "決着していない",
+      "t": "先に結論。ベルメスの顔は、科学では決着していない。顔を半世紀生かしたのは床の染みではなく、封印しても出るという「検証の演出」と、この家を映し続けたメディアです。",
+      "fx": "zoom"
+    },
+    {
+      "c": "mimei",
+      "bgm": "normal",
+      "scene": "",
+      "t": "未明新聞のミメイです。今日は「ベルメスの顔」を部品ごとに分解します。"
+    },
+    {
+      "c": "mimei",
+      "bgm": "normal",
+      "chapter": "出来事：消しても戻る顔",
+      "scene": "ch1",
+      "telop": "ハエン県ベルメス",
+      "t": "第一面。出来事の詳細です。舞台はスペイン南部、アンダルシア地方ハエン県の村、ベルメス・デ・ラ・モラレーダ。人口は千五百人ほど。オリーブ畑に囲まれた、石とセメントの家が並ぶ村です。",
+      "fx": "flicker"
+    },
+    {
+      "c": "mimei",
+      "bgm": "normal",
+      "t": "1971年8月23日。主婦のマリア・ゴメス・カマラさんが台所で料理をしていると、セメントの床に、人の顔のような染みが見えた。目と口が開いた男の顔に見えた、と語られています。"
+    },
+    {
+      "c": "yomi",
+      "bgm": "normal",
+      "t": "染みなら、こすれば消えますよね。"
+    },
+    {
+      "c": "mimei",
+      "bgm": "normal",
+      "telop": "削っても戻る",
+      "t": "消えなかった。夫のフアンさんと息子のミゲルさんが、つるはしで床を砕き、新しいセメントを流した。ところが数日後、同じ場所に顔が戻ってくる。しかも今度は、別の顔も増えていた。"
+    },
+    {
+      "c": "mimei",
+      "bgm": "normal",
+      "t": "最初の顔は「ラ・パバ」と呼ばれ、この話のいちばん有名な顔になる。顔は台所から廊下へ広がり、消えたり、位置を変えたり、表情を変えたりしたとされる。",
+      "fx": "flicker,shake"
+    },
+    {
+      "c": "mimei",
+      "bgm": "normal",
+      "t": "村長は、これ以上床を壊すことを禁じた。顔の出た床は切り出されて調べられ、家は「顔の家」と呼ばれるようになる。翌1972年の復活祭には、何百人もの見物客が押し寄せた。",
+      "fx": "flicker"
+    },
+    {
+      "c": "yomi",
+      "bgm": "normal",
+      "t": "家族は、どうしてたんですか。"
+    },
+    {
+      "c": "mimei",
+      "bgm": "normal",
+      "scene": "ch1b",
+      "t": "住み続けた。マリアさんはその後三十年以上、顔と一緒にこの家で暮らす。顔は彼女が明るい日は明るく、沈んだ日は沈んで見えた、と語られた。出来事の詳細は、ここまで。"
+    },
+    {
+      "c": "hasu",
+      "bgm": "ominous",
+      "t": "……家族より、長く……住んでる……",
+      "fx": "flicker,red"
+    },
+    {
+      "c": "mimei",
+      "bgm": "normal",
+      "chapter": "初出：地方紙とテレビ",
+      "scene": "ch2",
+      "telop": "1971年 地方紙",
+      "t": "第二面。初出と広まり方です。最初に書いたのは地元の新聞でした。ハエンの日刊紙が報じ、グラナダの新聞「イデアル」が長い特集を組んだ。1971年のうちに、顔は活字になっている。",
+      "fx": "flicker"
+    },
+    {
+      "c": "mimei",
+      "bgm": "normal",
+      "t": "次に全国紙です。マドリードの夕刊「プエブロ」が繰り返し取り上げ、最初は本物だと擁護した。半年ほど後、同じ紙面に「銀の塩で描かれた」とする分析結果が載る。擁護と暴露を、同じ新聞がやった。"
+    },
+    {
+      "c": "yomi",
+      "bgm": "normal",
+      "t": "新聞が、火をつけて、水もかけたんですね。"
+    },
+    {
+      "c": "mimei",
+      "bgm": "normal",
+      "scene": "ch2b",
+      "telop": "超心理学者",
+      "t": "そう。そして第三の波が、研究者とテレビです。スペインの超心理学の草分け、ヘルマン・デ・アルグモサが家に通い、録音機で「声」を集めた。ドイツの超心理学者ハンス・ベンダーも訪れた。"
+    },
+    {
+      "c": "mimei",
+      "bgm": "normal",
+      "t": "ベンダーは1973年12月の会報で、この現象を超常的なものと見る立場を書いたとされる。研究者の名前が付くと、噂は「事例」になる。地方紙の怪談が、ヨーロッパの超心理学の資料になった。"
+    },
+    {
+      "c": "mimei",
+      "bgm": "normal",
+      "telop": "ラジオとテレビ",
+      "t": "さらにラジオの深夜番組、のちにはテレビ。スペインのオカルト番組は、この家を何十年も映し続けた。2026年の新聞記事は、興味を保ち続けた人として、番組の司会者たちの名前を挙げている。",
+      "fx": "scan"
+    },
+    {
+      "c": "hasu",
+      "bgm": "ominous",
+      "t": "……映されるたびに……増える……",
+      "fx": "scan,red"
+    },
+    {
+      "c": "mimei",
+      "bgm": "normal",
+      "chapter": "古い部品：床の下の墓",
+      "scene": "ch3",
+      "telop": "床の下 2.8m",
+      "t": "第三面。古い部品を探します。まず、床の下。村の作業員が台所のかまどの下を掘ると、およそ2.8メートルの深さで人骨が出た。頭の無い骨だった、と伝えられる。",
+      "fx": "fog"
+    },
+    {
+      "c": "mimei",
+      "bgm": "normal",
+      "t": "家は十三世紀の墓地の上に建っている、という説明が付いた。イスラム時代のアンダルシアの墓地だという。ただしこれを裏付ける資料は薄く、年代の根拠は「要出典」のまま。骨はあった、墓地かは分からない。"
+    },
+    {
+      "c": "yomi",
+      "bgm": "normal",
+      "t": "「家の下に墓」って、怪談の定番ですよね。"
+    },
+    {
+      "c": "mimei",
+      "bgm": "normal",
+      "scene": "ch3b",
+      "telop": "念写",
+      "t": "定番です。もう一つの部品は「念写」。ベンダーら超心理学の側は、床の顔を、マリアさんの心が無意識に物に焼き付けたものと考えた。写真の無い時代から、壁や石に人の姿が浮かぶ話は各地にある。"
+    },
+    {
+      "c": "mimei",
+      "bgm": "normal",
+      "t": "三つ目の部品は、人の目そのものです。染みや木目に顔を見てしまう働き、パレイドリア。顔は、人がいちばん見つけやすい形です。床の染みが「誰か」に見えた瞬間から、この話は始まっている。"
+    },
+    {
+      "c": "mimei",
+      "bgm": "normal",
+      "t": "整理すると、床の下の骨、念写という説明、顔を探す目。三つの古い部品の上に、消しても戻る顔が乗った。どれも新しくない。組み合わせが新しかった。",
+      "fx": "fog"
+    },
+    {
+      "c": "hasu",
+      "bgm": "ominous",
+      "t": "……掘ったのは……誰のため……",
+      "fx": "fog,red"
+    },
+    {
+      "c": "mimei",
+      "bgm": "normal",
+      "chapter": "決め手：封印と分析",
+      "scene": "ch4",
+      "telop": "内務省の委員会",
+      "t": "第四面。決め手です。まず国が動いた。1971年、内務省の部局が、超心理学会の副会長ホセ・ルイス・ホルダンに、セメントの化学に詳しい専門家の委員会を任せた。彼は懐疑派だった。",
+      "fx": "flicker"
+    },
+    {
+      "c": "mimei",
+      "bgm": "normal",
+      "t": "ホルダンの結論は、顔は化学薬品で作れる、というもの。市販のセメント用の染み抜き剤のような薬剤で、しばらく見えない像を潜ませ、後から浮かび上がらせることができる、と著書に書いている。"
+    },
+    {
+      "c": "mimei",
+      "bgm": "normal",
+      "telop": "亜鉛・鉛・クロム",
+      "t": "分析は何度も行われた。1990年、セラミック・ガラス研究所が床の試料を調べ、ある報告では絵の具の痕跡は無いとされた。ところが1993年、化学者ルイス・ルイス・ノゲスは同じ試料から亜鉛、鉛、クロムを検出したと論文に書いた。",
+      "fx": "flicker,shake"
+    },
+    {
+      "c": "yomi",
+      "bgm": "normal",
+      "t": "同じ試料で、結論が割れるんですか。",
+      "fx": "flicker"
+    },
+    {
+      "c": "mimei",
+      "bgm": "normal",
+      "t": "割れた。しかも試料の一部は、カフェの砂糖の袋に入れて運ばれたと記録されている。採り方も、運び方も、誰が調べたかも、毎回違う。分析が割れる理由の半分は、化学ではなく手続きです。"
+    },
+    {
+      "c": "mimei",
+      "bgm": "normal",
+      "scene": "ch4b",
+      "telop": "公証人の封印",
+      "t": "そして封印。1973年、公証人の立ち会いで台所を三か月封じ、誰も入れない状態で待った。封を解くと、新しい顔が出ていた、とされる。2011年にも別の公証人が封印し、半年後に新しい顔が出たと報じられた。"
+    },
+    {
+      "c": "mimei",
+      "bgm": "normal",
+      "t": "ここが決め手です。封印は、信じる人には「人の手ではない証明」に見える。疑う人には「封印の前に薬剤を仕込めば十分」に見える。同じ実験が、両方の陣営の証拠になった。",
+      "fx": "red"
+    },
+    {
+      "c": "mimei",
+      "bgm": "normal",
+      "t": "最初の顔ラ・パバについては、スペイン超心理学会の会長ラモス・ペレラが赤外線写真で顔料と筆の跡を認め、描かれたものと判断した。本物派の会長が、最初の顔だけは絵だと言った。ここも、決着しない。",
+      "fx": "flicker"
+    },
+    {
+      "c": "hasu",
+      "bgm": "ominous",
+      "t": "……封印の、内側で……",
+      "fx": "flicker,red"
+    },
+    {
+      "c": "mimei",
+      "bgm": "normal",
+      "chapter": "その後：母の死と新しい顔",
+      "scene": "ch5",
+      "telop": "2004年2月",
+      "t": "第五面。その後です。2004年2月、マリア・ゴメス・カマラさんが85歳で亡くなった。顔は彼女と共に終わる、と誰もが思った。ところが数か月後、彼女が生まれ育った近くの家に「新しい顔」が現れた。",
+      "fx": "flicker"
+    },
+    {
+      "c": "mimei",
+      "bgm": "normal",
+      "t": "新しい顔を調べた超心理学の研究者ペドロ・アモロスは、これを念写の一種だと説明した。ところが同じ年の11月、全国紙エル・ムンドが「新しい顔は幽霊ハンターと村役場が作った贋作」と報じる。"
+    },
+    {
+      "c": "yomi",
+      "bgm": "normal",
+      "t": "今度は、本物かどうかが裁判になりそうですね。"
+    },
+    {
+      "c": "mimei",
+      "bgm": "normal",
+      "telop": "2007年 告発本",
+      "t": "なった。記事を書いた記者と協力者は2007年に本を出し、新しい顔を自分たちが床をモップで拭いた後に刷毛で描いた、と告白した。アモロスは記者を訴え、敗訴した。2004年の顔は、こうして贋作とされた。"
+    },
+    {
+      "c": "mimei",
+      "bgm": "normal",
+      "t": "ただし、それは2004年の顔の話です。1971年の顔については、2014年にテレビ番組が公証人立ち会いで検証し、化学者は試料を「絵の具ではない」と判断、法医学者は通常の偽造法では再現できなかった、と結論した。"
+    },
+    {
+      "c": "mimei",
+      "bgm": "normal",
+      "scene": "ch5b",
+      "telop": "今も開く家",
+      "t": "村は2013年、EUの資金で「顔の解説センター」を開き、マリアさんは名誉村民になって通りに名前が付いた。2026年の新聞によれば、家は孫娘のマリア・ペレイラさんが管理し、今も訪ねてくる人を受け入れている。"
+    },
+    {
+      "c": "mimei",
+      "bgm": "normal",
+      "t": "半世紀。本物と言う側も、贋作と言う側も、どちらも決定打を出せないまま、家だけが開いている。そしてテレビは、今もこの家を映しに来る。これが、ベルメスの顔の現在地です。"
+    },
+    {
+      "c": "hasu",
+      "bgm": "ominous",
+      "t": "……次の顔は……まだ……",
+      "fx": "flicker,red"
+    },
+    {
+      "c": "mimei",
+      "bgm": "normal",
+      "chapter": "まとめ：一般化できる条件",
+      "scene": "",
+      "telop": "三つの条件",
+      "t": "第六面。ベルメスの顔から取り出せる条件を三つ。一つ、消すほど強くなること。削る、塗る、封印する。消そうとする行為そのものが「それでも出た」という物語の材料になる。",
+      "fx": ""
+    },
+    {
+      "c": "mimei",
+      "bgm": "normal",
+      "t": "二つ、検証が決着しないこと。分析のたびに結果が割れ、本物派の中にも絵だと言う人がいる。白黒が付いた怪談は終わる。付かない怪談は、次の番組が作れる。"
+    },
+    {
+      "c": "mimei",
+      "bgm": "normal",
+      "t": "三つ、一人の人生と重なること。顔は母の気分を映し、母の死で終わると思われ、終わらなかった。現象が人の物語を持つと、人は現象より物語を覚える。"
+    },
+    {
+      "c": "yomi",
+      "bgm": "normal",
+      "t": "結局、顔は誰が描いたんでしょう。"
+    },
+    {
+      "c": "mimei",
+      "bgm": "normal",
+      "t": "分からない、が正直な答えです。薬剤で作れるという説明はあり、描かれた顔も一枚ある。けれど全部を描いたと証明した人はいない。確かなのは、消そうとした人の数だけ、顔が増えたことです。"
+    },
+    {
+      "c": "mimei",
+      "bgm": "ending",
+      "t": "今日の結論。ベルメスの顔は、科学では決着していない。顔を半世紀生かしたのは床の染みではなく、封印しても出るという「検証の演出」と、この家を映し続けたメディアです。"
+    },
+    {
+      "c": "mimei",
+      "bgm": "ending",
+      "t": "今夜、床の染みが顔に見えても、こすらなくていい。こすった跡が、たぶん明日の顔になる。"
+    },
+    {
+      "c": "mimei",
+      "bgm": "ending",
+      "t": "次回は「赤マント」。1930年代の東京の小学校で広まった、赤いマントの男の噂。戦前の流言と戦後の学校の怪談をつなぐ原型を分解します。"
+    },
+    {
+      "c": "yomi",
+      "bgm": "ending",
+      "t": "……選ばれたのは、あなたです。チャンネル登録、お願いします。"
+    },
+    {
+      "c": "hasu",
+      "bgm": "ending",
+      "t": "……床、見た……？"
+    }
+  ]
+}

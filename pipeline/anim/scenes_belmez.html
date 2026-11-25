@@ -1,0 +1,325 @@
+<!doctype html><html><head><meta charset="utf-8"><style>html,body{margin:0;background:#000}canvas{display:block}</style></head><body>
+<canvas id="c" width="1920" height="1080"></canvas>
+<script>
+const W=1280,H=720,L=16,FPS=30,N=L*FPS,TAU=Math.PI*2;
+const cv=document.getElementById('c'),ctx=cv.getContext('2d');
+function rng(seed){let s=seed>>>0;return()=>{s=(s*1664525+1013904223)>>>0;return s/4294967296}}
+function mk(w,h){const c=document.createElement('canvas');c.width=w;c.height=h;return c}
+const cyc=(p,k=1,ph=0)=>Math.sin(TAU*(k*p+ph));           // periodic in p
+const ease=(p,k=1,ph=0)=>(1-Math.cos(TAU*(k*p+ph)))/2;     // 0..1..0
+const clamp=(v,a=0,b=1)=>Math.max(a,Math.min(b,v));
+function vignette(c,a=0.75,col='0,0,0'){const g=c.createRadialGradient(W/2,H/2,H*0.25,W/2,H/2,H*0.85);g.addColorStop(0,`rgba(${col},0)`);g.addColorStop(1,`rgba(${col},${a})`);c.fillStyle=g;c.fillRect(0,0,W,H)}
+function glow(c,x,y,r,col,a){const g=c.createRadialGradient(x,y,0,x,y,r);g.addColorStop(0,`rgba(${col},${a})`);g.addColorStop(1,`rgba(${col},0)`);c.save();c.globalCompositeOperation='lighter';c.fillStyle=g;c.fillRect(x-r,y-r,2*r,2*r);c.restore()}
+function rr(c,x,y,w,h,r){c.beginPath();c.roundRect(x,y,w,h,r)}
+function quad(a,b,c,d,fill,stroke){ctx.beginPath();ctx.moveTo(a[0],a[1]);ctx.lineTo(b[0],b[1]);ctx.lineTo(c[0],c[1]);ctx.lineTo(d[0],d[1]);ctx.closePath();if(fill){ctx.fillStyle=fill;ctx.fill()}if(stroke){ctx.strokeStyle=stroke;ctx.stroke()}}
+function scanlines(box,a=.18){ctx.save();ctx.beginPath();ctx.rect(box[0],box[1],box[2],box[3]);ctx.clip();ctx.fillStyle=`rgba(0,0,0,${a})`;for(let y=box[1];y<box[1]+box[3];y+=3){ctx.fillRect(box[0],y,box[2],1)}ctx.restore()}
+
+// ================= ベルメスの顔 BÉLMEZ (2026-11-25): texture of a 1970s Spanish press photo — warm sepia overlay + faint cool screen. Static only (grain 0, no dust, no rain, no per-frame specks). Faces are NEVER drawn: the "face" is a featureless stain blob. =================
+const S={};
+const SC=0.84,OX=72,OY=-12;
+const SERIF='"Noto Serif CJK JP","Noto Serif","Times New Roman",serif';
+const SANS='"Noto Sans CJK JP","Noto Sans","Helvetica Neue",Arial,sans-serif';
+const MONO='"DejaVu Sans Mono","Noto Sans Mono",Menlo,monospace';
+function tex(a=1){ctx.save();ctx.setTransform(1.5*SC,0,0,1.5*SC,1.5*OX,1.5*OY);
+  ctx.globalCompositeOperation='overlay';ctx.fillStyle=`rgba(220,170,120,${.10*a})`;ctx.fillRect(0,0,W,H);
+  ctx.globalCompositeOperation='screen';ctx.fillStyle=`rgba(20,30,50,${.05*a})`;ctx.fillRect(0,0,W,H);
+  ctx.restore()}
+function finish(f,p,vig=0.6){tex();vignette(ctx,vig)}
+// featureless stain blob (the "face" without any features)
+function stain(x,y,rx,ry,a,seed,grow=0,col='40,26,18'){const r=rng(seed);const s1=r()*TAU,s2=r()*TAU,s3=r()*TAU;ctx.save();ctx.translate(x,y);
+  for(let k=0;k<3;k++){const sc=(1-k*.26)*(1+grow);ctx.beginPath();for(let i=0;i<=48;i++){const t=i/48*TAU;const rr0=1+.12*Math.sin(3*t+s1)+.08*Math.sin(5*t+s2)+.05*Math.sin(8*t+s3);ctx.lineTo(Math.cos(t)*rx*rr0*sc,Math.sin(t)*ry*rr0*sc)}ctx.closePath();
+    ctx.fillStyle=`rgba(${col},${a*(k===0?.55:k===1?.35:.45)})`;ctx.fill()}
+  ctx.restore()}
+function sil(x,y,s,col='#0b0a0c',a=1){ctx.save();ctx.globalAlpha=a;ctx.translate(x,y);ctx.scale(s,s);ctx.fillStyle=col;ctx.beginPath();ctx.arc(0,-62,20,0,TAU);ctx.fill();ctx.beginPath();ctx.moveTo(-34,0);ctx.quadraticCurveTo(-34,-40,-12,-44);ctx.lineTo(12,-44);ctx.quadraticCurveTo(34,-40,34,0);ctx.closePath();ctx.fill();ctx.restore()}
+function flame(x,y,s,p,seed,col='255,190,90'){const r=rng(seed);const w=.9+.1*cyc(p,6,r())+.06*cyc(p,11,r());ctx.save();ctx.translate(x,y);ctx.scale(s*w,s);ctx.fillStyle=`rgba(${col},.95)`;ctx.beginPath();ctx.moveTo(0,0);ctx.quadraticCurveTo(14,-14,2+4*cyc(p,9,r()),-36);ctx.quadraticCurveTo(-12,-14,0,0);ctx.fill();ctx.fillStyle='rgba(255,245,200,.9)';ctx.beginPath();ctx.moveTo(0,0);ctx.quadraticCurveTo(6,-8,1,-18);ctx.quadraticCurveTo(-5,-8,0,0);ctx.fill();ctx.restore()}
+function swallow(x,y,s,ph){ctx.save();ctx.translate(x,y);ctx.scale(s,s);ctx.strokeStyle='#15120f';ctx.lineWidth=2.2;ctx.lineCap='round';const fl=Math.sin(ph)*.5;ctx.beginPath();ctx.moveTo(-14,fl*6);ctx.quadraticCurveTo(-6,-4-fl*6,0,0);ctx.quadraticCurveTo(6,-4-fl*6,14,fl*6);ctx.stroke();ctx.restore()}
+function lampcone(x,y,w0,w1,h,a,col='255,210,150'){ctx.save();ctx.globalCompositeOperation='lighter';const g=ctx.createLinearGradient(0,y,0,y+h);g.addColorStop(0,`rgba(${col},${a})`);g.addColorStop(1,`rgba(${col},0)`);ctx.fillStyle=g;ctx.beginPath();ctx.moveTo(x-w0,y);ctx.lineTo(x+w0,y);ctx.lineTo(x+w1,y+h);ctx.lineTo(x-w1,y+h);ctx.closePath();ctx.fill();ctx.restore()}
+// Spain map (rough polygon), lon/lat -> scene coords inside a box
+const ES=[[-9.3,43.0],[-8.0,43.8],[-5.5,43.5],[-3.0,43.4],[-1.8,43.4],[-1.5,43.0],[0.0,42.7],[3.2,42.4],[3.3,41.9],[2.2,41.3],[0.8,41.0],[0.2,40.0],[-0.3,39.4],[0.2,38.8],[-0.5,38.3],[-0.8,37.6],[-1.6,37.4],[-2.1,36.7],[-4.4,36.7],[-5.6,36.0],[-6.0,36.2],[-6.4,36.6],[-7.4,37.2],[-7.0,37.9],[-7.5,38.8],[-7.0,39.7],[-6.9,41.0],[-6.2,41.6],[-6.8,42.0],[-8.2,42.0],[-8.9,42.5]];
+const PT=[[-9.3,43.0],[-8.9,42.5],[-8.2,42.0],[-6.8,42.0],[-6.2,41.6],[-6.9,41.0],[-7.0,39.7],[-7.5,38.8],[-7.0,37.9],[-7.4,37.2],[-8.9,37.0],[-9.0,38.5],[-9.5,39.2],[-8.9,40.6],[-8.7,41.8]];
+const CITIES=[['Madrid',-3.7,40.4],['Barcelona',2.17,41.39],['Valencia',-0.38,39.47],['Sevilla',-5.99,37.39],['Bilbao',-2.93,43.26],['Zaragoza',-0.88,41.65],['Málaga',-4.42,36.72],['Granada',-3.6,37.18],['Murcia',-1.13,37.98],['Valladolid',-4.72,41.65]];
+const BEL=[-3.37,37.72];
+function LL(lon,lat,bx){return[bx[0]+(lon+9.5)*bx[2],bx[1]-(lat-43.9)*bx[3]]}
+function pageflip(x,y,w,h,q,col1,col2){ // short-window flip: q in 0..1 of a cycle, flips only during q<.28
+  ctx.fillStyle=col1;ctx.fillRect(x,y,w,h);if(q<.28){const a=q/.28;const cx=x+w*(1-a);ctx.fillStyle=col2;ctx.beginPath();ctx.moveTo(x,y);ctx.lineTo(cx,y-h*.08*Math.sin(a*Math.PI));ctx.lineTo(cx,y+h*(1-.08*Math.sin(a*Math.PI)));ctx.lineTo(x,y+h);ctx.closePath();ctx.fill()}}
+
+// ---------- hook: 1971 kitchen at night, the stain on the floor ----------
+S.hook=(p,f)=>{const z=1+0.07*ease(p);ctx.save();ctx.translate(660,420);ctx.scale(z,z);ctx.translate(-660,-420);
+  let g=ctx.createLinearGradient(0,0,0,340);g.addColorStop(0,'#3a2e24');g.addColorStop(1,'#4e3d2e');ctx.fillStyle=g;ctx.fillRect(0,0,W,340);
+  // floor
+  g=ctx.createLinearGradient(0,340,0,H);g.addColorStop(0,'#6a5846');g.addColorStop(1,'#3a2e24');ctx.fillStyle=g;ctx.fillRect(0,340,W,H-340);
+  ctx.strokeStyle='rgba(20,14,10,.35)';ctx.lineWidth=2;for(let i=0;i<=8;i++){const x0=160+i*120,xb=-200+i*210;ctx.beginPath();ctx.moveTo(x0,340);ctx.lineTo(xb,H);ctx.stroke()}
+  for(let i=0;i<5;i++){const yy=340+Math.pow(i/4,1.6)*380;ctx.beginPath();ctx.moveTo(0,yy);ctx.lineTo(W,yy);ctx.stroke()}
+  // hearth (left, low) with breathing embers
+  ctx.fillStyle='#1a1410';ctx.fillRect(150,300,280,110);ctx.fillStyle='#4a3a2c';ctx.fillRect(140,290,300,14);ctx.fillRect(140,290,14,120);ctx.fillRect(426,290,14,120);
+  const em=.55+.25*ease(p,2)+.1*cyc(p,7);glow(ctx,290,395,260,'255,130,50',.6*em);glow(ctx,290,330,380,'255,160,90',.18*em);
+  for(let i=0;i<7;i++){const r=rng(31+i)();ctx.fillStyle=`rgba(255,${110+r*80|0},40,${.5+.4*em*Math.sin(TAU*(p*3+r))**2})`;ctx.beginPath();ctx.ellipse(200+i*28,398-r*6,9,5,0,0,TAU);ctx.fill()}
+  ctx.fillStyle='#0f0b09';ctx.fillRect(170,404,250,8);
+  // light on the floor from the hearth
+  glow(ctx,460,470,480,'255,160,80',.3*em);
+  // broom + chair on the right
+  ctx.save();ctx.translate(1060,560);ctx.rotate(-.18+.012*cyc(p,3));ctx.fillStyle='#5c4630';ctx.fillRect(-4,-330,8,330);ctx.fillStyle='#8a7042';ctx.beginPath();ctx.moveTo(-26,0);ctx.lineTo(26,0);ctx.lineTo(16,-60);ctx.lineTo(-16,-60);ctx.closePath();ctx.fill();ctx.restore();
+  ctx.fillStyle='#2a1f16';ctx.fillRect(1150,330,90,8);for(const x of[1152,1232]){ctx.fillRect(x,330,6,150)}ctx.fillRect(1150,250,6,80);ctx.fillRect(1232,250,6,80);ctx.fillRect(1150,250,90,8);
+  // jug on a shelf
+  ctx.fillStyle='#3a2d22';ctx.fillRect(880,236,200,10);ctx.fillStyle='#6a4a34';ctx.beginPath();ctx.ellipse(950,210,22,28,0,0,TAU);ctx.fill();ctx.fillRect(938,172,24,16);
+  // shadow of the broom swaying with the embers
+  ctx.fillStyle=`rgba(0,0,0,${.28*em})`;ctx.beginPath();ctx.moveTo(1040,560);ctx.lineTo(1120,560);ctx.lineTo(1230+10*cyc(p,3),700);ctx.lineTo(1120,700);ctx.closePath();ctx.fill();
+  // THE STAIN: featureless oval on the floor, its edge creeping out and back once per loop
+  const grow=.12*ease(p);stain(690,445,112,66,.95,17,grow);stain(690,445,80,46,.55,23,grow*.6,'60,38,24');
+  // faint warm ring of light around it (the eye is drawn to it)
+  glow(ctx,690,445,160,'255,170,90',.08);
+  ctx.restore();finish(f,p,.62)};
+
+// ---------- ch1: the same kitchen by day, fresh cement patch, the stain bleeds back ----------
+S.ch1=(p,f)=>{const pan=-14+28*ease(p);ctx.save();ctx.translate(pan,0);
+  let g=ctx.createLinearGradient(0,0,0,340);g.addColorStop(0,'#cfc6b4');g.addColorStop(1,'#b8ad99');ctx.fillStyle=g;ctx.fillRect(-40,0,W+80,340);
+  g=ctx.createLinearGradient(0,340,0,H);g.addColorStop(0,'#8e7f6a');g.addColorStop(1,'#5a4d3e');ctx.fillStyle=g;ctx.fillRect(-40,340,W+80,H-340);
+  ctx.strokeStyle='rgba(40,30,20,.3)';ctx.lineWidth=2;for(let i=0;i<=8;i++){const x0=160+i*120,xb=-200+i*210;ctx.beginPath();ctx.moveTo(x0,340);ctx.lineTo(xb,H);ctx.stroke()}
+  for(let i=0;i<5;i++){const yy=340+Math.pow(i/4,1.6)*380;ctx.beginPath();ctx.moveTo(-40,yy);ctx.lineTo(W+40,yy);ctx.stroke()}
+  // window with hard light (right wall)
+  ctx.fillStyle='#4a3a2c';ctx.fillRect(900,150,230,190);ctx.fillStyle='#f0e6c8';ctx.fillRect(912,162,206,166);ctx.fillStyle='#4a3a2c';ctx.fillRect(1012,162,8,166);ctx.fillRect(912,242,206,8);
+  glow(ctx,1015,245,260,'255,240,200',.35);
+  // light parallelogram sliding on the floor
+  const sx=40*ease(p);ctx.save();ctx.globalCompositeOperation='lighter';ctx.fillStyle='rgba(255,235,190,.22)';ctx.beginPath();ctx.moveTo(760+sx,360);ctx.lineTo(1000+sx,360);ctx.lineTo(1180+sx,620);ctx.lineTo(820+sx,620);ctx.closePath();ctx.fill();ctx.restore();
+  // pickaxe leaning (left), bucket and trowel
+  ctx.save();ctx.translate(190,560);ctx.rotate(-.25);ctx.fillStyle='#6a5236';ctx.fillRect(-5,-300,10,300);ctx.fillStyle='#3a3a3c';ctx.beginPath();ctx.moveTo(-70,-300);ctx.quadraticCurveTo(0,-330,70,-300);ctx.lineTo(60,-288);ctx.quadraticCurveTo(0,-312,-60,-288);ctx.closePath();ctx.fill();ctx.restore();
+  ctx.fillStyle='#55534f';ctx.beginPath();ctx.moveTo(300,470);ctx.lineTo(370,470);ctx.lineTo(362,560);ctx.lineTo(308,560);ctx.closePath();ctx.fill();ctx.strokeStyle='#777';ctx.lineWidth=3;ctx.beginPath();ctx.arc(335,470,36,Math.PI,0);ctx.stroke();
+  ctx.fillStyle='#8a8a86';ctx.beginPath();ctx.moveTo(430,520);ctx.lineTo(500,500);ctx.lineTo(520,530);ctx.lineTo(450,550);ctx.closePath();ctx.fill();ctx.fillStyle='#6a4a30';ctx.fillRect(512,508,40,10);
+  // fresh cement patch (pale) — the stain re-emerges through it
+  const patch=[[560,400],[820,400],[860,480],[520,480]];quad(...patch,'#b9b2a2','rgba(60,50,40,.5)');
+  ctx.save();ctx.beginPath();ctx.moveTo(560,400);ctx.lineTo(820,400);ctx.lineTo(860,480);ctx.lineTo(520,480);ctx.closePath();ctx.clip();
+  const a=ease(p);stain(690,440,100,40,.9*a,41,0,'52,36,24');stain(690,440,70,28,.5*a,43,0,'70,48,30');ctx.restore();
+  ctx.restore();finish(f,p,.5)};
+
+// ---------- ch1b: white street of Bélmez at Easter 1972, faceless queue at the door ----------
+S.ch1b=(p,f)=>{const pan=-18+36*ease(p);ctx.save();ctx.translate(pan,0);
+  let g=ctx.createLinearGradient(0,0,0,300);g.addColorStop(0,'#6f93b8');g.addColorStop(1,'#cfdbe3');ctx.fillStyle=g;ctx.fillRect(-40,0,W+80,300);
+  // street
+  g=ctx.createLinearGradient(0,470,0,H);g.addColorStop(0,'#9a8f82');g.addColorStop(1,'#5f574e');ctx.fillStyle=g;ctx.fillRect(-40,470,W+80,H-470);
+  // left row of white houses in perspective (keep upper-left plain wall)
+  ctx.fillStyle='#e8e3d8';ctx.beginPath();ctx.moveTo(-40,120);ctx.lineTo(460,210);ctx.lineTo(460,470);ctx.lineTo(-40,520);ctx.closePath();ctx.fill();
+  ctx.fillStyle='#b5572f';ctx.beginPath();ctx.moveTo(-40,120);ctx.lineTo(460,210);ctx.lineTo(460,196);ctx.lineTo(-40,96);ctx.closePath();ctx.fill();
+  // right row: the house with the door
+  ctx.fillStyle='#efeae0';ctx.fillRect(560,150,760,330);ctx.fillStyle='#b5572f';ctx.fillRect(560,136,760,16);
+  ctx.fillStyle='#e3ddd0';ctx.fillRect(560,150,8,330);
+  // windows with iron grilles
+  for(const x of[640,1000,1160]){ctx.fillStyle='#2c2a2e';ctx.fillRect(x,210,90,110);ctx.strokeStyle='#6a6a6a';ctx.lineWidth=3;for(let i=0;i<4;i++){ctx.beginPath();ctx.moveTo(x+12+i*22,210);ctx.lineTo(x+12+i*22,320);ctx.stroke()}}
+  // the door with a small sign
+  ctx.fillStyle='#4a3324';ctx.fillRect(820,250,110,230);ctx.fillStyle='#6a4a34';ctx.fillRect(828,258,94,214);ctx.fillStyle='#d8d0c0';ctx.fillRect(944,280,60,40);ctx.fillStyle='#333';ctx.font=`bold 11px ${SANS}`;ctx.fillText('CASA DE',950,296);ctx.fillText('LAS CARAS',950,312);
+  // laundry line swaying
+  ctx.strokeStyle='#777';ctx.lineWidth=2;ctx.beginPath();ctx.moveTo(600,180);ctx.quadraticCurveTo(760,200,920,184);ctx.stroke();
+  for(let i=0;i<4;i++){const x=640+i*80,sw=6*cyc(p,2,i*.25);ctx.fillStyle=['#d9d2c0','#c88a7a','#dedede','#9fb0c0'][i];ctx.beginPath();ctx.moveTo(x,190+i%2*4);ctx.lineTo(x+40,190+i%2*4);ctx.lineTo(x+40+sw,250);ctx.lineTo(x+sw,250);ctx.closePath();ctx.fill()}
+  // the queue: faceless silhouettes shuffling toward the door
+  for(let i=0;i<15;i++){const x=790-i*56+5*cyc(p,2,i*.11),y=486-i*2,s=1.05-i*.012;sil(x,y,s,'#141216');}
+  // swallows
+  for(let i=0;i<3;i++){const q=(p*(1+i)+i*.37)%1;swallow(-60+q*(W+120),60+i*30+18*Math.sin(q*TAU*2),1+i*.2,f*.4+i)}
+  ctx.restore();finish(f,p,.45)};
+
+// ---------- ch2: 1971 newspaper office, the typewriter types the headline ----------
+S.ch2=(p,f)=>{let g=ctx.createLinearGradient(0,0,0,H);g.addColorStop(0,'#1e1915');g.addColorStop(1,'#2e261e');ctx.fillStyle=g;ctx.fillRect(0,0,W,H);
+  // desk
+  ctx.fillStyle='#3a2c1e';ctx.fillRect(0,470,W,250);ctx.fillStyle='#4a3826';ctx.fillRect(0,462,W,12);
+  // lamp (right-top) breathing
+  const lb=.78+.22*ease(p,1);ctx.fillStyle='#2a2a2e';ctx.fillRect(1148,190,10,230);ctx.beginPath();ctx.moveTo(1090,196);ctx.lineTo(1210,196);ctx.lineTo(1180,150);ctx.lineTo(1120,150);ctx.closePath();ctx.fillStyle='#3a5a4a';ctx.fill();
+  glow(ctx,1150,210,330,'255,220,160',.42*lb);lampcone(1150,198,58,330,300,.16*lb);
+  // typewriter (right)
+  ctx.fillStyle='#2c2c30';rr(ctx,720,330,430,130,14);ctx.fill();ctx.fillStyle='#1c1c20';ctx.fillRect(740,300,390,40);
+  for(let r=0;r<3;r++)for(let i=0;i<12;i++){ctx.fillStyle='#55555c';ctx.beginPath();ctx.arc(770+i*32+r*10,380+r*24,9,0,TAU);ctx.fill()}
+  // paper with the headline typed in two passes per loop
+  ctx.fillStyle='#ece4d0';ctx.fillRect(760,170,350,150);
+  const HEAD=['LAS CARAS DE BÉLMEZ','Un rostro en el suelo','de una cocina de Jaén'];const tot=HEAD.join('').length+16;const n=Math.floor(((p*2)%1)*tot);
+  ctx.fillStyle='#222';ctx.font=`bold 24px ${MONO}`;let acc=0;for(let i=0;i<HEAD.length;i++){const s=HEAD[i].slice(0,clamp(n-acc,0,HEAD[i].length));ctx.font=i?`16px ${MONO}`:`bold 22px ${MONO}`;ctx.fillText(s,780,205+i*32);acc+=HEAD[i].length}
+  if((f%30)<15){ctx.fillStyle='#222';const i=Math.min(2,Math.floor(n/22));ctx.fillRect(780+ctx.measureText(HEAD[i].slice(0,clamp(n-(i?HEAD.slice(0,i).join('').length:0),0,HEAD[i].length))).width+2,190+i*32,10,3)}
+  // stack of newspapers (left, low) and a wire-photo tray with a lifting sheet
+  for(let i=0;i<7;i++){ctx.fillStyle=i%2?'#d8d0bc':'#cfc6b0';ctx.fillRect(120+i*3,440-i*9,300,10)}
+  ctx.fillStyle='#333';ctx.fillRect(130,380,280,4);
+  ctx.fillStyle='#2a2a2e';ctx.fillRect(470,400,200,60);const lift=10*ease(p,2);ctx.fillStyle='#e8e0cc';ctx.save();ctx.translate(480,412-lift);ctx.rotate(-.02*lift);ctx.fillRect(0,0,170,40);ctx.restore();
+  // wall clock with a second hand (1 turn per loop)
+  ctx.fillStyle='#e8e2d4';ctx.beginPath();ctx.arc(600,180,44,0,TAU);ctx.fill();ctx.strokeStyle='#222';ctx.lineWidth=3;ctx.beginPath();ctx.moveTo(600,180);ctx.lineTo(600,150);ctx.stroke();ctx.beginPath();ctx.moveTo(600,180);ctx.lineTo(622,186);ctx.stroke();
+  ctx.strokeStyle='#b03030';ctx.lineWidth=1.5;ctx.beginPath();ctx.moveTo(600,180);ctx.lineTo(600+38*Math.sin(TAU*p),180-38*Math.cos(TAU*p));ctx.stroke();
+  finish(f,p,.55)};
+
+// ---------- ch2b: TV studio, the map of Spain where the news spreads in rings ----------
+S.ch2b=(p,f)=>{ctx.fillStyle='#110f12';ctx.fillRect(0,0,W,H);
+  // monitor on the right
+  ctx.fillStyle='#2a2a2e';rr(ctx,620,150,560,340,10);ctx.fill();ctx.fillStyle='#0a1a16';ctx.fillRect(640,166,520,308);
+  const bx=[660,180,38,38];
+  ctx.save();ctx.beginPath();ctx.rect(640,166,520,308);ctx.clip();
+  // Portugal dim, Spain brighter
+  ctx.beginPath();PT.forEach((c,i)=>{const q=LL(c[0],c[1],bx);i?ctx.lineTo(q[0],q[1]):ctx.moveTo(q[0],q[1])});ctx.closePath();ctx.fillStyle='#143028';ctx.fill();
+  ctx.beginPath();ES.forEach((c,i)=>{const q=LL(c[0],c[1],bx);i?ctx.lineTo(q[0],q[1]):ctx.moveTo(q[0],q[1])});ctx.closePath();ctx.fillStyle='#1e4a3a';ctx.fill();ctx.strokeStyle='#7fd8b0';ctx.lineWidth=2;ctx.stroke();
+  const B=LL(BEL[0],BEL[1],bx);const R=p*560,fade=p>5/6?1-(p-5/6)*6:1;
+  ctx.save();ctx.globalCompositeOperation='lighter';for(let k=0;k<3;k++){const rr0=R-k*70;if(rr0>0){ctx.strokeStyle=`rgba(180,255,210,${.5*fade*(1-rr0/560)})`;ctx.lineWidth=2;ctx.beginPath();ctx.arc(B[0],B[1],rr0,0,TAU);ctx.stroke()}}ctx.restore();
+  CITIES.forEach((c,i)=>{const q=LL(c[1],c[2],bx);const d=Math.hypot(q[0]-B[0],q[1]-B[1]);const t=clamp((R-d)/50)*fade;
+    if(t>0){ctx.strokeStyle=`rgba(255,230,140,${.7*t})`;ctx.lineWidth=1.5;ctx.beginPath();ctx.moveTo(B[0],B[1]);ctx.lineTo(B[0]+(q[0]-B[0])*t,B[1]+(q[1]-B[1])*t);ctx.stroke();glow(ctx,q[0],q[1],22,'255,230,140',.6*t)}
+    ctx.fillStyle=`rgba(230,240,230,${.35+.65*t})`;ctx.beginPath();ctx.arc(q[0],q[1],3.5,0,TAU);ctx.fill();ctx.font=`11px ${SANS}`;ctx.fillStyle=`rgba(220,240,220,${.4+.6*t})`;ctx.fillText(c[0],q[0]+6,q[1]-4)});
+  glow(ctx,B[0],B[1],40,'255,120,80',.6+.3*cyc(p,4));ctx.fillStyle='#ff8060';ctx.beginPath();ctx.arc(B[0],B[1],4,0,TAU);ctx.fill();ctx.font=`bold 12px ${SANS}`;ctx.fillStyle='#ffd0b0';ctx.fillText('Bélmez',B[0]+8,B[1]+14);
+  ctx.font=`bold 14px ${SANS}`;ctx.fillStyle='#bfe8d0';ctx.fillText('TVE · 1972',656,196);
+  ctx.restore();scanlines([640,166,520,308],.16);
+  glow(ctx,900,320,300,'120,255,180',.10);glow(ctx,900,560,420,'120,220,170',.14);ctx.fillStyle='rgba(60,70,80,.5)';ctx.fillRect(0,600,W,120);
+  // ON AIR lamp blinking (20/20 frames)
+  const on=(f%40)<20;ctx.fillStyle='#2a2a2e';rr(ctx,860,96,120,36,6);ctx.fill();ctx.fillStyle=on?'#ff3a2a':'#4a1a16';ctx.font=`bold 18px ${SANS}`;ctx.fillText('ON AIR',880,121);if(on)glow(ctx,920,114,70,'255,70,50',.5);
+  // studio camera silhouette (left, low) with tally light
+  ctx.fillStyle='#2a2c34';ctx.fillRect(250,360,170,110);ctx.fillRect(420,380,80,60);ctx.fillRect(320,470,30,130);ctx.fillRect(250,600,170,10);ctx.fillStyle='#2c2c34';ctx.fillRect(260,330,60,34);
+  const ta=.5+.5*cyc(p,8);ctx.fillStyle=`rgba(255,60,40,${ta})`;ctx.beginPath();ctx.arc(300,345,6,0,TAU);ctx.fill();if(ta>.6)glow(ctx,300,345,30,'255,60,40',.5*ta);
+  // boom mic top right
+  ctx.strokeStyle='#333';ctx.lineWidth=6;ctx.beginPath();ctx.moveTo(1280,60);ctx.lineTo(1100,110);ctx.stroke();ctx.fillStyle='#444';rr(ctx,1060,100,60,22,10);ctx.fill();
+  finish(f,p,.6)};
+
+// ---------- ch3: ruined medieval cemetery on the hill at dusk ----------
+S.ch3=(p,f)=>{const dk=.12*ease(p);let g=ctx.createLinearGradient(0,0,0,340);g.addColorStop(0,`rgb(${40-dk*60|0},${32-dk*40|0},${70-dk*40|0})`);g.addColorStop(1,`rgb(${200-dk*200|0},${110-dk*100|0},${70-dk*60|0})`);ctx.fillStyle=g;ctx.fillRect(0,0,W,340);
+  // stars appear when the sky darkens
+  const r=rng(5);for(let i=0;i<40;i++){const x=r()*W,y=r()*220,s=r();ctx.fillStyle=`rgba(255,250,230,${clamp(dk*8-.2)*(.3+.7*s)})`;ctx.fillRect(x,y,2,2)}
+  // far hills
+  ctx.fillStyle='#2b2234';ctx.beginPath();ctx.moveTo(0,330);ctx.quadraticCurveTo(300,250,620,310);ctx.quadraticCurveTo(900,280,1280,320);ctx.lineTo(1280,360);ctx.lineTo(0,360);ctx.closePath();ctx.fill();
+  // ground
+  g=ctx.createLinearGradient(0,340,0,H);g.addColorStop(0,'#3e3630');g.addColorStop(1,'#1e1a16');ctx.fillStyle=g;ctx.fillRect(0,340,W,H-340);
+  // low broken walls and a horseshoe arch (center-right)
+  ctx.fillStyle='#3a332e';ctx.fillRect(560,350,180,80);ctx.fillRect(980,360,260,70);
+  ctx.fillStyle='#4e4742';ctx.beginPath();ctx.moveTo(740,440);ctx.lineTo(740,300);ctx.arc(820,290,80,Math.PI*1.05,Math.PI*1.95);ctx.lineTo(900,440);ctx.lineTo(940,440);ctx.lineTo(940,280);ctx.arc(820,280,120,0,Math.PI,true);ctx.lineTo(700,440);ctx.closePath();ctx.fill();
+  // stone markers in rows
+  for(let row=0;row<3;row++)for(let i=0;i<9;i++){const x=120+i*140+row*40,y=390+row*34;if(x>700&&x<960&&row<2)continue;const lit=clamp(1-Math.hypot(x-640,y-436)/420);ctx.fillStyle=`rgba(${70+lit*90-row*10|0},${64+lit*70-row*10|0},${56+lit*40-row*8|0},1)`;rr(ctx,x,y,22+row*4,36+row*6,6);ctx.fill()}
+  // cypresses (right side tall, left side short so the telop zone stays clear)
+  const cyp=(x,yb,h,w,ph)=>{ctx.fillStyle='#14160f';ctx.beginPath();ctx.moveTo(x-w,yb);ctx.quadraticCurveTo(x-w*.8,yb-h*.5,x+3*cyc(p,2,ph),yb-h);ctx.quadraticCurveTo(x+w*.8,yb-h*.5,x+w,yb);ctx.closePath();ctx.fill()};
+  cyp(1010,440,300,26,0);cyp(1120,450,340,30,.3);cyp(560,440,120,14,.6);cyp(520,445,90,11,.8);
+  // lantern on the ground
+  ctx.fillStyle='#3a3028';ctx.fillRect(628,420,24,34);ctx.fillRect(624,416,32,6);ctx.strokeStyle='#3a3028';ctx.lineWidth=3;ctx.beginPath();ctx.arc(640,412,10,Math.PI,0);ctx.stroke();
+  const fl=.85+.15*cyc(p,7)+.08*cyc(p,13);glow(ctx,640,436,230,'255,180,90',.5*fl);flame(640,448,.6,p,9);
+  // one slow low mist band (lighter, large, integer tile)
+  ctx.save();ctx.globalCompositeOperation='lighter';const tw=640,off=(p*tw)%tw;for(let i=-1;i<3;i++){const x=i*tw+off;const gm=ctx.createLinearGradient(x,0,x+tw,0);gm.addColorStop(0,'rgba(200,190,210,0)');gm.addColorStop(.5,'rgba(200,190,210,.07)');gm.addColorStop(1,'rgba(200,190,210,0)');ctx.fillStyle=gm;ctx.beginPath();ctx.ellipse(x+tw/2,470,tw/2,46,0,0,TAU);ctx.fill()}ctx.restore();
+  finish(f,p,.55)};
+
+// ---------- ch3b: blueprint cross-section: the shaft under the kitchen, rod to 2.8 m ----------
+S.ch3b=(p,f)=>{ctx.fillStyle='#163252';ctx.fillRect(0,0,W,H);
+  ctx.strokeStyle='rgba(255,255,255,.07)';ctx.lineWidth=1;for(let x=0;x<W;x+=40){ctx.beginPath();ctx.moveTo(x,0);ctx.lineTo(x,H);ctx.stroke()}for(let y=0;y<H;y+=40){ctx.beginPath();ctx.moveTo(0,y);ctx.lineTo(W,y);ctx.stroke()}
+  ctx.strokeStyle='#cfe3ff';ctx.lineWidth=2.5;ctx.fillStyle='#cfe3ff';ctx.font=`13px ${MONO}`;
+  // house profile (right half of the drawing): walls, roof, floor line
+  ctx.beginPath();ctx.moveTo(500,230);ctx.lineTo(500,150);ctx.lineTo(840,120);ctx.lineTo(1180,150);ctx.lineTo(1180,230);ctx.stroke();
+  ctx.beginPath();ctx.moveTo(480,230);ctx.lineTo(1200,230);ctx.stroke();ctx.fillText('COCINA · NIVEL 0',1020,218);
+  // hearth block
+  ctx.strokeRect(690,180,70,50);ctx.fillText('HOGAR',700,172);
+  // soil layers (coarse hatching)
+  for(let k=0;k<4;k++){const y0=230+k*80;ctx.strokeStyle=`rgba(207,227,255,${.25-k*.04})`;ctx.lineWidth=1;for(let x=500;x<1180;x+=28){ctx.beginPath();ctx.moveTo(x,y0+6);ctx.lineTo(x+14,y0+74);ctx.stroke()}}
+  // shaft
+  ctx.strokeStyle='#cfe3ff';ctx.lineWidth=2.5;ctx.strokeRect(700,230,50,330);ctx.fillStyle='#163252';ctx.fillRect(702,232,46,326);
+  // old wall line (dotted) at the bottom; glows when the rod reaches it
+  const t=ease(p);const rodY=230+240*t;const hit=clamp((rodY-440)/30);
+  ctx.setLineDash([8,8]);ctx.strokeStyle=`rgba(255,220,140,${.35+.65*hit})`;ctx.beginPath();ctx.moveTo(520,500);ctx.lineTo(1160,500);ctx.stroke();ctx.setLineDash([]);
+  ctx.fillStyle=`rgba(255,220,140,${.5+.5*hit})`;ctx.font=`bold 14px ${MONO}`;ctx.fillText('MURO ANTIGUO (s. XIII ?)',900,492);if(hit>0)glow(ctx,840,500,120,'255,220,140',.3*hit);
+  // measuring rod extending down the shaft
+  ctx.fillStyle='#ffd27a';ctx.fillRect(722,230,6,rodY-230);ctx.strokeStyle='#ffd27a';ctx.lineWidth=2;
+  for(let m=0;m<=2.8;m+=.5){const y=230+m/2.8*240;if(y<=rodY){ctx.beginPath();ctx.moveTo(716,y);ctx.lineTo(760,y);ctx.stroke();ctx.fillStyle='#ffd27a';ctx.font=`13px ${MONO}`;ctx.fillText(m.toFixed(1).replace('.',',')+' m',768,y+5)}}
+  if(rodY>=468){ctx.fillStyle='#ffd27a';ctx.font=`bold 20px ${MONO}`;ctx.fillText('2,8 m',770,478);glow(ctx,725,470,50,'255,210,120',.5)}
+  // lamp beam sweeping across the drawing
+  const lx=560+560*ease(p);ctx.save();ctx.globalCompositeOperation='lighter';const gm=ctx.createLinearGradient(lx-160,0,lx+160,0);gm.addColorStop(0,'rgba(255,240,200,0)');gm.addColorStop(.5,'rgba(255,240,200,.12)');gm.addColorStop(1,'rgba(255,240,200,0)');ctx.fillStyle=gm;ctx.fillRect(lx-160,100,320,520);ctx.restore();
+  // title block
+  ctx.strokeStyle='#cfe3ff';ctx.lineWidth=2;ctx.strokeRect(900,560,280,70);ctx.fillStyle='#cfe3ff';ctx.font=`bold 13px ${MONO}`;ctx.fillText('CASA DE LAS CARAS · SECCIÓN A-A\'',912,584);ctx.font=`12px ${MONO}`;ctx.fillText('BÉLMEZ DE LA MORALEDA · 1971',912,606);
+  finish(f,p,.4)};
+
+// ---------- ch4: 1990s lab bench, the spectrum rises peak by peak ----------
+S.ch4=(p,f)=>{let g=ctx.createLinearGradient(0,0,0,H);g.addColorStop(0,'#17191c');g.addColorStop(1,'#2a2c30');ctx.fillStyle=g;ctx.fillRect(0,0,W,H);
+  ctx.fillStyle='#3b3e42';ctx.fillRect(0,330,W,16);ctx.fillStyle='#2b2d31';ctx.fillRect(0,346,W,374);
+  // hanging lamp (center) breathing
+  const lb=.8+.2*ease(p);ctx.fillStyle='#2a2a2e';ctx.fillRect(588,0,4,120);ctx.beginPath();ctx.moveTo(540,124);ctx.lineTo(640,124);ctx.lineTo(616,96);ctx.lineTo(564,96);ctx.closePath();ctx.fillStyle='#4a4a50';ctx.fill();
+  glow(ctx,590,140,300,'255,235,200',.35*lb);lampcone(590,126,52,300,260,.14*lb);
+  // sample slab with the featureless stain
+  ctx.fillStyle='#8c8577';ctx.beginPath();ctx.moveTo(470,300);ctx.lineTo(700,300);ctx.lineTo(720,340);ctx.lineTo(450,340);ctx.closePath();ctx.fill();ctx.fillStyle='#6d665a';ctx.fillRect(450,340,270,14);
+  stain(585,318,70,14,.9,51,0,'48,32,22');ctx.fillStyle='#ddd';ctx.font=`11px ${MONO}`;ctx.fillText('ICV · 1990 · M-3',460,366);
+  // microscope (left-center, top below the telop zone)
+  ctx.fillStyle='#1a1a1e';ctx.fillRect(300,420,110,14);ctx.fillRect(345,340,20,80);ctx.save();ctx.translate(355,340);ctx.rotate(-.5);ctx.fillRect(-10,-40,20,44);ctx.restore();ctx.fillStyle='#444';ctx.fillRect(312,300,44,16);
+  // test tubes with rising liquid
+  for(let i=0;i<4;i++){const x=790+i*28;ctx.fillStyle='rgba(200,220,240,.25)';ctx.fillRect(x,250,16,84);const lv=20+28*ease(p,1,i*.2);ctx.fillStyle=['#7fc8ff','#c8ff7f','#ffb47f','#d8a0ff'][i];ctx.fillRect(x,334-lv,16,lv)}
+  ctx.fillStyle='#3a3a40';ctx.fillRect(780,334,130,10);
+  // monitor with spectrum
+  ctx.fillStyle='#2a2a2e';rr(ctx,880,160,310,270,8);ctx.fill();ctx.fillStyle='#07140e';ctx.fillRect(896,176,278,238);
+  ctx.save();ctx.beginPath();ctx.rect(896,176,278,238);ctx.clip();
+  ctx.strokeStyle='rgba(120,255,160,.25)';ctx.lineWidth=1;for(let y=190;y<414;y+=30){ctx.beginPath();ctx.moveTo(896,y);ctx.lineTo(1174,y);ctx.stroke()}
+  const PK=[['Zn',960,110],['Pb',1020,140],['Cr',1080,80],['Ag',1130,40]];
+  ctx.strokeStyle='#8fffb0';ctx.lineWidth=2;ctx.beginPath();ctx.moveTo(896,392);
+  for(let x=896;x<=1174;x+=3){let y=392-6*Math.sin(x*.07)-3*Math.sin(x*.31);PK.forEach((k,i)=>{const t=clamp(p*4.6-i*1.1);const tt=p>5/6?t*(1-(p-5/6)*6):t;y-=k[2]*tt*Math.exp(-((x-k[1])**2)/180)});ctx.lineTo(x,y)}ctx.stroke();
+  PK.forEach((k,i)=>{const t=clamp(p*4.6-i*1.1-.6);const tt=p>5/6?t*(1-(p-5/6)*6):t;if(tt>0){ctx.fillStyle=`rgba(200,255,220,${tt})`;ctx.font=`bold 15px ${MONO}`;ctx.fillText(k[0],k[1]-9,392-k[2]-10)}});
+  ctx.fillStyle='#8fffb0';ctx.font=`12px ${MONO}`;ctx.fillText('EDS · muestra M-3 · 1993',906,196);
+  ctx.restore();scanlines([896,176,278,238],.15);glow(ctx,1035,300,200,'120,255,160',.08);
+  // logbook
+  ctx.fillStyle='#d9d0ba';ctx.beginPath();ctx.moveTo(920,470);ctx.lineTo(1180,470);ctx.lineTo(1200,540);ctx.lineTo(900,540);ctx.closePath();ctx.fill();ctx.fillStyle='rgba(60,50,40,.6)';for(let i=0;i<4;i++)ctx.fillRect(940,484+i*13,200-i*30,3);
+  finish(f,p,.58)};
+
+// ---------- ch4b: the sealed door, calendar flips, light grows under the door ----------
+S.ch4b=(p,f)=>{let g=ctx.createLinearGradient(0,0,0,H);g.addColorStop(0,'#d9d2c4');g.addColorStop(1,'#a89f90');ctx.fillStyle=g;ctx.fillRect(0,0,W,H);
+  ctx.fillStyle='#6b5d4c';ctx.fillRect(0,560,W,160);ctx.fillStyle='#4e4337';ctx.fillRect(0,556,W,8);
+  // sconce lamp (right) breathing
+  const lb=.85+.15*ease(p,1)+.05*cyc(p,9);ctx.fillStyle='#3a3028';ctx.fillRect(1150,160,30,40);glow(ctx,1165,185,260,'255,220,160',.35*lb);
+  // door with planks
+  ctx.fillStyle='#4a3627';ctx.fillRect(530,140,300,420);ctx.fillStyle='#5f4733';for(let i=0;i<5;i++)ctx.fillRect(542+i*56,152,48,396);ctx.fillStyle='#3a2a1e';ctx.fillRect(536,250,288,10);ctx.fillRect(536,440,288,10);
+  ctx.fillStyle='#8a7a66';ctx.beginPath();ctx.arc(800,360,8,0,TAU);ctx.fill();
+  // red ribbon across, three wax seals pulsing
+  ctx.fillStyle='#9c2a2a';ctx.beginPath();ctx.moveTo(530,190);ctx.lineTo(830,470);ctx.lineTo(830,500);ctx.lineTo(530,220);ctx.closePath();ctx.fill();
+  ctx.beginPath();ctx.moveTo(530,470);ctx.lineTo(830,190);ctx.lineTo(830,220);ctx.lineTo(530,500);ctx.closePath();ctx.fill();
+  [[560,205],[680,345],[800,485]].forEach((s,i)=>{const pu=.5+.5*cyc(p,4,i/3);ctx.fillStyle='#b8302a';ctx.beginPath();ctx.arc(s[0],s[1],22,0,TAU);ctx.fill();ctx.fillStyle='#7a1e1a';ctx.beginPath();ctx.arc(s[0],s[1],14,0,TAU);ctx.fill();glow(ctx,s[0],s[1],60,'255,80,60',.35*pu)});
+  // warm light under the door growing (something appears inside)
+  const li=ease(p);ctx.save();ctx.globalCompositeOperation='lighter';ctx.fillStyle=`rgba(255,200,120,${.9*li})`;ctx.fillRect(532,554,296,5);ctx.restore();glow(ctx,680,560,220,'255,190,110',.5*li);
+  // small table with notary document and stamp
+  ctx.fillStyle='#5a4634';ctx.fillRect(900,400,250,12);ctx.fillRect(910,412,10,150);ctx.fillRect(1130,412,10,150);
+  ctx.fillStyle='#efe6d2';ctx.save();ctx.translate(940,340);ctx.rotate(-.05);ctx.fillRect(0,0,150,64);ctx.fillStyle='rgba(40,30,20,.7)';for(let i=0;i<4;i++)ctx.fillRect(10,10+i*13,120-i*20,3);ctx.restore();
+  ctx.fillStyle='#2a2a2e';ctx.fillRect(1100,360,30,40);ctx.fillStyle='#8a2a2a';ctx.beginPath();ctx.arc(1115,352,10,0,TAU);ctx.fill();
+  ctx.fillStyle='rgba(120,30,30,.8)';ctx.font=`bold 12px ${SERIF}`;ctx.save();ctx.translate(1030,388);ctx.rotate(-.1);ctx.fillText('SELLADO · NOTARIO',0,0);ctx.restore();
+  // wall calendar: three pages per loop (short-window flip)
+  const q=(p*3)%1,m=Math.floor(p*3)%3;ctx.fillStyle='#3a3028';ctx.fillRect(960,170,160,16);
+  pageflip(960,186,160,120,q,'#efe9da','#e1dac8');ctx.fillStyle='#2a2a2a';ctx.font=`bold 22px ${SANS}`;ctx.fillText(['MES I','MES II','MES III'][m],988,222);ctx.font=`14px ${SANS}`;ctx.fillText('1973',1020,246);
+  for(let r=0;r<3;r++)for(let c=0;c<7;c++){ctx.fillStyle='rgba(60,60,60,.5)';ctx.fillRect(972+c*20,258+r*14,12,8)}
+  finish(f,p,.42)};
+
+// ---------- ch5: 2013 interpretation centre, the framed slab under glass ----------
+S.ch5=(p,f)=>{const z=1+0.05*ease(p);ctx.save();ctx.translate(760,360);ctx.scale(z,z);ctx.translate(-760,-360);
+  let g=ctx.createLinearGradient(0,0,0,H);g.addColorStop(0,'#17151a');g.addColorStop(1,'#2a262c');ctx.fillStyle=g;ctx.fillRect(-60,0,W+120,H);
+  ctx.fillStyle='#3a3540';ctx.fillRect(-60,470,W+120,250);
+  // spotlight breathing from above
+  const sp=.85+.15*ease(p);lampcone(760,0,30,220,330,.22*sp,'255,240,215');
+  // pedestal and framed slab under glass
+  ctx.fillStyle='#4a4650';ctx.fillRect(690,400,140,80);ctx.fillStyle='#5a5660';ctx.fillRect(680,392,160,10);
+  ctx.fillStyle='#2b2520';ctx.fillRect(640,236,240,160);ctx.fillStyle='#a79e8e';ctx.fillRect(652,248,216,136);
+  stain(760,316,62,38,.95,61,0,'46,30,20');stain(760,316,40,26,.5,63,0,'64,44,28');
+  // glass with a slow highlight sweeping
+  ctx.fillStyle='rgba(200,220,240,.08)';ctx.fillRect(652,248,216,136);const hx=652+216*ease(p);ctx.save();ctx.beginPath();ctx.rect(652,248,216,136);ctx.clip();ctx.globalCompositeOperation='lighter';const gm=ctx.createLinearGradient(hx-40,0,hx+40,0);gm.addColorStop(0,'rgba(255,255,255,0)');gm.addColorStop(.5,'rgba(255,255,255,.18)');gm.addColorStop(1,'rgba(255,255,255,0)');ctx.fillStyle=gm;ctx.fillRect(hx-40,248,80,136);ctx.restore();
+  glow(ctx,760,316,180,'255,235,200',.25*sp);
+  // caption plate
+  ctx.fillStyle='#d8d2c4';ctx.fillRect(700,404,120,22);ctx.fillStyle='#333';ctx.font=`bold 11px ${SANS}`;ctx.fillText('«LA PAVA» · 1971',712,419);
+  // text panels on the right wall (coarse bars)
+  ctx.fillStyle='#24202a';ctx.fillRect(960,170,210,250);ctx.fillStyle='#d8d2c4';ctx.fillRect(976,186,120,14);for(let i=0;i<9;i++){ctx.fillStyle='rgba(216,210,196,.55)';ctx.fillRect(976,214+i*20,178-(i%3)*40,6)}
+  // left wall: plain, a dim exit light high on the right
+  ctx.fillStyle='#2f6b3a';ctx.fillRect(1180,120,50,20);glow(ctx,1205,130,40,'90,255,120',.3);
+  // faceless visitors drifting slowly left to right, fading at the edges
+  for(let i=0;i<3;i++){const q=(p+i*.33)%1;const x=-80+q*(W+160);const a=clamp(q/.1)*clamp((1-q)/.1);sil(x,540,1.35,'#0d0b10',a*.8)}
+  ctx.restore();finish(f,p,.6)};
+
+// ---------- ch5b: the house today at dusk, the street with her name ----------
+S.ch5b=(p,f)=>{const pan=-14+28*ease(p);ctx.save();ctx.translate(pan,0);
+  const dk=ease(p);let g=ctx.createLinearGradient(0,0,0,300);g.addColorStop(0,`rgb(${60-dk*30|0},${70-dk*30|0},${140-dk*40|0})`);g.addColorStop(1,`rgb(${240-dk*120|0},${150-dk*80|0},${90-dk*30|0})`);ctx.fillStyle=g;ctx.fillRect(-40,0,W+80,300);
+  // street
+  g=ctx.createLinearGradient(0,600,0,H);g.addColorStop(0,'#8a8078');g.addColorStop(1,'#4e4740');ctx.fillStyle=g;ctx.fillRect(-40,600,W+80,H-600);
+  // facade
+  const wl=1-dk*.35;ctx.fillStyle=`rgb(${240*wl|0},${234*wl|0},${222*wl|0})`;ctx.fillRect(-40,150,W+80,450);ctx.fillStyle='#b5572f';ctx.fillRect(-40,136,W+80,16);
+  ctx.fillStyle=`rgb(${200*wl|0},${190*wl|0},${176*wl|0})`;ctx.fillRect(-40,560,W+80,40);
+  // door
+  ctx.fillStyle='#3e2a1d';ctx.fillRect(560,300,150,300);ctx.fillStyle='#55392a';ctx.fillRect(570,310,130,280);ctx.fillStyle='#8a7a66';ctx.beginPath();ctx.arc(690,460,6,0,TAU);ctx.fill();
+  // visiting sign by the door
+  ctx.fillStyle='#e9e2d2';ctx.fillRect(722,330,70,54);ctx.fillStyle='#333';ctx.font=`bold 10px ${SANS}`;ctx.fillText('VISITAS',732,350);ctx.fillText('CASA DE',732,364);ctx.fillText('LAS CARAS',732,377);
+  // ceramic street plate
+  ctx.fillStyle='#1f4a8a';rr(ctx,820,206,300,46,6);ctx.fill();ctx.strokeStyle='#e8e0c8';ctx.lineWidth=2;rr(ctx,826,212,288,34,4);ctx.stroke();ctx.fillStyle='#f4efe0';ctx.font=`bold 15px ${SERIF}`;ctx.fillText('CALLE MARÍA GÓMEZ CÁMARA',836,236);
+  // window with grille and geraniums swaying
+  ctx.fillStyle='#2c2a2e';ctx.fillRect(900,290,130,130);ctx.strokeStyle='#5a5a5a';ctx.lineWidth=3;for(let i=0;i<5;i++){ctx.beginPath();ctx.moveTo(912+i*26,290);ctx.lineTo(912+i*26,420);ctx.stroke()}
+  const wlight=clamp((dk-.45)/.3);ctx.fillStyle=`rgba(255,200,120,${.45*wlight})`;ctx.fillRect(904,294,122,122);if(wlight>0)glow(ctx,965,355,120,'255,200,120',.3*wlight);
+  for(let i=0;i<3;i++){const x=915+i*40;ctx.fillStyle='#b5572f';ctx.fillRect(x,424,26,22);for(let k=0;k<4;k++){ctx.fillStyle='#2f6b3a';ctx.beginPath();ctx.arc(x+6+k*6+3*cyc(p,3,i*.2+k*.1),418-k*4,6,0,TAU);ctx.fill()}for(let k=0;k<3;k++){ctx.fillStyle='#d8323c';ctx.beginPath();ctx.arc(x+8+k*7+3*cyc(p,3,i*.2),408-k*3,4,0,TAU);ctx.fill()}}
+  // street lamp switching on as the sky darkens, then breathing
+  ctx.fillStyle='#2a2a2e';ctx.fillRect(1160,170,8,430);ctx.fillRect(1120,170,60,8);ctx.fillRect(1120,176,20,26);
+  const la=clamp((dk-.4)/.25)*(.85+.15*cyc(p,5));ctx.fillStyle=`rgba(255,220,150,${.3+.7*la})`;ctx.fillRect(1122,200,16,12);if(la>0)glow(ctx,1130,206,220,'255,210,140',.55*la);
+  // swallows
+  for(let i=0;i<3;i++){const q=(p*(1+i)+i*.41)%1;swallow(W+60-q*(W+120),50+i*28+16*Math.sin(q*TAU*2),1+i*.15,f*.4+i)}
+  ctx.restore();finish(f,p,.45)};
+
+function draw(key,f){ctx.setTransform(1,0,0,1,0,0);ctx.globalAlpha=1;ctx.filter='none';ctx.globalCompositeOperation='source-over';ctx.fillStyle='#070608';ctx.fillRect(0,0,1920,1080);
+  ctx.setTransform(1.5*SC,0,0,1.5*SC,1.5*OX,1.5*OY);ctx.save();ctx.beginPath();ctx.rect(0,0,W,H);ctx.clip();S[key](f/N,f);ctx.restore();
+  for(const [x0,y0,x1,y1,rx,ry,rw,rh] of [[0,0,70,0,0,0,70,H],[W,0,W-70,0,W-70,0,70,H],[0,0,0,50,0,0,W,50],[0,H,0,H-70,0,H-70,W,70]]){const g=ctx.createLinearGradient(x0,y0,x1,y1);g.addColorStop(0,'rgba(7,6,8,1)');g.addColorStop(1,'rgba(7,6,8,0)');ctx.fillStyle=g;ctx.fillRect(rx,ry,rw,rh)}}
+function frame(key,f,q){draw(key,f);return cv.toDataURL('image/jpeg',q||0.9).slice(23)}
+window.KEYS=Object.keys(S);
+</script></body></html>
