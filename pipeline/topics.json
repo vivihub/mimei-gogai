@@ -1,12 +1,6 @@
 {
   "queue": [
     {
-      "id": "belmez",
-      "title": "ベルメスの顔",
-      "genre": "心霊オカルト",
-      "angle": "1971年、スペインの民家の床に浮かび出た人の顔。消しても現れる染みと、研究者の調査"
-    },
-    {
       "id": "akamanto",
       "title": "赤マント",
       "genre": "都市伝説",
@@ -271,6 +265,14 @@
       "angle": "1764〜67年、フランス南部で百人前後を襲ったとされる獣。狼か、軍隊が出動した「怪物」の正体をめぐる250年",
       "date": "2026-11-24",
       "note": "全自動（本編10分00秒・ショート30秒・6章・54行・3,558字・出典9件・コード描画アニメーション 11/11場面（hook だけ Canva の絵＋コード描画のハイブリッド＝今回の実験。質感は 18 世紀の銅版画／古い紙 `plate()`＝暖色 overlay 0.10＋寒色 screen 0.05 の静的オーバーレイのみ、grain 0・dust 無し・霧帯無し・全画面の雨無し → ループ合計 11.3MB、本編 117MB。コードのみの hook なら 114MB）・サムネ custom（Mac bot 製、WANT_CLIPS から約 6 分）・テロップ16・エフェクト19・結論まで約16秒）本編 https://youtu.be/x9NIyGqqNbg ／ ショート https://youtu.be/1JDPRCHMoK8、2026-11-25 20:00 JST 予約公開（11-24 は人面犬）。IG 予約 11/25 20:00（Metricool 方法B、ブランド 異界放送、リール、AI生成コンテンツ ON）。セッション再起動で pipeline.py が描画の途中（line 09）で止まり resume スクリプトで render_anim.py から再開。最初の描画は pipeline.py 開始前の hook（コードのみ）を scenes/ に取り込んでいたため、ハイブリッド hook に差し替えて 1 回再描画。GitHub push は 403（App の権限なし）、Mac の作業ツリーへ書き込み＋ docs の patch で代替。"
+    },
+    {
+      "id": "belmez",
+      "title": "ベルメスの顔",
+      "genre": "心霊オカルト",
+      "angle": "1971年、スペインの民家の床に浮かび出た人の顔。消しても現れる染みと、研究者の調査",
+      "date": "2026-11-25",
+      "note": "全自動（本編10分05秒・ショート29秒・6章・55行・3,503字・出典6件・コード描画アニメーション 11/11場面（質感「1970年代スペインの新聞写真」`tex()`＝暖色 overlay 0.10＋寒色 screen 0.05、grain 0・粒子無し・雨無し → ループ合計 8.4MB、本編 116MB。ハイブリッド無し）・サムネ auto（Mac のフォルダ接続が許可されず Mac bot に依頼できなかった）・テロップ16・エフェクト21・結論まで約16秒）本編 https://youtu.be/7UAVprHvQNI ／ ショート https://youtu.be/MpkXgiQQKws（2026-11-26 20:00 JST 予約公開。11-25 はジェヴォーダン）。IG 未予約（Metricool が Google ログイン画面になり無人ではログインできず）。TH 版（belmez_th.json、TTS 60.7 秒・尺 66 秒）は作成して Drive instagram_media/20261125_belmez_short_th_dub.mp4 に置いたが同じ理由で未予約。GitHub push は 403（このタスクのセッションに vivihub/mimei-gogai の権限が無い）→ Mac 未接続のため docs の patch と episodes/anim の json/html で保存。resume_render.py を追加"
     }
   ]
 }
