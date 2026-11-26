@@ -98,6 +98,11 @@ python pipeline/upload_youtube.py --dir pipeline/out/<name> --thumb-only   # サ
 - `<key>.loop`（空ファイル）を mp4 と並べて置くと、`render.clip_frame` が半速ピンポンではなく等速・順方向で回す。`<key>.jpg`（代表フレーム）も必ず置く（章カード・サムネ・ショート用）。場面キーは hook/ch1〜ch5 以外も使える（1章2場面でカットを増やす）。
 - 描画時間: クリップのフレーム読み込みで本編の描画は約35分（静止画方式の約2.5倍）。フィルムグレインを強くすると本編が 400MB を超えるので控えめに。
 
+## ショート v2＝単体で完結する構成（2026-11-26〜、Shu 指示）＋ PDCA
+- `render_short.py` は、問い（hook 2 行＋ハス）→ 結論 →「決め手」（台本の行に `"short": true` を付けたもの。各 90 字以内、結論の後の行から 2 行＝決め手の事実と仕組み）→ 結び（末尾のハスの一言）→ 2.5 秒の登録カード「次の号外も、未明新聞で。」の順で、60 秒以内（音声 55.5 秒）に収まるぶんを入れる。字幕帯の右上に「問い／結論／決め手／結び」のチップ。本編への誘導は画面に出さない（ショートの説明文に「もっと詳しく」としてリンクだけ）。
+- `analytics.py`: YouTube Analytics（`youtube_oauth.json` に `yt-analytics.readonly`。`youtube_device_auth.py` は 2026-11-26 から 3 スコープで取得する）と台本の数値（文字数・字/秒・結論までの文字数・ショート秒数）を `analytics/<date>.json`・`analytics/episodes.csv` に書く。Instagram リールの数値は Metricool コネクタ（brandId 8197369、reels の IGRE23/24/27/28/30 など）で取る。
+- 定期タスクは台本を書く前に数値を取り、docs `claude/未明新聞_PDCAログ.md` に「Plan＝今回変える 1 点／Check＝前回の変更の数値／Act」を 1 エントリ追記する。
+
 ## Instagram リール予約（2026-11-18〜、Metricool 経由）
 YouTube 投稿のあと、ショート版を Metricool のブランド「異界放送」（blogId 8197369、Instagram @ikaihousou）にリールとして同じ公開時刻（20:00 JST）で予約する。Metricool アカウントは shu.1sec@gmail.com、Google Drive（web.shu.suzuki@horipro.net）連携済み。
 - 動画: ショートを 720x1280・約620kbps（3MB 未満）に再エンコードして Drive「未明新聞_自動生成動画 › instagram_media」（ID 149mrO526V0AvHwTO24eM8gMxN8H40aQ8）に `YYYYMMDD_<id>_short.mp4` で置く（ホリプロ Drive は外部共有不可。Metricool MCP の `createScheduledPost` に Drive URL を渡す方法は「can't access」で通らない）。

@@ -36,7 +36,7 @@ def build_meta(outdir, cfg, privacy, publish_at, short=False):
         if len(title) > mx: title = f"{script['title']} #Shorts"[:mx]
         rec = os.path.join(outdir, "youtube.json")
         long_url = json.load(open(rec, encoding="utf-8")).get("url") if os.path.exists(rec) else None
-        head = f"{script['title']}（ショート版）\n" + (f"▶ 本編（約10分）はこちら: {long_url}\n\n" if long_url else "\n")
+        head = f"{script['title']}（60秒でわかる怪異新聞）\n" + (f"▶ もっと詳しく（本編 約10分）: {long_url}\n\n" if long_url else "\n")
         description = head + description + "\n#Shorts #都市伝説 #怪談"
     else:
         title = cfg.get("title_format", "{title}").format(category=script.get("category", "怪異新聞"),

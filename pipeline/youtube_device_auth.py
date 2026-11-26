@@ -16,7 +16,7 @@ Scope: https://www.googleapis.com/auth/youtube (the device flow does not allow y
 """
 import argparse, json, sys, time, urllib.parse, urllib.request, urllib.error
 
-SCOPE = "https://www.googleapis.com/auth/youtube"
+SCOPE = "https://www.googleapis.com/auth/youtube https://www.googleapis.com/auth/youtube.readonly https://www.googleapis.com/auth/yt-analytics.readonly"   # 2026-11-26: analytics.py（PDCA 用の数値取得）のため analytics の読み取りも同時に許可する
 DEVICE = "https://oauth2.googleapis.com/device/code"
 TOKEN = "https://oauth2.googleapis.com/token"
 
@@ -64,7 +64,7 @@ def main():
         err = tok.get("error")
         if code == 200 and "refresh_token" in tok:
             json.dump({"client_id": cid, "client_secret": csec, "refresh_token": tok["refresh_token"],
-                       "token_uri": TOKEN, "scopes": [SCOPE]}, open(a.out, "w"), indent=1)
+                       "token_uri": TOKEN, "scopes": SCOPE.split()}, open(a.out, "w"), indent=1)
             print(f"wrote {a.out}"); return
         if err == "authorization_pending": continue
         if err == "slow_down": interval += 5; continue

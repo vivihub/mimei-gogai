@@ -1,7 +1,9 @@
 #!/usr/bin/env python
 """Vertical Shorts cut (1080x1920, <=60 s) from the same script.json + audio/ as the long video.
 
-Uses the hook (opening lines) through the 「先に結論」 line, then a 3 s end card that points to the long video.
+v2 (2026-11-26, Shu 指示「ショートで内容を理解できる構成に」): 本編への誘導ではなく、ショート単体で完結する構成。
+  問い（hook 2 行＋ハス）→ 結論（「先に結論。」）→ 決め手（台本で "short": true を付けた行、尺に収まるぶん）→ 結び（末尾のハスの一言）→ 2.5 秒の登録カード。
+  各段に「問い／結論／決め手／結び」のチップを字幕帯の右上に出す。合計 60 秒以内（MAX_S＝音声 55.5 秒＋END_DUR）。
 Static frames + voice + ominous BGM bed. Output: out/<name>_short.mp4   (pipeline.py calls this after the long render)
 
   python render_short.py --out out/mimei_x/mimei_x_short.mp4
@@ -14,23 +16,33 @@ import fx as FX
 
 ROOT = R.ROOT
 SW, SH = 1080, 1920
-MAX_S, GAP, END_DUR = 57.0, 0.18, 3.0
+MAX_S, GAP, END_DUR = 55.5, 0.18, 2.5
 PUNCH_DUR = 1.6          # 冒頭テロップ（thumb_text を画面中央に大きく）を重ねる秒数。スワイプを止めるため
 HOOK_COL = "#FFD35C"
 SR = 24000
 FPS = 30
 
+TAGS = {}   # line index -> 段のチップ（問い／結論／決め手／結び）
 def pick_lines(script, meta):
-    """hook … 先に結論 (inclusive); drop the self-intro line if too long; hard cap MAX_S."""
+    """v2: 問い（hook 〜 ハス）→ 結論 → 決め手（"short": true の行）→ 結び（末尾のハス）。自己紹介は入れない。MAX_S に収まるぶんだけ。"""
     lines = script["lines"]
     k = next((i for i, l in enumerate(lines) if l["t"].startswith("先に結論") or "結論" in l["t"][:6]), min(4, len(lines) - 1))
-    sel = list(range(0, k + 1))
+    sel = [i for i in range(0, k + 1) if "未明新聞のミメイです" not in lines[i]["t"]]
+    for i in sel: TAGS[i] = "結論" if i == k else "問い"
     def total(ix): return sum(meta[i]["dur"] + GAP for i in ix)
-    if total(sel) > MAX_S:
-        intro = [i for i in sel if "未明新聞のミメイです" in lines[i]["t"]]
-        for i in intro: sel.remove(i)
-    while total(sel) > MAX_S and len(sel) > 1:
-        sel.pop()
+    while total(sel) > MAX_S and len(sel) > 1: sel.pop()
+    core = [i for i, l in enumerate(lines) if l.get("short") and i > k]
+    if not core:   # fallback: 第4章（決め手）の最初のミメイの行、無ければ第1章の最初のミメイの行
+        ch = [i for i, l in enumerate(lines) if l.get("chapter")]
+        for c in ([ch[3]] if len(ch) > 3 else []) + ([ch[0]] if ch else []):
+            j = next((i for i in range(c, len(lines)) if lines[i]["c"] == "mimei" and not lines[i].get("chapter")), c)
+            core.append(j)
+    sting = len(lines) - 1 if lines and lines[-1]["c"] == "hasu" and lines[-1]["t"] != lines[2].get("t") else None
+    reserve = (meta[sting]["dur"] + GAP) if sting is not None else 0
+    for i in core:
+        if i in sel: continue
+        if total(sel + [i]) + reserve <= MAX_S: sel.append(i); TAGS[i] = "決め手"
+    if sting is not None and total(sel + [sting]) <= MAX_S: sel.append(sting); TAGS[sting] = "結び"
     return sel
 
 _BG = None
@@ -78,7 +90,7 @@ def _grad(area_h):
         col.putalpha(a.resize((SW, area_h))); _GRADS[area_h] = col
     return _GRADS[area_h]
 
-def frame(script, active, text, scene=None, scene_img=None):
+def frame(script, active, text, scene=None, scene_img=None, tag=None):
     img = background(); d = ImageDraw.Draw(img)
     top = header(d, script)
     band_y = 1420
@@ -108,6 +120,9 @@ def frame(script, active, text, scene=None, scene_img=None):
     name, role, col = R.NAMES[active]
     d.rounded_rectangle([60, band_y + 30, 60 + 150, band_y + 30 + 50], radius=6, fill=col)
     d.text((60 + 75, band_y + 55), name, font=R.F(R.SERIF, 30), fill="#141018", anchor="mm")
+    if tag:   # 段のチップ（問い／結論／決め手／結び）
+        d.rounded_rectangle([SW - 60 - 150, band_y + 30, SW - 60, band_y + 30 + 50], radius=6, outline=HOOK_COL, width=3)
+        d.text((SW - 60 - 75, band_y + 55), tag, font=R.F(R.SERIF, 30), fill=HOOK_COL, anchor="mm")
     tf = R.F(R.SERIF, 44); yy = band_y + 100
     for ln in R.wrap(text, tf, SW - 120, d)[:6]:
         d.text((60, yy), ln, font=tf, fill=R.INK); yy += 62
@@ -137,7 +152,7 @@ def end_frame(script):
     img.paste(p, (SW // 2 - p.width // 2, 560), p)
     d = ImageDraw.Draw(img)
     d.rounded_rectangle([90, 1440, SW - 90, 1540], radius=8, fill=R.ACCENT)
-    d.text((SW // 2, 1490), "本編（約10分）はチャンネルで", font=R.F(R.SERIF, 40), fill="#1A1224", anchor="mm")
+    d.text((SW // 2, 1490), "次の号外も、未明新聞で。", font=R.F(R.SERIF, 40), fill="#1A1224", anchor="mm")
     d.text((SW // 2, 1600), f"YouTube {R.CHANNEL}", font=R.F(R.SANS, 32), fill=R.INK2, anchor="mm")
     d.text((SW // 2, 1660), "チャンネル登録、お願いします。", font=R.F(R.SERIF, 34), fill=R.INK, anchor="mm")
     d.text((60, SH - 70), "VOICEVOX:雀松朱司／中部つるぎ／小夜SAYO", font=R.F(R.SANS, 22), fill=R.MUTED)
@@ -184,13 +199,13 @@ def main():
         ln = script["lines"][i]; sc = scenes[i]
         dur = meta[i]["dur"] + GAP; nf = int(round(dur * FPS))
         clip = R.clip_frames(sc) if sc else None
-        still = frame(script, ln["c"], ln["t"], sc)
+        still = frame(script, ln["c"], ln["t"], sc, tag=TAGS.get(i))
         for f in range(nf):
             tt = t + f / FPS
             if clip or fxs[i]:
                 bg = R.clip_frame(sc, tt) if clip else R.SCENES[sc]
                 if fxs[i]: bg = FX.apply(bg, fxs[i], tt, tt - t, n)
-                fr = frame(script, ln["c"], ln["t"], sc, bg)
+                fr = frame(script, ln["c"], ln["t"], sc, bg, tag=TAGS.get(i))
             else: fr = still
             if n == 0 and tt < PUNCH_DUR and dur > PUNCH_DUR + 0.5: fr = punch(fr.copy(), script)
             ff.stdin.write(fr.convert("RGB").tobytes())
@@ -198,7 +213,7 @@ def main():
     end = end_frame(script).convert("RGB").tobytes()
     for _ in range(int(END_DUR * FPS)): ff.stdin.write(end)
     ff.stdin.close(); ff.wait(); total += END_DUR
-    print(json.dumps({"short": a.out, "lines": sel, "duration_s": round(total, 1)}, ensure_ascii=False))
+    print(json.dumps({"short": a.out, "lines": sel, "tags": [TAGS.get(i) for i in sel], "duration_s": round(total, 1)}, ensure_ascii=False))
 
 if __name__ == "__main__":
     main()
