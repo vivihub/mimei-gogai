@@ -1,0 +1,380 @@
+{
+ "id": "akamanto",
+ "title": "赤マント",
+ "subtitle": "新聞が黙った年に、色だけの怪人が街を走った",
+ "thumb_text": "赤いマントの男／誰が運んだ？",
+ "category": "怪異新聞",
+ "summary": "1939年、昭和十四年の春。東京の子どもたちの間で「赤いマントの男」の噂が一気に広まり、新聞と雑誌が取り上げ、警視庁がラジオで否定するまでになった。長野の小学校の「赤いマントか青いマントか」、大阪で咎められた紙芝居、1906年の青ゲット事件、厠の神に供える赤と青の紙人形、大宅壮一の「赤マント社会学」、そして戦後の学校のトイレに残った「赤い紙、青い紙」まで。色しか持たない怪人がなぜ百年近く生き延びたのかを、部品ごとに分解します。場面は当チャンネルのイメージアニメーションです。",
+ "sources": [
+  "Wikipedia (ja)「赤マント」 https://ja.wikipedia.org/wiki/%E8%B5%A4%E3%83%9E%E3%83%B3%E3%83%88",
+  "Wikipedia (ja)「赤い紙、青い紙」 https://ja.wikipedia.org/wiki/%E8%B5%A4%E3%81%84%E7%B4%99%E3%80%81%E9%9D%92%E3%81%84%E7%B4%99",
+  "朝里樹「閲覧注意…「怪人赤マント」の元ネタと言われた“血みどろ”未解決事件」マネー現代（講談社） 2020-07-31 https://gendai.media/articles/-/74413",
+  "Wikipedia (en)「Aka Manto」 https://en.wikipedia.org/wiki/Aka_Manto",
+  "yokai.jp「Aka Manto: Japan's Red-and-Blue Toilet Ghost Story」 2026-06-08（更新 2026-11-06） https://yokai.jp/en/yokai/aka-manto",
+  "瑣事加減「赤いマント（218）」はてなブログ 2019-12-01 https://samatsutei.hatenablog.com/entry/20191201/1575201660",
+  "瑣事加減「赤いマント（309）」はてなブログ 2020-12-22 https://samatsutei.hatenablog.com/entry/20201222/1608643940",
+  "誰かの妄想・はてなブログ版「赤マントは復活するか」 2014-10-26（『20世紀の歴史 Vol.89 日中戦争2』1975年からの引用） https://scopedog.hatenablog.com/entry/20141026/1414343304",
+  "Lucia「Encyclopaedia Of The Impossible: Aka Manto, The Red Cloak」The Ghost In My Machine 2020-11-18 https://theghostinmymachine.com/2020/11/18/encyclopaedia-of-the-impossible-aka-manto-the-red-cloak/"
+ ],
+ "scenes": {
+  "hook": "A wooden Japanese elementary-school toilet corridor at dusk, Showa era: a row of three stall doors on the right, a tall window on the left with an orange-to-violet sky, a single bare bulb swinging from the ceiling, wet concrete floor reflecting the light. The farthest stall door is ajar and from behind it a corner of red cloth hangs out and sways. A roll of paper on the sill. No people, no faces.",
+  "ch1": "A Tokyo street in February 1939 at night: tram wires, a lit paper lantern of a shop, a tall street lamp as the main light, a newspaper extra pasted on a wall, small houses, a lone faceless silhouette in a long cape far down the street under the lamp, its shadow stretching along the wet road. No faces.",
+  "ch1b": "A 1939 Japanese living room at night: a chabudai low table, a tube radio in a wooden cabinet with a glowing dial as the light source, a teacup, a folded newspaper, the paper screen of a shoji with the shadow of a tree; the speaker cone of the radio pulses with the broadcast. No people.",
+  "ch2": "A 1930s magazine editor's desk: a green-shaded lamp, a manuscript sheet in a typewriter where the title 「赤マント」社会学 is being typed, a stack of magazines with plain covers, a pot of glue, a calendar for 1939 showing April, a pocket watch. No people.",
+  "ch2b": "A blackboard map of Japan drawn in chalk (Honshu, Hokkaido, Shikoku, Kyushu, and the Korean peninsula at the left edge), pins lighting up in order: Nagano 1936, Tokyo 1939, Osaka 1939, Kitakyushu 1940, Korea 1940, with chalk lines running along the railway from one to the next. A piece of red chalk on the ledge; a lamp over the board.",
+  "ch3": "A snowy winter night in 1906 at the port town of Mikuni, Fukui: a shipping merchant's house with a lattice door and a lit paper lantern, snow falling, a river with a wooden bridge behind, and in front of the door a faceless silhouette wrapped head to toe in a blue blanket, lit only by the lantern. No faces.",
+  "ch3b": "An old rural privy interior: dark wooden walls, a small shelf shrine with two tiny paper dolls, one red and one blue, a candle in a holder as the light, a hanging straw ornament, a small window with moonlight, dust in the candle beam. No people.",
+  "ch4": "A dim study desk with a large sheet of paper on which a diagram is drawn: a red oval and a blue oval at center, and four labeled boxes around them (共産党の赤 / 女の血 / 二・二六 / 紙芝居) lighting in sequence with dashed lines running to the center. A brass desk lamp sweeps a band of light. A fountain pen. No people.",
+  "ch4b": "A 1939 Osaka back street at dusk: a kamishibai (paper-theater) stage mounted on a bicycle, the wooden frame showing a painted picture of a faceless figure in a red cape on a rooftop, a tray of candy, and the backs of five small faceless child silhouettes sitting on the ground watching. A paper lantern on the stage as the light. No faces.",
+  "ch5": "A 1990s classroom at dusk: a desk by the window with a paperback 'school ghost stories' book lying open, pages lifting in the breeze, the window with sunset and a swaying curtain, a chalkboard with 'あかいかみ あおいかみ' written in chalk, a red and a blue roll of paper on the desk. No people.",
+  "ch5b": "A modern dark bedroom: a PC monitor as the only light, showing a horror game screen of a school corridor in first-person view with a small faceless red-caped figure far down the hall, a keyboard with glowing keys, a headset, a can of coffee, and the blue reflection on the wall. No faces."
+ },
+ "motion": {
+  "hook": "The bulb swings and its light sweeps the doors; the far door creaks a few degrees and the red cloth corner sways; the sky deepens and returns once per loop; the camera slowly pushes in toward the far door.",
+  "ch1": "The street lamp breathes; the caped silhouette walks slowly away and fades at the loop ends; the extra on the wall flutters; the camera pans along the street.",
+  "ch1b": "The radio dial glows and the speaker cone pulses with the voice; a shadow of the tree sways on the shoji; the newspaper corner lifts; the lamp's halo breathes.",
+  "ch2": "The typewriter prints the title in two passes per loop with a blinking cursor; the pocket watch's second hand turns; the lamp breathes; a magazine on the stack lifts and settles.",
+  "ch2b": "Pins light up one by one and chalk lines run along the railway between them; the last pin fades near the end of the loop; the lamp above the board flickers softly.",
+  "ch3": "Snow falls in integer periods; the lantern flame flickers; the blanket figure sways slightly; the river reflects the lantern; the camera pushes in slowly.",
+  "ch3b": "The candle flame flickers; the two paper dolls cast swaying shadows; dust drifts in the beam; moonlight through the window brightens and dims.",
+  "ch4": "The four boxes light in sequence and dashed lines extend to the center; the red oval pulses; the lamp band sweeps left to right; the pen rolls slightly.",
+  "ch4b": "The painted picture slides out and the next card slides in once per loop; the lantern swings; the children silhouettes sway; the camera pans slowly.",
+  "ch5": "Pages flip quickly in a short window twice per loop; the curtain sways; the sunset slides across the floor; the chalk letters glow when the light passes.",
+  "ch5b": "The game view slowly advances down the corridor and the red figure grows; the screen flickers with scanlines inside only; the keyboard glow breathes; the coffee can's reflection moves."
+ },
+ "lines": [
+  {
+   "c": "mimei",
+   "bgm": "ominous",
+   "scene": "hook",
+   "telop": "赤いマント",
+   "fx": "pulse,flicker",
+   "t": "赤いマント、いらんかね。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "ominous",
+   "t": "夕方の学校のトイレ。紙が無くて困っていると、どこからか声がする。欲しいと答えた子は、翌朝、血だらけで見つかる。"
+  },
+  {
+   "c": "hasu",
+   "bgm": "ominous",
+   "fx": "pulse,red",
+   "t": "……赤と、青……どっちに、する……"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "telop": "流言",
+   "fx": "zoom",
+   "t": "先に結論。赤マントは一人の怪人ではない。1939年春、新聞が口の重くなった東京を、人から人へ走った流言です。戦後は学校のトイレに移り、赤か青かを選ばせる声になった。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "scene": "",
+   "t": "未明新聞のミメイです。今日は「赤マント」を部品ごとに分解します。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "chapter": "出来事：昭和十四年の東京",
+   "scene": "ch1",
+   "telop": "1939年 春",
+   "fx": "flicker",
+   "t": "第一面。出来事の詳細です。舞台は1939年、昭和十四年の春の東京。子どもたちの間で、赤いマントを着た男の話が一気に広まった。赤マントの男が子どもをさらう。女学生を襲う。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "血を抜く、生き胆を取る、と噂は膨らんだ。難病の薬にするためだ、という理由まで付いていた。女学生から中学生、そして大人へ。噂は二月から三月にかけて東京の新聞や雑誌に取り上げられ、ラジオでも流れた。"
+  },
+  {
+   "c": "yomi",
+   "bgm": "normal",
+   "t": "新聞に載るほどだったんですか。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "scene": "ch1b",
+   "telop": "警視庁の公示",
+   "t": "載った。しかも、否定の形で。当時の記録によると、当局は新聞に取り消しの記事を書かせ、ラジオの「警視庁公示事項」で、そんな事実は無い、噂を広める者は厳重に取り締まる、と放送したとされる。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "fx": "flicker,shake",
+   "t": "警察が、怪人を否定するために電波を使った。それ自体が、この噂の大きさを物語っている。評論家の大宅壮一は、その年の四月、雑誌「中央公論」に「赤マント社会学」という文章を書いた。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "fx": "flicker",
+   "t": "大宅の文章によれば、東京の赤マント騒ぎは、およそ一か月の現象だったとされる。一か月で、街と学校と新聞とラジオを巻き込み、警察に否定させた。赤いマントの男は、一度も捕まっていない。姿を確かめた人もいない。"
+  },
+  {
+   "c": "yomi",
+   "bgm": "normal",
+   "t": "じゃあ、誰も見てないのに、広まったんですね。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "そう。見た人の話ではなく、聞いた人の話だけが走った。噂の速さは、目撃の数とは関係が無い。出来事の詳細は、ここまで。"
+  },
+  {
+   "c": "hasu",
+   "bgm": "ominous",
+   "fx": "flicker,red",
+   "t": "……捕まらない……だって、いないもの……"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "chapter": "初出：長野、東京、大阪",
+   "scene": "ch2",
+   "telop": "昭和11年 長野",
+   "fx": "flicker",
+   "t": "第二面。初出と広まり方です。東京より前に、形がある。松谷みよ子の「現代民話考」には、昭和十一年ごろ、長野県の小学校で「赤いマントか、青いマントか」と聞かれる話が載っている。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "赤と答えると刺されて血だらけ、青と答えると血を抜かれて真っ青になる。ただしこれは後年の回想で、当時の記録ではない。同じ本には、昭和十一、十二年ごろ、赤マントの怪人が人を襲うという噂も記されている。"
+  },
+  {
+   "c": "yomi",
+   "bgm": "normal",
+   "t": "東京の騒ぎは、その三年後ですね。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "scene": "ch2b",
+   "telop": "1939年7月 大阪",
+   "t": "三年後の1939年春に東京で爆発し、同じ年の七月には大阪に飛んだ。大阪では、紙芝居屋の演目「赤マント」が警察に提出させられ、演じていた男が注意を受けたことが、当時の新聞で報じられている。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "紙芝居作家の加太こうじは、自分の作った赤マントの紙芝居が噂の火種になったと回想している。年の記憶に一年のずれがあると指摘されるが、大阪で紙芝居が咎められたのは確かです。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "telop": "1940年 北九州",
+   "t": "翌1940年には北九州、さらに朝鮮半島の日本人の小学生の間にも、赤マントの噂が伝わったとされる。一方で、1935年ごろの大阪の小学校が先で、一、二年かけて東京に届いたという逆向きの説もある。"
+  },
+  {
+   "c": "yomi",
+   "bgm": "normal",
+   "t": "東京が先か、大阪が先か、分からないんですね。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "分からない。確かなのは、長野、東京、大阪、北九州、朝鮮。鉄道と新聞の通る順に、同じ色の男が現れたことです。初出と広まり方は、ここまで。"
+  },
+  {
+   "c": "hasu",
+   "bgm": "ominous",
+   "fx": "flicker,red",
+   "t": "……線路の、先で……待ってる……"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "chapter": "古い部品：青い毛布と厠の神",
+   "scene": "ch3",
+   "telop": "1906年2月11日",
+   "fx": "fog",
+   "t": "第三面。古い部品を探します。一つ目は、明治三十九年、1906年2月11日の夜。福井県三国町の回船問屋に、青い毛布を頭からかぶった男が訪ねてきた。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "番頭とその家族が外へ連れ出され、二人は川で遺体となって見つかり、番頭は見つからないまま時効を迎えたとされる。「青ゲットの男」事件と呼ばれる、未解決事件です。"
+  },
+  {
+   "c": "yomi",
+   "bgm": "normal",
+   "t": "青い毛布が、赤いマントに？"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "そう言われる。作家の朝里樹は、赤マントの元ネタとして最古の候補にこの事件を挙げ、ただし毛布の色が青から赤に変わった時期も、両者の関係の証明も無い、と正直に書いている。候補、どまりです。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "scene": "ch3b",
+   "telop": "厠の神",
+   "t": "二つ目は、もっと古い。便所の神、厠神です。茨城県などには、厠の神に赤と青、あるいは赤と白の紙人形を供える風習があった。妖怪研究家の村上健司は、この風習が赤い紙・青い紙の話に変わったという説を紹介している。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "fx": "fog",
+   "t": "三つ目は京都。節分の夜、便所に出て尻を撫でる妖怪「カイナデ」。「赤い紙やろか、白い紙やろか」と唱えると避けられた、と伝わる。赤か青かを便所で選ばせる形は、昭和の学校より前から、厠にあった。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "整理すると、青い毛布の未解決事件、厠の神に供える紙人形、節分の夜の妖怪。三つの古い部品の上に、赤いマントの男が乗った。どれも新しくない。組み合わせと、時代が新しかった。"
+  },
+  {
+   "c": "hasu",
+   "bgm": "ominous",
+   "fx": "fog,red",
+   "t": "……紙を、くれるって……"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "chapter": "決め手：なぜ赤か青か",
+   "scene": "ch4",
+   "telop": "赤の意味",
+   "fx": "flicker",
+   "t": "第四面。決め手です。この怪談の決め手は、男の姿ではなく、色です。赤マントは顔も名前も持たない。持っているのは、赤い色と、赤か青かという問いだけ。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "大宅壮一は、赤を共産党の色と読んだ。言論の統制が強まり、新聞が本当のことを書けなくなった時代に、大衆が活字への不信を噂で晴らしたのだ、と。大宅はこれを「活字ジャーナリズムへの抗議」と呼んだ。"
+  },
+  {
+   "c": "yomi",
+   "bgm": "normal",
+   "t": "噂が、新聞の代わりをしたということですか。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "fx": "flicker,shake",
+   "t": "そういう読みです。別の読みもある。児童文化の研究者、本田和子は1980年代に、赤を女の血と読み、赤マントを男ではなく女の怪異とみた。江戸の「子取ろ子取ろ」の遊びや、山姥の系譜につなげる説です。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "telop": "二・二六事件",
+   "fx": "flicker",
+   "t": "さらに、1936年の二・二六事件の後、事件の詳細が伏せられ、将校が赤いマントを羽織っていたという流言が形を変えた、という説。同じ年に始まった江戸川乱歩の「怪人二十面相」の影響説。紙芝居説。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "どれも決定打ではない。ただ、全部に共通する前提がある。1936年から1939年。日本が戦争に向かい、新聞が黙り始めた時代に、色だけの怪人が生まれた。これが決め手です。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "scene": "ch4b",
+   "fx": "red",
+   "t": "そして「選ばせる」形。赤を選べば血まみれ、青を選べば血の気が引く。どちらを選んでも助からない問いは、答える側に責任を押しつける。逃げ道の無い問いが、一番長く残る。"
+  },
+  {
+   "c": "hasu",
+   "bgm": "ominous",
+   "fx": "flicker,red",
+   "t": "……選んだのは、あなた……"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "chapter": "その後：赤い紙、青い紙",
+   "scene": "ch5",
+   "telop": "赤い紙、青い紙",
+   "fx": "flicker",
+   "t": "第五面。その後です。戦争が終わると、赤いマントの男は街から消えた。代わりに学校のトイレに、声だけが残った。「赤い紙が欲しいか、青い紙が欲しいか」。赤い紙、青い紙です。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "1970年代には兵庫県の採録で、赤い紙と白い紙。1980年代に民俗学者の常光徹が東京の中学生から集めた話には、赤・青・白の紙と「赤いちゃんちゃんこ」。1990年、常光の「学校の怪談」が刊行され、全国の定番になった。"
+  },
+  {
+   "c": "yomi",
+   "bgm": "normal",
+   "t": "マントが、紙になって、ちゃんちゃんこになった。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "国文学の研究では、紙からマント、半纏、ちゃんちゃんこへと、言葉遊びのように入れ替わってきた経緯が整理されている。地域によって、黄色を選ぶと全身が黄色くなる、白か「何もいらない」が正解、という異文もある。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "scene": "ch5b",
+   "telop": "2019年 ゲーム",
+   "t": "そして海外へ。2019年、日本のゲームスタジオが「赤マント」を題材にしたホラーゲームを発売し、赤い外套に白い仮面の追跡者として世界に広まった。英語では「レッド・ケープ」。もとの流言を知らない国でも、赤か青かは通じる。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "1939年の東京で警察が否定した男は、戦後の便所で声になり、今は画面の中で追いかけてくる。マントは紙になり、紙は画面になった。これが、赤マントのその後です。"
+  },
+  {
+   "c": "hasu",
+   "bgm": "ominous",
+   "fx": "flicker,red",
+   "t": "……まだ、紙……切れてる……"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "chapter": "まとめ：一般化できる条件",
+   "scene": "",
+   "telop": "三つの条件",
+   "fx": "",
+   "t": "第六面。赤マントから取り出せる条件を三つ。一つ、情報が止まった時に噂は増えること。新聞が書けない年に、噂が新聞の代わりをした。否定の放送は、噂があることの証明になった。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "二つ、正体を持たないこと。赤マントには顔も名前も無い。あるのは色だけ。だから長野の話にも、大阪の紙芝居にも、戦後の便所にも、同じ名前で乗り移れた。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "三つ、選ばせること。赤か青か。どちらを選んでも助からない問いは、聞いた人が自分で答えを探し、自分で怖がる。語り手は、色を二つ言うだけでいい。"
+  },
+  {
+   "c": "yomi",
+   "bgm": "normal",
+   "t": "結局、赤マントは、いたんでしょうか。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "いなかった、が正直な答えです。捕まった男も、確かめられた目撃も無い。けれど1939年の春、東京の子どもと大人が同じ男を恐れたことは、警察の放送と大宅の文章が示している。いない男が、確かにいた。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "ending",
+   "t": "今日の結論。赤マントは一人の怪人ではない。1939年春、新聞が口の重くなった東京を、人から人へ走った流言です。戦後は学校のトイレに移り、赤か青かを選ばせる声になった。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "ending",
+   "t": "今夜、トイレで紙が無くても、色は答えなくていい。答えた色が、あなたのものになる。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "ending",
+   "t": "次回は「お菊人形」。北海道の寺に納められた、髪が伸びると言われる日本人形。昭和の初めから語られる、髪の伸びる人形の噂を部品ごとに分解します。"
+  },
+  {
+   "c": "yomi",
+   "bgm": "ending",
+   "t": "……選ばれたのは、あなたです。チャンネル登録、お願いします。"
+  },
+  {
+   "c": "hasu",
+   "bgm": "ending",
+   "t": "……で、赤？　青？"
+  }
+ ]
+}

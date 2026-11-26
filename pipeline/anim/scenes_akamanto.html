@@ -1,0 +1,359 @@
+<!doctype html><html><head><meta charset="utf-8"><style>html,body{margin:0;background:#000}canvas{display:block}</style></head><body>
+<canvas id="c" width="1920" height="1080"></canvas>
+<script>
+const W=1280,H=720,L=16,FPS=30,N=L*FPS,TAU=Math.PI*2;
+const cv=document.getElementById('c'),ctx=cv.getContext('2d');
+function rng(seed){let s=seed>>>0;return()=>{s=(s*1664525+1013904223)>>>0;return s/4294967296}}
+function mk(w,h){const c=document.createElement('canvas');c.width=w;c.height=h;return c}
+const cyc=(p,k=1,ph=0)=>Math.sin(TAU*(k*p+ph));           // periodic in p
+const ease=(p,k=1,ph=0)=>(1-Math.cos(TAU*(k*p+ph)))/2;     // 0..1..0
+const clamp=(v,a=0,b=1)=>Math.max(a,Math.min(b,v));
+function vignette(c,a=0.75,col='0,0,0'){const g=c.createRadialGradient(W/2,H/2,H*0.25,W/2,H/2,H*0.85);g.addColorStop(0,`rgba(${col},0)`);g.addColorStop(1,`rgba(${col},${a})`);c.fillStyle=g;c.fillRect(0,0,W,H)}
+function glow(c,x,y,r,col,a){const g=c.createRadialGradient(x,y,0,x,y,r);g.addColorStop(0,`rgba(${col},${a})`);g.addColorStop(1,`rgba(${col},0)`);c.save();c.globalCompositeOperation='lighter';c.fillStyle=g;c.fillRect(x-r,y-r,2*r,2*r);c.restore()}
+function rr(c,x,y,w,h,r){c.beginPath();c.roundRect(x,y,w,h,r)}
+function quad(a,b,c,d,fill,stroke){ctx.beginPath();ctx.moveTo(a[0],a[1]);ctx.lineTo(b[0],b[1]);ctx.lineTo(c[0],c[1]);ctx.lineTo(d[0],d[1]);ctx.closePath();if(fill){ctx.fillStyle=fill;ctx.fill()}if(stroke){ctx.strokeStyle=stroke;ctx.stroke()}}
+function scanlines(box,a=.18){ctx.save();ctx.beginPath();ctx.rect(box[0],box[1],box[2],box[3]);ctx.clip();ctx.fillStyle=`rgba(0,0,0,${a})`;for(let y=box[1];y<box[1]+box[3];y+=3){ctx.fillRect(box[0],y,box[2],1)}ctx.restore()}
+
+const S={};
+const SC=0.84,OX=72,OY=-12;
+const SERIF='"Noto Serif CJK JP","Noto Serif","Times New Roman",serif';
+const SANS='"Noto Sans CJK JP","Noto Sans","Helvetica Neue",Arial,sans-serif';
+const MONO='"DejaVu Sans Mono","Noto Sans Mono",Menlo,monospace';
+
+// ================= 赤マント AKA MANTO (2026-11-26): texture of a pre-war Japanese newspaper gravure / a Showa school at dusk — warm sepia overlay + faint cool screen. Static only (grain 0, no dust, no rain, no per-frame specks). Faces are NEVER drawn: the red-caped figure is a faceless silhouette; children are back-view silhouettes. =================
+function tex(a=1){ctx.save();ctx.setTransform(1.5*SC,0,0,1.5*SC,1.5*OX,1.5*OY);
+  ctx.globalCompositeOperation='overlay';ctx.fillStyle=`rgba(225,180,120,${.10*a})`;ctx.fillRect(0,0,W,H);
+  ctx.globalCompositeOperation='screen';ctx.fillStyle=`rgba(20,30,55,${.05*a})`;ctx.fillRect(0,0,W,H);
+  ctx.restore()}
+function finish(f,p,vig=0.6){tex();vignette(ctx,vig)}
+// one-point perspective projection (world xw,yw,z -> screen)
+function P(xw,yw,z){return[640+xw/z,360+yw/z]}
+// faceless figure in a long cape: head + cape, hem sways. dir=+1 facing away (no face anyway)
+function cape(x,y,s,col='#1a0d0f',sw=0,head='#0b0a0c',a=1){ctx.save();ctx.globalAlpha=a;ctx.translate(x,y);ctx.scale(s,s);
+  ctx.fillStyle=head;ctx.beginPath();ctx.arc(0,-150,17,0,TAU);ctx.fill();
+  ctx.fillStyle=col;ctx.beginPath();ctx.moveTo(-24,-132);ctx.quadraticCurveTo(-30,-60,-52+sw*6,0);ctx.quadraticCurveTo(-20,8+sw*2,0,4);ctx.quadraticCurveTo(20,8-sw*2,52+sw*6,0);ctx.quadraticCurveTo(30,-60,24,-132);ctx.quadraticCurveTo(0,-140,-24,-132);ctx.closePath();ctx.fill();
+  ctx.restore()}
+// back-view child silhouette (seated): head + shoulders only
+function kid(x,y,s,col='#0d0b10'){ctx.save();ctx.translate(x,y);ctx.scale(s,s);ctx.fillStyle=col;ctx.beginPath();ctx.arc(0,-56,16,0,TAU);ctx.fill();ctx.beginPath();ctx.moveTo(-30,0);ctx.quadraticCurveTo(-30,-36,-10,-40);ctx.lineTo(10,-40);ctx.quadraticCurveTo(30,-36,30,0);ctx.closePath();ctx.fill();ctx.restore()}
+function flame(x,y,s,p,seed,col='255,190,90'){const r=rng(seed);const w=.9+.1*cyc(p,6,r())+.06*cyc(p,11,r());ctx.save();ctx.translate(x,y);ctx.scale(s*w,s);ctx.fillStyle=`rgba(${col},.95)`;ctx.beginPath();ctx.moveTo(0,0);ctx.quadraticCurveTo(14,-14,2+4*cyc(p,9,r()),-36);ctx.quadraticCurveTo(-12,-14,0,0);ctx.fill();ctx.fillStyle='rgba(255,245,200,.9)';ctx.beginPath();ctx.moveTo(0,0);ctx.quadraticCurveTo(6,-8,1,-18);ctx.quadraticCurveTo(-5,-8,0,0);ctx.fill();ctx.restore()}
+function lantern(x,y,s,p,lit=1,col='255,200,120'){ctx.save();ctx.translate(x,y);ctx.scale(s,s);ctx.fillStyle=`rgba(${col},${.85*lit})`;rr(ctx,-22,-40,44,80,10);ctx.fill();ctx.strokeStyle='rgba(60,30,10,.6)';ctx.lineWidth=1.5;for(let i=1;i<5;i++){ctx.beginPath();ctx.moveTo(-22,-40+i*16);ctx.lineTo(22,-40+i*16);ctx.stroke()}ctx.fillStyle='#2a1a10';ctx.fillRect(-18,-46,36,6);ctx.fillRect(-18,40,36,6);ctx.restore();glow(ctx,x,y,120*s,col,.5*lit)}
+function pageflip(x,y,w,h,q,col1,col2){ // short-window flip: q in 0..1 of a cycle, flips only during q<.28
+  ctx.fillStyle=col1;ctx.fillRect(x,y,w,h);if(q<.28){const a=q/.28;const cx=x+w*(1-a);ctx.fillStyle=col2;ctx.beginPath();ctx.moveTo(x,y);ctx.lineTo(cx,y-h*.08*Math.sin(a*Math.PI));ctx.lineTo(cx,y+h*(1-.08*Math.sin(a*Math.PI)));ctx.lineTo(x,y+h);ctx.closePath();ctx.fill()}}
+// Japan map (rough polygons, lon/lat)
+const HON=[[130.9,34.0],[131.5,34.6],[132.5,35.5],[133.3,35.5],[135.2,35.7],[136.0,35.9],[136.8,37.3],[137.3,37.5],[137.0,36.8],[138.5,37.4],[139.3,38.2],[139.9,39.2],[140.0,40.0],[140.2,40.9],[141.3,41.4],[141.5,40.5],[141.9,39.5],[141.0,38.3],[140.9,37.2],[140.6,36.3],[139.9,35.3],[139.8,34.9],[139.1,34.7],[138.2,34.6],[137.0,34.6],[136.8,34.3],[136.3,34.2],[135.8,33.5],[135.2,33.9],[134.5,33.9],[134.9,34.6],[134.0,34.6],[132.4,34.3],[131.5,33.9]];
+const HOK=[[139.8,41.8],[140.0,42.5],[139.9,43.3],[141.3,43.4],[141.6,44.5],[141.6,45.4],[142.0,45.5],[143.0,44.6],[144.3,44.0],[145.3,44.3],[144.5,43.5],[145.6,43.3],[145.0,43.0],[143.5,42.0],[142.1,42.3],[141.0,41.8],[140.4,41.4]];
+const SHI=[[132.0,33.4],[132.8,34.1],[134.6,34.3],[134.7,33.8],[134.3,33.3],[133.2,33.1],[132.5,32.9]];
+const KYU=[[129.7,33.4],[130.5,33.9],[131.0,34.0],[131.8,33.6],[131.9,32.8],[131.5,31.5],[131.0,31.0],[130.6,31.2],[130.2,31.8],[130.0,32.6]];
+const KOR=[[126.5,34.3],[126.2,35.5],[126.5,37.0],[126.0,37.8],[125.5,38.5],[126.5,39.5],[127.5,39.8],[128.5,40.5],[129.7,41.5],[130.5,42.5],[129.0,42.0],[128.5,40.0],[129.5,37.5],[129.4,36.0],[129.1,35.2],[128.0,34.8]];
+const BX=[440,-50,36,44];
+function LL(lon,lat){return[BX[0]+(lon-125)*BX[2],BX[1]-(lat-46)*BX[3]]}
+const STOPS=[['長野 1936',138.2,36.65],['東京 1939',139.7,35.68],['大阪 1939',135.5,34.69],['北九州 1940',130.87,33.88],['京城 1940',126.98,37.57]];
+
+// ---------- hook: a Showa school toilet corridor at dusk, bulb swinging, the far stall door ajar with a red cloth corner ----------
+S.hook=(p,f)=>{const z=1+0.07*ease(p);ctx.save();ctx.translate(700,380);ctx.scale(z,z);ctx.translate(-700,-380);
+  const sw=cyc(p,2);const bx=640+34*sw;const by=150;const li=.78+.22*ease(p,2);
+  // far wall
+  ctx.fillStyle='#3a3630';ctx.fillRect(0,0,W,H);
+  const [fx0,fy0]=P(-560,-320,4.6),[fx1,fy1]=P(560,320,4.6);ctx.fillStyle='#4a443a';ctx.fillRect(fx0,fy0,fx1-fx0,fy1-fy0);
+  // floor (wet concrete) & ceiling
+  quad(P(-560,320,1),P(560,320,1),P(560,320,4.6),P(-560,320,4.6),'#5a5650');quad(P(-560,-320,1),P(560,-320,1),P(560,-320,4.6),P(-560,-320,4.6),'#2e2b26');
+  // left wall with a tall window (dusk sky)
+  quad(P(-560,-320,1),P(-560,-320,4.6),P(-560,320,4.6),P(-560,320,1),'#4e4a42');
+  const sk=ease(p);let g=ctx.createLinearGradient(0,120,0,420);g.addColorStop(0,`rgb(${70+30*(1-sk)|0},${50+20*(1-sk)|0},${110-20*sk|0})`);g.addColorStop(1,`rgb(${230-60*sk|0},${120-30*sk|0},${70-20*sk|0})`);
+  quad(P(-560,-230,1.5),P(-560,-230,2.7),P(-560,80,2.7),P(-560,80,1.5),g);ctx.strokeStyle='#2a2622';ctx.lineWidth=4;quad(P(-560,-230,1.5),P(-560,-230,2.7),P(-560,80,2.7),P(-560,80,1.5),null,'#2a2622');
+  ctx.beginPath();ctx.moveTo(...P(-560,-230,2.1));ctx.lineTo(...P(-560,80,2.1));ctx.stroke();ctx.beginPath();ctx.moveTo(...P(-560,-75,1.5));ctx.lineTo(...P(-560,-75,2.7));ctx.stroke();
+  // window light on the floor
+  ctx.save();ctx.globalCompositeOperation='lighter';quad(P(-560,320,1.5),P(-560,320,2.7),P(-120,320,3.1),P(-250,320,1.75),`rgba(255,150,90,${.14*(1-.5*sk)})`);ctx.restore();
+  // right wall with three stall doors (far one ajar)
+  quad(P(560,-320,1),P(560,-320,4.6),P(560,320,4.6),P(560,320,1),'#55504a');
+  const doors=[[1.25,1.95],[2.05,2.75],[2.85,3.55]];
+  doors.forEach(([z0,z1],i)=>{const lit=li*(.95-.18*i);const c=`rgb(${110*lit|0},${96*lit|0},${78*lit|0})`;
+    if(i<2){quad(P(560,-160,z0),P(560,-160,z1),P(560,300,z1),P(560,300,z0),c);ctx.strokeStyle='#2a241e';ctx.lineWidth=3;quad(P(560,-160,z0),P(560,-160,z1),P(560,300,z1),P(560,300,z0),null,'#2a241e');
+      ctx.fillStyle='#1e1a16';ctx.beginPath();ctx.arc(...P(560,60,z0+.1),4/z0,0,TAU);ctx.fill();}
+    else{ // ajar door: hinge at the far edge (z1), free edge swings into the corridor
+      const op=.3+.05*cyc(p,3);const K=700;const ex=560-Math.sin(op)*K*.7,ez=z1-Math.cos(op)*(z1-z0);
+      // darkness inside the stall first
+      quad(P(560,-160,z0),P(560,-160,z1),P(560,300,z1),P(560,300,z0),'rgba(10,8,8,.75)');
+      quad(P(560,-160,z1),P(ex,-160,ez),P(ex,300,ez),P(560,300,z1),`rgb(${104*lit|0},${90*lit|0},${72*lit|0})`);ctx.strokeStyle='#2a241e';ctx.lineWidth=3;quad(P(560,-160,z1),P(ex,-160,ez),P(ex,300,ez),P(560,300,z1),null,'#2a241e');
+      // red cloth corner hanging out of the gap, swaying
+      const [cx0,cy0]=P(540,100,z0+.08);ctx.save();ctx.translate(cx0,cy0);ctx.rotate(.1*cyc(p,4));const cs=1.1;ctx.scale(cs,cs);ctx.fillStyle='#8c1420';ctx.beginPath();ctx.moveTo(0,-60);ctx.quadraticCurveTo(-26,-20,-22+6*cyc(p,4),40);ctx.quadraticCurveTo(-4,50,10,38);ctx.quadraticCurveTo(14,-10,0,-60);ctx.fill();ctx.fillStyle='rgba(255,120,120,.25)';ctx.beginPath();ctx.moveTo(-2,-50);ctx.quadraticCurveTo(-12,-10,-10,30);ctx.lineTo(-4,30);ctx.quadraticCurveTo(0,-10,-2,-50);ctx.fill();ctx.restore();
+      glow(ctx,cx0,cy0,70,'200,40,50',.22*lit);}
+  });
+  // sill with a paper roll (left, low)
+  const [sx,sy]=P(-560,80,1.6);ctx.fillStyle='#3a342c';ctx.fillRect(sx-4,sy,70,10);ctx.fillStyle='#d8d0c0';ctx.beginPath();ctx.ellipse(sx+30,sy-12,16,12,0,0,TAU);ctx.fill();ctx.fillStyle='#8a8278';ctx.beginPath();ctx.ellipse(sx+30,sy-12,5,4,0,0,TAU);ctx.fill();
+  // bulb on a cord, swinging; its light sweeps the doors
+  ctx.strokeStyle='#1a1816';ctx.lineWidth=2;ctx.beginPath();ctx.moveTo(640,60);ctx.lineTo(bx,by);ctx.stroke();
+  glow(ctx,bx,by+10,420,'255,220,160',.34*li);glow(ctx,bx,by+10,140,'255,235,200',.5*li);
+  ctx.fillStyle='#2a2622';ctx.beginPath();ctx.arc(bx,by-2,9,0,TAU);ctx.fill();ctx.fillStyle=`rgba(255,240,205,${.95*li})`;ctx.beginPath();ctx.arc(bx,by+12,13,0,TAU);ctx.fill();
+  // light pool on the wet floor, offset with the bulb
+  ctx.save();ctx.globalCompositeOperation='lighter';const g2=ctx.createRadialGradient(bx-10,560,0,bx-10,560,260);g2.addColorStop(0,`rgba(255,220,170,${.26*li})`);g2.addColorStop(1,'rgba(255,220,170,0)');ctx.fillStyle=g2;ctx.beginPath();ctx.ellipse(bx-10,560,300,110,0,0,TAU);ctx.fill();ctx.restore();
+  ctx.restore();finish(f,p,.6)};
+
+// ---------- ch1: a Tokyo street, February 1939, night; a lone caped silhouette far down the road ----------
+S.ch1=(p,f)=>{const pan=-16+32*ease(p);ctx.save();ctx.translate(pan,0);
+  let g=ctx.createLinearGradient(0,0,0,420);g.addColorStop(0,'#0e1226');g.addColorStop(1,'#2a2a40');ctx.fillStyle=g;ctx.fillRect(-40,0,W+80,420);
+  // road (wet) in perspective
+  quad([-40,720],[1320,720],[760,330],[560,330],'#2c2a30');ctx.strokeStyle='rgba(255,240,200,.08)';ctx.lineWidth=2;for(let i=0;i<5;i++){ctx.beginPath();ctx.moveTo(-40+i*340,720);ctx.lineTo(600+i*20,336);ctx.stroke()}
+  // houses, left and right, receding (2-storey wooden)
+  const lb=.8+.2*ease(p,1);
+  for(let i=0;i<6;i++){const z=1+i*.55;const hw=120/z;const x=640-620/z,x2=640-(620-240)/z;const yt=360-280/z,yb=360+130/z;ctx.fillStyle=`rgb(${38-i*2},${32-i*2},${34})`;ctx.fillRect(x,yt,x2-x,yb-yt);ctx.fillStyle='#1a1618';ctx.fillRect(x-8/z,yt-12/z,x2-x+16/z,14/z);
+    const xr=640+620/z,xr2=640+(620-240)/z;ctx.fillStyle=`rgb(${40-i*2},${34-i*2},${36})`;ctx.fillRect(xr2,yt,xr-xr2,yb-yt);ctx.fillStyle='#1a1618';ctx.fillRect(xr2-8/z,yt-12/z,xr-xr2+16/z,14/z);
+    // a warm window here and there (shared breathing)
+    if(i%2===0){ctx.fillStyle=`rgba(255,190,110,${.55*lb})`;ctx.fillRect(x+30/z,yt+60/z,34/z,40/z)}if(i%3===1){ctx.fillStyle=`rgba(255,190,110,${.45*lb})`;ctx.fillRect(xr2+40/z,yt+70/z,34/z,40/z)}}
+  // tram wires
+  ctx.strokeStyle='rgba(200,200,220,.35)';ctx.lineWidth=1.5;for(const yy of[150,166]){ctx.beginPath();ctx.moveTo(-40,yy-30);ctx.quadraticCurveTo(640,yy+40,1320,yy-30);ctx.stroke()}
+  for(const x of[260,1020]){ctx.fillStyle='#1a1816';ctx.fillRect(x-4,120,8,330);ctx.fillRect(x-40,150,80,5)}
+  // street lamp (right) — main light, breathing
+  ctx.fillStyle='#1a1816';ctx.fillRect(958,180,8,300);ctx.fillRect(940,176,44,10);ctx.fillStyle=`rgba(255,228,170,${.95*lb})`;rr(ctx,946,150,32,32,6);ctx.fill();
+  glow(ctx,962,166,330,'255,215,150',.42*lb);glow(ctx,962,166,120,'255,235,190',.5*lb);
+  ctx.save();ctx.globalCompositeOperation='lighter';quad([948,186],[976,186],[1100,560],[800,560],`rgba(255,215,150,${.14*lb})`);ctx.restore();
+  // shop lantern (left, low) with 号外-less plain paper
+  lantern(330,360,.8,p,.8+.2*ease(p,3,.3));
+  // the extra pasted on the left wall (plain lines, no readable text; kept out of the telop zone: y>=320)
+  ctx.fillStyle='#d8cfb8';ctx.save();ctx.translate(150,330);ctx.rotate(-.03);ctx.fillRect(0,0,120,150);ctx.fillStyle='#333';ctx.fillRect(12,12,96,10);for(let i=0;i<9;i++){ctx.fillRect(14+(i%2)*4,34+i*12,88-(i%3)*10,3)}
+  // its corner lifts in the wind
+  ctx.fillStyle='#cfc6ae';ctx.beginPath();ctx.moveTo(120,150);ctx.lineTo(120-18*ease(p,3),150-22*ease(p,3));ctx.lineTo(90,150);ctx.closePath();ctx.fill();ctx.restore();
+  // the caped figure walking away down the road (shrinks), fading at loop ends
+  const q=p;const z=1.15+1.6*q;const [fx,fy]=P(60,120,z);const fa=clamp(p/.08)*clamp((1-p)/.08);const s=(.9/z);
+  // shadow stretched toward the camera (lamp behind-right)
+  ctx.fillStyle=`rgba(0,0,0,${.35*fa})`;ctx.beginPath();ctx.ellipse(fx-20*s,fy+6,70*s,12*s,0,0,TAU);ctx.fill();ctx.save();ctx.globalAlpha=.3*fa;ctx.translate(fx,fy);ctx.scale(-1.6*s,.55*s);ctx.rotate(.3);cape(0,0,1,'#000');ctx.restore();
+  cape(fx+3,fy+2,s,'#3a1216',cyc(p,9),'#1a1012',fa);cape(fx,fy,s,'#7a1420',cyc(p,9),'#0b0a0c',fa);
+  ctx.restore();finish(f,p,.6)};
+
+// ---------- ch1b: a 1939 living room; the radio speaks the 警視庁公示 ----------
+S.ch1b=(p,f)=>{let g=ctx.createLinearGradient(0,0,0,H);g.addColorStop(0,'#3a3228');g.addColorStop(1,'#2a241c');ctx.fillStyle=g;ctx.fillRect(0,0,W,H);
+  // tatami
+  ctx.fillStyle='#6a6240';ctx.fillRect(0,430,W,290);ctx.strokeStyle='rgba(30,25,15,.45)';ctx.lineWidth=2;for(let i=0;i<5;i++){ctx.beginPath();ctx.moveTo(i*320,430);ctx.lineTo(i*320-80,720);ctx.stroke()}ctx.beginPath();ctx.moveTo(0,560);ctx.lineTo(W,560);ctx.stroke();
+  // shoji on the right with a swaying tree shadow (moonlight)
+  ctx.fillStyle='#d8cfb4';ctx.fillRect(880,110,360,330);ctx.strokeStyle='#4a3a28';ctx.lineWidth=4;for(let i=0;i<=4;i++){ctx.beginPath();ctx.moveTo(880+i*90,110);ctx.lineTo(880+i*90,440);ctx.stroke()}for(let i=0;i<=5;i++){ctx.beginPath();ctx.moveTo(880,110+i*66);ctx.lineTo(1240,110+i*66);ctx.stroke()}
+  ctx.save();ctx.beginPath();ctx.rect(884,114,352,322);ctx.clip();ctx.fillStyle='rgba(40,30,20,.35)';const tsw=10*cyc(p,2);ctx.beginPath();ctx.moveTo(1120,440);ctx.lineTo(1110,260);ctx.lineTo(1060+tsw,200);ctx.lineTo(1100+tsw,230);ctx.lineTo(1140+tsw*1.3,150);ctx.lineTo(1150+tsw,240);ctx.lineTo(1210+tsw,190);ctx.lineTo(1160,280);ctx.lineTo(1140,440);ctx.closePath();ctx.fill();ctx.restore();
+  // hanging lamp (ceiling, center-right) breathing
+  const lb=.8+.2*ease(p,1);ctx.strokeStyle='#1a1612';ctx.lineWidth=2;ctx.beginPath();ctx.moveTo(760,0);ctx.lineTo(760,130);ctx.stroke();ctx.fillStyle='#4a3a2a';ctx.beginPath();ctx.moveTo(700,150);ctx.lineTo(820,150);ctx.lineTo(790,126);ctx.lineTo(730,126);ctx.closePath();ctx.fill();glow(ctx,760,160,360,'255,210,150',.3*lb);glow(ctx,760,160,100,'255,230,190',.5*lb);
+  // radio on a low cabinet (center-left), dial glowing, speaker pulsing
+  ctx.fillStyle='#3a2a1c';ctx.fillRect(470,380,330,70);ctx.fillStyle='#4a3620';ctx.fillRect(460,372,350,12);
+  ctx.fillStyle='#5a3c22';rr(ctx,500,220,270,160,12);ctx.fill();ctx.fillStyle='#3e2814';rr(ctx,516,236,150,128,8);ctx.fill();
+  const vo=.5+.5*Math.abs(cyc(p,13)*cyc(p,7)+.4*cyc(p,29));
+  ctx.save();ctx.beginPath();rr(ctx,516,236,150,128,8);ctx.clip();for(let i=0;i<9;i++){ctx.strokeStyle=`rgba(190,150,100,${.35+.4*vo*Math.sin(i/9*Math.PI)})`;ctx.lineWidth=2;ctx.beginPath();ctx.moveTo(516,250+i*14);ctx.lineTo(666,250+i*14);ctx.stroke()}
+  for(let k=0;k<4;k++){ctx.strokeStyle=`rgba(255,220,160,${.18*vo*(1-k/4)})`;ctx.lineWidth=1.5;ctx.beginPath();ctx.arc(591,300,18+k*16+10*vo,0,TAU);ctx.stroke()}ctx.restore();
+  // dial
+  ctx.fillStyle=`rgba(255,200,110,${.75+.2*vo})`;rr(ctx,684,250,66,36,6);ctx.fill();ctx.fillStyle='#2a1a0c';ctx.fillRect(688,266,58,2);ctx.fillRect(700+14*ease(p,1),258,2,20);glow(ctx,717,268,110,'255,190,100',.35+.15*vo);
+  ctx.fillStyle='#2a1a0c';for(const x of[700,734]){ctx.beginPath();ctx.arc(x,330,10,0,TAU);ctx.fill()}
+  // chabudai with a teacup and a folded newspaper (table top y=430)
+  ctx.fillStyle='#4a3620';ctx.beginPath();ctx.ellipse(700,470,300,40,0,0,TAU);ctx.fill();ctx.fillStyle='#5c4428';ctx.beginPath();ctx.ellipse(700,460,300,40,0,0,TAU);ctx.fill();
+  ctx.fillStyle='#d8d0c0';ctx.fillRect(760,420,150,30);ctx.fillStyle='#333';for(let i=0;i<4;i++)ctx.fillRect(772,428+i*5,120-i*20,2);const lift=6*ease(p,2);ctx.fillStyle='#e4dccc';ctx.beginPath();ctx.moveTo(910,450);ctx.lineTo(910,420);ctx.lineTo(880-lift*2,420-lift);ctx.lineTo(880,450);ctx.closePath();ctx.fill();
+  ctx.fillStyle='#8a9a8a';ctx.beginPath();ctx.ellipse(560,440,22,14,0,0,TAU);ctx.fill();ctx.fillStyle='#6a7a6a';ctx.fillRect(538,440,44,16);ctx.fillStyle='#8a9a8a';ctx.beginPath();ctx.ellipse(560,456,22,10,0,0,TAU);ctx.fill();
+  finish(f,p,.55)};
+
+// ---------- ch2: a 1939 magazine editor's desk; the title 「赤マント」社会学 is typed ----------
+S.ch2=(p,f)=>{let g=ctx.createLinearGradient(0,0,0,H);g.addColorStop(0,'#1e1915');g.addColorStop(1,'#2e261e');ctx.fillStyle=g;ctx.fillRect(0,0,W,H);
+  ctx.fillStyle='#3a2c1e';ctx.fillRect(0,470,W,250);ctx.fillStyle='#4a3826';ctx.fillRect(0,462,W,12);
+  // lamp (right-top) breathing
+  const lb=.78+.22*ease(p,1);ctx.fillStyle='#2a2a2e';ctx.fillRect(1148,190,10,230);ctx.beginPath();ctx.moveTo(1090,196);ctx.lineTo(1210,196);ctx.lineTo(1180,150);ctx.lineTo(1120,150);ctx.closePath();ctx.fillStyle='#3a5a4a';ctx.fill();
+  glow(ctx,1150,210,330,'255,220,160',.42*lb);
+  // calendar (right wall): 昭和14年 4月
+  ctx.fillStyle='#e8e0cc';ctx.fillRect(900,150,150,170);ctx.fillStyle='#b03030';ctx.fillRect(900,150,150,34);ctx.fillStyle='#fff';ctx.font=`bold 20px ${SERIF}`;ctx.textAlign='center';ctx.fillText('昭和十四年',975,174);ctx.fillStyle='#222';ctx.font=`bold 64px ${SERIF}`;ctx.fillText('四',975,262);ctx.font=`16px ${SERIF}`;ctx.fillText('月',975,300);ctx.textAlign='left';
+  // typewriter (center) with paper: the title typed in two passes per loop
+  ctx.fillStyle='#2c2c30';rr(ctx,560,330,430,130,14);ctx.fill();ctx.fillStyle='#1c1c20';ctx.fillRect(580,300,390,40);
+  for(let r=0;r<3;r++)for(let i=0;i<12;i++){ctx.fillStyle='#55555c';ctx.beginPath();ctx.arc(610+i*32+r*10,380+r*24,9,0,TAU);ctx.fill()}
+  ctx.fillStyle='#ece4d0';ctx.fillRect(600,160,350,160);
+  const HEAD=['「赤マント」社会学','活字ジャーナリズムへの','抗議'];const tot=HEAD.join('').length+14;const n=Math.floor(((p*2)%1)*tot);
+  ctx.fillStyle='#222';let acc=0;for(let i=0;i<HEAD.length;i++){const s=HEAD[i].slice(0,clamp(n-acc,0,HEAD[i].length));ctx.font=i?`20px ${SERIF}`:`bold 28px ${SERIF}`;ctx.fillText(s,622,205+i*38);acc+=HEAD[i].length}
+  if((f%30)<15){let i=0,a=0;while(i<2&&n-a>HEAD[i].length){a+=HEAD[i].length;i++}ctx.font=i?`20px ${SERIF}`:`bold 28px ${SERIF}`;ctx.fillRect(622+ctx.measureText(HEAD[i].slice(0,clamp(n-a,0,HEAD[i].length))).width+2,190+i*38,12,3)}
+  // magazine stack (left, low: out of the telop zone) with the top one lifting
+  for(let i=0;i<6;i++){ctx.fillStyle=i%2?'#cfc6b0':'#b8ae98';ctx.fillRect(140+i*3,450-i*12,260,14)}const lift=8*ease(p,2);ctx.save();ctx.translate(158,378-lift);ctx.rotate(-.01*lift);ctx.fillStyle='#d8d0bc';ctx.fillRect(0,0,260,14);ctx.fillStyle='#8a2020';ctx.fillRect(0,0,260,4);ctx.restore();
+  ctx.fillStyle='#e4dccc';ctx.fillRect(160,330,250,46);ctx.fillStyle='#333';ctx.font=`bold 18px ${SERIF}`;ctx.fillText('中 央 公 論',200,360);
+  // glue pot and pocket watch (second hand, 1 turn per loop)
+  ctx.fillStyle='#3a4a5a';rr(ctx,480,400,50,56,6);ctx.fill();ctx.fillStyle='#2a3440';ctx.fillRect(486,392,38,10);
+  ctx.fillStyle='#c8b060';ctx.beginPath();ctx.arc(1080,420,36,0,TAU);ctx.fill();ctx.fillStyle='#f0ead8';ctx.beginPath();ctx.arc(1080,420,30,0,TAU);ctx.fill();ctx.strokeStyle='#222';ctx.lineWidth=2.5;ctx.beginPath();ctx.moveTo(1080,420);ctx.lineTo(1080,398);ctx.stroke();ctx.beginPath();ctx.moveTo(1080,420);ctx.lineTo(1096,426);ctx.stroke();ctx.strokeStyle='#b03030';ctx.lineWidth=1.5;ctx.beginPath();ctx.moveTo(1080,420);ctx.lineTo(1080+26*Math.sin(TAU*p),420-26*Math.cos(TAU*p));ctx.stroke();ctx.fillStyle='#c8b060';ctx.fillRect(1074,378,12,8);
+  finish(f,p,.55)};
+
+// ---------- ch2b: blackboard map — pins light up Nagano→Tokyo→Osaka→Kitakyushu→Keijo along chalk lines ----------
+S.ch2b=(p,f)=>{ctx.fillStyle='#2a3a30';ctx.fillRect(0,0,W,H);
+  // board frame & ledge
+  ctx.fillStyle='#223028';ctx.fillRect(40,60,1200,560);ctx.fillStyle='#5a4a30';ctx.fillRect(30,620,1220,20);ctx.fillRect(30,50,1220,10);
+  // chalk smudges (static) in the top-left (telop zone kept plain)
+  ctx.fillStyle='rgba(200,210,200,.06)';for(let i=0;i<5;i++){ctx.beginPath();ctx.ellipse(120+i*70,230+(i%2)*30,80,28,-.2,0,TAU);ctx.fill()}
+  // lamp above the board (soft flicker)
+  const lb=.85+.1*cyc(p,5)+.05*cyc(p,11);glow(ctx,640,40,620,'230,235,220',.16*lb);
+  // map polygons in chalk
+  const poly=(pts)=>{ctx.beginPath();pts.forEach((q,i)=>{const [x,y]=LL(q[0],q[1]);i?ctx.lineTo(x,y):ctx.moveTo(x,y)});ctx.closePath()};
+  ctx.strokeStyle='rgba(230,235,225,.8)';ctx.lineWidth=2.5;ctx.setLineDash([9,6]);for(const pl of[HON,HOK,SHI,KYU,KOR]){poly(pl);ctx.stroke()}ctx.setLineDash([]);
+  ctx.fillStyle='rgba(230,235,225,.08)';for(const pl of[HON,HOK,SHI,KYU,KOR]){poly(pl);ctx.fill()}
+  ctx.fillStyle='rgba(230,235,225,.7)';ctx.font=`18px ${SERIF}`;ctx.fillText('朝鮮',LL(126.3,39.0)[0]-20,LL(126.3,39.0)[1]);ctx.fillText('日本',LL(139.5,40.5)[0]+20,LL(139.5,40.5)[1]);
+  // route along the rail: Nagano→Tokyo→Osaka→Kitakyushu→Keijo (sea crossing dashed)
+  const n=STOPS.length;const pts=STOPS.map(s=>LL(s[1],s[2]));
+  for(let i=0;i<n;i++){const t=clamp(p*6/5*(n+.6)-i*1.05);const fade=p>5/6?1-(p-5/6)*6:1;
+    if(i>0&&t>0){const [x0,y0]=pts[i-1],[x1,y1]=pts[i];const tt=clamp(t*1.4);ctx.strokeStyle=`rgba(255,220,120,${.9*fade})`;ctx.lineWidth=3;ctx.setLineDash(i===4?[8,8]:[]);ctx.beginPath();ctx.moveTo(x0,y0);ctx.lineTo(x0+(x1-x0)*tt,y0+(y1-y0)*tt);ctx.stroke();ctx.setLineDash([])}
+    if(t>0){const [x,y]=pts[i];const a=clamp(t*2)*fade;glow(ctx,x,y,60,'255,90,70',.5*a);ctx.fillStyle=`rgba(230,60,50,${a})`;ctx.beginPath();ctx.arc(x,y,8+2*cyc(p,4,i/5),0,TAU);ctx.fill();ctx.fillStyle=`rgba(255,240,220,${a})`;ctx.font=`bold 20px ${SERIF}`;ctx.fillText(STOPS[i][0],x+14,y-10)}}
+  // chalk & red chalk on the ledge (right)
+  ctx.fillStyle='#e8e8e0';ctx.fillRect(1080,608,70,10);ctx.fillStyle='#c84040';ctx.fillRect(1170,608,50,10);
+  finish(f,p,.5)};
+
+// ---------- ch3: Mikuni, Fukui, the snowy night of 11 Feb 1906; the figure in a blue blanket at the merchant's door ----------
+S.ch3=(p,f)=>{const z=1+0.06*ease(p);ctx.save();ctx.translate(640,400);ctx.scale(z,z);ctx.translate(-640,-400);
+  let g=ctx.createLinearGradient(0,0,0,H);g.addColorStop(0,'#0c1020');g.addColorStop(1,'#1a2238');ctx.fillStyle=g;ctx.fillRect(-40,0,W+80,H);
+  // river and bridge (left back), lantern reflection
+  ctx.fillStyle='#141a2e';ctx.fillRect(-40,300,520,120);ctx.strokeStyle='rgba(150,170,220,.25)';ctx.lineWidth=1.5;for(let i=0;i<8;i++){const sp=120+i*17;ctx.beginPath();for(let x=-40;x<480;x+=10){const y=312+i*13+3*Math.sin((x+p*sp*2)/sp*TAU*2);x===-40?ctx.moveTo(x,y):ctx.lineTo(x,y)}ctx.stroke()}
+  ctx.fillStyle='#1c1812';ctx.fillRect(40,286,320,10);for(const x of[80,200,320]){ctx.fillRect(x,286,8,60)}
+  // snow on the ground
+  ctx.fillStyle='#b8bcc8';ctx.fillRect(-40,420,W+80,300);ctx.fillStyle='#d0d4de';ctx.beginPath();ctx.ellipse(640,440,700,30,0,0,TAU);ctx.fill();
+  // merchant's house (right-center): dark wood, lattice door, snow on the roof
+  ctx.fillStyle='#2a221a';ctx.fillRect(520,150,760,290);ctx.fillStyle='#1a140e';ctx.fillRect(500,130,800,30);ctx.fillStyle='#d8dce4';ctx.fillRect(500,122,800,12);
+  ctx.fillStyle='#3a2e22';ctx.fillRect(560,200,180,240);ctx.strokeStyle='#15110c';ctx.lineWidth=3;for(let i=0;i<=6;i++){ctx.beginPath();ctx.moveTo(560+i*30,200);ctx.lineTo(560+i*30,440);ctx.stroke()}for(let i=0;i<=4;i++){ctx.beginPath();ctx.moveTo(560,200+i*60);ctx.lineTo(740,200+i*60);ctx.stroke()}
+  ctx.fillStyle='#2e261c';ctx.fillRect(800,210,110,110);ctx.strokeStyle='#15110c';for(let i=0;i<=4;i++){ctx.beginPath();ctx.moveTo(800+i*27,210);ctx.lineTo(800+i*27,320);ctx.stroke()}
+  // shop sign (plain board) and the paper lantern — main light
+  ctx.fillStyle='#4a3a28';ctx.fillRect(960,190,220,70);ctx.fillStyle='#2a1e14';ctx.fillRect(980,206,180,38);
+  const lit=.85+.15*ease(p,3);ctx.strokeStyle='#15110c';ctx.lineWidth=2;ctx.beginPath();ctx.moveTo(760,160);ctx.lineTo(764,230);ctx.stroke();ctx.save();ctx.translate(764+4*cyc(p,2),230);ctx.rotate(.04*cyc(p,2));lantern(0,40,1.1,p,lit);ctx.restore();
+  // lantern light on the snow and the door
+  glow(ctx,760,420,300,'255,190,120',.22*lit);ctx.save();ctx.globalCompositeOperation='lighter';ctx.fillStyle=`rgba(255,200,130,${.1*lit})`;ctx.fillRect(560,200,180,240);ctx.restore();
+  // the blue-blanket figure in front of the door, faceless, swaying slightly
+  const fx=640,fy=452;ctx.fillStyle='rgba(0,0,0,.35)';ctx.beginPath();ctx.ellipse(fx+10,fy+4,60,12,0,0,TAU);ctx.fill();
+  ctx.save();ctx.translate(fx,fy);ctx.rotate(.01*cyc(p,2));ctx.scale(1.15,1.15);ctx.fillStyle='#1c2a56';ctx.beginPath();ctx.moveTo(-42,0);ctx.quadraticCurveTo(-46,-90,-30,-130);ctx.quadraticCurveTo(-24,-172,0,-176);ctx.quadraticCurveTo(24,-172,30,-130);ctx.quadraticCurveTo(46,-90,42,0);ctx.closePath();ctx.fill();
+  ctx.fillStyle='#0b0a0c';ctx.beginPath();ctx.ellipse(0,-140,14,20,0,0,TAU);ctx.fill();ctx.fillStyle='rgba(120,150,230,.22)';ctx.beginPath();ctx.moveTo(28,-120);ctx.quadraticCurveTo(44,-80,40,0);ctx.lineTo(34,0);ctx.quadraticCurveTo(36,-80,22,-120);ctx.fill();ctx.restore();
+  // snow falling: 30 flakes in integer periods
+  ctx.fillStyle='rgba(235,238,245,.9)';for(let i=0;i<30;i++){const r=rng(900+i);const x0=r()*1360-40,sp=1+Math.floor(r()*2),dx=30*r();const y=((p*sp+r())%1)*760-20;const x=x0+dx*Math.sin(TAU*(p*2+r()));ctx.beginPath();ctx.arc(x,y,2+2*r(),0,TAU);ctx.fill()}
+  ctx.restore();finish(f,p,.6)};
+
+// ---------- ch3b: an old privy; the shelf shrine with a red and a blue paper doll, a candle ----------
+S.ch3b=(p,f)=>{ctx.fillStyle='#1e1711';ctx.fillRect(0,0,W,H);
+  // wooden walls (vertical boards) & floor
+  for(let i=0;i<16;i++){ctx.fillStyle=i%2?'#2a2018':'#241b14';ctx.fillRect(i*80,0,80,520)}ctx.fillStyle='#161009';ctx.fillRect(0,520,W,200);
+  // small window (top-right) with moonlight brightening and dimming
+  const ml=.5+.5*ease(p);ctx.fillStyle=`rgb(${60+60*ml|0},${80+70*ml|0},${130+70*ml|0})`;ctx.fillRect(1000,120,150,110);ctx.fillStyle='#0f0b08';ctx.fillRect(1072,120,6,110);ctx.fillRect(1000,172,150,6);glow(ctx,1075,175,220,'150,180,255',.18*ml);
+  ctx.save();ctx.globalCompositeOperation='lighter';quad([1000,230],[1150,230],[1240,520],[940,520],`rgba(150,180,255,${.07*ml})`);ctx.restore();
+  // the candle (left of center) — main light
+  const cx=500,cy=372;const fl=.86+.14*cyc(p,6)+.06*cyc(p,11);ctx.fillStyle='#8a7a5a';rr(ctx,cx-14,cy-40,28,60,4);ctx.fill();ctx.fillStyle='#e8e0c8';ctx.fillRect(cx-8,cy-110,16,70);flame(cx,cy-112,1.1,p,41);
+  glow(ctx,cx,cy-120,380,'255,200,120',.4*fl);glow(ctx,cx,cy-120,120,'255,230,180',.5*fl);
+  // shelf shrine (center-right) with the two paper dolls
+  ctx.fillStyle='#3a2c1e';ctx.fillRect(600,300,260,14);ctx.fillRect(600,170,260,10);ctx.fillRect(600,170,10,144);ctx.fillRect(850,170,10,144);ctx.fillStyle='#2a1e12';ctx.fillRect(610,180,240,120);
+  // shadows of the dolls on the back board sway with the flame
+  const sh=14*cyc(p,6)*.3+8*cyc(p,11)*.2;const doll=(x,col)=>{ctx.fillStyle=col;ctx.beginPath();ctx.arc(x,224,16,0,TAU);ctx.fill();ctx.beginPath();ctx.moveTo(x-28,300);ctx.lineTo(x+28,300);ctx.lineTo(x+10,240);ctx.lineTo(x-10,240);ctx.closePath();ctx.fill();ctx.fillStyle='rgba(255,255,255,.18)';ctx.fillRect(x-4,246,8,48)};
+  ctx.save();ctx.beginPath();ctx.rect(610,180,240,120);ctx.clip();doll(700+sh*1.5+12,'rgba(0,0,0,.45)');doll(780+sh*1.5+12,'rgba(0,0,0,.45)');ctx.restore();
+  doll(700,'#b82a30');doll(780,'#2a4aa0');
+  // small offerings: a dish and a straw ornament hanging
+  ctx.fillStyle='#8a8070';ctx.beginPath();ctx.ellipse(740,296,26,6,0,0,TAU);ctx.fill();
+  ctx.strokeStyle='#8a7a50';ctx.lineWidth=3;ctx.save();ctx.translate(900,186);ctx.rotate(.03*cyc(p,3));ctx.beginPath();ctx.moveTo(0,0);ctx.lineTo(0,70);ctx.stroke();for(let i=0;i<6;i++){ctx.beginPath();ctx.moveTo(0,70);ctx.lineTo(-18+i*7,120);ctx.stroke()}ctx.restore();
+  // candle light on the shelf front and floor
+  ctx.save();ctx.globalCompositeOperation='lighter';ctx.fillStyle=`rgba(255,200,130,${.12*fl})`;ctx.fillRect(600,186,260,128);ctx.restore();glow(ctx,520,560,300,'255,190,120',.18*fl);
+  // 6 motes in the candle beam (integer periods)
+  ctx.fillStyle='rgba(255,230,190,.6)';for(let i=0;i<6;i++){const r=rng(700+i);const x=560+r()*200+14*Math.sin(TAU*(p*(1+Math.floor(r()*2))+r()));const y=200+((r()+p*(1+Math.floor(r()*2)))%1)*180;ctx.beginPath();ctx.arc(x,y,1.6,0,TAU);ctx.fill()}
+  finish(f,p,.65)};
+
+// ---------- ch4: the diagram — red and blue at center, four readings light up in turn; a lamp band sweeps ----------
+S.ch4=(p,f)=>{let g=ctx.createLinearGradient(0,0,0,H);g.addColorStop(0,'#1a1714');g.addColorStop(1,'#2e2820');ctx.fillStyle=g;ctx.fillRect(0,0,W,H);
+  ctx.fillStyle='#3a2e22';ctx.fillRect(0,560,W,160);
+  // the sheet of paper (x>=470 keeps the telop zone free)
+  ctx.save();ctx.translate(480,110);ctx.rotate(-.01);ctx.fillStyle='#e6dcc4';ctx.fillRect(0,0,720,520);ctx.fillStyle='rgba(0,0,0,.08)';ctx.fillRect(0,512,720,8);
+  // title line (plain)
+  ctx.fillStyle='#4a4038';ctx.font=`bold 22px ${SERIF}`;ctx.fillText('赤マント ── 「赤」の読み方',40,40);ctx.fillRect(40,50,300,2);
+  // center ovals
+  const pu=1+.04*cyc(p,4);ctx.save();ctx.translate(300,250);ctx.scale(pu,pu);ctx.fillStyle='#b82a30';ctx.beginPath();ctx.ellipse(0,0,64,40,0,0,TAU);ctx.fill();ctx.restore();glow(ctx,480+300,110+250,110,'230,60,50',.18);
+  ctx.fillStyle='#2a4aa0';ctx.beginPath();ctx.ellipse(430,250,64,40,0,0,TAU);ctx.fill();
+  ctx.fillStyle='#fff';ctx.font=`bold 30px ${SERIF}`;ctx.textAlign='center';ctx.fillText('赤',300,261);ctx.fillText('青',430,261);
+  ctx.fillStyle='#4a4038';ctx.font=`bold 22px ${SERIF}`;ctx.fillText('赤か、青か',365,320);ctx.textAlign='left';
+  // four readings around
+  const BOX=[['共産党の赤',70,120,'大宅壮一'],['女の血',500,120,'本田和子'],['二・二六事件',70,390,'朝倉喬司'],['紙芝居と乱歩',500,390,'加太こうじ']];
+  BOX.forEach((b,i)=>{const t=clamp(p*6/5*4.6-i*1.1);const fade=p>5/6?1-(p-5/6)*6:1;const a=t*fade;
+    // dashed line to the center
+    const cx=365,cy=250;const bx=b[1]+80,by=b[2]+24;ctx.strokeStyle=`rgba(90,70,50,${.9*a})`;ctx.lineWidth=2;ctx.setLineDash([6,6]);ctx.beginPath();ctx.moveTo(bx,by);ctx.lineTo(bx+(cx-bx)*t,by+(cy-by)*t);ctx.stroke();ctx.setLineDash([]);
+    ctx.fillStyle=`rgba(255,250,235,${.6+.4*a})`;ctx.fillRect(b[1],b[2]-10,160,70);ctx.strokeStyle=`rgba(${a>0?'180,40,40':'120,100,80'},${.5+.5*a})`;ctx.lineWidth=2.5;ctx.strokeRect(b[1],b[2]-10,160,70);
+    ctx.fillStyle=`rgba(40,30,24,${.35+.65*a})`;ctx.font=`bold 20px ${SERIF}`;ctx.fillText(b[0],b[1]+14,b[2]+20);ctx.font=`14px ${SERIF}`;ctx.fillText(b[3],b[1]+14,b[2]+46)});
+  ctx.restore();
+  // the brass lamp (left) with an arm sweeping a band of light left→right
+  const lx=380+520*ease(p);ctx.fillStyle='#4a3a2a';ctx.fillRect(300,80,10,480);ctx.strokeStyle='#4a3a2a';ctx.lineWidth=8;ctx.beginPath();ctx.moveTo(305,120);ctx.lineTo(lx,90);ctx.stroke();ctx.fillStyle='#8a6a30';ctx.beginPath();ctx.moveTo(lx-40,96);ctx.lineTo(lx+40,96);ctx.lineTo(lx+24,70);ctx.lineTo(lx-24,70);ctx.closePath();ctx.fill();
+  ctx.save();ctx.globalCompositeOperation='lighter';quad([lx-30,100],[lx+30,100],[lx+150,640],[lx-150,640],'rgba(255,220,160,.16)');ctx.restore();glow(ctx,lx,100,240,'255,220,160',.4);
+  // fountain pen rolling slightly (bottom right, y>=600 is hidden anyway)
+  ctx.save();ctx.translate(1000,600);ctx.rotate(-.5+.02*cyc(p,2));ctx.fillStyle='#1a1a1e';rr(ctx,-90,-6,180,12,6);ctx.fill();ctx.fillStyle='#c8b060';ctx.fillRect(60,-6,20,12);ctx.restore();
+  finish(f,p,.5)};
+
+// ---------- ch4b: an Osaka back street, 1939, a kamishibai stage on a bicycle; the card slides out ----------
+S.ch4b=(p,f)=>{const pan=-14+28*ease(p);ctx.save();ctx.translate(pan,0);
+  let g=ctx.createLinearGradient(0,0,0,400);g.addColorStop(0,'#2a2048');g.addColorStop(1,'#d86a3c');ctx.fillStyle=g;ctx.fillRect(-40,0,W+80,400);
+  // rooftops and houses silhouettes
+  ctx.fillStyle='#1c1618';for(let i=0;i<9;i++){const x=-40+i*160;const h=120+(i*37)%80;ctx.fillRect(x,400-h,150,h+40);ctx.beginPath();ctx.moveTo(x-6,400-h);ctx.lineTo(x+75,400-h-40);ctx.lineTo(x+156,400-h);ctx.closePath();ctx.fill()}
+  ctx.fillStyle='#2a2024';ctx.fillRect(-40,420,W+80,300);ctx.fillStyle='#1e181a';ctx.fillRect(-40,440,W+80,6);
+  // utility pole & wires (left, thin)
+  ctx.fillStyle='#15100f';ctx.fillRect(170,60,10,400);ctx.fillRect(140,100,70,6);ctx.strokeStyle='rgba(20,15,15,.7)';ctx.lineWidth=1.5;ctx.beginPath();ctx.moveTo(180,104);ctx.quadraticCurveTo(640,150,1320,110);ctx.stroke();
+  // bicycle with the stage (center): wheels, frame, box, stage frame
+  ctx.strokeStyle='#15100f';ctx.lineWidth=5;for(const x of[560,900]){ctx.beginPath();ctx.arc(x,520,48,0,TAU);ctx.stroke();for(let i=0;i<8;i++){ctx.beginPath();ctx.moveTo(x,520);ctx.lineTo(x+46*Math.cos(i/8*TAU),520+46*Math.sin(i/8*TAU));ctx.stroke()}}
+  ctx.beginPath();ctx.moveTo(560,520);ctx.lineTo(700,430);ctx.lineTo(900,520);ctx.stroke();
+  ctx.fillStyle='#4a3826';ctx.fillRect(760,380,200,90);ctx.fillStyle='#3a2a1c';ctx.fillRect(770,386,180,10);
+  // the stage frame (wooden) with the card inside
+  ctx.fillStyle='#5a4028';ctx.fillRect(540,180,340,230);ctx.fillStyle='#2a1c12';ctx.fillRect(556,196,308,198);
+  const q=p;const sl=q<.3?ease(clamp(q/.3))*0:0;
+  ctx.save();ctx.beginPath();ctx.rect(556,196,308,198);ctx.clip();
+  // card A: rooftop at night with the red-caped faceless figure; card B: the same rooftop with a moon and no figure. Card A slides out in a short window.
+  const win=q>.78&&q<.92;const t=win?(q-.78)/.14:0;const offA=t*320;
+  const card=(ox,withFig)=>{ctx.save();ctx.translate(ox,0);let cg=ctx.createLinearGradient(0,196,0,394);cg.addColorStop(0,'#1a1a3a');cg.addColorStop(1,'#3a2a3a');ctx.fillStyle=cg;ctx.fillRect(556,196,308,198);
+    ctx.fillStyle='#e8e0c0';ctx.beginPath();ctx.arc(820,236,18,0,TAU);ctx.fill();ctx.fillStyle='#120e14';ctx.beginPath();ctx.moveTo(556,394);ctx.lineTo(556,330);ctx.lineTo(640,300);ctx.lineTo(760,320);ctx.lineTo(864,290);ctx.lineTo(864,394);ctx.closePath();ctx.fill();
+    if(withFig){cape(700,322,.5,'#c01828',cyc(p,5),'#0b0a0c')}ctx.restore()};
+  card(0,false);card(-offA,true);ctx.restore();
+  // the lantern on the stage pole, swinging — main light
+  ctx.fillStyle='#15100f';ctx.fillRect(884,120,6,70);ctx.save();ctx.translate(887+6*cyc(p,2),190);ctx.rotate(.05*cyc(p,2));lantern(0,44,1.0,p,.9+.1*ease(p,3));ctx.restore();
+  ctx.save();ctx.globalCompositeOperation='lighter';ctx.fillStyle='rgba(255,200,130,.08)';ctx.fillRect(556,196,308,198);ctx.restore();
+  // candy tray on the box
+  ctx.fillStyle='#8a2a2a';ctx.fillRect(780,366,60,14);ctx.fillStyle='#d8c050';ctx.fillRect(850,368,40,12);
+  // five children, back view, seated in the foreground (heads at y≈440), swaying slightly
+  for(let i=0;i<5;i++){const x=520+i*86+(i%2)*10;kid(x,500,1.0+.08*(i%3),'#0d0b10');ctx.save();ctx.translate(x,500);ctx.rotate(.03*cyc(p,2,i/5));kid(0,0,1.0+.08*(i%3),'#15121a');ctx.restore()}
+  ctx.restore();finish(f,p,.5)};
+
+// ---------- ch5: a 1990s classroom at dusk; the paperback's pages flip; chalk on the board ----------
+S.ch5=(p,f)=>{let g=ctx.createLinearGradient(0,0,0,H);g.addColorStop(0,'#b8b0a0');g.addColorStop(1,'#8a8070');ctx.fillStyle=g;ctx.fillRect(0,0,W,H);
+  // blackboard (back wall, right of the telop zone)
+  ctx.fillStyle='#2a4a3a';ctx.fillRect(480,110,760,300);ctx.fillStyle='#5a4a30';ctx.fillRect(470,100,780,10);ctx.fillRect(470,410,780,14);
+  const lp=ease(p);ctx.fillStyle=`rgba(235,240,230,${.75+.2*lp})`;ctx.font=`bold 44px ${SERIF}`;ctx.fillText('あかいかみ　あおいかみ',540,210);ctx.font=`26px ${SERIF}`;ctx.fillText('どっちがほしい？',560,270);
+  ctx.fillStyle='rgba(235,240,230,.08)';for(let i=0;i<4;i++){ctx.beginPath();ctx.ellipse(700+i*120,330,90,24,-.1,0,TAU);ctx.fill()}
+  // window (right) with sunset and a swaying curtain
+  ctx.fillStyle='#4a4a50';ctx.fillRect(1120,60,160,380);let sg=ctx.createLinearGradient(0,60,0,440);sg.addColorStop(0,'#f0a060');sg.addColorStop(1,'#ffd8a0');ctx.fillStyle=sg;ctx.fillRect(1130,70,140,360);
+  ctx.fillStyle='rgba(240,236,220,.85)';ctx.beginPath();ctx.moveTo(1130,70);for(let y=70;y<=430;y+=10){ctx.lineTo(1190+18*Math.sin(y/60+TAU*p*2)+10*cyc(p,3),y)}ctx.lineTo(1130,430);ctx.closePath();ctx.fill();
+  // sunset light band sliding on the floor
+  ctx.fillStyle='#8a7a60';ctx.fillRect(0,430,W,290);ctx.save();ctx.globalCompositeOperation='lighter';const sx=-40+80*lp;quad([900+sx,430],[1240+sx,430],[1180+sx,720],[700+sx,720],'rgba(255,190,120,.18)');ctx.restore();
+  // desk (center-left) with the open paperback; pages flip in a short window twice per loop
+  ctx.fillStyle='#8a7050';ctx.fillRect(220,330,560,16);ctx.fillStyle='#6a5438';ctx.fillRect(240,346,20,120);ctx.fillRect(740,346,20,120);
+  ctx.fillStyle='#ece4d0';ctx.fillRect(380,250,150,90);ctx.fillStyle='#e4dcc8';pageflip(530,250,150,90,(p*2)%1,'#e4dcc8','#f4eee0');ctx.fillStyle='#333';for(let i=0;i<5;i++){ctx.fillRect(396,266+i*14,118,3);ctx.fillRect(546,266+i*14,118-(i%2)*30,3)}
+  ctx.fillStyle='#2a2a2e';ctx.fillRect(378,340,304,6);
+  // two paper rolls: red and blue, on the desk (right of the book)
+  for(const [x,col] of[[700,'#b82a30'],[740,'#2a4aa0']]){ctx.fillStyle=col;ctx.beginPath();ctx.ellipse(x,300,16,12,0,0,TAU);ctx.fill();ctx.fillRect(x-16,300,32,30);ctx.beginPath();ctx.ellipse(x,330,16,12,0,0,TAU);ctx.fill();ctx.fillStyle='rgba(255,255,255,.5)';ctx.beginPath();ctx.ellipse(x,300,5,4,0,0,TAU);ctx.fill()}
+  // chair (left) & a schoolbag hanging
+  ctx.fillStyle='#6a5438';ctx.fillRect(150,300,110,10);ctx.fillRect(150,300,10,170);ctx.fillRect(250,300,10,170);ctx.fillRect(150,200,10,100);ctx.fillRect(250,200,10,100);ctx.fillRect(150,200,110,8);
+  ctx.fillStyle='#2a2a40';rr(ctx,275,350,70,90,10);ctx.fill();
+  // ceiling light (off) and the warm sunset glow as the light source
+  glow(ctx,1200,250,420,'255,180,110',.28);
+  finish(f,p,.45)};
+
+// ---------- ch5b: a dark bedroom; the horror game on the monitor, the red figure down the corridor grows ----------
+S.ch5b=(p,f)=>{ctx.fillStyle='#10131e';ctx.fillRect(0,0,W,H);
+  // wall glow from the screen
+  glow(ctx,640,300,620,'80,120,220',.3);glow(ctx,640,300,300,'120,160,255',.14);
+  // desk
+  ctx.fillStyle='#1a1a22';ctx.fillRect(0,440,W,280);ctx.fillStyle='#22222c';ctx.fillRect(0,432,W,10);
+  // monitor
+  ctx.fillStyle='#15151c';rr(ctx,380,140,520,300,10);ctx.fill();ctx.fillStyle='#0b0b10';ctx.fillRect(610,440,60,30);ctx.fillRect(560,468,160,8);
+  const box=[396,156,488,268];ctx.save();ctx.beginPath();ctx.rect(...box);ctx.clip();
+  // game: first-person school corridor
+  ctx.fillStyle='#1c1a22';ctx.fillRect(...box);const cx=640,cy=290;const cam=.9*ease(p);
+  const Q=(xw,yw,z)=>[cx+xw/(z),cy+yw/(z)];
+  quad(Q(-300,120,1),Q(300,120,1),Q(300,120,6),Q(-300,120,6),'#2a2630');quad(Q(-300,-120,1),Q(300,-120,1),Q(300,-120,6),Q(-300,-120,6),'#141218');
+  quad(Q(-300,-120,1),Q(-300,-120,6),Q(-300,120,6),Q(-300,120,1),'#3a3440');quad(Q(300,-120,1),Q(300,-120,6),Q(300,120,6),Q(300,120,1),'#332d3a');
+  for(let i=0;i<6;i++){const zz=1.2+((i+cam*0)%6)*.8;quad(Q(300,-90,zz),Q(300,-90,zz+.5),Q(300,90,zz+.5),Q(300,90,zz),'#221c26');const [lx0,ly0]=Q(-40,-120,zz),[lx1,ly1]=Q(40,-120,zz);ctx.fillStyle=`rgba(200,220,255,${.7-.1*i})`;ctx.fillRect(lx0,ly0,lx1-lx0,3)}
+  const [ex0,ey0]=Q(-300,-120,6),[ex1,ey1]=Q(300,120,6);ctx.fillStyle='#0c0a10';ctx.fillRect(ex0,ey0,ex1-ex0,ey1-ey0);
+  // the red figure: far away, grows as the loop advances, fades at the ends
+  const zf=5.2-3.2*ease(p);const [fx,fy]=Q(40,120,zf);const fa=clamp(p/.08)*clamp((1-p)/.08);const s=.75/zf;cape(fx,fy,s*1.0,'#c01828',cyc(p,7),'#0b0a0c',fa);glow(ctx,fx,fy-70*s,120*s,'230,40,50',.3*fa);
+  // flashlight cone from the camera
+  glow(ctx,cx,cy+60,300,'255,240,210',.18);
+  // HUD: plain bars, scanlines inside the screen only
+  ctx.fillStyle='rgba(255,255,255,.5)';ctx.fillRect(410,170,60,6);ctx.fillRect(410,180,40,6);
+  scanlines(box,.16);const band=box[1]+((p*1)%1)*box[3];ctx.fillStyle='rgba(255,255,255,.05)';ctx.fillRect(box[0],band-20,box[2],40);
+  ctx.restore();ctx.strokeStyle='#2a2a34';ctx.lineWidth=3;ctx.strokeRect(...box);
+  // keyboard with breathing glow, headset, coffee can
+  const kb=.7+.3*ease(p,2);ctx.fillStyle='#111118';rr(ctx,420,470,440,60,8);ctx.fill();for(let r=0;r<3;r++)for(let i=0;i<16;i++){ctx.fillStyle=`rgba(90,120,255,${.35*kb})`;ctx.fillRect(436+i*26+r*8,478+r*17,20,12)}glow(ctx,640,500,260,'90,120,255',.14*kb);
+  ctx.strokeStyle='#2a2a34';ctx.lineWidth=10;ctx.beginPath();ctx.arc(1000,380,60,Math.PI,TAU);ctx.stroke();ctx.fillStyle='#2a2a34';rr(ctx,930,370,30,50,8);ctx.fill();rr(ctx,1040,370,30,50,8);ctx.fill();
+  ctx.fillStyle='#3a3a44';rr(ctx,280,380,50,100,6);ctx.fill();ctx.fillStyle=`rgba(120,160,255,${.25+.1*ease(p,2)})`;ctx.fillRect(290,392,10,76);
+  finish(f,p,.55)};
+
+function draw(key,f){ctx.setTransform(1,0,0,1,0,0);ctx.globalAlpha=1;ctx.filter='none';ctx.globalCompositeOperation='source-over';ctx.fillStyle='#070608';ctx.fillRect(0,0,1920,1080);
+  ctx.setTransform(1.5*SC,0,0,1.5*SC,1.5*OX,1.5*OY);ctx.save();ctx.beginPath();ctx.rect(0,0,W,H);ctx.clip();S[key](f/N,f);ctx.restore();
+  for(const [x0,y0,x1,y1,rx,ry,rw,rh] of [[0,0,70,0,0,0,70,H],[W,0,W-70,0,W-70,0,70,H],[0,0,0,50,0,0,W,50],[0,H,0,H-70,0,H-70,W,70]]){const g=ctx.createLinearGradient(x0,y0,x1,y1);g.addColorStop(0,'rgba(7,6,8,1)');g.addColorStop(1,'rgba(7,6,8,0)');ctx.fillStyle=g;ctx.fillRect(rx,ry,rw,rh)}}
+function frame(key,f,q){draw(key,f);return cv.toDataURL('image/jpeg',q||0.9).slice(23)}
+window.KEYS=Object.keys(S);
+</script></body></html>
