@@ -1,0 +1,386 @@
+{
+ "id": "okiku",
+ "title": "お菊人形",
+ "subtitle": "伸びる髪を育てたのは、糊と週刊誌と見に行ける本物",
+ "thumb_text": "人形の髪は／なぜ伸びる？",
+ "category": "怪異新聞",
+ "summary": "北海道岩見沢市の萬念寺に納められた「お菊人形」。1918年に札幌で買われ、翌年に亡くなった幼い妹の遺骨の横に置かれると、おかっぱの髪が肩まで伸びたと伝えられる。1938年に家族が樺太へ渡るとき寺に預けられ、戦後、髪はさらに長くなっていた。活字の初出とされる1962年の週刊誌、語るたびに入れ替わる登場人物、人毛を折って植えた市松人形の構造、1970年代に激増した人形供養、撮影禁止とSNSの「口が開いた」説まで。髪の伸びる人形がなぜ百年語られ続けるのかを、部品ごとに分解します。場面は当チャンネルのイメージアニメーションで、実在の人形の姿は再現していません。",
+ "sources": [
+  "Wikipedia (ja)「お菊人形」 https://ja.wikipedia.org/wiki/%E3%81%8A%E8%8F%8A%E4%BA%BA%E5%BD%A2",
+  "Wikipedia (en)「Mannenji Temple」 https://en.wikipedia.org/wiki/Mannenji_Temple",
+  "鳴海あかり「現代における人形の怪異伝承の研究」『口承文芸研究』第44号（日本口承文芸学会） 2021-03 https://www.ko-sho.org/download/K_044/現代における人形の怪異伝承の研究　鳴海 あかり.pdf",
+  "Lucia「Encyclopaedia Of The Impossible: The Haunted Okiku Doll Of Mannenji Temple」The Ghost In My Machine 2022-04-04 https://theghostinmymachine.com/2022/04/04/encyclopaedia-of-the-impossible-the-haunted-okiku-doll-of-mannenji-temple/",
+  "Thersa Matsuura「Okiku the Haunted Doll (Ep. 133)」Uncanny Japan 2023-09-30 https://uncannyjapan.com/podcast/okiku-the-haunted-doll/",
+  "カラパイア「本物の人毛が使用された古い人形がお宝鑑定番組に出品、思わぬ価値が！」 2023-10-31 https://karapaia.com/archives/52326592.html",
+  "小池壮彦「手押し車を押す看護婦・幽霊ボート・髪の伸びるお菊人形」『現代怪奇解体新書』別冊宝島415（宝島社） 1998（鳴海 2021 の参照文献）",
+  "田中正流「人形供養にみる人形観の諸相」『かたち・あそび』第16号 2005（鳴海 2021 の参照文献）"
+ ],
+ "scenes": {
+  "hook": "A Taisho-era Japanese family altar room at night: a dark wooden butsudan with gold-leaf inner panels, a small white urn, an incense bowl, a single candle as the only light. In front of the altar sits a small kimono doll seen from behind, its black okappa hair hanging far below its shoulders. Tatami floor, a sliding paper door at left with faint moonlight. No faces anywhere.",
+  "ch1": "A Sapporo street in summer 1918, early evening: a row of wooden shops with paper lanterns, cloth banners, an exposition archway with bunting in the distance, a shop window on the right with small kimono dolls on a shelf (faceless, hair only), a tram wire overhead, a street lamp as the main light. No people.",
+  "ch1b": "A snowy temple gate (Mannenji) in Hokkaido, 1938, dusk: stone steps, a wooden gate with a hanging lantern, snow on the roof, a small wooden box tied with cloth left on the step, footprints leading away, a distant harbor light and ship silhouette on the horizon.",
+  "ch2": "A 1962 weekly-magazine editorial desk at night: a green desk lamp, a manuscript sheet on which a headline is written by hand, a calendar showing August 1962, galley proofs, a black rotary phone, a stack of magazines, a teacup.",
+  "ch2b": "A chalk map of Japan on a blackboard with Hokkaido at the top; a pin at Iwamizawa lights and chalk lines reach Tokyo, Osaka and other cities as the story spreads; chalk years 1962, 1968, 1970, 1978 appear beside the lines; a bare bulb above.",
+  "ch3": "An Edo-period doll maker's workshop by candlelight: a workbench with a white gofun doll head seen from behind (no face), hanks of black human hair, a needle, a glue pot, small wooden bodies, a paper window with evening light.",
+  "ch3b": "A temple hall for doll memorial rites in the 1970s: rows of faceless dolls (dark silhouettes) stacked on a tiered altar, incense smoke rising, two candles, a hanging lantern, a sign board in the corner.",
+  "ch4": "A technical diagram on cream paper: a cross-section of a doll head with hairs folded in half and set into a hole with glue; one strand slides out as the glue loosens, doubling its length; a ruler beside it; a desk lamp sweeping light across the paper.",
+  "ch4b": "A dim temple hall with a glass display case on a low table; inside, a kimono doll seen from behind with long hair, a wall calendar whose pages flip as the hair steps longer, a 'no photography' sign on the case, candle light.",
+  "ch5": "The present-day Mannenji temple in winter: a snowy path to the hall, a hanging lantern at the gate, light snow falling, footprints, a signboard, cedar trees, a soft dusk sky.",
+  "ch5b": "A dark room lit only by a smartphone on a desk; the phone feed scrolls with thumbnails of a faceless doll silhouette and comment lines; a cup, a cable, a window with city light."
+ },
+ "motion": {
+  "hook": "The candle flame flickers and its light breathes on the altar; the doll's long hair sways very slightly; moonlight on the paper door brightens and fades once per loop; the camera pushes in slowly toward the altar.",
+  "ch1": "Lanterns sway in phase-shifted rhythm; bunting flaps; the street lamp breathes; the sky deepens and returns; the camera pans along the shops.",
+  "ch1b": "The gate lantern swings; snow falls in integer-period loops; the harbor light blinks; the cloth on the box lifts gently; the camera pans slowly.",
+  "ch2": "A pen writes the headline character by character in two passes per loop; the lamp breathes; a proof sheet lifts and settles; the phone trembles for a few frames once per loop.",
+  "ch2b": "The pin at Iwamizawa pulses; chalk lines extend city by city and the years appear in order; the drawing fades out in the last sixth of the loop; the bulb sways.",
+  "ch3": "The candle flame moves; the needle hand (no person) rises and falls setting hair; a hank of hair sways; the window light shifts.",
+  "ch3b": "Incense smoke rises in slow curls; candle flames flicker; the lantern sways and its light breathes across the dolls; the camera pushes in.",
+  "ch4": "The strand slides out of the head as the glue dot fades, then resets; the desk lamp band sweeps across the paper once per loop; labels appear in order.",
+  "ch4b": "Calendar pages flip in short bursts and the hair length steps longer with each year; the candle breathes; a reflection slides across the glass; the camera pushes in on the case.",
+  "ch5": "Snow falls; the lantern sways and its glow breathes; the sky darkens and returns; a distant window lights; the camera pans.",
+  "ch5b": "The feed scrolls by an integer number of tiles; hearts pop in; the phone glow breathes; the city light blinks."
+ },
+ "lines": [
+  {
+   "c": "mimei",
+   "bgm": "ominous",
+   "scene": "hook",
+   "telop": "お菊人形",
+   "fx": "pulse,flicker",
+   "t": "仏壇の人形の髪が、肩まで伸びていた。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "ominous",
+   "t": "大正八年の冬、幼い妹が死んだ。残された人形を、家族は骨壺の横に置いた。切っても、切っても、髪は伸びた。"
+  },
+  {
+   "c": "hasu",
+   "bgm": "ominous",
+   "fx": "pulse,red",
+   "t": "……切ったのに、まだ……"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "telop": "ほどけた髪",
+   "fx": "zoom",
+   "t": "先に結論。お菊人形の髪は、妹の霊ではなく、人毛を折って植えた古い人形の毛が、ほどけて出てきたもの、という説が有力。伝説を育てたのは1962年の週刊誌と、見に行ける本物です。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "scene": "",
+   "t": "未明新聞のミメイです。今日は「お菊人形」を部品ごとに分解します。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "chapter": "出来事：札幌の土産",
+   "scene": "ch1",
+   "telop": "1918年 札幌",
+   "fx": "flicker",
+   "t": "第一面。出来事の詳細です。大正七年、1918年の夏。北海道の鈴木永吉という十七歳の青年が、札幌の博覧会の帰りに、おかっぱ頭の日本人形を買った。三歳の妹、菊子への土産だった。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "妹は人形を気に入り、毎日抱いて寝たという。ところが翌年の一月、菊子は風邪をこじらせて急に亡くなる。葬儀の慌ただしさで、人形は棺に入れ忘れられた。家族は人形を、遺骨と一緒に仏壇に飾った。"
+  },
+  {
+   "c": "yomi",
+   "bgm": "normal",
+   "t": "そこから髪が、ですか。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "そう伝えられる。気づけば、おかっぱだった髪が肩に届いていた。家族は「菊子の魂が人形に移った」と考え、供養を続けた。ここまでが、寺が語る物語の前半です。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "人形は札幌の繁華街、狸小路の店で買ったとも伝えられる。黒いおかっぱの市松人形。当時の市松人形は、頭に本物の人の髪を植えるのが普通だった。この「人毛」が、後で効いてくる。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "scene": "ch1b",
+   "telop": "1938年 樺太へ",
+   "fx": "fog",
+   "t": "昭和十三年、1938年。鈴木家は樺太へ移ることになり、人形を岩見沢の萬念寺に預けた。戦後、引き揚げて寺を訪ねると、髪はさらに伸びていた。永吉は人形を寺に納め、永代の供養を頼んだとされる。"
+  },
+  {
+   "c": "hasu",
+   "bgm": "normal",
+   "fx": "fog,red",
+   "t": "……置いていかれて、ずっと……"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "預けた人形がどうなったか、家族が見たのは戦後だ。長い空白の後に見る髪は、記憶の中の髪より必ず長い。この「空白」も、後で効く。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "人形は今も萬念寺の本堂にいる。おかっぱだった髪は腰のあたりまで垂れ、寺はときどき切りそろえると言われる。写真撮影は禁止。これが「本物に会える」怪談の、土台です。"
+  },
+  {
+   "c": "yomi",
+   "bgm": "normal",
+   "t": "百年近く、ですか。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "chapter": "初出：1962年の週刊誌",
+   "scene": "ch2",
+   "telop": "1962年8月6日号",
+   "fx": "flicker",
+   "t": "第二面。初出と広まり方。怪談研究家の小池壮彦によれば、お菊人形が活字になった最初は、1962年8月6日号の週刊誌『女性自身』とされる。ところが、その記事の中身は、今の物語とかなり違う。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "そこで人形を預けたのは、父親の鈴木助七。樺太の炭鉱で働き、亡くなった後、遺骨と人形が1958年に寺へ届いた。住職が夢で「娘の髪を切ってやってほしい」と頼まれ、箱を開けると髪が伸びていた。そういう筋だ。"
+  },
+  {
+   "c": "yomi",
+   "bgm": "normal",
+   "t": "兄の話じゃなかったんですか。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "最初は違った。その後の雑誌記事では、預けた年も、気づいた人も少しずつ変わる。今の「兄と妹」の形は、1970年の北海道新聞の記事で語られているものに近い。語るたびに、人が入れ替わった。"
+  },
+  {
+   "c": "yomi",
+   "bgm": "normal",
+   "t": "どうして最初が週刊誌だったんでしょう。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "1960年代の女性週刊誌は創刊が相次ぎ、読者の投稿や地方の小さな話を、毎週、紙面に流し込む必要があった。北の寺の人形は、そこに拾われた。活字になった瞬間から、怪談は地元の話ではなくなる。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "scene": "ch2b",
+   "telop": "1970年代",
+   "fx": "flicker",
+   "t": "そして1970年代。テレビと新聞が次々に取り上げ、全国の人が「北海道に髪の伸びる人形がある」と知った。1978年には毎日新聞に、十年ぶりにケースを開けたら髪が伸びていた、という別の人形の話まで載る。"
+  },
+  {
+   "c": "hasu",
+   "bgm": "normal",
+   "fx": "flicker,red",
+   "t": "……一体じゃ、なくなった……"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "研究者の鳴海あかりは、現代の人形怪談239話を集め、「髪の伸びる人形」だけで23話以上を数えた。すべて、お菊人形が有名になった後です。一体の人形が、怪談の型を一つ作った。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "怪談は、増えるときに型を持つ。髪が伸びる、何年ぶりかに箱を開けた、切ってもまた伸びた。この三つの部品が揃えば、どの人形でもお菊人形になれる。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "chapter": "古い部品：人毛の人形",
+   "scene": "ch3",
+   "telop": "市松人形",
+   "fx": "flicker",
+   "t": "第三面。古い部品を見ます。市松人形は江戸の中ごろ、歌舞伎役者の佐野川市松の名を取った人形とされる。子どもに与える抱き人形で、頭には本物の人の髪を植えた。髪の伸びる人形の土台は、まず「人毛」です。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "人毛は湿気で縮み、乾くと戻る。木と胡粉でできた頭の上で、髪だけが、生きていたころの性質を持ち続ける。古い人形に「生きている」感じが残るのは、ここから来る。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "抱き人形は、子どもの身代わりでもあった。病や厄を人形に移して流す、形代の考えが、江戸の人形には残っているとされる。子どもが死に、人形が残る。身代わりが主を失ったとき、人形は何を続けるのか。"
+  },
+  {
+   "c": "yomi",
+   "bgm": "normal",
+   "t": "人形を怖がる感覚は、昔からあったんですか。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "scene": "ch3b",
+   "telop": "1919年 人形供養",
+   "fx": "flicker",
+   "t": "形になったのは意外と新しい。人形供養の記事で一番古いものは、1919年6月12日の読売新聞、東京の小学校の催しとされる。そして人形供養が全国で激増したのは、1970年代から80年代。お菊人形がテレビで広まった時期と、重なる。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "研究者の田中正流は、高度成長で住まいが変わり、人形を捨てる罪悪感が供養を生んだ、と見る。捨てられない人形と、髪の伸びる人形。同じ時代の、同じ気持ちから生まれた。"
+  },
+  {
+   "c": "hasu",
+   "bgm": "normal",
+   "fx": "flicker,red",
+   "t": "……捨てたら、来る……"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "chapter": "決め手：ほどける髪",
+   "scene": "ch4",
+   "telop": "折って植える",
+   "fx": "scan",
+   "short": true,
+   "t": "第四面。決め手です。古い市松人形の髪は、人毛を二つに折って頭の穴に差し込み、糊で留める。年月で糊が緩むと折った片側が抜け、髪は倍の長さに見える。切っても、別の毛が出てくる。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "short": true,
+   "t": "もう一つ。お菊人形は箱の中で、何年も置きっぱなしだった。見るたびに髪が長い。けれど伸びる瞬間を見た人は、一人もいない。「間を空けて見る」ことが、伸びたという記憶を作る。"
+  },
+  {
+   "c": "yomi",
+   "bgm": "normal",
+   "t": "でも、腰まで伸びるものですか。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "fx": "scan,shake",
+   "t": "反論はある。折った毛がほどけても、長さは二倍まで。何度切っても伸びるのは説明できない、と昔から言われてきた。寺は科学的な調査を受け入れておらず、髪が本当に人毛かどうかの鑑定結果も、公表されていないとされる。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "fx": "scan",
+   "t": "寺の側に立てば、当然だ。預かったのは信仰の対象で、実験の材料ではない。切った髪は供養される。だから髪が伸びるかどうかは、信じる人の目の中でだけ決まる。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "fx": "scan",
+   "t": "つまり決め手は、確かめていないことそのものです。伸びる仕組みは説明できるが、誰も測っていない。測れないまま、見に行ける本物だけがそこにある。怪談が死なない条件が、全部そろっている。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "scene": "ch4b",
+   "telop": "撮影禁止",
+   "fx": "flicker",
+   "t": "ここで記号を一つ。撮影禁止。ガラスケースの中の人形は、写真に撮れない。撮れないものは、言葉でしか伝わらない。そして言葉は、伸びる。"
+  },
+  {
+   "c": "hasu",
+   "bgm": "normal",
+   "fx": "flicker,red",
+   "t": "……撮らないで。見られてる……"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "chapter": "その後：海を渡る人形",
+   "scene": "ch5",
+   "telop": "岩見沢 萬念寺",
+   "fx": "fog",
+   "t": "第五面。その後です。萬念寺は今も北海道岩見沢市栗沢町にある。雪の季節も、人形を見に来る参拝者が絶えない。海外のサイトでは「ホーンテッド・ドール」として、アメリカのアナベル人形と並べて紹介される。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "海外の記事には、目の色が変わった、呪いで人が死んだ、という話を足したものもある。日本の元の物語には、どちらも無い。海を渡るとき、怪談はその国の型に着替える。"
+  },
+  {
+   "c": "yomi",
+   "bgm": "normal",
+   "t": "見に行った人は、何を見るんでしょう。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "ガラス越しの、長い髪。そして髪の長さを、自分の記憶の中の写真と比べる。前に見た時より長い気がする。その「気がする」が、次の語り手を一人、増やす。"
+  },
+  {
+   "c": "yomi",
+   "bgm": "normal",
+   "t": "最近は、何か動きが？"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "scene": "ch5b",
+   "telop": "口が開いた？",
+   "fx": "scan",
+   "t": "2020年代のSNSでは、「昔の写真と比べると口が開いてきた」「歯が見える」という投稿が流れる。撮影禁止の寺で、どうやって比べたのかは語られない。髪が伸びる話から百年、今度は口が動き始めた。"
+  },
+  {
+   "c": "hasu",
+   "bgm": "normal",
+   "fx": "scan,red",
+   "t": "……次は、目……"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "伝説は止まらない。止まらないのは人形ではなく、人形を見に行き、語り直す私たちの方です。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "chapter": "まとめ：髪が伸びる条件",
+   "scene": "",
+   "fx": "",
+   "t": "第六面。まとめです。お菊人形から一般化できる条件は四つ。一つ、物があること。寺に行けば本物に会える。見た人の数だけ、証言が増える。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "二つ、確かめられないこと。撮影禁止と調査お断りが、反証を永遠に先送りにする。三つ、語り手が入れ替わること。父が兄に、1958年が1938年に変わっても、髪が伸びるという芯だけ残れば物語は続く。"
+  },
+  {
+   "c": "yomi",
+   "bgm": "normal",
+   "t": "四つ目は？"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "四つ、時代の気持ちと噛み合うこと。1970年代、人形を捨てられない罪悪感が、供養と怪談の両方を育てた。怪談は物だけでは生まれない。物と後ろめたさがそろったとき、髪は伸びる。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "ending",
+   "t": "今日の結論。お菊人形の髪は、妹の霊ではなく、人毛を折って植えた古い人形の毛が、ほどけて出てきたもの、という説が有力。伝説を育てたのは1962年の週刊誌と、見に行ける本物です。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "ending",
+   "t": "家の人形の髪が伸びていたら、まず糊を疑ってください。それでも伸びていたら、誰にも言わないほうがいい。言った瞬間から、伸び始める。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "ending",
+   "t": "次回は「コティングリー妖精事件」。1917年、イギリスの少女二人が撮った妖精の写真を、コナン・ドイルが本物と信じた。嘘の写真を信じたくなる仕組みを、部品ごとに分解します。"
+  },
+  {
+   "c": "yomi",
+   "bgm": "ending",
+   "t": "……選ばれたのは、あなたです。チャンネル登録、お願いします。"
+  },
+  {
+   "c": "hasu",
+   "bgm": "ending",
+   "t": "……ほら、また、伸びた……"
+  }
+ ]
+}

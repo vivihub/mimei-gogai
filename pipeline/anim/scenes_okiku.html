@@ -1,0 +1,367 @@
+<!doctype html><html><head><meta charset="utf-8"><style>html,body{margin:0;background:#000}canvas{display:block}</style></head><body>
+<canvas id="c" width="1920" height="1080"></canvas>
+<script>
+const W=1280,H=720,L=16,FPS=30,N=L*FPS,TAU=Math.PI*2;
+const cv=document.getElementById('c'),ctx=cv.getContext('2d');
+function rng(seed){let s=seed>>>0;return()=>{s=(s*1664525+1013904223)>>>0;return s/4294967296}}
+function mk(w,h){const c=document.createElement('canvas');c.width=w;c.height=h;return c}
+const cyc=(p,k=1,ph=0)=>Math.sin(TAU*(k*p+ph));           // periodic in p
+const ease=(p,k=1,ph=0)=>(1-Math.cos(TAU*(k*p+ph)))/2;     // 0..1..0
+const clamp=(v,a=0,b=1)=>Math.max(a,Math.min(b,v));
+function vignette(c,a=0.75,col='0,0,0'){const g=c.createRadialGradient(W/2,H/2,H*0.25,W/2,H/2,H*0.85);g.addColorStop(0,`rgba(${col},0)`);g.addColorStop(1,`rgba(${col},${a})`);c.fillStyle=g;c.fillRect(0,0,W,H)}
+function glow(c,x,y,r,col,a){const g=c.createRadialGradient(x,y,0,x,y,r);g.addColorStop(0,`rgba(${col},${a})`);g.addColorStop(1,`rgba(${col},0)`);c.save();c.globalCompositeOperation='lighter';c.fillStyle=g;c.fillRect(x-r,y-r,2*r,2*r);c.restore()}
+function rr(c,x,y,w,h,r){c.beginPath();c.roundRect(x,y,w,h,r)}
+function quad(a,b,c,d,fill,stroke){ctx.beginPath();ctx.moveTo(a[0],a[1]);ctx.lineTo(b[0],b[1]);ctx.lineTo(c[0],c[1]);ctx.lineTo(d[0],d[1]);ctx.closePath();if(fill){ctx.fillStyle=fill;ctx.fill()}if(stroke){ctx.strokeStyle=stroke;ctx.stroke()}}
+function scanlines(box,a=.18){ctx.save();ctx.beginPath();ctx.rect(box[0],box[1],box[2],box[3]);ctx.clip();ctx.fillStyle=`rgba(0,0,0,${a})`;for(let y=box[1];y<box[1]+box[3];y+=3){ctx.fillRect(box[0],y,box[2],1)}ctx.restore()}
+
+const S={};
+const SC=0.84,OX=72,OY=-12;
+const SERIF='"Noto Serif CJK JP","Noto Serif","Times New Roman",serif';
+const SANS='"Noto Sans CJK JP","Noto Sans","Helvetica Neue",Arial,sans-serif';
+const MONO='"DejaVu Sans Mono","Noto Sans Mono",Menlo,monospace';
+
+// ================= お菊人形 OKIKU DOLL (2026-11-27): texture of a Showa family altar room / an old temple hall — warm sepia overlay + faint cool screen. Static only (grain 0, no dust, no rain, no per-frame specks). Faces are NEVER drawn: the doll is always seen from behind (hair + kimono only); no people at all. =================
+function tex(a=1){ctx.save();ctx.setTransform(1.5*SC,0,0,1.5*SC,1.5*OX,1.5*OY);
+  ctx.globalCompositeOperation='overlay';ctx.fillStyle=`rgba(225,180,120,${.10*a})`;ctx.fillRect(0,0,W,H);
+  ctx.globalCompositeOperation='screen';ctx.fillStyle=`rgba(20,30,55,${.05*a})`;ctx.fillRect(0,0,W,H);
+  ctx.restore()}
+function finish(f,p,vig=0.6){tex();vignette(ctx,vig)}
+function P(xw,yw,z){return[640+xw/z,360+yw/z]}
+function flame(x,y,s,p,seed,col='255,190,90'){const r=rng(seed);const w=.9+.1*cyc(p,6,r())+.06*cyc(p,11,r());ctx.save();ctx.translate(x,y);ctx.scale(s*w,s);ctx.fillStyle=`rgba(${col},.95)`;ctx.beginPath();ctx.moveTo(0,0);ctx.quadraticCurveTo(14,-14,2+4*cyc(p,9,r()),-36);ctx.quadraticCurveTo(-12,-14,0,0);ctx.fill();ctx.fillStyle='rgba(255,245,200,.9)';ctx.beginPath();ctx.moveTo(0,0);ctx.quadraticCurveTo(6,-8,1,-18);ctx.quadraticCurveTo(-5,-8,0,0);ctx.fill();ctx.restore()}
+function lantern(x,y,s,p,lit=1,col='255,200,120'){ctx.save();ctx.translate(x,y);ctx.scale(s,s);ctx.fillStyle=`rgba(${col},${.85*lit})`;rr(ctx,-22,-40,44,80,10);ctx.fill();ctx.strokeStyle='rgba(60,30,10,.6)';ctx.lineWidth=1.5;for(let i=1;i<5;i++){ctx.beginPath();ctx.moveTo(-22,-40+i*16);ctx.lineTo(22,-40+i*16);ctx.stroke()}ctx.fillStyle='#2a1a10';ctx.fillRect(-18,-46,36,6);ctx.fillRect(-18,40,36,6);ctx.restore();glow(ctx,x,y,120*s,col,.5*lit)}
+function candle(x,y,s,p,seed){ctx.fillStyle='#e8dcc0';ctx.fillRect(x-7*s,y-40*s,14*s,40*s);ctx.fillStyle='#2a2018';ctx.fillRect(x-12*s,y,24*s,5*s);flame(x,y-40*s,s*.9,p,seed);const li=.85+.15*cyc(p,6,.2)+.08*cyc(p,11,.5);glow(ctx,x,y-56*s,230*s,'255,200,120',.34*li);glow(ctx,x,y-56*s,80*s,'255,230,180',.5*li)}
+function pageflip(x,y,w,h,q,col1,col2){ctx.fillStyle=col1;ctx.fillRect(x,y,w,h);if(q<.28){const a=q/.28;const cx=x+w*(1-a);ctx.fillStyle=col2;ctx.beginPath();ctx.moveTo(x,y);ctx.lineTo(cx,y-h*.08*Math.sin(a*Math.PI));ctx.lineTo(cx,y+h*(1-.08*Math.sin(a*Math.PI)));ctx.lineTo(x,y+h);ctx.closePath();ctx.fill()}}
+// the doll, ALWAYS from behind: kimono body + black okappa head; long hair hangs down the back. hair = length below the shoulders (px at s=1). sw = sway phase value.
+function doll(x,y,s,hair,sw,kim='#6a2c4e',obi='#c8a040'){ctx.save();ctx.translate(x,y);ctx.scale(s,s);
+  // body (seated kimono, back view)
+  ctx.fillStyle=kim;ctx.beginPath();ctx.moveTo(-46,0);ctx.quadraticCurveTo(-50,-60,-30,-96);ctx.lineTo(30,-96);ctx.quadraticCurveTo(50,-60,46,0);ctx.closePath();ctx.fill();
+  ctx.fillStyle='rgba(255,255,255,.08)';for(let i=-30;i<=30;i+=15){ctx.fillRect(i-2,-90,4,86)}
+  ctx.fillStyle=obi;ctx.fillRect(-40,-50,80,16);ctx.fillStyle='#8a6a20';ctx.fillRect(-10,-58,20,30);
+  // sleeves
+  ctx.fillStyle=kim;ctx.beginPath();ctx.ellipse(-52,-40,14,34,.2,0,TAU);ctx.fill();ctx.beginPath();ctx.ellipse(52,-40,14,34,-.2,0,TAU);ctx.fill();
+  // long hair down the back (drawn before the head so the head caps it)
+  const hl=hair;ctx.fillStyle='#0b0a0c';ctx.beginPath();ctx.moveTo(-28,-118);ctx.quadraticCurveTo(-34,-118+hl*.5,-26+sw*3,-118+hl);ctx.quadraticCurveTo(0,-110+hl+4*sw,26+sw*3,-118+hl);ctx.quadraticCurveTo(34,-118+hl*.5,28,-118);ctx.closePath();ctx.fill();
+  ctx.strokeStyle='rgba(60,50,60,.35)';ctx.lineWidth=1.2;for(let i=-18;i<=18;i+=9){ctx.beginPath();ctx.moveTo(i,-116);ctx.quadraticCurveTo(i+sw*2,-116+hl*.5,i+sw*4,-120+hl);ctx.stroke()}
+  // head with okappa (hair cap covers everything from behind)
+  ctx.fillStyle='#f0e4d4';ctx.beginPath();ctx.arc(0,-136,30,0,TAU);ctx.fill();
+  ctx.fillStyle='#0b0a0c';ctx.beginPath();ctx.arc(0,-140,31,Math.PI,TAU);ctx.lineTo(31,-112);ctx.lineTo(-31,-112);ctx.closePath();ctx.fill();ctx.beginPath();ctx.ellipse(0,-112,31,8,0,0,TAU);ctx.fill();
+  ctx.restore()}
+// tiny faceless doll silhouette (shelves, altars, thumbnails)
+function dollSil(x,y,s,col='#1a1418'){ctx.save();ctx.translate(x,y);ctx.scale(s,s);ctx.fillStyle=col;ctx.beginPath();ctx.moveTo(-18,0);ctx.lineTo(-14,-34);ctx.lineTo(14,-34);ctx.lineTo(18,0);ctx.closePath();ctx.fill();ctx.beginPath();ctx.arc(0,-46,13,0,TAU);ctx.fill();ctx.restore()}
+function snow(p,seed,n,k,box){const r=rng(seed);for(let i=0;i<n;i++){const x0=r()*box[2],y0=r()*box[3],sp=.6+r()*.8,rad=1.2+r()*1.6,ph=r();const y=(y0+p*k*box[3]*sp)%box[3];const x=(x0+18*Math.sin(TAU*(p*2+ph)))%box[2];ctx.fillStyle='rgba(240,240,250,.75)';ctx.beginPath();ctx.arc(box[0]+x,box[1]+y,rad,0,TAU);ctx.fill()}}
+function smoke(x,y,p,seed,k=1,h=160){const r=rng(seed);for(let i=0;i<3;i++){const ph=r(),amp=10+r()*14;const q=(p*k+i/3)%1;ctx.strokeStyle=`rgba(230,225,215,${.35*(1-q)})`;ctx.lineWidth=2;ctx.beginPath();const yy=y-q*h;ctx.moveTo(x+amp*Math.sin(TAU*(q*1.5+ph)),yy);ctx.quadraticCurveTo(x+amp*Math.sin(TAU*(q*1.5+ph+.3)),yy-30,x+amp*Math.sin(TAU*(q*1.5+ph+.6)),yy-60);ctx.stroke()}}
+// Japan map (rough polygons, lon/lat)
+const HON=[[130.9,34.0],[131.5,34.6],[132.5,35.5],[133.3,35.5],[135.2,35.7],[136.0,35.9],[136.8,37.3],[137.3,37.5],[137.0,36.8],[138.5,37.4],[139.3,38.2],[139.9,39.2],[140.0,40.0],[140.2,40.9],[141.3,41.4],[141.5,40.5],[141.9,39.5],[141.0,38.3],[140.9,37.2],[140.6,36.3],[139.9,35.3],[139.8,34.9],[139.1,34.7],[138.2,34.6],[137.0,34.6],[136.8,34.3],[136.3,34.2],[135.8,33.5],[135.2,33.9],[134.5,33.9],[134.9,34.6],[134.0,34.6],[132.4,34.3],[131.5,33.9]];
+const HOK=[[139.8,41.8],[140.0,42.5],[139.9,43.3],[141.3,43.4],[141.6,44.5],[141.6,45.4],[142.0,45.5],[143.0,44.6],[144.3,44.0],[145.3,44.3],[144.5,43.5],[145.6,43.3],[145.0,43.0],[143.5,42.0],[142.1,42.3],[141.0,41.8],[140.4,41.4]];
+const SHI=[[132.0,33.4],[132.8,34.1],[134.6,34.3],[134.7,33.8],[134.3,33.3],[133.2,33.1],[132.5,32.9]];
+const KYU=[[129.7,33.4],[130.5,33.9],[131.0,34.0],[131.8,33.6],[131.9,32.8],[131.5,31.5],[131.0,31.0],[130.6,31.2],[130.2,31.8],[130.0,32.6]];
+const BX=[470,150,33,27];
+function LL(lon,lat){return[BX[0]+(lon-128)*BX[2],BX[1]-(lat-46)*BX[3]]}
+const SPREAD=[['東京 1962',139.7,35.68],['大阪 1968',135.5,34.69],['仙台 1970',140.87,38.27],['名古屋 1978',136.9,35.17],['福岡 1990',130.4,33.59]];
+const IWA=[141.77,43.2];
+
+// ---------- hook: Taisho family altar room at night; the doll sits before the butsudan, hair far below its shoulders ----------
+S.hook=(p,f)=>{const z=1+0.07*ease(p);ctx.save();ctx.translate(700,360);ctx.scale(z,z);ctx.translate(-700,-360);
+  const li=.85+.15*cyc(p,6,.2)+.07*cyc(p,11,.5);const moon=.5+.5*ease(p);
+  // wall, tatami
+  let g=ctx.createLinearGradient(0,0,0,H);g.addColorStop(0,'#3a2f26');g.addColorStop(1,'#2a221b');ctx.fillStyle=g;ctx.fillRect(0,0,W,H);
+  ctx.fillStyle='#6a5a3a';ctx.fillRect(0,440,W,H-440);ctx.strokeStyle='rgba(40,30,15,.5)';ctx.lineWidth=2;for(let y=460;y<H;y+=36){ctx.beginPath();ctx.moveTo(0,y);ctx.lineTo(W,y);ctx.stroke()}ctx.beginPath();ctx.moveTo(380,440);ctx.lineTo(300,H);ctx.stroke();ctx.beginPath();ctx.moveTo(1000,440);ctx.lineTo(1080,H);ctx.stroke();
+  // paper sliding door at left with moonlight
+  ctx.fillStyle=`rgb(${120+40*moon|0},${125+40*moon|0},${140+40*moon|0})`;ctx.fillRect(70,110,250,330);ctx.strokeStyle='#3a2a1a';ctx.lineWidth=6;ctx.strokeRect(70,110,250,330);ctx.lineWidth=3;for(let i=1;i<4;i++){ctx.beginPath();ctx.moveTo(70+i*62,110);ctx.lineTo(70+i*62,440);ctx.stroke()}for(let i=1;i<6;i++){ctx.beginPath();ctx.moveTo(70,110+i*55);ctx.lineTo(320,110+i*55);ctx.stroke()}
+  glow(ctx,195,280,260,'170,190,230',.12*moon);
+  ctx.save();ctx.globalCompositeOperation='lighter';quad([70,440],[320,440],[420,560],[60,580],`rgba(150,170,220,${.10*moon})`);ctx.restore();
+  // butsudan: dark cabinet with gold inner panels
+  ctx.fillStyle='#1c1410';ctx.fillRect(560,120,360,340);ctx.fillStyle='#120d0a';ctx.fillRect(545,100,390,26);ctx.fillRect(545,455,390,22);
+  ctx.fillStyle=`rgb(${150*li|0},${118*li|0},${48*li|0})`;ctx.fillRect(590,150,300,290);ctx.fillStyle='#1c1410';ctx.fillRect(600,160,280,24);
+  for(let i=0;i<3;i++){ctx.fillStyle=`rgba(255,220,140,${.08+.05*i})`;ctx.fillRect(600+i*96,195,80,220)}
+  ctx.fillStyle='#2a1a10';ctx.fillRect(560,120,16,340);ctx.fillRect(904,120,16,340);
+  // small shrine step, urn (white), incense bowl, offering cup
+  ctx.fillStyle='#2a1f16';ctx.fillRect(575,400,330,40);
+  ctx.fillStyle=`rgb(${235*li|0},${228*li|0},${212*li|0})`;rr(ctx,790,318,52,76,8);ctx.fill();ctx.fillStyle='#d8cdb8';ctx.fillRect(784,310,64,12);
+  ctx.fillStyle='#3a3a40';ctx.beginPath();ctx.ellipse(700,398,26,10,0,0,TAU);ctx.fill();ctx.fillStyle='#8a8a90';ctx.fillRect(697,370,3,28);
+  smoke(699,368,p,31,1,120);
+  // candle on a stand (main light)
+  ctx.fillStyle='#2a2018';ctx.fillRect(626,402,28,8);candle(640,400,1.1,p,7);
+  // the doll, seated before the altar, from behind; hair reaching far down the back
+  const sw=cyc(p,2);doll(720,478,1.15,150,sw,'#6a2c4e');
+  // candle light on the doll's hair
+  ctx.save();ctx.globalCompositeOperation='lighter';const g2=ctx.createRadialGradient(660,330,0,660,330,180);g2.addColorStop(0,`rgba(255,200,130,${.18*li})`);g2.addColorStop(1,'rgba(255,200,130,0)');ctx.fillStyle=g2;ctx.fillRect(480,180,360,320);ctx.restore();
+  // low table in front, flower in a vase at right
+  ctx.fillStyle='#3a2a1c';ctx.fillRect(940,380,110,12);ctx.fillRect(950,392,8,60);ctx.fillRect(1032,392,8,60);ctx.fillStyle='#4a5a3a';ctx.fillRect(990,330,6,50);ctx.fillStyle='#c8a0b8';ctx.beginPath();ctx.arc(993,324,10,0,TAU);ctx.fill();ctx.fillStyle='#3a3a44';rr(ctx,980,364,26,20,4);ctx.fill();
+  ctx.restore();finish(f,p,.6)};
+
+// ---------- ch1: Sapporo, summer 1918, early evening; shop street with lanterns, an exposition arch, a doll shop window ----------
+S.ch1=(p,f)=>{const pan=-18+36*ease(p);ctx.save();ctx.translate(pan,0);
+  const sk=ease(p);let g=ctx.createLinearGradient(0,0,0,300);g.addColorStop(0,`rgb(${60+20*(1-sk)|0},${48+20*(1-sk)|0},${100-10*sk|0})`);g.addColorStop(1,`rgb(${230-50*sk|0},${140-30*sk|0},${80-10*sk|0})`);ctx.fillStyle=g;ctx.fillRect(-40,0,W+80,300);
+  // distant exposition arch with bunting
+  ctx.fillStyle='#2a2430';ctx.fillRect(560,190,14,170);ctx.fillRect(760,190,14,170);ctx.beginPath();ctx.moveTo(555,200);ctx.quadraticCurveTo(667,120,779,200);ctx.lineTo(779,214);ctx.quadraticCurveTo(667,136,555,214);ctx.closePath();ctx.fill();
+  for(let i=0;i<9;i++){const x=575+i*22,y=200-46*Math.sin(Math.PI*(i+.5)/9)+3*cyc(p,3,i*.1);ctx.fillStyle=['#c84040','#e0d090','#4060a0'][i%3];ctx.beginPath();ctx.moveTo(x,y);ctx.lineTo(x+10,y);ctx.lineTo(x+5,y+12);ctx.closePath();ctx.fill()}
+  ctx.fillStyle='#e8d8a0';ctx.font=`bold 18px ${SERIF}`;ctx.textAlign='center';ctx.fillText('博 覧 会',667,182);ctx.textAlign='left';
+  // road
+  ctx.fillStyle='#5a5448';ctx.fillRect(-40,360,W+80,H-360);ctx.fillStyle='#4a4438';ctx.fillRect(-40,440,W+80,6);
+  // tram wire
+  ctx.strokeStyle='#1a1816';ctx.lineWidth=2;ctx.beginPath();ctx.moveTo(-40,150);ctx.lineTo(W+40,160);ctx.stroke();
+  // shops: left row (far, low) and right row with the doll shop
+  const shop=(x,w,h,col,roof)=>{ctx.fillStyle=col;ctx.fillRect(x,360-h,w,h);ctx.fillStyle=roof;ctx.fillRect(x-8,360-h-16,w+16,20);ctx.fillStyle='#2a2420';ctx.fillRect(x+10,360-h+30,w-20,h-30)};
+  shop(80,170,130,'#5a4a3a','#3a2e24');shop(270,150,120,'#625040','#3a2e24');shop(440,100,110,'#5a4a3a','#3a2e24');
+  shop(820,200,170,'#6a5a48','#3a2e24');shop(1040,220,150,'#5e4e3e','#3a2e24');
+  // doll shop window (right): shelf with small faceless dolls, warm light inside
+  ctx.fillStyle=`rgb(${210|0},${170|0},${110|0})`;ctx.fillRect(850,230,140,110);ctx.fillStyle='#8a6a40';ctx.fillRect(850,300,140,6);ctx.fillRect(850,262,140,4);
+  [862,896,930,964].forEach((x,i)=>dollSil(x+14,300,.9,['#2a1a28','#3a1a2a','#1e1a30','#2a1a28'][i]));[870,920,960].forEach((x,i)=>dollSil(x+14,262,.7,'#2a1a28'));
+  ctx.strokeStyle='#3a2a1a';ctx.lineWidth=5;ctx.strokeRect(850,230,140,110);glow(ctx,920,290,150,'255,200,120',.22);
+  ctx.fillStyle='#e8dcc8';ctx.font=`bold 22px ${SERIF}`;ctx.fillText('人 形',1085,250);ctx.fillStyle='#2a2420';
+  // noren curtains on shops (sway)
+  [[100,'#2a3a6a'],[290,'#6a2a2a'],[1060,'#2a4a3a']].forEach(([x,c],i)=>{ctx.fillStyle=c;for(let k=0;k<3;k++){const s=3*cyc(p,2,i*.3+k*.2);ctx.beginPath();ctx.moveTo(x+k*30,262);ctx.lineTo(x+k*30+26,262);ctx.lineTo(x+k*30+26+s,330);ctx.lineTo(x+k*30+s,330);ctx.closePath();ctx.fill()}});
+  // paper lanterns along the street, swaying in phase-shifted rhythm
+  [[150,210],[330,205],[480,215],[900,200],[1140,205]].forEach(([x,y],i)=>{const a=.06*cyc(p,2,i*.17);ctx.save();ctx.translate(x,y-30);ctx.rotate(a);ctx.strokeStyle='#1a1816';ctx.lineWidth=2;ctx.beginPath();ctx.moveTo(0,-20);ctx.lineTo(0,0);ctx.stroke();ctx.translate(0,30);lantern(0,0,.6,p,1,'255,190,110');ctx.restore()});
+  // street lamp (main light) at right
+  ctx.fillStyle='#2a2622';ctx.fillRect(1000,170,8,200);ctx.fillRect(980,160,48,10);ctx.fillStyle=`rgba(255,235,200,${.9+.08*cyc(p,1)})`;ctx.beginPath();ctx.arc(1004,186,12,0,TAU);ctx.fill();glow(ctx,1004,190,300,'255,225,170',.30+.06*cyc(p,1));glow(ctx,1004,190,110,'255,240,210',.5);
+  ctx.save();ctx.globalCompositeOperation='lighter';const g2=ctx.createRadialGradient(1000,470,0,1000,470,240);g2.addColorStop(0,'rgba(255,220,160,.2)');g2.addColorStop(1,'rgba(255,220,160,0)');ctx.fillStyle=g2;ctx.beginPath();ctx.ellipse(1000,470,280,90,0,0,TAU);ctx.fill();ctx.restore();
+  // a wrapped parcel (the doll box) on a bench at the far right, cloth corner lifts
+  ctx.fillStyle='#4a3a2a';ctx.fillRect(1100,392,110,10);ctx.fillRect(1108,402,8,40);ctx.fillRect(1194,402,8,40);ctx.fillStyle='#8a4a6a';rr(ctx,1125,352,60,40,4);ctx.fill();ctx.fillStyle='#b8d0e0';ctx.beginPath();ctx.moveTo(1125,352);ctx.lineTo(1185,352);ctx.lineTo(1185,372);ctx.lineTo(1155,364-6*ease(p,2));ctx.closePath();ctx.fill();
+  ctx.restore();finish(f,p,.55)};
+
+// ---------- ch1b: snowy temple gate, 1938, dusk; a box left on the step, footprints lead away, a harbor light far off ----------
+S.ch1b=(p,f)=>{const pan=-14+28*ease(p);ctx.save();ctx.translate(pan,0);
+  const dk=ease(p);let g=ctx.createLinearGradient(0,0,0,440);g.addColorStop(0,`rgb(${40+10*(1-dk)|0},${48+10*(1-dk)|0},${80|0})`);g.addColorStop(1,`rgb(${150-30*dk|0},${130-30*dk|0},${150-20*dk|0})`);ctx.fillStyle=g;ctx.fillRect(-40,0,W+80,440);
+  // far sea line & harbor at right
+  ctx.fillStyle='#3a4258';ctx.fillRect(900,400,420,40);ctx.fillStyle='#1e2230';ctx.fillRect(1120,392,70,10);ctx.fillRect(1150,372,10,22);ctx.fillStyle='#2a2e3c';ctx.fillRect(1180,386,60,8);
+  const bl=(f%60<8)?1:0;ctx.fillStyle=`rgba(255,120,80,${.3+.7*bl})`;ctx.beginPath();ctx.arc(1155,368,3,0,TAU);ctx.fill();glow(ctx,1155,368,40,'255,120,80',.4*bl);
+  // snowy ground
+  ctx.fillStyle='#d8dce4';ctx.fillRect(-40,440,W+80,H-440);ctx.fillStyle='#c4c8d2';ctx.fillRect(-40,470,W+80,8);
+  // cedars (left low & thin to keep the telop corner clear)
+  const tree=(x,y,w,h,c)=>{ctx.fillStyle=c;for(let i=0;i<3;i++){ctx.beginPath();ctx.moveTo(x,y-h+i*h*.3);ctx.lineTo(x-w*(.5+i*.25),y-h*.3+i*h*.3);ctx.lineTo(x+w*(.5+i*.25),y-h*.3+i*h*.3);ctx.closePath();ctx.fill()}};
+  tree(120,440,50,120,'#1a2420');tree(1100,440,80,220,'#1a2420');tree(1210,440,70,190,'#162018');
+  // the gate: posts, roof with snow, hanging lantern
+  ctx.fillStyle='#3a2a20';ctx.fillRect(520,250,22,190);ctx.fillRect(838,250,22,190);ctx.fillRect(500,236,380,16);
+  ctx.fillStyle='#2a1e16';ctx.beginPath();ctx.moveTo(470,240);ctx.lineTo(690,172);ctx.lineTo(910,240);ctx.closePath();ctx.fill();ctx.fillStyle='#e8ecf2';ctx.beginPath();ctx.moveTo(478,236);ctx.lineTo(690,170);ctx.lineTo(902,236);ctx.lineTo(880,236);ctx.lineTo(690,184);ctx.lineTo(500,236);ctx.closePath();ctx.fill();
+  ctx.fillStyle='#4a3a2c';ctx.fillRect(560,440,260,8);ctx.fillStyle='#e0e4ea';ctx.fillRect(540,448,300,14);ctx.fillRect(520,462,340,14);
+  // temple name plate (vertical, plain board)
+  ctx.fillStyle='#d8c8a0';ctx.fillRect(676,254,28,70);ctx.fillStyle='#2a1a10';ctx.font=`bold 14px ${SERIF}`;ctx.textAlign='center';['萬','念','寺'].forEach((c,i)=>ctx.fillText(c,690,272+i*20));ctx.textAlign='left';
+  const la=.08*cyc(p,2);ctx.save();ctx.translate(690,254);ctx.rotate(la);ctx.strokeStyle='#1a1410';ctx.lineWidth=2;ctx.beginPath();ctx.moveTo(0,0);ctx.lineTo(0,40);ctx.stroke();ctx.translate(0,76);lantern(0,0,.8,p,1,'255,200,120');ctx.restore();
+  // light pool on the snow below the lantern
+  ctx.save();ctx.globalCompositeOperation='lighter';const g2=ctx.createRadialGradient(690+40*la,470,0,690+40*la,470,220);g2.addColorStop(0,'rgba(255,210,150,.22)');g2.addColorStop(1,'rgba(255,210,150,0)');ctx.fillStyle=g2;ctx.beginPath();ctx.ellipse(690+40*la,470,240,80,0,0,TAU);ctx.fill();ctx.restore();
+  // the box left on the step (furoshiki cloth), corner lifts
+  ctx.fillStyle='#5a3a6a';rr(ctx,735,404,70,40,4);ctx.fill();ctx.fillStyle='#8a5a9a';ctx.beginPath();ctx.moveTo(735,404);ctx.lineTo(805,404);ctx.lineTo(805,424);ctx.lineTo(770,414-7*ease(p,2));ctx.closePath();ctx.fill();ctx.fillStyle='#2a1a2a';ctx.fillRect(766,396,8,8);
+  // footprints leading away to the right
+  ctx.fillStyle='rgba(120,128,150,.55)';for(let i=0;i<8;i++){const x=830+i*48,y=486+(i%2)*12+i*4;ctx.beginPath();ctx.ellipse(x,y,9,5,.2,0,TAU);ctx.fill()}
+  // snow
+  snow(p,11,30,1,[-40,0,W+80,H]);
+  ctx.restore();finish(f,p,.5)};
+
+// ---------- ch2: a weekly-magazine editorial desk, August 1962; a headline is written by hand, proofs, phone ----------
+S.ch2=(p,f)=>{let g=ctx.createLinearGradient(0,0,0,H);g.addColorStop(0,'#2a241e');g.addColorStop(1,'#3a3028');ctx.fillStyle=g;ctx.fillRect(0,0,W,H);
+  const li=.86+.14*cyc(p,1);
+  // desk
+  ctx.fillStyle='#4a3a2a';ctx.fillRect(0,330,W,H-330);ctx.fillStyle='#3e3022';ctx.fillRect(0,330,W,8);
+  // wall calendar (right): 1962 8月
+  ctx.fillStyle='#e8e0cc';ctx.fillRect(1010,140,170,170);ctx.fillStyle='#8a2a2a';ctx.fillRect(1010,140,170,36);ctx.fillStyle='#f0e8d8';ctx.font=`bold 20px ${SANS}`;ctx.textAlign='center';ctx.fillText('1962年 8月',1095,166);ctx.fillStyle='#2a2420';ctx.font=`14px ${SANS}`;for(let r=0;r<5;r++)for(let c=0;c<7;c++){const d=r*7+c-2;if(d>=1&&d<=31){ctx.fillStyle=(d===6)?'#c83030':'#2a2420';ctx.fillText(String(d),1022+c*24,198+r*24)}}ctx.textAlign='left';
+  ctx.strokeStyle='#c83030';ctx.lineWidth=2;ctx.beginPath();ctx.arc(1118,194,11,0,TAU);ctx.stroke();
+  // shelf of magazines (left, low)
+  ctx.fillStyle='#2a2018';ctx.fillRect(80,400,300,70);['#8a2a3a','#2a4a7a','#c8a040','#3a6a4a','#8a2a3a','#2a4a7a'].forEach((c,i)=>{ctx.fillStyle=c;ctx.fillRect(90+i*48,404+(i%2)*4,42,62)});
+  // rotary phone (left), trembles for a few frames once per loop
+  const tr=(f>=300&&f<310)?rng(f)()*3-1.5:0;ctx.save();ctx.translate(tr,0);ctx.fillStyle='#141214';rr(ctx,170,350,120,56,10);ctx.fill();ctx.fillStyle='#2a282a';rr(ctx,180,336,100,18,8);ctx.fill();ctx.fillStyle='#e8e0cc';ctx.beginPath();ctx.arc(230,386,16,0,TAU);ctx.fill();ctx.fillStyle='#141214';for(let i=0;i<10;i++){const a=TAU*i/10;ctx.beginPath();ctx.arc(230+11*Math.cos(a),386+11*Math.sin(a),2,0,TAU);ctx.fill()}ctx.restore();
+  // manuscript sheet (center) with the headline written in two passes per loop
+  ctx.save();ctx.translate(640,420);ctx.rotate(-.03);ctx.fillStyle='#efe6d2';ctx.fillRect(-190,-170,380,250);ctx.strokeStyle='rgba(120,100,80,.35)';ctx.lineWidth=1;for(let y=-130;y<70;y+=28){ctx.beginPath();ctx.moveTo(-170,y);ctx.lineTo(170,y);ctx.stroke()}
+  const HEAD='髪の伸びる人形';const SUB='北海道の寺に眠る、三歳の少女の';const q=(p*2)%1;const n=Math.floor(q*(HEAD.length+SUB.length+6));
+  ctx.fillStyle='#1a1a2a';ctx.font=`bold 34px ${SERIF}`;ctx.fillText(HEAD.slice(0,Math.min(HEAD.length,n)),-160,-100);
+  ctx.font=`20px ${SERIF}`;ctx.fillStyle='#2a2a3a';ctx.fillText(SUB.slice(0,clamp(n-HEAD.length,0,SUB.length)),-160,-56);
+  ctx.strokeStyle='rgba(40,40,60,.5)';ctx.lineWidth=2;for(let i=0;i<4;i++){const w=clamp((n-HEAD.length-SUB.length-i*1.5)/1.5)*300;if(w>0){ctx.beginPath();ctx.moveTo(-160,-20+i*28);ctx.lineTo(-160+w,-20+i*28);ctx.stroke()}}
+  // pen tip at the writing point
+  ctx.restore();
+  // a galley proof lifting at the right of the sheet
+  const lf=6*ease(p,2);ctx.save();ctx.translate(900,370);ctx.rotate(.08-lf*.004);ctx.fillStyle='#e4dcc8';ctx.fillRect(-60,-30-lf,130,170);ctx.fillStyle='rgba(60,60,80,.5)';for(let y=-10;y<120;y+=12){ctx.fillRect(-48,y-lf,100-(y%36),2)}ctx.restore();
+  // teacup with steam (right front)
+  ctx.fillStyle='#d8d0c0';ctx.beginPath();ctx.ellipse(1060,420,26,10,0,0,TAU);ctx.fill();ctx.fillRect(1034,400,52,22);smoke(1060,396,p,17,2,90);
+  // green banker's lamp (right), breathing
+  ctx.fillStyle='#2a2622';ctx.fillRect(1150,250,10,110);ctx.fillRect(1120,352,70,10);ctx.fillStyle='#1e5a3a';ctx.beginPath();ctx.ellipse(1150,250,70,22,0,Math.PI,TAU);ctx.fill();ctx.fillStyle=`rgba(255,235,180,${.9*li})`;ctx.fillRect(1090,250,120,6);
+  glow(ctx,1150,262,340,'255,225,160',.30*li);glow(ctx,1150,262,120,'255,240,200',.5*li);
+  ctx.save();ctx.globalCompositeOperation='lighter';quad([1090,256],[1210,256],[1300,420],[980,420],`rgba(255,225,160,${.16*li})`);ctx.restore();
+  finish(f,p,.55)};
+
+// ---------- ch2b: blackboard chalk map of Japan; the pin at Iwamizawa pulses and chalk lines reach the cities with years ----------
+S.ch2b=(p,f)=>{ctx.fillStyle='#283a30';ctx.fillRect(0,0,W,H);
+  ctx.fillStyle='#223328';ctx.fillRect(0,0,W,40);ctx.fillRect(0,H-60,W,60);ctx.fillStyle='#5a4a30';ctx.fillRect(0,H-60,W,10);
+  // chalk smudges top-left (keeps the telop corner plain)
+  ctx.fillStyle='rgba(230,230,220,.05)';ctx.beginPath();ctx.ellipse(240,160,180,70,-.2,0,TAU);ctx.fill();ctx.beginPath();ctx.ellipse(200,300,150,60,.3,0,TAU);ctx.fill();
+  const bx=640+22*cyc(p,2),by=90;ctx.strokeStyle='#1a1410';ctx.lineWidth=2;ctx.beginPath();ctx.moveTo(640,0);ctx.lineTo(bx,by);ctx.stroke();ctx.fillStyle='#f4ecd0';ctx.beginPath();ctx.arc(bx,by+8,10,0,TAU);ctx.fill();glow(ctx,bx,by+10,360,'255,235,190',.26);
+  const fade=p>5/6?1-(p-5/6)*6:1;
+  const poly=(pts)=>{ctx.beginPath();pts.forEach((q,i)=>{const [x,y]=LL(q[0],q[1]);i?ctx.lineTo(x,y):ctx.moveTo(x,y)});ctx.closePath()};
+  ctx.strokeStyle='rgba(235,235,225,.8)';ctx.lineWidth=2.5;ctx.setLineDash([9,6]);[HOK,HON,SHI,KYU].forEach(pp=>{poly(pp);ctx.stroke()});ctx.setLineDash([]);
+  ctx.fillStyle='rgba(235,235,225,.07)';[HOK,HON,SHI,KYU].forEach(pp=>{poly(pp);ctx.fill()});
+  // Iwamizawa pin
+  const [ix,iy]=LL(IWA[0],IWA[1]);const pu=.6+.4*cyc(p,4);ctx.fillStyle=`rgba(255,120,110,${pu})`;ctx.beginPath();ctx.arc(ix,iy,7,0,TAU);ctx.fill();glow(ctx,ix,iy,60,'255,140,120',.4*pu);
+  ctx.fillStyle='#f4ecd0';ctx.font=`bold 18px ${SANS}`;ctx.fillText('岩見沢 萬念寺',ix+14,iy-10);
+  // spread lines, in order, with years
+  const n=SPREAD.length;ctx.globalAlpha=fade;SPREAD.forEach((c,i)=>{const t=clamp(p*6/5*(n+.6)-i*1.05);if(t<=0)return;const [cx,cy]=LL(c[1],c[2]);const mx=ix+(cx-ix)*t,my=iy+(cy-iy)*t;ctx.strokeStyle='rgba(255,230,160,.85)';ctx.lineWidth=2.2;ctx.beginPath();ctx.moveTo(ix,iy);ctx.lineTo(mx,my);ctx.stroke();
+    if(t>=1){ctx.fillStyle='#ffe8a0';ctx.beginPath();ctx.arc(cx,cy,5,0,TAU);ctx.fill();glow(ctx,cx,cy,40,'255,230,160',.3);ctx.fillStyle='#f4ecd0';ctx.font=`bold 17px ${SANS}`;ctx.fillText(c[0],cx+(c[1]<136?-ctx.measureText(c[0]).width-10:10),cy+6)}});
+  ctx.globalAlpha=1;
+  // chalk tray
+  ctx.fillStyle='#e8e4d8';ctx.fillRect(560,H-54,60,8);ctx.fillStyle='#d8c8a0';ctx.fillRect(640,H-56,70,12);
+  finish(f,p,.5)};
+
+// ---------- ch3: an Edo doll maker's workshop by candlelight; a gofun head from behind, hair being set with a needle (no hands) ----------
+S.ch3=(p,f)=>{const z=1+0.05*ease(p);ctx.save();ctx.translate(700,360);ctx.scale(z,z);ctx.translate(-700,-360);
+  let g=ctx.createLinearGradient(0,0,0,H);g.addColorStop(0,'#2e241a');g.addColorStop(1,'#3a2c20');ctx.fillStyle=g;ctx.fillRect(0,0,W,H);
+  // paper window (right) with evening light shifting
+  const wl=.6+.4*ease(p);ctx.fillStyle=`rgb(${200*wl+30|0},${150*wl+30|0},${90*wl+30|0})`;ctx.fillRect(980,150,220,260);ctx.strokeStyle='#2a1c12';ctx.lineWidth=5;ctx.strokeRect(980,150,220,260);ctx.lineWidth=3;for(let i=1;i<4;i++){ctx.beginPath();ctx.moveTo(980+i*55,150);ctx.lineTo(980+i*55,410);ctx.stroke()}for(let i=1;i<5;i++){ctx.beginPath();ctx.moveTo(980,150+i*52);ctx.lineTo(1200,150+i*52);ctx.stroke()}
+  glow(ctx,1090,280,240,'255,180,110',.14*wl);
+  // shelf at the back with small wooden bodies (right of the telop corner)
+  ctx.fillStyle='#3a2a1c';ctx.fillRect(470,200,440,10);[500,560,620,690,760,830].forEach((x,i)=>{ctx.fillStyle='#c8b8a0';ctx.fillRect(x,160,26,40);ctx.beginPath();ctx.arc(x+13,154,10,0,TAU);ctx.fill()});
+  // workbench
+  ctx.fillStyle='#5a4228';ctx.fillRect(360,330,760,30);ctx.fillStyle='#4a3620';ctx.fillRect(380,360,720,H-360);ctx.fillStyle='#3a2a18';ctx.fillRect(380,360,20,200);ctx.fillRect(1080,360,20,200);
+  // hank of black hair hanging from a hook (sways)
+  const hs=cyc(p,2);ctx.strokeStyle='#1a1410';ctx.lineWidth=3;ctx.beginPath();ctx.moveTo(900,150);ctx.lineTo(900,180);ctx.stroke();ctx.fillStyle='#0b0a0c';ctx.beginPath();ctx.moveTo(886,180);ctx.quadraticCurveTo(884+6*hs,260,878+10*hs,340);ctx.lineTo(922+10*hs,340);ctx.quadraticCurveTo(916+6*hs,260,914,180);ctx.closePath();ctx.fill();ctx.strokeStyle='rgba(80,70,80,.4)';ctx.lineWidth=1;for(let i=0;i<4;i++){ctx.beginPath();ctx.moveTo(890+i*7,184);ctx.quadraticCurveTo(888+i*7+6*hs,260,884+i*7+10*hs,336);ctx.stroke()}
+  ctx.fillStyle='#c8a040';ctx.fillRect(884,176,32,8);
+  // doll head on a stand, from behind: white gofun, hair planted on the top half so far
+  ctx.fillStyle='#3a2a18';ctx.fillRect(630,300,20,34);ctx.fillRect(610,330,60,8);
+  ctx.fillStyle='#f0e6d6';ctx.beginPath();ctx.arc(640,250,52,0,TAU);ctx.fill();
+  ctx.fillStyle='#0b0a0c';ctx.beginPath();ctx.arc(640,246,53,Math.PI,TAU);ctx.closePath();ctx.fill();
+  // the needle rises and falls (no hand), a strand follows
+  const nd=ease(p,3);ctx.strokeStyle='#d8d8e0';ctx.lineWidth=2;ctx.beginPath();ctx.moveTo(700,150+40*nd);ctx.lineTo(652,214+10*nd);ctx.stroke();ctx.strokeStyle='#0b0a0c';ctx.lineWidth=1.5;ctx.beginPath();ctx.moveTo(652,214+10*nd);ctx.quadraticCurveTo(668,250,660,300);ctx.stroke();
+  // strands already set, hanging behind the head
+  ctx.strokeStyle='#0b0a0c';ctx.lineWidth=2;for(let i=0;i<7;i++){ctx.beginPath();ctx.moveTo(600+i*13,244);ctx.quadraticCurveTo(598+i*13+2*hs,300,604+i*13+4*hs,330);ctx.stroke()}
+  // glue pot, brush, small bodies on the bench
+  ctx.fillStyle='#8a7a60';rr(ctx,500,286,52,46,6);ctx.fill();ctx.fillStyle='#e8e0c8';ctx.beginPath();ctx.ellipse(526,288,24,8,0,0,TAU);ctx.fill();ctx.fillStyle='#3a2a18';ctx.fillRect(540,236,5,54);
+  ctx.fillStyle='#d8c8a8';[740,790].forEach(x=>{ctx.fillRect(x,290,28,42);ctx.beginPath();ctx.arc(x+14,284,12,0,TAU);ctx.fill()});
+  // candle (main light) on the bench at left-front
+  candle(470,330,1.2,p,9);
+  ctx.restore();finish(f,p,.6)};
+
+// ---------- ch3b: a temple hall for doll memorial rites, 1970s; rows of faceless dolls on a tiered altar, incense smoke ----------
+S.ch3b=(p,f)=>{const z=1+0.05*ease(p);ctx.save();ctx.translate(740,360);ctx.scale(z,z);ctx.translate(-740,-360);
+  let g=ctx.createLinearGradient(0,0,0,H);g.addColorStop(0,'#1e1812');g.addColorStop(1,'#2e2418');ctx.fillStyle=g;ctx.fillRect(0,0,W,H);
+  const la=.06*cyc(p,2);const li=.86+.14*cyc(p,1);
+  // pillars (left pillar is plain and dark: telop corner)
+  ctx.fillStyle='#3a2a1c';ctx.fillRect(60,0,40,H);ctx.fillRect(1180,0,40,H);ctx.fillStyle='#2a1e14';ctx.fillRect(0,0,W,70);
+  // hanging lantern (center top) swaying, its light breathing over the altar
+  ctx.save();ctx.translate(760,70);ctx.rotate(la);ctx.strokeStyle='#1a1410';ctx.lineWidth=2;ctx.beginPath();ctx.moveTo(0,0);ctx.lineTo(0,46);ctx.stroke();ctx.translate(0,86);lantern(0,0,.9,p,li,'255,200,120');ctx.restore();
+  // tiered altar with rows of faceless doll silhouettes (coarse blocks)
+  const tiers=[[470,440,560,'#3a2a1c'],[520,370,460,'#3e2e20'],[570,300,360,'#42321f']];
+  tiers.forEach(([x,y,w,c],t)=>{ctx.fillStyle=c;ctx.fillRect(x,y,w,70);ctx.fillStyle='#2a1c12';ctx.fillRect(x,y+68,w,6)});
+  const rows=[[300,370,'#1a1418'],[370,460,'#1e1620'],[440,560,'#201822']];
+  rows.forEach(([y,w,c],r)=>{const x0=740-w/2+30;const n=Math.floor((w-60)/48);for(let i=0;i<n;i++){const x=x0+i*48+(r%2)*12;const lit=li*(1-.15*r)*(1-.25*Math.abs(x-760-60*la)/400);dollSil(x,y,1.05,`rgb(${30+40*lit|0},${22+30*lit|0},${28+34*lit|0})`)}});
+  // light on the altar from the lantern
+  ctx.save();ctx.globalCompositeOperation='lighter';const g2=ctx.createRadialGradient(760+60*la,300,0,760+60*la,300,330);g2.addColorStop(0,`rgba(255,200,130,${.22*li})`);g2.addColorStop(1,'rgba(255,200,130,0)');ctx.fillStyle=g2;ctx.fillRect(400,120,720,400);ctx.restore();
+  // candles at both ends of the altar, incense bowl in front with smoke
+  candle(510,440,1.0,p,13);candle(1010,440,1.0,p,14);
+  ctx.fillStyle='#3a3a40';ctx.beginPath();ctx.ellipse(760,520,40,14,0,0,TAU);ctx.fill();ctx.fillStyle='#55555c';ctx.fillRect(720,500,80,22);for(let i=0;i<3;i++){ctx.fillStyle='#8a8a90';ctx.fillRect(748+i*10,470,3,34)}
+  smoke(750,468,p,21,1,220);smoke(770,468,p,22,1,200);
+  // sign board (right, plain)
+  ctx.fillStyle='#d8c8a0';ctx.fillRect(1100,200,40,150);ctx.fillStyle='#2a1a10';ctx.font=`bold 20px ${SERIF}`;ctx.textAlign='center';['人','形','供','養'].forEach((c,i)=>ctx.fillText(c,1120,228+i*32));ctx.textAlign='left';
+  ctx.restore();finish(f,p,.6)};
+
+// ---------- ch4: a diagram on cream paper: hair folded in half and glued into the head; one leg slides out and the strand looks twice as long ----------
+S.ch4=(p,f)=>{let g=ctx.createLinearGradient(0,0,0,H);g.addColorStop(0,'#1e1a16');g.addColorStop(1,'#2e2820');ctx.fillStyle=g;ctx.fillRect(0,0,W,H);
+  ctx.fillStyle='#3a2e22';ctx.fillRect(0,0,W,H);ctx.fillStyle='#2e2419';for(let y=0;y<H;y+=26){ctx.fillRect(0,y,W,2)}
+  // the paper (right of the telop corner)
+  ctx.save();ctx.translate(430,110);ctx.rotate(.005);ctx.fillStyle='#efe6d0';ctx.fillRect(0,0,800,470);ctx.strokeStyle='rgba(120,100,80,.5)';ctx.lineWidth=1.5;ctx.strokeRect(14,14,772,442);
+  ctx.fillStyle='#2a2430';ctx.font=`bold 24px ${SERIF}`;ctx.fillText('図 市松人形の髪の植え方（断面）',30,52);ctx.font=`16px ${SANS}`;ctx.fillStyle='#4a4450';ctx.fillText('人毛を二つに折り、折り目を頭の穴に入れて糊で留める',30,80);
+  // head cross-section: half circle, wood/gofun layers
+  const hx=300,hy=250,R=120;ctx.fillStyle='#e4d8c0';ctx.beginPath();ctx.arc(hx,hy,R,0,TAU);ctx.fill();ctx.strokeStyle='#5a4a3a';ctx.lineWidth=3;ctx.stroke();ctx.strokeStyle='rgba(90,74,58,.45)';ctx.lineWidth=1.5;ctx.beginPath();ctx.arc(hx,hy,R-14,0,TAU);ctx.stroke();
+  // hole at the top, glue dot fades as the strand slips
+  const sl=ease(p);ctx.fillStyle='#efe6d0';ctx.fillRect(hx-9,hy-R-4,18,36);ctx.strokeStyle='#5a4a3a';ctx.lineWidth=2;ctx.strokeRect(hx-9,hy-R-4,18,36);
+  ctx.fillStyle=`rgba(230,170,70,${.9*(1-sl)})`;ctx.beginPath();ctx.arc(hx,hy-R+22,7,0,TAU);ctx.fill();
+  // the folded strand: fold inside the hole; left leg shortens, right leg lengthens
+  const L0=150;const lL=L0*(1-sl*.92),rL=L0*(1+sl*.92);const fy=hy-R+26-16*sl;
+  ctx.strokeStyle='#0b0a0c';ctx.lineWidth=5;ctx.beginPath();ctx.moveTo(hx-5,fy);ctx.quadraticCurveTo(hx-5,fy-8,hx,fy-8);ctx.quadraticCurveTo(hx+5,fy-8,hx+5,fy);ctx.stroke();
+  ctx.beginPath();ctx.moveTo(hx-5,fy);ctx.lineTo(hx-5,hy-R-2);ctx.quadraticCurveTo(hx-40,hy-R+10,hx-60,hy-R+lL*.4);ctx.quadraticCurveTo(hx-70,hy-R+lL*.8,hx-62,hy-R+lL);ctx.stroke();
+  ctx.beginPath();ctx.moveTo(hx+5,fy);ctx.lineTo(hx+5,hy-R-2);ctx.quadraticCurveTo(hx+40,hy-R+10,hx+60,hy-R+rL*.4);ctx.quadraticCurveTo(hx+70,hy-R+rL*.8,hx+62,hy-R+rL);ctx.stroke();
+  // ruler beside the right leg: 1x / 2x marks
+  ctx.fillStyle='#d8c8a0';ctx.fillRect(hx+120,hy-R-10,26,2*L0+40);ctx.strokeStyle='#4a3a2a';ctx.lineWidth=1;for(let i=0;i<=16;i++){ctx.beginPath();ctx.moveTo(hx+120,hy-R-2+i*(2*L0+24)/16);ctx.lineTo(hx+120+(i%4?8:16),hy-R-2+i*(2*L0+24)/16);ctx.stroke()}
+  ctx.fillStyle='#4a3a2a';ctx.font=`bold 15px ${SANS}`;ctx.fillText('1倍',hx+152,hy-R+L0+4);ctx.fillText('2倍',hx+152,hy-R+2*L0+4);
+  // labels appear in order
+  const lab=[['穴',hx+18,hy-R+6],['糊',hx+18,hy-R+44],['折り目',hx-96,hy-R-14],['糊が緩む',hx+210,hy+10],['片側が抜けて倍に',hx+210,hy+40]];
+  ctx.font=`bold 17px ${SANS}`;lab.forEach((l,i)=>{const t=clamp(p*6/5*5.5-i*1.1);if(t<=0)return;ctx.fillStyle=`rgba(40,36,48,${t})`;ctx.fillText(l[0],l[1],l[2])});
+  // sweeping desk-lamp band across the paper
+  ctx.restore();
+  const lx=440+760*ease(p);ctx.save();ctx.globalCompositeOperation='lighter';const g2=ctx.createLinearGradient(lx-160,0,lx+160,0);g2.addColorStop(0,'rgba(255,220,160,0)');g2.addColorStop(.5,'rgba(255,220,160,.22)');g2.addColorStop(1,'rgba(255,220,160,0)');ctx.fillStyle=g2;ctx.fillRect(lx-160,100,320,500);ctx.restore();
+  // desk lamp at the lower left (below the telop corner), arm following the band
+  ctx.strokeStyle='#2a2622';ctx.lineWidth=8;ctx.beginPath();ctx.moveTo(140,640);ctx.lineTo(200,470);ctx.lineTo(300,380);ctx.stroke();ctx.fillStyle='#2a2622';ctx.beginPath();ctx.ellipse(300,384,44,16,-.3,0,TAU);ctx.fill();ctx.fillStyle='rgba(255,235,190,.9)';ctx.beginPath();ctx.ellipse(304,392,32,8,-.3,0,TAU);ctx.fill();glow(ctx,310,400,170,'255,225,170',.34);
+  finish(f,p,.5)};
+
+// ---------- ch4b: a dim temple hall; the doll in a glass case; a wall calendar flips and the hair steps longer; 'no photography' ----------
+S.ch4b=(p,f)=>{const z=1+0.06*ease(p);ctx.save();ctx.translate(700,360);ctx.scale(z,z);ctx.translate(-700,-360);
+  let g=ctx.createLinearGradient(0,0,0,H);g.addColorStop(0,'#241c16');g.addColorStop(1,'#34281e');ctx.fillStyle=g;ctx.fillRect(0,0,W,H);
+  ctx.fillStyle='#3a2c20';ctx.fillRect(0,430,W,H-430);ctx.fillStyle='#2e2218';ctx.fillRect(0,430,W,6);
+  // wall calendar (right): pages flip 5 times per loop, years step
+  const YEARS=['1938','1945','1962','1970','2026'];const k=Math.floor(p*5)%5,q=(p*5)%1;const yr=YEARS[k];
+  ctx.fillStyle='#8a2a2a';ctx.fillRect(1000,150,160,30);pageflip(1000,180,160,140,q,'#eae2cc','#d8d0b8');ctx.fillStyle='#f0e8d8';ctx.font=`bold 18px ${SANS}`;ctx.textAlign='center';ctx.fillText(yr+'年',1080,172);ctx.fillStyle='#2a2420';ctx.font=`bold 44px ${SANS}`;if(q>=.28||q<.02)ctx.fillText(yr,1080,268);ctx.textAlign='left';
+  // low table and the glass case
+  ctx.fillStyle='#2a1c12';ctx.fillRect(500,430,400,14);ctx.fillRect(520,444,16,60);ctx.fillRect(864,444,16,60);
+  ctx.fillStyle='#1a1410';ctx.fillRect(540,180,320,250);ctx.fillStyle='#2a2018';ctx.fillRect(548,188,304,234);
+  // the doll inside, from behind, hair length stepping with the calendar (eased within the flip window)
+  const step=k+clamp(q/.28);const hair=70+22*step;const sw=cyc(p,2);
+  doll(700,420,.95,hair,sw,'#5a2a48');
+  // candle at left (main light) and its light on the case
+  candle(400,430,1.1,p,23);
+  ctx.save();ctx.globalCompositeOperation='lighter';const g2=ctx.createRadialGradient(560,300,0,560,300,300);g2.addColorStop(0,'rgba(255,200,130,.18)');g2.addColorStop(1,'rgba(255,200,130,0)');ctx.fillStyle=g2;ctx.fillRect(540,180,320,250);ctx.restore();
+  // glass: frame + sliding reflection
+  ctx.strokeStyle='#8a7a60';ctx.lineWidth=4;ctx.strokeRect(540,180,320,250);ctx.strokeStyle='rgba(255,255,255,.12)';ctx.lineWidth=1;ctx.strokeRect(548,188,304,234);
+  const rx=560+260*ease(p);ctx.save();ctx.beginPath();ctx.rect(540,180,320,250);ctx.clip();ctx.globalCompositeOperation='lighter';const g3=ctx.createLinearGradient(rx-40,0,rx+40,0);g3.addColorStop(0,'rgba(255,255,255,0)');g3.addColorStop(.5,'rgba(255,255,255,.10)');g3.addColorStop(1,'rgba(255,255,255,0)');ctx.fillStyle=g3;ctx.fillRect(rx-60,180,120,250);ctx.restore();
+  // 'no photography' card on the case
+  ctx.fillStyle='#f0e8d8';ctx.fillRect(872,392,96,36);ctx.strokeStyle='#c83030';ctx.lineWidth=2.5;ctx.beginPath();ctx.arc(890,410,11,0,TAU);ctx.stroke();ctx.beginPath();ctx.moveTo(882,418);ctx.lineTo(898,402);ctx.stroke();ctx.fillStyle='#2a2420';ctx.fillRect(884,407,12,7);ctx.fillStyle='#c83030';ctx.font=`bold 14px ${SANS}`;ctx.fillText('撮影禁止',906,415);
+  // name plate below the case
+  ctx.fillStyle='#d8c8a0';ctx.fillRect(650,398,100,24);ctx.fillStyle='#2a1a10';ctx.font=`bold 14px ${SERIF}`;ctx.textAlign='center';ctx.fillText('お菊人形',700,415);ctx.textAlign='left';
+  ctx.restore();finish(f,p,.6)};
+
+// ---------- ch5: present-day Mannenji in winter, dusk; lantern at the gate, snow, footprints, a signboard ----------
+S.ch5=(p,f)=>{const pan=-16+32*ease(p);ctx.save();ctx.translate(pan,0);
+  const dk=ease(p);let g=ctx.createLinearGradient(0,0,0,440);g.addColorStop(0,`rgb(${36+10*(1-dk)|0},${44+10*(1-dk)|0},${78|0})`);g.addColorStop(1,`rgb(${170-40*dk|0},${140-30*dk|0},${150-20*dk|0})`);ctx.fillStyle=g;ctx.fillRect(-40,0,W+80,440);
+  ctx.fillStyle='#dde1e8';ctx.fillRect(-40,440,W+80,H-440);
+  const tree=(x,y,w,h,c)=>{ctx.fillStyle=c;for(let i=0;i<3;i++){ctx.beginPath();ctx.moveTo(x,y-h+i*h*.3);ctx.lineTo(x-w*(.5+i*.25),y-h*.3+i*h*.3);ctx.lineTo(x+w*(.5+i*.25),y-h*.3+i*h*.3);ctx.closePath();ctx.fill()}ctx.fillStyle='#e8ecf2';ctx.beginPath();ctx.moveTo(x,y-h);ctx.lineTo(x-w*.3,y-h*.72);ctx.lineTo(x+w*.3,y-h*.72);ctx.closePath();ctx.fill()};
+  tree(90,440,40,110,'#1c2820');tree(1130,440,80,230,'#1c2820');tree(1230,440,70,200,'#182418');
+  // the hall: wide roof with snow, dark wooden front, a lit window
+  ctx.fillStyle='#2a1e16';ctx.beginPath();ctx.moveTo(430,260);ctx.lineTo(710,170);ctx.lineTo(990,260);ctx.closePath();ctx.fill();ctx.fillStyle='#eaeef4';ctx.beginPath();ctx.moveTo(440,256);ctx.lineTo(710,168);ctx.lineTo(980,256);ctx.lineTo(950,256);ctx.lineTo(710,186);ctx.lineTo(470,256);ctx.closePath();ctx.fill();
+  ctx.fillStyle='#3e2e22';ctx.fillRect(470,258,480,182);ctx.fillStyle='#2a1e16';for(let i=0;i<6;i++){ctx.fillRect(482+i*80,258,12,182)}
+  const wl=.5+.5*dk;ctx.fillStyle=`rgba(255,200,120,${.5+.5*wl})`;ctx.fillRect(820,300,60,70);glow(ctx,850,335,120,'255,200,120',.25*wl);
+  ctx.fillStyle='#4a3a2c';ctx.fillRect(600,440,220,8);ctx.fillStyle='#e4e8ee';ctx.fillRect(580,448,260,12);
+  // gate lantern (main light), swaying
+  const la=.07*cyc(p,2);ctx.save();ctx.translate(710,258);ctx.rotate(la);ctx.strokeStyle='#1a1410';ctx.lineWidth=2;ctx.beginPath();ctx.moveTo(0,0);ctx.lineTo(0,40);ctx.stroke();ctx.translate(0,78);lantern(0,0,.85,p,1,'255,200,120');ctx.restore();
+  ctx.save();ctx.globalCompositeOperation='lighter';const g2=ctx.createRadialGradient(710+44*la,470,0,710+44*la,470,240);g2.addColorStop(0,'rgba(255,210,150,.22)');g2.addColorStop(1,'rgba(255,210,150,0)');ctx.fillStyle=g2;ctx.beginPath();ctx.ellipse(710+44*la,470,260,80,0,0,TAU);ctx.fill();ctx.restore();
+  // signboard (right) and a path with footprints coming toward the hall
+  ctx.fillStyle='#3a2a1c';ctx.fillRect(1010,340,8,110);ctx.fillStyle='#d8c8a0';ctx.fillRect(960,300,108,48);ctx.fillStyle='#2a1a10';ctx.font=`bold 15px ${SERIF}`;ctx.textAlign='center';ctx.fillText('萬 念 寺',1014,322);ctx.font=`11px ${SANS}`;ctx.fillText('お菊人形 安置',1014,340);ctx.textAlign='left';
+  ctx.fillStyle='rgba(120,128,150,.5)';for(let i=0;i<7;i++){const x=400+i*50,y=560-(i*10)+(i%2)*10;ctx.beginPath();ctx.ellipse(x,y,9,5,-.3,0,TAU);ctx.fill()}
+  snow(p,41,30,1,[-40,0,W+80,H]);
+  ctx.restore();finish(f,p,.5)};
+
+// ---------- ch5b: a dark room lit by a phone; the feed scrolls with faceless-doll thumbnails and comment lines ----------
+S.ch5b=(p,f)=>{ctx.fillStyle='#181a24';ctx.fillRect(0,0,W,H);
+  // window with city light (top right), one light blinks
+  ctx.fillStyle='#1c2236';ctx.fillRect(980,130,230,180);ctx.strokeStyle='#2a3044';ctx.lineWidth=5;ctx.strokeRect(980,130,230,180);ctx.beginPath();ctx.moveTo(1095,130);ctx.lineTo(1095,310);ctx.stroke();
+  const r=rng(5);for(let i=0;i<14;i++){const x=990+r()*210,y=200+r()*100;ctx.fillStyle=`rgba(255,220,160,${.3+.5*r()})`;ctx.fillRect(x,y,4,6)}const bl=(f%90<10)?1:0;ctx.fillStyle=`rgba(255,80,80,${.3+.7*bl})`;ctx.fillRect(1150,160,5,5);
+  // desk
+  ctx.fillStyle='#2e2c3a';ctx.fillRect(0,440,W,H-440);ctx.fillStyle='#24222e';ctx.fillRect(0,440,W,6);
+  // cup, cable
+  ctx.fillStyle='#3a3a44';ctx.beginPath();ctx.ellipse(900,436,28,10,0,0,TAU);ctx.fill();ctx.fillRect(872,400,56,36);ctx.strokeStyle='#44444c';ctx.lineWidth=3;ctx.beginPath();ctx.moveTo(660,470);ctx.quadraticCurveTo(760,520,980,500);ctx.stroke();
+  // phone (upright on a stand)
+  const px=520,py=150,pw=250,ph=330;const gl=.85+.15*cyc(p,1);
+  glow(ctx,px+pw/2,py+ph/2,480,'150,180,255',.26*gl);
+  ctx.fillStyle='#0a0a0e';rr(ctx,px-8,py-8,pw+16,ph+16,18);ctx.fill();
+  ctx.save();ctx.beginPath();rr(ctx,px,py,pw,ph,12);ctx.clip();ctx.fillStyle='#161a26';ctx.fillRect(px,py,pw,ph);
+  // feed: 3 tiles, scrolls by an integer number of tiles per loop
+  const TH=170;const off=(p*TH*3)%(TH*3);
+  for(let i=-1;i<4;i++){const y=py+40+i*TH-off;const idx=((i%3)+3)%3;
+    ctx.fillStyle='#1e2230';rr(ctx,px+10,y,pw-20,TH-12,8);ctx.fill();
+    // thumbnail: faceless doll silhouette on a dark card
+    ctx.fillStyle=['#2a2030','#201c2a','#262034'][idx];ctx.fillRect(px+18,y+8,70,70);dollSil(px+53,y+68,.9,'#0b0a0c');glow(ctx,px+53,y+50,34,'255,200,140',.18);
+    // caption lines
+    ctx.fillStyle='rgba(220,224,235,.75)';ctx.fillRect(px+98,y+14,70,6);ctx.fillRect(px+98,y+28,[56,64,48][idx],6);ctx.fillStyle='rgba(220,224,235,.4)';ctx.fillRect(px+98,y+42,60,5);ctx.fillRect(px+98,y+54,40,5);
+    ctx.fillStyle='#e8e0d0';ctx.font=`bold 12px ${SANS}`;ctx.fillText(['口が開いた？','髪、また伸びた','歯が見える…'][idx],px+18,y+96);
+    // heart pops in
+    const hp=clamp(((p*3-i*.33)%1)*4);ctx.fillStyle=`rgba(230,80,110,${.5+.5*hp})`;ctx.save();ctx.translate(px+160,y+110);ctx.scale(.9+.3*hp,.9+.3*hp);ctx.beginPath();ctx.moveTo(0,6);ctx.bezierCurveTo(-10,-4,-6,-14,0,-8);ctx.bezierCurveTo(6,-14,10,-4,0,6);ctx.fill();ctx.restore();
+    ctx.fillStyle='rgba(220,224,235,.5)';ctx.font=`11px ${SANS}`;ctx.fillText(['1.2万','8,431','3,902'][idx],px+120,y+114)}
+  ctx.fillStyle='#161a26';ctx.fillRect(px,py,pw,40);ctx.fillStyle='rgba(220,224,235,.8)';ctx.font=`bold 14px ${SANS}`;ctx.fillText('#お菊人形',px+14,py+26);
+  ctx.restore();
+  ctx.strokeStyle='rgba(255,255,255,.06)';ctx.lineWidth=1;rr(ctx,px,py,pw,ph,12);ctx.stroke();
+  // stand & light on the desk
+  ctx.fillStyle='#1a1a22';ctx.fillRect(px+60,py+ph+8,80,12);
+  ctx.save();ctx.globalCompositeOperation='lighter';const g2=ctx.createRadialGradient(px+pw/2,480,0,px+pw/2,480,200);g2.addColorStop(0,`rgba(140,170,255,${.2*gl})`);g2.addColorStop(1,'rgba(140,170,255,0)');ctx.fillStyle=g2;ctx.beginPath();ctx.ellipse(px+pw/2,480,240,70,0,0,TAU);ctx.fill();ctx.restore();
+  finish(f,p,.6)};
+
+function draw(key,f){ctx.setTransform(1,0,0,1,0,0);ctx.globalAlpha=1;ctx.filter='none';ctx.globalCompositeOperation='source-over';ctx.fillStyle='#070608';ctx.fillRect(0,0,1920,1080);
+  ctx.setTransform(1.5*SC,0,0,1.5*SC,1.5*OX,1.5*OY);ctx.save();ctx.beginPath();ctx.rect(0,0,W,H);ctx.clip();S[key](f/N,f);ctx.restore();
+  for(const [x0,y0,x1,y1,rx,ry,rw,rh] of [[0,0,70,0,0,0,70,H],[W,0,W-70,0,W-70,0,70,H],[0,0,0,50,0,0,W,50],[0,H,0,H-70,0,H-70,W,70]]){const g=ctx.createLinearGradient(x0,y0,x1,y1);g.addColorStop(0,'rgba(7,6,8,1)');g.addColorStop(1,'rgba(7,6,8,0)');ctx.fillStyle=g;ctx.fillRect(rx,ry,rw,rh)}}
+function frame(key,f,q){draw(key,f);return cv.toDataURL('image/jpeg',q||0.9).slice(23)}
+window.KEYS=Object.keys(S);
+</script></body></html>
