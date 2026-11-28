@@ -1,0 +1,382 @@
+{
+ "id": "cottingley",
+ "title": "コティングリー妖精事件",
+ "subtitle": "切り抜きの紙を本物にしたのは、戦後の悲しみとドイルの名前",
+ "thumb_text": "妖精の写真は／なぜ信じられた？",
+ "category": "怪異新聞",
+ "summary": "1917年、イングランド北部コティングリー村で、十六歳のエルシー・ライトと九歳のフランシス・グリフィスが撮った「妖精の写真」。神智学協会からシャーロック・ホームズの作者アーサー・コナン・ドイルへ渡り、1920年のストランド誌クリスマス号で「本物」として世に出た。1983年、二人は妖精が絵本の挿絵を写して切り抜き、帽子のピンで立てた紙だったと告白する。写真の技術ではなく、戦争で子を失った時代の気持ちと有名人の名前が嘘を本物にした仕組みを、部品ごとに分解します。場面は当チャンネルのイメージアニメーションで、実在の写真や人物の姿は再現していません。",
+ "sources": [
+  "Wikipedia (en)「Cottingley Fairies」 https://en.wikipedia.org/wiki/Cottingley_Fairies",
+  "Wikipedia (ja)「コティングリー妖精事件」 https://ja.wikipedia.org/wiki/%E3%82%B3%E3%83%86%E3%82%A3%E3%83%B3%E3%82%B0%E3%83%AA%E3%83%BC%E5%A6%96%E7%B2%BE%E4%BA%8B%E4%BB%B6",
+  "National Science and Media Museum「The story of the Cottingley Fairies shows that image manipulation is nothing new」 2012-07-29 https://blog.scienceandmediamuseum.org.uk/the-story-of-the-cottingley-fairies-shows-that-image-manipulation-is-nothing-new/",
+  "Society for Psychical Research, Psi Encyclopedia「Cottingley Fairies」 https://psi-encyclopedia.spr.ac.uk/articles/cottingley-fairies/",
+  "Betsy Golden Kellem「Behind the 'Fake' Photos: Britain's Great Fairy Hoax」 History.com 2026-01-13 https://www.history.com/articles/cottingley-fairies-altered-photos-hoax",
+  "Julia Rittenberg「How Princess Mary's Gift Book Sparked a Belief in the Existence of Fairies」 Book Riot 2023-10-04 https://bookriot.com/how-princess-marys-gift-book-sparked-a-belief-in-the-existence-of-fairies/",
+  "Science Museum Group Collection「Nine-page manuscript letter from Elsie Hill (nee Wright) to Geoffrey Crawley」(1983-02-17) https://collection.sciencemuseumgroup.org.uk/objects/co469870",
+  "Joe Cooper「Cottingley: At last the truth」 The Unexplained 1982–83（Psi Encyclopedia の参照文献）／ ジョー・クーパー『コティングリー妖精事件』井村君江訳 朝日新聞社 1999"
+ ],
+ "scenes": {
+  "hook": "Cottingley beck at summer dusk, 1917: a shallow stream with a small waterfall between mossy stones, ferns and a leaning hawthorn bush. In the foreground, a flat paper cutout of a winged dancing figure (no face, just a silhouette) stands on the bank, pinned into the moss with a long hatpin whose round head catches the light. Low sun through the trees is the light source. No people.",
+  "ch1": "The Wrights' cottage garden in July 1917 from the lawn: a stone cottage wall with a lit window, a garden path down to the beck, the waterfall and stream, a quarter-plate box camera left on a flat stone, a bush with a few more paper cutouts leaning in the grass. Warm late-afternoon light. No people.",
+  "ch1b": "Arthur Wright's darkroom: a red safelight as the only light, a developing tray in which an image slowly appears on a glass plate (a girl-shaped silhouette and small winged shapes), a hanging plate drying, bottles, a clock, a notebook.",
+  "ch2": "A Theosophical Society lecture hall in Bradford, 1919: rows of empty wooden chairs, a lectern, a magic-lantern projector whose beam throws a glowing framed picture onto a screen (silhouette of a child and four small winged shapes), a brass lamp on the lectern.",
+  "ch2b": "A London newsstand at Christmas 1920 in light snow: a gas lamp, a stack of magazines with a plain cover reading THE STRAND / DECEMBER 1920 that shrinks as copies are sold, a SOLD OUT card, wreaths, a dark street behind. No people.",
+  "ch3": "A British parlour in 1918 at night: a fireplace with breathing embers, a mantel with a black-bordered telegram, a photograph frame turned face-down, a poppy wreath, a round table with a planchette drifting over a board of letters, rain on the window.",
+  "ch3b": "A child's bedroom table in 1917: an open charity picture book of 1914 showing a line drawing of dancing figures in flowing dresses (our own generic drawing, no faces), tracing paper laid over it on which pencil lines appear, a pencil, scissors, a pincushion with long hatpins, a candle.",
+  "ch4": "A kitchen table seen from above, 1917: scissors cutting out a winged paper figure, paper scraps, a paint box, a cut-out figure being lifted by a hatpin, a window with daylight. No hands drawn (the scissors and pin move on their own).",
+  "ch4b": "Geoffrey Crawley's lightbox in 1982: a sepia print on a glowing lightbox, a magnifier that slides across and reveals, inside its circle, the thin paper edge and a hatpin line; a second print; a ruler; a typed manuscript titled THAT ASTONISHING AFFAIR; a desk lamp.",
+  "ch5": "A museum gallery in Bradford today: a glass case with a boxy quarter-plate camera and a folding camera on stands, labels, a framed nine-page handwritten letter and a bright watercolour of fairies on the wall, spotlights, glass reflections. Faceless visitor silhouettes pass.",
+  "ch5b": "An auction room in 2018: a rostrum with a gavel, a screen showing the lot title ALICE AND THE FAIRIES and a bid figure rising to £15,000, raised bidding paddles (no faces), a lamp on the rostrum."
+ },
+ "motion": {
+  "hook": "The paper cutout wobbles in the breeze and once per loop tilts enough to show its thin edge; the waterfall and stream flow in integer periods; dappled sunlight on the bank drifts; the camera pushes in slowly toward the cutout.",
+  "ch1": "The stream flows; the bush sways and the cutouts lean with it; the window light breathes; a cloud shadow crosses the lawn once per loop; slow pan.",
+  "ch1b": "The image in the tray fades in from blank to full once per loop and the liquid ripples; the safelight flickers softly; the hanging plate turns slightly; the clock's second hand goes round.",
+  "ch2": "The projector beam breathes and dust is NOT drawn; the projected picture's four winged shapes glow in turn; the lamp flame moves; slow push-in.",
+  "ch2b": "Snow falls in integer periods; the magazine stack loses one copy at a time until the SOLD OUT card appears, then resets at the loop seam while the lamp blinks; the gas lamp breathes; slow pan.",
+  "ch3": "The embers breathe and throw moving light on the mantel; the planchette drifts in a closed loop over the letters; rain streaks run down the window pane only; the telegram's corner lifts.",
+  "ch3b": "The book page turns in a short window twice per loop; pencil lines on the tracing paper draw themselves from blank to full once per loop; the candle flame moves and its light breathes; slow push-in.",
+  "ch4": "The scissors open and close and advance along the outline once per loop, the cut figure lifts on its hatpin and casts a shadow; scraps slide; daylight from the window drifts.",
+  "ch4b": "The magnifier slides left to right and back (ease), and inside its circle the paper edge and pin brighten; the lightbox glow breathes; the lamp beam sweeps the manuscript.",
+  "ch5": "Glass reflections slide across the case; spotlights breathe; two faceless silhouettes cross in front and fade at both loop ends; slow pan.",
+  "ch5b": "The bid figure counts up to 15,000 once per loop and holds, then the gavel falls in a short window; paddles rise in turn; the rostrum lamp breathes."
+ },
+ "lines": [
+  {
+   "c": "mimei",
+   "bgm": "ominous",
+   "scene": "hook",
+   "telop": "コティングリー",
+   "fx": "pulse,flicker",
+   "t": "川辺の写真に、妖精が四人、踊っていた。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "ominous",
+   "t": "1917年、イギリスの村。十六歳と九歳の少女が撮った一枚を、名探偵の生みの親が「本物」と書いた。"
+  },
+  {
+   "c": "hasu",
+   "bgm": "ominous",
+   "fx": "pulse,red",
+   "t": "……信じたのは、誰……"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "telop": "帽子のピン",
+   "fx": "zoom",
+   "t": "先に結論。妖精の写真は、絵本の挿絵を写して切り抜き、帽子のピンで立てた紙だった。本物にしたのは写真の技術ではなく、戦争で子を失った時代の気持ちと、ドイルの名前です。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "scene": "",
+   "t": "未明新聞のミメイです。今日は「コティングリー妖精事件」を部品ごとに分解します。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "chapter": "出来事：川辺の写真",
+   "scene": "ch1",
+   "telop": "1917年7月",
+   "fx": "fog",
+   "t": "第一面。出来事の詳細です。1917年7月、ブラッドフォード近郊のコティングリー村。南アフリカから来たばかりの九歳のフランシスは、いとこのエルシーの家に身を寄せ、庭の下を流れる小川で遊んでいた。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "川に落ちて叱られたフランシスは「妖精と遊んでいた」と言い張った。十六歳のエルシーは父のカメラを借り、三十分ほどで戻ってくる。現像した乾板には、草むらの前のフランシスと、踊る四人の妖精が写っていた。"
+  },
+  {
+   "c": "yomi",
+   "bgm": "normal",
+   "t": "お父さんは、信じたんですか。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "scene": "ch1b",
+   "telop": "父の暗室",
+   "fx": "flicker",
+   "t": "信じなかった。父のアーサー・ライトはアマチュア写真家で、自分の暗室を持っていた。板紙の切り抜きだろう、と笑った。二か月後、二人は今度はエルシーと、三十センチほどの小人が向き合う写真を撮る。父はもうカメラを貸さなかった。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "母のポリーは本物だと信じた。1918年の暮れ、フランシスは一枚目を南アフリカの友人に手紙で送っている。妖精と一緒に撮った、と、ごく普通の近況として。作戦ではなく、ただの遊びだった。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "写真は三年近く、家の中にとどまる。ここまでは、どこの家にもある子どもの悪戯だった。問題は、この二枚が大人の手に渡ってからです。"
+  },
+  {
+   "c": "hasu",
+   "bgm": "normal",
+   "fx": "flicker,red",
+   "t": "……三十分で、妖精……"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "chapter": "初出：1920年のストランド",
+   "scene": "ch2",
+   "telop": "神智学協会",
+   "fx": "flicker",
+   "t": "第二面。初出と広まり方。1919年の夏、母ポリーがブラッドフォードの神智学協会の集まりで写真の話をした。神智学は、目に見えない世界を研究するという当時の思想運動。写真は秋の大会で展示され、幹部のエドワード・ガードナーの目に留まる。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "ガードナーは乾板を写真の専門家ハロルド・スネリングに見せた。答えは、スタジオで細工した跡はない。妖精が本物だとは言っていない。しかしこの一言は「専門家が本物と認めた」に形を変えて歩き出す。"
+  },
+  {
+   "c": "yomi",
+   "bgm": "normal",
+   "t": "そこにドイルが出てくるんですね。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "scene": "ch2b",
+   "telop": "1920年12月号",
+   "fx": "snow",
+   "t": "1920年、アーサー・コナン・ドイルは雑誌ストランドのクリスマス号に、妖精の記事を頼まれていた。写真を知ったドイルはコダック社にも鑑定を求める。コダックは、偽造の跡は見当たらないとしつつ、証明書の発行は断った。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "それでもドイルは書いた。1920年12月号の記事「妖精、撮影される」。少女の名は「アリス」と「アイリス」に変えられた。号は数日で売り切れ、翌年には新しい三枚の写真が続き、1922年には一冊の本になる。"
+  },
+  {
+   "c": "hasu",
+   "bgm": "normal",
+   "fx": "snow,red",
+   "t": "……売り切れた、妖精……"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "telop": "1920年8月",
+   "fx": "snow",
+   "t": "新しい三枚は1920年8月、ガードナーが届けた二台のカメラと、印を付けた乾板で撮られた。大人が見ていない間に撮られた写真を、大人は乾板の印だけで本物と判定した。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "反対の声もあった。1921年1月、雑誌トゥルースは、答えは心霊学ではなく子どもについての知識にある、と書いている。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "1921年8月には、ガードナーが霊視家ジェフリー・ホドソンを連れて村を訪れ、ホドソンは妖精が見えると証言した。二人は後年、面白がって話を合わせただけだと語っている。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "chapter": "古い部品：喪と妖精",
+   "scene": "ch3",
+   "telop": "1918年",
+   "fx": "flicker",
+   "t": "第三面。古い部品を見ます。なぜ名探偵の作者が、紙の妖精を信じたのか。一つ目の部品は戦争です。第一次大戦が終わった1918年、イギリスの多くの家庭が息子を失い、死者と話す降霊会が広まっていた。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "ドイル自身も1918年、息子のキングズリーを流感で亡くしている。ドイルは1880年代から心霊主義に関心を持ち、この頃には科学と宗教を結ぶものとして、見えない世界の証明に生涯を賭けていた。妖精の写真は、その証拠に見えた。"
+  },
+  {
+   "c": "yomi",
+   "bgm": "normal",
+   "t": "妖精と幽霊は、別の話では？"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "scene": "ch3b",
+   "telop": "妖精の挿絵",
+   "fx": "flicker",
+   "t": "二つ目の部品は、イギリスに古くからある妖精の伝承です。ヴィクトリア朝には妖精の絵が流行し、子ども向けの本には羽の生えた小さな妖精があふれていた。読者の頭の中には、妖精の「正しい姿」がすでにあった。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "三つ目は、少女への思い込み。ドイルとガードナーは、ヨークシャーの働く家の娘に、写真の細工などできるはずがないと考えた。エルシーが絵の才能を持っていたことは、軽く見られた。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "父のアーサーは掲載料を断っている。本物なら、金で汚してはいけない、と。この態度は家族の正直さの証拠として扱われた。正直な家の子が嘘をつくはずがない。そう思った時点で、調べることは終わっていた。"
+  },
+  {
+   "c": "hasu",
+   "bgm": "normal",
+   "fx": "flicker,red",
+   "t": "……子どもに、できるはずが……"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "chapter": "決め手：帽子のピン",
+   "scene": "ch4",
+   "telop": "1983年 告白",
+   "fx": "flicker",
+   "t": "第四面。決め手です。1983年、二人は雑誌の取材で認めた。種は、フランシスが南アフリカから持ってきた1914年ごろの絵本だった。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "short": true,
+   "t": "妖精は、絵本『プリンセス・メアリーの贈り物の本』の挿絵、踊る少女の絵をエルシーが写し、羽を足して切り抜いた紙だった。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "short": true,
+   "t": "切り抜きは、帽子を留める長いピンで草や枝に刺して立てた。エルシーの手紙には、写真の中の紙の裏側とピンが自分には見えていた、とある。"
+  },
+  {
+   "c": "yomi",
+   "bgm": "normal",
+   "t": "六十年以上、誰も気づかなかったんですか。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "気づいた人はいた。1921年の時点で、妖精の髪型が当時の流行だという指摘や、絵本の妖精にそっくりだという批判はあった。1978年には手品師のジェームズ・ランディらが、写真を拡大すると糸が見えると発表している。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "scene": "ch4b",
+   "telop": "1982年の連載",
+   "fx": "scan",
+   "t": "決め手になったのは1982年から83年、写真専門誌の編集長ジェフリー・クローリーの連載です。カメラの性能、露光、紙の縁を一枚ずつ検証し、偽物と結論づけた。この連載が、エルシーの九ページの手紙を引き出した。"
+  },
+  {
+   "c": "yomi",
+   "bgm": "normal",
+   "t": "どうして、ずっと黙っていたんでしょう。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "1966年に新聞記者に見つかったとき、エルシーは「自分の想像の産物」とはぐらかした。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "1985年の取材では、ドイルのような人を騙してしまった後では、恥ずかしくて言い出せなかった、と語っている。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "telop": "五枚目",
+   "fx": "scan,shake",
+   "t": "ただし一枚だけ、二人の証言は食い違う。五枚目、草むらに妖精が重なって写る「妖精の日光浴」。エルシーは全部作り物と言い、フランシスは死ぬまで、あれだけは本物だったと言い続けた。クローリーは、意図しない二重露光だろうと見た。"
+  },
+  {
+   "c": "hasu",
+   "bgm": "normal",
+   "fx": "scan,red",
+   "t": "……一枚だけ、本物……"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "chapter": "その後：博物館と競売",
+   "scene": "ch5",
+   "telop": "ブラッドフォード",
+   "fx": "flicker",
+   "t": "第五面。その後です。フランシスは1986年、エルシーは1988年に亡くなった。1997年には二本の映画が作られ、カメラと写真はブラッドフォードの国立科学メディア博物館に収蔵された。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "博物館には、エルシーがクローリーに宛てた九ページの告白の手紙と、彼女が1983年ごろに描いた色鮮やかな妖精の絵も保管されている。嘘の証拠と、嘘を作った才能が、同じ建物に入っている。"
+  },
+  {
+   "c": "yomi",
+   "bgm": "normal",
+   "t": "写真は、いくらぐらいに？"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "scene": "ch5b",
+   "telop": "15,000ポンド",
+   "fx": "flicker",
+   "t": "2018年、競売で一枚目のプリント「アリスと妖精たち」に15,000ポンドの値が付いた。二枚目は5,400ポンド。偽物と分かった写真が、偽物であることで値を上げた。百年前に売り切れた雑誌と、同じ仕組みです。"
+  },
+  {
+   "c": "yomi",
+   "bgm": "normal",
+   "t": "本人たちは、後悔していたんでしょうか。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "エルシーは、なぜあれほど多くの人が信じたのか最後まで分からなかった、と語っている。二人は、妖精を見たこと自体は本当だと言い続けた。写真は嘘で、体験は本当。それが、二人の線引きだった。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "日本でも、ドイルの本やジョー・クーパーの研究書が井村君江の訳で読める。合成画像を見分ける話になると、必ずこの事件が引き合いに出される。「最初の偽写真」として、妖精はまだ働いている。"
+  },
+  {
+   "c": "hasu",
+   "bgm": "normal",
+   "fx": "flicker,red",
+   "t": "……まだ、踊ってる……"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "chapter": "まとめ：信じたくなる条件",
+   "scene": "",
+   "fx": "",
+   "t": "第六面。まとめです。コティングリーから一般化できる条件は四つ。一つ、専門家の一言が、途中で意味を変えること。「細工の跡はない」が、伝わるうちに「本物」になった。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "二つ、信じたい人が、信じる理由を先に持っていること。戦争で子を失った時代に、見えない世界の証拠は慰めだった。三つ、作った側が引き返せなくなること。有名人が信じた瞬間、子どもの悪戯は、告白できない嘘になる。"
+  },
+  {
+   "c": "yomi",
+   "bgm": "normal",
+   "t": "四つ目は？"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "四つ、作り手を見くびること。子どもに、女の子に、田舎の家の娘にできるはずがない。その思い込みがあるかぎり、紙の妖精は何度でも飛ぶ。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "ending",
+   "t": "今日の結論。妖精の写真は、絵本の挿絵を写して切り抜き、帽子のピンで立てた紙だった。本物にしたのは写真の技術ではなく、戦争で子を失った時代の気持ちと、ドイルの名前です。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "ending",
+   "t": "信じられない写真を見たら、写真より先に、自分が今、何を信じたいかを疑ってください。妖精は、そこに写ります。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "ending",
+   "t": "次回は「しゃべるマングース・ゲフ」。1931年、マン島の農家に住み着いた、人の言葉を話すマングース。新聞と心霊研究者が通い詰めた怪異の正体を、部品ごとに分解します。"
+  },
+  {
+   "c": "yomi",
+   "bgm": "ending",
+   "t": "……選ばれたのは、あなたです。チャンネル登録、お願いします。"
+  },
+  {
+   "c": "hasu",
+   "bgm": "ending",
+   "t": "……裏側、見えてるよ……"
+  }
+ ]
+}
