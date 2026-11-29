@@ -1,0 +1,395 @@
+{
+ "id": "nessie",
+ "title": "ネッシーの「外科医の写真」",
+ "subtitle": "世紀の一枚の正体は、おもちゃの潜水艦と仕返し",
+ "thumb_text": "世紀の一枚は／何を写した？",
+ "category": "怪異新聞",
+ "summary": "1934年4月、英国の大衆紙デイリー・メールに載った「外科医の写真」は、湖面から伸びる長い首でネッシーの姿を世界に決定づけた。60年後の1994年、写っていたのは、おもちゃの潜水艦に木のパテで首を付けた模型で、足跡の偽物で恥をかかされた猛獣狩りの男ウェザレルの一家による仕返しだったと報じられる。1933年の地元紙の記事、道路と映画、聖人伝と海の大蛇、切り取られた画面、音波探査と環境DNA調査、観光までを部品ごとに分解します。場面は当チャンネルのイメージアニメーションで、実在の写真・人物の姿は再現していません。",
+ "sources": [
+  "Wikipedia (en)「Loch Ness Monster」 https://en.wikipedia.org/wiki/Loch_Ness_Monster",
+  "Alex Boese「The Loch Ness Monster and the Surgeon's Photo」Museum of Hoaxes 2002 https://hoaxes.org/nessie.html",
+  "Stephen Lyons「The Beast of Loch Ness: Birth of a Legend」NOVA Online (PBS/WGBH) 2000-11 https://www.pbs.org/wgbh/nova/lochness/legend3.html",
+  "Reuter「Loch Ness is a 14-inch submarine!」Deseret News 1994-03-14 https://www.deseret.com/1994/3/14/19097052/loch-ness-is-a-14-inch-submarine/",
+  "Darren Naish「Photos of the Loch Ness Monster, revisited」Tetrapod Zoology (Scientific American Blogs) https://www.scientificamerican.com/blog/tetrapod-zoology/photos-of-the-loch-ness-monster-revisited/",
+  "Val Sweeney「Explained: What sparked the Loch Ness Monster mystery 90 years ago?」Inverness Courier 2023-04-09 https://inverness-courier.co.uk/news/explained-what-sparked-the-mystery-of-the-loch-ness-monster-309671",
+  "The Week Staff「The Loch Ness monster's Hollywood origins」The Week 2013-10-20（Prothero & Loxton『Abominable Science』より） https://theweek.com/articles/458686/loch-ness-monsters-hollywood-origins",
+  "Ignacio Cabria「Is there any truth behind the legend of the Loch Ness Monster?」National Geographic 2024-10-24 https://www.nationalgeographic.com/history/article/loch-ness-monster-legend",
+  "University of Otago「First eDNA study of Loch Ness points to something fishy」2019-09-05 https://www.otago.ac.nz/news/newsroom/first-edna-study-of-loch-ness-points-to-something-fishy",
+  "Alice Broome「90 years: The first photo of the Loch Ness Monster」British Online Archives 2023-11-12 https://britishonlinearchives.com/posts/category/notable-days/687/90-years-the-first-photo-of-the-loch-ness-monster",
+  "「It may be a fake, but 75 years on Scotland has made millions thanks to this Nessie snapshot」The Scotsman https://www.scotsman.com/news/it-may-be-fake-75-years-scotland-has-made-millions-thanks-nessie-snapshot-2443928"
+ ],
+ "scenes": {
+  "hook": "Loch Ness at grey dawn, 1934: a long dark lake between low hills, a ruined castle tower on a headland, pale light breaking through cloud as the single light source. On the water, concentric ripples and a small dark faceless silhouette of a long curved neck (our own drawing, not the real photograph). No people.",
+  "ch1": "A 1934 London news-stand at night in drizzle: stacks of newspapers under a gas lamp, a poster board with the headline and a small panel showing our own neck-on-water drawing; the stack shrinks as copies sell. No people.",
+  "ch1b": "A darkroom under a red safelight: a developing tray in which our own lake picture slowly appears and fades, a clock, bottles, a strip of negatives hanging. No people.",
+  "ch2": "The new road along the north shore of Loch Ness at dusk, 1933: a 1930s car's headlights moving along the shore road, dark water with a broad swell and V-wake, hills, a small hotel with a lit window.",
+  "ch2b": "The loch shore at night by lantern light: a line of large round four-toed footprints appearing one by one in the mud toward the water; beside them stands a hippo-foot umbrella stand as a silhouette. No people.",
+  "ch3": "A 7th-century insular manuscript page on a desk by candle light: lines of script being written, and an ink drawing of a wavy river with a serpentine water beast and a small cross. No faces.",
+  "ch3b": "A museum hall, 1930s: a mounted plesiosaur skeleton with a long neck of vertebrae on a plinth, a skylight beam sweeping slowly across it, a small engraving of a sea serpent on the wall.",
+  "ch4": "A workbench seen from the front, 1934: a grey tin toy submarine on a stand; a neck and head of wood putty grows from its conning tower; a tin labelled PLASTIC WOOD, a knife, a paint pot, a desk lamp as the light source. No hands, no people.",
+  "ch4b": "A diagram on a light table: the wide uncropped frame with the far shore band and a tiny neck among ripples; a red crop rectangle closes in on the neck; at right the cropped enlargement grows; a scale bar reads 60-90 cm.",
+  "ch5": "A sonar chart of Loch Ness seen from above, 1987: the long narrow lake outline with a line of 24 small boats sweeping along it and back, sonar arcs ahead of the line, depth soundings; a CRT-like green display.",
+  "ch5b": "A modern lab bench: a rack of labelled water sample bottles, a screen with a bar chart where EEL is tall and REPTILE is zero, a lamp band sweeping across the bottles. No people."
+ },
+ "motion": {
+  "hook": "Clouds drift in integer tiles and the dawn light breathes; ripples expand around the neck in integer periods; the neck rises slightly and dips once per loop; slow 7% push-in.",
+  "ch1": "The gas lamp breathes; drizzle falls only inside the lamp cone; the stack of papers shrinks one copy at a time and fades back at the loop end; poster corner lifts; slow pan.",
+  "ch1b": "The picture in the tray appears and fades with ease; the liquid surface glints; the clock's second hand turns once; the negative strip sways.",
+  "ch2": "The car travels the road and back with ease, headlight cone sweeping the water; a swell and V-wake travel on the lake; the hotel window breathes; clouds drift.",
+  "ch2b": "The lantern swings and the light pool moves; footprints appear in sequence toward the water and fade in the last sixth; small waves lap in a band.",
+  "ch3": "Script is written line by line in two passes; the candle flame flickers and the page brightness follows; the ink beast's wavy body undulates slightly; slow push-in.",
+  "ch3b": "A skylight beam sweeps across the skeleton and back; vertebrae brighten by distance to the beam; dust-free; the neck sways by a degree; slow pan.",
+  "ch4": "The putty neck grows from the conning tower and retracts with ease; the lamp band sweeps; the paint brush pot glints; a label card slides in late.",
+  "ch4b": "The crop rectangle shrinks from the full frame to the neck and returns; the enlarged view at right scales accordingly; the scale bar and labels fade in late.",
+  "ch5": "The line of 24 boats sweeps down the lake and back with ease; sonar arcs pulse ahead of each boat; a scan band sweeps the display; depth numbers light by distance.",
+  "ch5b": "A lamp band sweeps across the sample bottles lighting them in turn; the bars of the chart grow in sequence and hold; the EEL bar pulses; cursor blinks."
+ },
+ "lines": [
+  {
+   "c": "mimei",
+   "bgm": "ominous",
+   "scene": "hook",
+   "telop": "ネス湖",
+   "fx": "pulse,flicker",
+   "t": "湖面から、長い首が伸びていた。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "ominous",
+   "t": "1934年4月、ネス湖。ロンドンの医師が撮ったという一枚が新聞に載り、怪物の姿は世界の常識になった。"
+  },
+  {
+   "c": "hasu",
+   "bgm": "ominous",
+   "fx": "pulse,red",
+   "t": "……首の下は、どうなってる……"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "telop": "模型",
+   "fx": "zoom",
+   "t": "先に結論。写っていたのは、おもちゃの潜水艦に木のパテの首を付けた模型。新聞に恥をかかされた男の仕返しが、怪物の姿を六十年決めたのです。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "scene": "",
+   "t": "未明新聞のミメイです。今日は「ネッシーの外科医の写真」を部品ごとに分解します。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "chapter": "出来事：湖に現れた首",
+   "scene": "ch1",
+   "telop": "1934年4月",
+   "fx": "flicker",
+   "t": "第一面。出来事の詳細です。1934年4月21日、英国の大衆紙デイリー・メールが一枚の写真を載せた。暗い湖面に波紋が広がり、その中心から、細く長い首と小さな頭が立ち上がっている。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "撮影者とされたのは、ロンドンの婦人科医ロバート・ケネス・ウィルソン。休暇で北を訪れ、4月19日の早朝に湖畔で撮った、と伝えられた。社会的な信用のある医師の証言が、写真に重みを与えた。"
+  },
+  {
+   "c": "yomi",
+   "bgm": "normal",
+   "t": "どうして「外科医の写真」なんですか。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "scene": "ch1b",
+   "telop": "外科医の写真",
+   "fx": "flicker",
+   "t": "ウィルソンは、自分の名前が写真と結びつくのを嫌がったとされる。そこで新聞も読者も、この一枚を「外科医の写真」と呼んだ。名乗らない紳士が撮ったという形が、かえって本物らしく見えた。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "この首の形は強かった。それまでの目撃談は「こぶ」「うねる背中」「鯨のような体」とばらばらだったが、この一枚の後、ネッシーといえば長い首の首長竜、という絵が世界中で固まっていく。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "写真は六十年のあいだ、怪物が実在する最良の証拠として本や番組に載り続けた。疑う人はいたが、決定的な反証は出なかった。"
+  },
+  {
+   "c": "hasu",
+   "bgm": "normal",
+   "fx": "flicker,red",
+   "t": "……いちばん有名な、証拠……"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "chapter": "初出：道路と新聞と足跡",
+   "scene": "ch2",
+   "telop": "1933年5月",
+   "fx": "fog",
+   "t": "第二面。初出と広まり方です。話は一年前にさかのぼる。1933年の春、湖のほとりでホテルを営む女性が、車から湖面のうねりを見た。地元紙インヴァネス・クーリエが5月2日、これを記事にする。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "書いたのは、湖の漁業監視員で、新聞の通信員も務めていたアレックス・キャンベル。記事は生き物を「怪物」と呼んだ。この一語が、後のすべての見出しを決めたとされる。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "追い風は二つあった。湖の北岸に沿う道路の工事で、湖面を見下ろす車が増えたと言われる。そして同じ年の春、ロンドンでは映画キング・コングが公開され、太古の怪獣の姿が観客の目に焼き付いていた。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "11月には、湖畔を散歩していた男性が最初の写真を撮る。ぼやけた白い塊で、犬か白鳥ではないかとも言われたが、新聞は飛びついた。怪物は、言葉から画像の段階へ進もうとしていた。"
+  },
+  {
+   "c": "yomi",
+   "bgm": "normal",
+   "t": "映画が、目撃を変えたんですか。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "scene": "ch2b",
+   "telop": "カバの足",
+   "fx": "flicker",
+   "t": "そういう説がある。夏には「長い首の獣が道を横切った」という証言が現れた。12月、デイリー・メールは猛獣狩りで知られたマーマデューク・ウェザレルを湖へ送り込む。彼は数日で、岸に大きな足跡を見つけた。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "fx": "flicker,shake",
+   "t": "ところが、自然史博物館の鑑定は残酷だった。足跡は、傘立てなどに加工された、乾いたカバの足で押したものだったのです。ウェザレルは笑い者になり、表舞台から退いた。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "fx": "flicker",
+   "t": "息子は後に、父がこう言ったと振り返っている。『よし、連中に怪物をくれてやろう』。外科医の写真が新聞に載るのは、その四か月後のことだ。"
+  },
+  {
+   "c": "hasu",
+   "bgm": "normal",
+   "fx": "flicker,red",
+   "t": "……怪物を、くれてやる……"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "chapter": "古い部品：聖人と海の大蛇",
+   "scene": "ch3",
+   "telop": "七世紀",
+   "fx": "flicker",
+   "t": "第三面。古い部品です。ネス湖の怪物の「最古の記録」としてよく引かれるのは、七世紀に書かれた聖コルンバの伝記。聖人がネス川で、人を襲う水の獣を言葉ひとつで退けた、という場面がある。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "ただしこれは、聖人の力を示す型どおりの奇跡譚で、舞台も湖ではなく川。古い記録が怪物の「先祖」として持ち出されたのは、騒ぎが始まった後のことだ、と懐疑的な研究者は指摘している。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "もう一つの部品は、スコットランド各地の水辺に伝わるケルピー、水の馬。人を背に乗せて水底へ引きずり込む妖精の馬で、ネス湖だけの話ではない。"
+  },
+  {
+   "c": "yomi",
+   "bgm": "normal",
+   "t": "じゃあ、あの長い首は、どこから。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "scene": "ch3b",
+   "telop": "首長竜",
+   "fx": "flicker",
+   "t": "模型を作った本人は、海の大蛇、シーサーペントを思い描いて作ったと語っている。船乗りの目撃談と挿絵で広まった、波間から鎌首をもたげる姿だ。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "そこへ、博物館で見る首長竜の骨格が重なる。長い首、小さな頭、ひれ。絶滅した海の爬虫類が深い湖に生き残っている、という筋書きは、写真一枚あれば説明なしで伝わった。"
+  },
+  {
+   "c": "hasu",
+   "bgm": "normal",
+   "fx": "flicker,red",
+   "t": "……みんな、見たい形を知ってた……"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "chapter": "決め手：切り取られた湖",
+   "scene": "ch4",
+   "telop": "1994年3月",
+   "fx": "scan",
+   "t": "第四面。決め手です。1994年3月、英国の新聞が写真の正体を報じた。調べたのは、研究者のデイヴィッド・マーティンとアラステア・ボイド。二人は、ウェザレルの義理の息子クリスチャン・スパーリングにたどり着いた。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "short": true,
+   "t": "晩年のスパーリングは、模型を作ったのは自分だと認めた。おもちゃの潜水艦に、木のパテで首と頭を付けたものだ。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "short": true,
+   "t": "しかも写真は切り取られていた。元の画面には対岸が写り、波と比べると、首はごく小さな物にしか見えない。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "筋書きはこうだ。義父ウェザレルに『怪物を作れるか』と頼まれて模型を作り、息子のイアンが浅瀬に浮かべて撮影した。知人を通じて、信用のある医師ウィルソンに「撮影者」の役を頼んだ、とされる。"
+  },
+  {
+   "c": "yomi",
+   "bgm": "normal",
+   "t": "六十年、誰も気づかなかったんですか。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "scene": "ch4b",
+   "telop": "60〜90センチ",
+   "fx": "scan",
+   "t": "気づいた人はいた。1975年には息子イアン自身が日曜紙に仕掛けを語ったが、ほとんど注目されなかった。1984年には、写真の分析から「物体は60から90センチほど」という指摘も出ている。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "鍵は、切り取りだった。新聞に載った版は首のまわりだけを拡大していて、大きさを比べる物が何も写っていない。比べる物が無ければ、小さな模型も巨大な怪物に見える。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "fx": "scan,red",
+   "t": "ただし、注意がいる。告白は当事者の最晩年に語られたもので、模型そのものは確認されていない。当時のおもちゃの潜水艦で本当にできたのか、と疑う研究者も少数ながらいる。"
+  },
+  {
+   "c": "hasu",
+   "bgm": "normal",
+   "fx": "scan,red",
+   "t": "……切り取れば、大きくなる……"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "chapter": "その後：音波とDNA",
+   "scene": "ch5",
+   "telop": "24隻",
+   "fx": "scan",
+   "t": "第五面。その後の展開。写真が偽物でも、湖の調査は続いた。1960年には湖面を動くこぶの映像が撮られ、1975年には水中写真をもとに、怪物に学名まで付けられた。どちらも後に、船の見間違いや画像の修整が指摘されている。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "1987年には、音波探知機を積んだ24隻の船が一列で湖をさらう「ディープスキャン作戦」が行われた。2003年にはBBCの調査班も音波で湖を調べたが、大きな生き物は見つからなかった。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "ネス湖は長さおよそ36キロ、深さは200メートルを超え、泥炭で水が茶色く濁っている。大きく、深く、見通せない。「いない」と言い切れない条件が、最初から揃っていた。"
+  },
+  {
+   "c": "yomi",
+   "bgm": "normal",
+   "t": "最新の調査は、どうなんですか。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "scene": "ch5b",
+   "telop": "ウナギのDNA",
+   "fx": "scan",
+   "t": "2018年、ニュージーランドのオタゴ大学のチームが、湖の水を250本採って、水中に残るDNAを調べた。翌年の発表では、爬虫類のDNAは見つからず、代わりにほぼ全ての地点からウナギのDNAが出た。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "率いたゲメル教授は、首長竜説は成り立たないとしたうえで、「巨大なウナギ」は可能性として残るが、確かめるには更に調査が要る、と慎重に述べている。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "telop": "年に数十万人",
+   "t": "一方で、怪物は土地の柱になった。湖畔の展示施設には年に数十万人が訪れる。騒ぎが始まった1933年の冬には、もう観光客を呼ぶための飾りが、駅に灯っていたという。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "偽物と分かった後も、あの一枚は土産物にも看板にも使われ続けている。「写真が湖にもたらした金額は、数えようがない」と、地元の展示施設の関係者は語っている。"
+  },
+  {
+   "c": "hasu",
+   "bgm": "normal",
+   "fx": "scan,red",
+   "t": "……嘘でも、客は来る……"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "chapter": "まとめ：一枚が勝つ条件",
+   "scene": "",
+   "fx": "",
+   "t": "最終面。まとめです。外科医の写真から、一枚の偽物が六十年勝ち続ける条件を四つ取り出せます。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "一つ、待たれていた形。目撃談と映画と博物館が「長い首」を用意していた。写真は新しい物を見せたのではなく、皆が見たかった物を見せた。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "二つ、信用の借り物。作ったのは笑い者にされた男だが、名前を出したのは医師だった。誰が言ったかで、何が写っているかが決まってしまう。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "三つ、切り取り。大きさを比べる物を画面から外せば、小さな物は巨大になる。枠の外に何があったかは、誰も尋ねない。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "四つ、得をする人の多さ。新聞は部数を、土地は客を、読者は夢を手に入れた。偽物だと言い出して得をする人は、ほとんどいなかった。"
+  },
+  {
+   "c": "yomi",
+   "bgm": "normal",
+   "t": "じゃあ、ネス湖には何もいないんですか。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "「いない」と証明するのは難しい。けれど、いちばん有名な証拠は模型で、音波もDNAも大きな爬虫類を見つけていない。残っているのは、暗い水と、見たいという気持ちです。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "ending",
+   "t": "今日の結論。写っていたのは、おもちゃの潜水艦に木のパテの首を付けた模型。新聞に恥をかかされた男の仕返しが、怪物の姿を六十年決めたのです。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "ending",
+   "t": "衝撃の一枚を見たら、まず枠の外を想像してください。比べる物が写っていない写真は、大きさについて何も語っていません。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "ending",
+   "t": "次回は「オーバートゥン橋」。スコットランドで「犬が飛び込む橋」と呼ばれる石橋の噂と、動物行動学者が示した説明を、部品ごとに分解します。"
+  },
+  {
+   "c": "yomi",
+   "bgm": "ending",
+   "t": "……選ばれたのは、あなたです。チャンネル登録、お願いします。"
+  },
+  {
+   "c": "hasu",
+   "bgm": "ending",
+   "t": "……枠の外に、いるよ……"
+  }
+ ]
+}

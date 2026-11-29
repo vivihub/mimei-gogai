@@ -16,7 +16,7 @@ Scope: https://www.googleapis.com/auth/youtube (the device flow does not allow y
 """
 import argparse, json, sys, time, urllib.parse, urllib.request, urllib.error
 
-SCOPE = "https://www.googleapis.com/auth/youtube https://www.googleapis.com/auth/youtube.readonly https://www.googleapis.com/auth/yt-analytics.readonly"   # 2026-11-26: analytics.py（PDCA 用の数値取得）のため analytics の読み取りも同時に許可する
+SCOPE = "https://www.googleapis.com/auth/youtube https://www.googleapis.com/auth/youtube.readonly"   # 2026-11-29: デバイスフローは yt-analytics.readonly を受け付けない（invalid_scope）。11-26 に足した analytics のスコープを外した（analytics.py 用のトークンは youtube_auth_setup.py で別に取る）
 DEVICE = "https://oauth2.googleapis.com/device/code"
 TOKEN = "https://oauth2.googleapis.com/token"
 
