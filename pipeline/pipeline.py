@@ -61,6 +61,8 @@ def thumbnail(script, dst):
     # CTR対策: 「問い」(thumb_text) を最大サイズ・高コントラスト色で主役に、題名は上に小さく添える
     d.text((110, 230), R.LABEL, font=R.F(R.SANS, 36), fill=R.SEAL)
     tf = R.F(R.SERIF, 84); y = 290
+    if d.textlength(script["title"], font=tf) > 1000:   # 12 字超の題名は字を小さくして 1 行に収める（2026-11-29）
+        tf = R.F(R.SERIF, max(60, int(84 * 1000 / d.textlength(script["title"], font=tf))))
     for ln in R.wrap(script["title"], tf, 1000, d)[:1]:
         d.text((110, y), ln, font=tf, fill=R.INK); y += 120
     hook = script.get("thumb_text") or script.get("subtitle", "")
