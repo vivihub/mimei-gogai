@@ -1,5 +1,6 @@
 # working files produced by pipeline.py (regenerated every run)
 audio/
+audio_th/
 out/
 script.json
 __pycache__/
