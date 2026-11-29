@@ -1,0 +1,387 @@
+<!doctype html><html><head><meta charset="utf-8"><style>html,body{margin:0;background:#000}canvas{display:block}</style></head><body>
+<canvas id="c" width="1920" height="1080"></canvas>
+<script>
+const W=1280,H=720,L=16,FPS=30,N=L*FPS,TAU=Math.PI*2;
+const cv=document.getElementById('c'),ctx=cv.getContext('2d');
+function rng(seed){let s=seed>>>0;return()=>{s=(s*1664525+1013904223)>>>0;return s/4294967296}}
+function mk(w,h){const c=document.createElement('canvas');c.width=w;c.height=h;return c}
+const cyc=(p,k=1,ph=0)=>Math.sin(TAU*(k*p+ph));           // periodic in p
+const ease=(p,k=1,ph=0)=>(1-Math.cos(TAU*(k*p+ph)))/2;     // 0..1..0
+const clamp=(v,a=0,b=1)=>Math.max(a,Math.min(b,v));
+function vignette(c,a=0.75,col='0,0,0'){const g=c.createRadialGradient(W/2,H/2,H*0.25,W/2,H/2,H*0.85);g.addColorStop(0,`rgba(${col},0)`);g.addColorStop(1,`rgba(${col},${a})`);c.fillStyle=g;c.fillRect(0,0,W,H)}
+function glow(c,x,y,r,col,a){const g=c.createRadialGradient(x,y,0,x,y,r);g.addColorStop(0,`rgba(${col},${a})`);g.addColorStop(1,`rgba(${col},0)`);c.save();c.globalCompositeOperation='lighter';c.fillStyle=g;c.fillRect(x-r,y-r,2*r,2*r);c.restore()}
+function rr(c,x,y,w,h,r){c.beginPath();c.roundRect(x,y,w,h,r)}
+function quad(a,b,c,d,fill,stroke){ctx.beginPath();ctx.moveTo(a[0],a[1]);ctx.lineTo(b[0],b[1]);ctx.lineTo(c[0],c[1]);ctx.lineTo(d[0],d[1]);ctx.closePath();if(fill){ctx.fillStyle=fill;ctx.fill()}if(stroke){ctx.strokeStyle=stroke;ctx.stroke()}}
+function scanlines(box,a=.18){ctx.save();ctx.beginPath();ctx.rect(box[0],box[1],box[2],box[3]);ctx.clip();ctx.fillStyle=`rgba(0,0,0,${a})`;for(let y=box[1];y<box[1]+box[3];y+=3){ctx.fillRect(box[0],y,box[2],1)}ctx.restore()}
+
+const S={};
+const SC=0.84,OX=72,OY=-12;
+const SERIF='"Noto Serif CJK JP","Noto Serif","Times New Roman",serif';
+const SANS='"Noto Sans CJK JP","Noto Sans","Helvetica Neue",Arial,sans-serif';
+const MONO='"DejaVu Sans Mono","Noto Sans Mono",Menlo,monospace';
+
+// ================= しゃべるマングース・ゲフ GEF THE TALKING MONGOOSE (2026-11-29): texture of a 1930s British press photograph / damp slate-grey Manx farmhouse — cool overlay 0.10 + faint warm screen 0.05, static only (grain 0, no dust, no per-frame specks). NO people anywhere; Gef is never shown as a body — only two yellow points in the gap of the panelling (hook). Animals appear only as faceless silhouettes (the sleeping sheepdog) or as an ink drawing in an old manuscript. =================
+function tex(a=1){ctx.save();ctx.setTransform(1.5*SC,0,0,1.5*SC,1.5*OX,1.5*OY);
+  ctx.globalCompositeOperation='overlay';ctx.fillStyle=`rgba(120,140,175,${.10*a})`;ctx.fillRect(0,0,W,H);
+  ctx.globalCompositeOperation='screen';ctx.fillStyle=`rgba(70,45,20,${.05*a})`;ctx.fillRect(0,0,W,H);
+  ctx.restore()}
+function finish(f,p,vig=0.6){tex();vignette(ctx,vig)}
+function P(xw,yw,z){return[640+xw/z,360+yw/z]}
+function flame(x,y,s,p,seed,col='255,190,90'){const r=rng(seed);const w=.9+.1*cyc(p,6,r())+.06*cyc(p,11,r());ctx.save();ctx.translate(x,y);ctx.scale(s*w,s);ctx.fillStyle=`rgba(${col},.95)`;ctx.beginPath();ctx.moveTo(0,0);ctx.quadraticCurveTo(14,-14,2+4*cyc(p,9,r()),-36);ctx.quadraticCurveTo(-12,-14,0,0);ctx.fill();ctx.fillStyle='rgba(255,245,200,.9)';ctx.beginPath();ctx.moveTo(0,0);ctx.quadraticCurveTo(6,-8,1,-18);ctx.quadraticCurveTo(-5,-8,0,0);ctx.fill();ctx.restore()}
+function waves(x0,x1,y0,y1,p,k,col,n=9,seed=3,amp=3){const r=rng(seed);for(let i=0;i<n;i++){const y=y0+(y1-y0)*(i+.5)/n,sp=120+r()*100,ph=r(),dir=(i%2?1:-1);ctx.strokeStyle=col;ctx.lineWidth=1.2;ctx.beginPath();for(let x=x0;x<=x1;x+=8){const yy=y+amp*Math.sin(TAU*((x+dir*p*k*sp)/sp+ph));if(x===x0)ctx.moveTo(x,yy);else ctx.lineTo(x,yy)}ctx.stroke()}}
+function pageflip(x,y,w,h,q,col1,col2){ctx.fillStyle=col1;ctx.fillRect(x,y,w,h);if(q<.28){const a=q/.28;const cx=x+w*(1-a);ctx.fillStyle=col2;ctx.beginPath();ctx.moveTo(x,y);ctx.lineTo(cx,y-h*.08*Math.sin(a*Math.PI));ctx.lineTo(cx,y+h*(1-.08*Math.sin(a*Math.PI)));ctx.lineTo(x,y+h);ctx.closePath();ctx.fill()}}
+// paraffin lamp: brass base, glass chimney, flame, glow. returns light level
+function oillamp(x,y,s,p,seed=7){const li=.86+.1*cyc(p,6,.1)+.04*cyc(p,11,.4);ctx.fillStyle='#6a5428';ctx.beginPath();ctx.ellipse(x,y,22*s,6*s,0,0,TAU);ctx.fill();ctx.fillStyle='#7a6230';ctx.fillRect(x-6*s,y-26*s,12*s,26*s);ctx.beginPath();ctx.ellipse(x,y-40*s,20*s,16*s,0,0,TAU);ctx.fill();ctx.fillStyle='rgba(220,230,235,.22)';ctx.beginPath();ctx.moveTo(x-12*s,y-54*s);ctx.lineTo(x+12*s,y-54*s);ctx.lineTo(x+8*s,y-120*s);ctx.lineTo(x-8*s,y-120*s);ctx.closePath();ctx.fill();flame(x,y-58*s,s*1.1,p,seed);glow(ctx,x,y-74*s,300*s,'255,200,120',.34*li);glow(ctx,x,y-74*s,100*s,'255,235,190',.5*li);return li}
+// banker's lamp (green shade)
+function banker(x,y,s,p){const li=.92+.08*cyc(p,1);ctx.fillStyle='#4a3a20';ctx.beginPath();ctx.ellipse(x,y,26*s,7*s,0,0,TAU);ctx.fill();ctx.fillStyle='#5a4a28';ctx.fillRect(x-4*s,y-70*s,8*s,70*s);ctx.fillStyle='#1f5a3a';ctx.beginPath();ctx.moveTo(x-46*s,y-62*s);ctx.lineTo(x+46*s,y-62*s);ctx.lineTo(x+30*s,y-92*s);ctx.lineTo(x-30*s,y-92*s);ctx.closePath();ctx.fill();ctx.fillStyle='rgba(255,230,170,.9)';ctx.fillRect(x-40*s,y-66*s,80*s,5*s);glow(ctx,x,y-56*s,230*s,'255,210,130',.36*li);return li}
+// wooden panelling: vertical boards between x0..x1, y0..y1 with a dark gap line at gy
+function panels(x0,y0,x1,y1,gy,li=1,bw=46){for(let x=x0;x<x1;x+=bw){const k=((Math.floor(x/bw)%3)+3)%3;const c=[[70,56,40],[64,50,36],[76,60,44]][k].map(v=>Math.round(v*li));ctx.fillStyle=`rgb(${c[0]},${c[1]},${c[2]})`;ctx.fillRect(x,y0,bw-2,y1-y0);ctx.fillStyle=`rgba(0,0,0,.35)`;ctx.fillRect(x+bw-2,y0,2,y1-y0)}
+  if(gy!=null){ctx.fillStyle='#050405';ctx.fillRect(x0,gy,x1-x0,12);ctx.fillStyle='rgba(0,0,0,.4)';ctx.fillRect(x0,gy+12,x1-x0,4)}}
+// tin saucer hanging from the ceiling on a string, swinging about a pivot
+function saucer(px,py,len,ang){ctx.save();ctx.translate(px,py);ctx.rotate(ang);ctx.strokeStyle='rgba(200,200,190,.6)';ctx.lineWidth=1.2;ctx.beginPath();ctx.moveTo(0,0);ctx.lineTo(0,len);ctx.stroke();ctx.fillStyle='#8a8f8a';ctx.beginPath();ctx.ellipse(0,len,30,8,0,0,TAU);ctx.fill();ctx.fillStyle='#b8bcb4';ctx.beginPath();ctx.ellipse(0,len-3,26,6,0,0,TAU);ctx.fill();ctx.fillStyle='#7a5a3a';ctx.beginPath();ctx.ellipse(-6,len-4,8,3,0,0,TAU);ctx.fill();ctx.fillStyle='#9a6a44';ctx.beginPath();ctx.ellipse(8,len-4,7,3,0,0,TAU);ctx.fill();ctx.restore()}
+// sleeping shaggy sheepdog: faceless black silhouette lying on its side, flank breathing
+function dogSil(x,y,s,br,col='#15120f'){ctx.save();ctx.translate(x,y);ctx.scale(s,s);ctx.fillStyle=col;ctx.beginPath();ctx.ellipse(0,0,78,26+br,0,0,TAU);ctx.fill();ctx.beginPath();ctx.ellipse(-70,-6,30,18,-.3,0,TAU);ctx.fill();ctx.beginPath();ctx.ellipse(-92,-10,10,16,-.5,0,TAU);ctx.fill();ctx.beginPath();ctx.moveTo(70,4);ctx.quadraticCurveTo(110,-10,124,-30);ctx.quadraticCurveTo(118,-6,84,12);ctx.closePath();ctx.fill();ctx.fillRect(-30,14,14,16);ctx.fillRect(10,14,14,16);ctx.restore()}
+// ink drawing of a mongoose (manuscript illustration): long low body, pointed snout, long tail. no face beyond one dot.
+function mongooseInk(x,y,s,col='#3a2a18'){ctx.save();ctx.translate(x,y);ctx.scale(s,s);ctx.strokeStyle=col;ctx.lineWidth=2.4;ctx.lineCap='round';ctx.beginPath();ctx.moveTo(-80,0);ctx.quadraticCurveTo(-70,-30,-20,-30);ctx.quadraticCurveTo(30,-30,60,-22);ctx.quadraticCurveTo(82,-18,96,-8);ctx.lineTo(104,-2);ctx.moveTo(60,-22);ctx.quadraticCurveTo(70,-2,62,6);ctx.moveTo(-20,-30);ctx.quadraticCurveTo(-30,-6,-24,6);ctx.moveTo(-80,0);ctx.quadraticCurveTo(-120,10,-150,-30);ctx.quadraticCurveTo(-165,-50,-150,-70);ctx.moveTo(-50,-30);ctx.quadraticCurveTo(-46,-4,-40,6);ctx.moveTo(30,-30);ctx.quadraticCurveTo(26,-4,20,6);ctx.stroke();ctx.fillStyle=col;ctx.beginPath();ctx.arc(80,-16,2,0,TAU);ctx.fill();ctx.beginPath();ctx.moveTo(72,-24);ctx.lineTo(78,-32);ctx.lineTo(82,-24);ctx.fill();ctx.restore()}
+// hay stook (sheaf): a bundle of stalks tied at the top
+function stook(x,y,s,a=1,col1='#8a7a3a',col2='#5a4a22'){ctx.save();ctx.globalAlpha=a;ctx.translate(x,y);ctx.scale(s,s);ctx.fillStyle=col2;ctx.beginPath();ctx.moveTo(-26,0);ctx.quadraticCurveTo(-20,-40,0,-58);ctx.quadraticCurveTo(20,-40,26,0);ctx.closePath();ctx.fill();ctx.fillStyle=col1;ctx.beginPath();ctx.moveTo(-14,0);ctx.quadraticCurveTo(-12,-38,0,-58);ctx.quadraticCurveTo(10,-38,12,0);ctx.closePath();ctx.fill();ctx.strokeStyle='rgba(60,45,20,.6)';ctx.lineWidth=2;ctx.beginPath();ctx.moveTo(-8,-44);ctx.lineTo(8,-44);ctx.stroke();ctx.fillStyle='rgba(0,0,0,.25)';ctx.beginPath();ctx.ellipse(6,2,28,6,0,0,TAU);ctx.fill();ctx.restore()}
+// map: British Isles, rough polygons (lon,lat)
+const GB=[[-5.7,50.1],[-4.2,50.4],[-3.4,50.6],[-1.3,50.8],[0.3,50.8],[1.4,51.2],[1.7,52.5],[0.3,53.2],[0.1,53.6],[-0.3,54.5],[-1.2,55.0],[-1.6,55.6],[-2.1,56.0],[-1.8,57.6],[-3.2,58.6],[-5.0,58.6],[-5.6,57.6],[-6.3,56.7],[-5.7,56.0],[-4.9,55.3],[-5.1,54.8],[-3.4,54.9],[-3.1,54.0],[-3.3,53.4],[-4.6,53.3],[-4.3,52.4],[-5.2,51.9],[-4.3,51.5],[-3.0,51.5],[-4.2,51.2]];
+const IE=[[-6.0,52.2],[-6.3,53.3],[-6.1,54.0],[-5.6,54.6],[-6.2,55.2],[-7.3,55.4],[-8.5,54.8],[-9.9,54.2],[-10.1,53.4],[-9.8,52.6],[-10.4,51.7],[-9.0,51.5],[-7.6,51.9]];
+const CITIES=[['Douglas',-4.48,54.15],['Liverpool',-2.98,53.41],['Dublin',-6.26,53.35],['Manchester',-2.24,53.48],['Belfast',-5.93,54.6],['Glasgow',-4.25,55.86],['Birmingham',-1.9,52.48],['Edinburgh',-3.19,55.95],['London',-0.13,51.51]];
+function LL(lon,lat){return[600+(lon+11)*34,120+(59-lat)*46.7]}
+function poly(pts,fill,stroke){ctx.beginPath();pts.forEach((q,i)=>{const [x,y]=LL(q[0],q[1]);if(i)ctx.lineTo(x,y);else ctx.moveTo(x,y)});ctx.closePath();if(fill){ctx.fillStyle=fill;ctx.fill()}if(stroke){ctx.strokeStyle=stroke;ctx.lineWidth=1.4;ctx.stroke()}}
+// script: fake handwriting strokes written progressively (prog 0..1) across a box
+function script(x,y,w,rows,prog,col,seed=11,gap=16){const r=rng(seed);ctx.strokeStyle=col;ctx.lineWidth=1.4;const total=rows*w;let done=prog*total;for(let i=0;i<rows;i++){const yy=y+i*gap;const len=Math.max(0,Math.min(w,done));if(len<=0)break;ctx.beginPath();for(let xx=0;xx<=len;xx+=4){const v=yy+3*Math.sin(xx*.35+r()*6)+2*Math.sin(xx*.11);if(xx===0)ctx.moveTo(x+xx,v);else ctx.lineTo(x+xx,v)}ctx.stroke();done-=w}}
+function rain(box,p,n,seed,col='rgba(200,215,230,.35)'){const r=rng(seed);ctx.save();ctx.beginPath();ctx.rect(box[0],box[1],box[2],box[3]);ctx.clip();ctx.strokeStyle=col;ctx.lineWidth=1;for(let i=0;i<n;i++){const x=box[0]+r()*box[2],ph=r(),len=12+r()*14,sp=3+Math.floor(r()*3);const q=(p*sp+ph)%1;const y=box[1]+q*(box[3]+len)-len;ctx.beginPath();ctx.moveTo(x,y);ctx.lineTo(x-2,y+len);ctx.stroke()}ctx.restore()}
+
+// ---------- hook: night inside the farmhouse — panelled wall with a black gap, paraffin lamp, hanging saucer, rain window; two yellow eyes in the gap once per loop ----------
+S.hook=(p,f)=>{const z=1+0.07*ease(p);ctx.save();ctx.translate(900,300);ctx.scale(z,z);ctx.translate(-900,-300);
+  const li=.86+.1*cyc(p,6,.1)+.04*cyc(p,11,.4);
+  // back wall (plaster, dark) and panelling on the right 2/3
+  let g=ctx.createLinearGradient(0,0,0,H);g.addColorStop(0,'#262530');g.addColorStop(1,'#15141a');ctx.fillStyle=g;ctx.fillRect(-120,-80,W+240,H+160);
+  panels(560,-80,W+140,470,250,.8+.2*li);
+  // dado rail and floor
+  ctx.fillStyle='#2a2018';ctx.fillRect(-120,470,W+240,10);g=ctx.createLinearGradient(0,480,0,800);g.addColorStop(0,'#1a1410');g.addColorStop(1,'#0a0808');ctx.fillStyle=g;ctx.fillRect(-120,480,W+240,320);
+  for(let x=-120;x<W+120;x+=90){ctx.fillStyle='rgba(0,0,0,.25)';ctx.fillRect(x,480,2,320)}
+  // rain window at left-centre (right of the telop corner)
+  ctx.fillStyle='#2a2a2e';ctx.fillRect(322,182,216,226);let gw=ctx.createLinearGradient(0,190,0,400);gw.addColorStop(0,'#141a26');gw.addColorStop(1,'#0c1018');ctx.fillStyle=gw;ctx.fillRect(330,190,200,210);
+  rain([330,190,200,210],p,26,4);
+  ctx.fillStyle='#3a3630';ctx.fillRect(428,190,6,210);ctx.fillRect(330,292,200,6);
+  glow(ctx,430,300,150,'120,150,200',.07);
+  // table with the lamp
+  ctx.fillStyle='#3a2a1a';ctx.fillRect(760,430,340,14);ctx.fillStyle='#2a1e12';ctx.fillRect(776,444,14,120);ctx.fillRect(1070,444,14,120);
+  // a book and a plate on the table
+  ctx.fillStyle='#5a4a3a';ctx.fillRect(800,420,70,10);ctx.fillStyle='#9a9a90';ctx.beginPath();ctx.ellipse(1020,426,26,7,0,0,TAU);ctx.fill();
+  oillamp(930,428,1.1,p,7);
+  // lamp light on the wall and floor
+  glow(ctx,930,330,460,'255,190,110',.26*li);glow(ctx,930,470,260,'255,190,110',.12*li);
+  // hanging saucer at right, swinging
+  saucer(1150,-80,420,.06*cyc(p,2));
+  // THE eyes: two yellow points in the gap, p≈.46–.62 (open, hold, vanish)
+  const q=(p-.46)/.16,eo=(q>0&&q<1)?Math.sin(Math.PI*q):0;
+  if(eo>0){const ex=1086,ey=256;ctx.fillStyle=`rgba(255,225,90,${.95*eo})`;ctx.beginPath();ctx.ellipse(ex-9,ey,4.6,3.6,0,0,TAU);ctx.ellipse(ex+9,ey,4.6,3.6,0,0,TAU);ctx.fill();glow(ctx,ex,ey,44,'255,220,90',.7*eo)}
+  // faint shadow on the dado under the gap (something moving behind) — a dark smear that drifts along the gap
+  const sx=700+360*ease(p,1,.1);ctx.fillStyle='rgba(0,0,0,.18)';ctx.beginPath();ctx.ellipse(sx,262,40,6,0,0,TAU);ctx.fill();
+  ctx.restore();finish(f,p,.64)};
+
+// ---------- ch1: Doarlish Cashen at autumn dusk — lone farmhouse on a windswept slope above the sea ----------
+S.ch1=(p,f)=>{const pan=-18+36*ease(p);ctx.save();ctx.translate(pan,0);
+  let g=ctx.createLinearGradient(0,0,0,330);g.addColorStop(0,'#2a2f3e');g.addColorStop(.6,'#55505a');g.addColorStop(1,'#8a6a58');ctx.fillStyle=g;ctx.fillRect(-80,-60,W+160,400);
+  // low streaming clouds (integer tiles)
+  for(let i=0;i<7;i++){const w=260+((i*53)%120),x=((i*230+p*W)%(W+400))-200-40,y=60+((i*37)%120);ctx.fillStyle=`rgba(40,42,52,${.55+.1*(i%3)})`;ctx.beginPath();ctx.ellipse(x,y,w/2,22+(i%3)*6,0,0,TAU);ctx.fill()}
+  // dusk glow at the horizon (left, over the sea)
+  glow(ctx,300,300,380,'255,170,110',.16);
+  // the sea: a band far below the slope, at left
+  g=ctx.createLinearGradient(0,290,0,340);g.addColorStop(0,'#5a6a78');g.addColorStop(1,'#2e3a48');ctx.fillStyle=g;ctx.fillRect(-80,296,760,52);
+  waves(-80,680,300,344,p,2,'rgba(200,210,220,.28)',6,9,2);
+  // headland and slope
+  ctx.fillStyle='#2e3426';ctx.beginPath();ctx.moveTo(-80,340);ctx.quadraticCurveTo(300,320,620,300);ctx.lineTo(W+80,250);ctx.lineTo(W+80,H+80);ctx.lineTo(-80,H+80);ctx.closePath();ctx.fill();
+  g=ctx.createLinearGradient(0,300,0,720);g.addColorStop(0,'#4a5a30');g.addColorStop(1,'#263018');ctx.fillStyle=g;ctx.beginPath();ctx.moveTo(-80,420);ctx.quadraticCurveTo(400,380,760,330);ctx.lineTo(W+80,280);ctx.lineTo(W+80,H+80);ctx.lineTo(-80,H+80);ctx.closePath();ctx.fill();
+  // gorse blobs
+  for(let i=0;i<6;i++){const x=120+i*210,y=470+((i*41)%40);ctx.fillStyle='#3a4a1e';ctx.beginPath();ctx.ellipse(x,y,46,22,0,0,TAU);ctx.fill();ctx.fillStyle='rgba(220,190,60,.5)';for(let j=0;j<5;j++){ctx.fillRect(x-30+j*14+2*cyc(p,2,j/5),y-10+((j*7)%12),3,3)}}
+  // the farmhouse: stone walls, slate roof, chimney, one lit window
+  const hx=760,hy=300;ctx.fillStyle='#5a5852';ctx.fillRect(hx,hy,230,120);ctx.fillStyle='#4a4842';ctx.fillRect(hx+230,hy+20,90,100);
+  ctx.fillStyle='#2e3036';ctx.beginPath();ctx.moveTo(hx-12,hy+4);ctx.lineTo(hx+115,hy-54);ctx.lineTo(hx+242,hy+4);ctx.closePath();ctx.fill();ctx.fillStyle='#2a2c32';ctx.beginPath();ctx.moveTo(hx+226,hy+24);ctx.lineTo(hx+275,hy-6);ctx.lineTo(hx+328,hy+24);ctx.closePath();ctx.fill();
+  ctx.fillStyle='#3a3836';ctx.fillRect(hx+170,hy-70,22,40);
+  // chimney smoke blown sideways (integer period)
+  for(let i=0;i<4;i++){const q=(p*2+i/4)%1;ctx.fillStyle=`rgba(180,180,190,${.25*(1-q)})`;ctx.beginPath();ctx.ellipse(hx+181-q*120,hy-80-q*40,10+q*26,6+q*14,0,0,TAU);ctx.fill()}
+  // door and windows; the one lit window breathes
+  ctx.fillStyle='#1a1410';ctx.fillRect(hx+100,hy+60,30,60);ctx.fillRect(hx+40,hy+50,34,34);const wl=.8+.2*cyc(p,1);ctx.fillStyle=`rgba(255,200,120,${.9*wl})`;ctx.fillRect(hx+160,hy+50,34,34);ctx.fillStyle='#2a2a2a';ctx.fillRect(hx+176,hy+50,2,34);ctx.fillRect(hx+160,hy+66,34,2);glow(ctx,hx+177,hy+67,120,'255,190,110',.3*wl);
+  // leaning fence posts down the slope
+  for(let i=0;i<9;i++){const x=560+i*72,y=440+i*8;ctx.fillStyle='#2a2418';ctx.save();ctx.translate(x,y);ctx.rotate(-.1+.2*((i*7)%3)/2);ctx.fillRect(-3,-40,6,40);ctx.restore()}
+  ctx.strokeStyle='rgba(60,50,40,.7)';ctx.lineWidth=1;ctx.beginPath();ctx.moveTo(560,410);for(let i=1;i<9;i++)ctx.lineTo(560+i*72,410+i*8+3*cyc(p,2,i/9));ctx.stroke();
+  // swaying grass (foreground, below the band mostly)
+  ctx.strokeStyle='rgba(120,140,70,.6)';ctx.lineWidth=1.4;for(let i=0;i<70;i++){const x=-60+i*20,y=520+((i*13)%80);const sw=6*cyc(p,2,i/9);ctx.beginPath();ctx.moveTo(x,y);ctx.quadraticCurveTo(x+sw,y-14,x+sw*1.6,y-26);ctx.stroke()}
+  ctx.restore();finish(f,p,.58)};
+
+// ---------- ch1b: the farmhouse kitchen — iron range glowing, three empty chairs, the saucer, the sleeping sheepdog ----------
+S.ch1b=(p,f)=>{const z=1+0.05*ease(p);ctx.save();ctx.translate(820,360);ctx.scale(z,z);ctx.translate(-820,-360);
+  const fi=.82+.14*cyc(p,6,.2)+.04*cyc(p,13,.6);
+  ctx.fillStyle='#17161a';ctx.fillRect(-80,-60,W+160,H+120);
+  panels(-80,-60,W+100,430,150,.7+.3*fi);
+  ctx.fillStyle='#2a2018';ctx.fillRect(-80,430,W+160,10);let g=ctx.createLinearGradient(0,440,0,760);g.addColorStop(0,'#4a4036');g.addColorStop(1,'#1a1612');ctx.fillStyle=g;ctx.fillRect(-80,440,W+160,320);
+  for(let i=0;i<14;i++){ctx.fillStyle='rgba(0,0,0,.18)';ctx.fillRect(-80,460+i*22,W+160,2)}
+  // the range (black iron) with firebox
+  ctx.fillStyle='#14110f';ctx.fillRect(560,250,220,190);ctx.fillStyle='#0c0a09';ctx.fillRect(560,250,220,14);ctx.fillStyle='#2a2422';ctx.fillRect(560,264,220,8);
+  ctx.fillStyle='#1c1816';ctx.fillRect(580,300,80,60);ctx.fillRect(680,300,80,60);
+  ctx.fillStyle=`rgba(255,120,40,${.9*fi})`;ctx.fillRect(590,390,70,36);ctx.fillStyle=`rgba(255,220,140,${.7*fi})`;ctx.fillRect(600,398,20,12);ctx.fillRect(630,404,14,10);
+  for(let i=0;i<6;i++){ctx.fillStyle='rgba(0,0,0,.6)';ctx.fillRect(592+i*12,390,3,36)}
+  glow(ctx,625,410,260,'255,150,70',.30*fi);glow(ctx,625,440,180,'255,150,70',.18*fi);
+  // kettle, pipe
+  ctx.fillStyle='#2e2a28';ctx.beginPath();ctx.ellipse(700,244,26,14,0,0,TAU);ctx.fill();ctx.fillRect(694,224,12,8);ctx.fillStyle='#262220';ctx.fillRect(650,120,20,130);ctx.fillRect(630,110,60,12);
+  // steam from the kettle (integer period)
+  for(let i=0;i<3;i++){const q=(p*3+i/3)%1;ctx.fillStyle=`rgba(230,230,230,${.25*(1-q)})`;ctx.beginPath();ctx.ellipse(730+8*Math.sin(q*6),232-q*60,5+q*10,4+q*8,0,0,TAU);ctx.fill()}
+  // table and three empty chairs (backs only)
+  ctx.fillStyle='#4a3826';ctx.fillRect(830,370,360,12);ctx.fillStyle='#3a2a1a';ctx.fillRect(842,382,12,90);ctx.fillRect(1166,382,12,90);
+  for(let i=0;i<3;i++){const x=870+i*110;ctx.fillStyle='#3a2c1e';ctx.fillRect(x,300,60,8);ctx.fillRect(x,300,6,70);ctx.fillRect(x+54,300,6,70);ctx.fillRect(x+18,314,6,56);ctx.fillRect(x+36,314,6,56)}
+  ctx.fillStyle='#d8d2c0';ctx.beginPath();ctx.ellipse(960,366,30,7,0,0,TAU);ctx.fill();ctx.fillStyle='#8a8a84';ctx.beginPath();ctx.ellipse(1080,366,16,5,0,0,TAU);ctx.fill();
+  // wall clock: second hand turns once per loop
+  ctx.fillStyle='#2a2420';ctx.beginPath();ctx.arc(1100,200,34,0,TAU);ctx.fill();ctx.fillStyle='#e8e2d0';ctx.beginPath();ctx.arc(1100,200,28,0,TAU);ctx.fill();ctx.strokeStyle='#222';ctx.lineWidth=2;ctx.beginPath();ctx.moveTo(1100,200);ctx.lineTo(1100+16*Math.cos(-TAU/4+TAU*.72),200+16*Math.sin(-TAU/4+TAU*.72));ctx.moveTo(1100,200);ctx.lineTo(1100+22*Math.cos(-TAU/4+TAU*.15),200+22*Math.sin(-TAU/4+TAU*.15));ctx.stroke();ctx.strokeStyle='#a33';ctx.lineWidth=1;ctx.beginPath();ctx.moveTo(1100,200);ctx.lineTo(1100+24*Math.cos(-TAU/4+TAU*p),200+24*Math.sin(-TAU/4+TAU*p));ctx.stroke();
+  // the hanging saucer
+  saucer(1000,-60,340,.05*cyc(p,2,.3));
+  // sleeping sheepdog by the range (faceless silhouette), flank breathing
+  ctx.fillStyle='rgba(0,0,0,.3)';ctx.beginPath();ctx.ellipse(470,448,90,10,0,0,TAU);ctx.fill();
+  dogSil(470,428,1.1,2.5*cyc(p,8),'#17130f');
+  // warm light from the firebox on the dog's back
+  ctx.save();ctx.globalCompositeOperation='lighter';ctx.fillStyle=`rgba(255,140,60,${.10*fi})`;ctx.beginPath();ctx.ellipse(520,420,60,20,0,0,TAU);ctx.fill();ctx.restore();
+  ctx.restore();finish(f,p,.6)};
+
+// ---------- ch2: a Manchester newspaper office, 1932 — the headline typed letter by letter ----------
+const HEAD=['MAN-WEASEL MYSTERY','TALKING "MONGOOSE"','OF THE ISLE OF MAN'];
+S.ch2=(p,f)=>{const z=1+0.05*ease(p);ctx.save();ctx.translate(800,330);ctx.scale(z,z);ctx.translate(-800,-330);
+  const li=.92+.08*cyc(p,1);
+  let g=ctx.createLinearGradient(0,0,0,340);g.addColorStop(0,'#2a2622');g.addColorStop(1,'#3a342c');ctx.fillStyle=g;ctx.fillRect(-80,-60,W+160,400);
+  g=ctx.createLinearGradient(0,340,0,760);g.addColorStop(0,'#5a4430');g.addColorStop(1,'#2a1e14');ctx.fillStyle=g;ctx.fillRect(-80,340,W+160,420);
+  // calendar 1932 on the wall (right of the typewriter)
+  ctx.fillStyle='#d8d0b8';ctx.fillRect(1010,120,120,120);ctx.fillStyle='#8a2a22';ctx.fillRect(1010,120,120,26);ctx.fillStyle='#f0e8d8';ctx.font=`bold 18px ${SANS}`;ctx.textAlign='center';ctx.fillText('1932',1070,139);ctx.fillStyle='#444';for(let r=0;r<4;r++)for(let c=0;c<7;c++){ctx.fillRect(1018+c*16,156+r*18,10,10)}
+  // banker's lamp at right
+  banker(1180,340,1.1,p);
+  // typewriter
+  ctx.fillStyle='#1c1a1a';rr(ctx,640,290,340,90,10);ctx.fill();ctx.fillStyle='#262424';rr(ctx,660,250,300,50,8);ctx.fill();
+  for(let r=0;r<4;r++)for(let c=0;c<11;c++){ctx.fillStyle='#3a3836';ctx.beginPath();ctx.arc(690+c*26+(r%2)*13,320+r*14,6,0,TAU);ctx.fill()}
+  ctx.fillStyle='#4a4846';ctx.fillRect(650,236,320,10);ctx.fillStyle='#8a8a86';ctx.fillRect(660,230,300,4);
+  // the paper sheet rising from the platen
+  ctx.fillStyle='#ece6d4';ctx.fillRect(690,120,240,118);ctx.fillStyle='rgba(0,0,0,.08)';ctx.fillRect(690,230,240,8);
+  // typed headline: two passes per loop with blinking cursor
+  const q=(p*2)%1,total=HEAD.join('').length+10,n=Math.floor(q*total);let left=n;
+  ctx.fillStyle='#1a1a1a';ctx.font=`bold 19px ${MONO}`;ctx.textAlign='left';let ly=150,lx=704;
+  for(let i=0;i<HEAD.length;i++){const s=HEAD[i].slice(0,Math.max(0,left));ctx.fillText(s,lx,ly+i*28);left-=HEAD[i].length;if(left<0){if(Math.floor(f/8)%2===0){const w=ctx.measureText(s).width;ctx.fillRect(lx+w+2,ly+i*28-14,10,2)}break}}
+  // a loose sheet whose corner lifts; a pile of newspapers at lower left (out of the telop corner)
+  ctx.fillStyle='#e4decc';ctx.save();ctx.translate(520,400);ctx.rotate(-.08);ctx.fillRect(0,0,140,90);ctx.restore();
+  const lift=ease(p,2);ctx.fillStyle='#f0ead8';ctx.beginPath();ctx.moveTo(520,400);ctx.lineTo(560,392);ctx.lineTo(548-10*lift,420-16*lift);ctx.closePath();ctx.fill();
+  for(let i=0;i<5;i++){ctx.fillStyle=i%2?'#d8d2c0':'#cfc8b4';ctx.fillRect(90+(i%2)*6,440-i*10,300,10)}ctx.fillStyle='#333';ctx.fillRect(110,392,120,3);ctx.fillRect(110,399,80,2);
+  // telephone (trembles for 8 frames once per loop)
+  const tr=(f>=300&&f<308)?rng(f)()*4-2:0;ctx.fillStyle='#111';rr(ctx,1040,380+tr,90,40,6);ctx.fill();ctx.fillStyle='#222';rr(ctx,1030,366+tr,110,18,8);ctx.fill();
+  // lamp light on the desk
+  glow(ctx,1100,380,320,'255,210,130',.18*li);
+  ctx.restore();finish(f,p,.6)};
+
+// ---------- ch2b: an old map of the British Isles — a ring of light spreads from the Isle of Man and cities light up ----------
+S.ch2b=(p,f)=>{const pan=-14+28*ease(p);ctx.save();ctx.translate(pan,0);
+  let g=ctx.createLinearGradient(0,0,0,H);g.addColorStop(0,'#3a2e22');g.addColorStop(1,'#1e1812');ctx.fillStyle=g;ctx.fillRect(-80,-60,W+160,H+120);
+  // the paper
+  ctx.fillStyle='#d9ccaa';ctx.fillRect(540,84,580,540);ctx.fillStyle='rgba(0,0,0,.08)';ctx.fillRect(540,616,580,10);ctx.fillRect(1112,84,10,540);
+  let pg=ctx.createRadialGradient(830,350,80,830,350,460);pg.addColorStop(0,'rgba(255,245,220,.25)');pg.addColorStop(1,'rgba(120,90,50,.25)');ctx.fillStyle=pg;ctx.fillRect(540,84,580,540);
+  // graticule
+  ctx.strokeStyle='rgba(90,70,40,.25)';ctx.lineWidth=1;for(let lon=-11;lon<=2;lon+=1){const [x]=LL(lon,55);ctx.beginPath();ctx.moveTo(x,96);ctx.lineTo(x,612);ctx.stroke()}for(let lat=50;lat<=59;lat+=1){const [,y]=LL(-5,lat);ctx.beginPath();ctx.moveTo(552,y);ctx.lineTo(1108,y);ctx.stroke()}
+  // sea hatch lines near coasts (static)
+  ctx.fillStyle='rgba(120,140,150,.12)';ctx.fillRect(552,96,556,516);
+  poly(IE,'#cdbf98','#5a4a30');poly(GB,'#cdbf98','#5a4a30');
+  // Isle of Man
+  const [mx,my]=LL(-4.5,54.25);ctx.fillStyle='#c9b88c';ctx.beginPath();ctx.ellipse(mx,my,9,16,-.5,0,TAU);ctx.fill();ctx.strokeStyle='#5a4a30';ctx.stroke();
+  ctx.fillStyle='#4a3a22';ctx.font=`italic 15px ${SERIF}`;ctx.textAlign='left';ctx.fillText('IRISH SEA',mx-30,my+60);ctx.fillText('ISLE OF MAN',mx-120,my-24);
+  ctx.font=`italic 20px ${SERIF}`;ctx.fillText('SCOTLAND',LL(-4.6,57.4)[0],LL(-4.6,57.4)[1]);ctx.fillText('ENGLAND',LL(-2.2,52.2)[0],LL(-2.2,52.2)[1]);ctx.fillText('IRELAND',LL(-9.4,53.2)[0],LL(-9.4,53.2)[1]);
+  // the ring of news and the cities lighting in order of distance; fade in the last sixth
+  const R=p*560,fa=p>5/6?1-(p-5/6)*6:1;
+  ctx.save();ctx.globalAlpha=fa;ctx.strokeStyle='rgba(255,170,60,.7)';ctx.lineWidth=2;ctx.beginPath();ctx.arc(mx,my,R,0,TAU);ctx.stroke();glow(ctx,mx,my,R+30,'255,170,60',.04);
+  for(const [nm,lon,lat] of CITIES){const [x,y]=LL(lon,lat);const d=Math.hypot(x-mx,y-my);const t=clamp((R-d)/40);if(t>0){ctx.strokeStyle=`rgba(200,60,30,${.8*t})`;ctx.lineWidth=1.5;ctx.beginPath();ctx.moveTo(mx,my);ctx.lineTo(mx+(x-mx)*t,my+(y-my)*t);ctx.stroke();if(t>=1){glow(ctx,x,y,34,'255,160,60',.5);ctx.fillStyle='#8a1a12';ctx.beginPath();ctx.arc(x,y,4,0,TAU);ctx.fill();ctx.fillStyle='#2a1a10';ctx.font=`bold 13px ${SANS}`;ctx.fillText(nm,x+7,y-5)}}else{ctx.fillStyle='#6a5a40';ctx.beginPath();ctx.arc(x,y,2.5,0,TAU);ctx.fill()}}
+  ctx.restore();
+  ctx.fillStyle='#b8321e';ctx.beginPath();ctx.arc(mx,my,5,0,TAU);ctx.fill();glow(ctx,mx,my,40,'255,120,60',.4+.3*cyc(p,4));
+  // desk lamp at right (shade only) and its light
+  banker(1200,300,1.0,p);
+  // left: a pencil and an inkwell low on the desk (out of the telop corner)
+  ctx.fillStyle='#2a2420';ctx.beginPath();ctx.arc(300,470,22,0,TAU);ctx.fill();ctx.fillStyle='#111';ctx.beginPath();ctx.arc(300,466,12,0,TAU);ctx.fill();
+  ctx.save();ctx.translate(360,500);ctx.rotate(-.3);ctx.fillStyle='#c8a040';ctx.fillRect(0,-4,150,8);ctx.fillStyle='#e8d8b0';ctx.beginPath();ctx.moveTo(150,-4);ctx.lineTo(166,0);ctx.lineTo(150,4);ctx.fill();ctx.restore();
+  ctx.restore();finish(f,p,.58)};
+
+// ---------- ch3: an old Indian manuscript (Panchatantra) — ink mongoose beside a cradle and a snake; an oil lamp; strokes write themselves ----------
+S.ch3=(p,f)=>{const z=1+0.05*ease(p);ctx.save();ctx.translate(840,340);ctx.scale(z,z);ctx.translate(-840,-340);
+  const li=.86+.1*cyc(p,6,.1)+.04*cyc(p,11,.4);
+  let g=ctx.createLinearGradient(0,0,0,H);g.addColorStop(0,'#5a4428');g.addColorStop(.5,'#4a3620');g.addColorStop(1,'#2a1e12');ctx.fillStyle=g;ctx.fillRect(-80,-60,W+160,H+120);
+  // sandstone wall blocks (coarse)
+  ctx.strokeStyle='rgba(0,0,0,.18)';ctx.lineWidth=2;for(let r=0;r<5;r++){ctx.beginPath();ctx.moveTo(-80,60+r*70);ctx.lineTo(W+80,60+r*70);ctx.stroke();for(let c=0;c<8;c++){const x=-40+c*180+(r%2)*90;ctx.beginPath();ctx.moveTo(x,60+r*70);ctx.lineTo(x,130+r*70);ctx.stroke()}}
+  // low table
+  g=ctx.createLinearGradient(0,400,0,720);g.addColorStop(0,'#3a2a16');g.addColorStop(1,'#1a120a');ctx.fillStyle=g;ctx.fillRect(-80,400,W+160,320);ctx.fillStyle='#4a3620';ctx.fillRect(-80,400,W+160,10);
+  // two palm leaves (long strips) with a cord hole
+  for(let i=0;i<2;i++){const y=220+i*100;ctx.fillStyle='rgba(0,0,0,.3)';ctx.fillRect(532,y+8,660,84);ctx.fillStyle=i?'#c9b27a':'#d2bc86';ctx.fillRect(520,y,660,84);ctx.fillStyle='rgba(120,90,40,.25)';for(let k=0;k<8;k++)ctx.fillRect(520,y+6+k*10,660,1);ctx.fillStyle='#3a2a18';ctx.beginPath();ctx.arc(700,y+42,5,0,TAU);ctx.fill()}
+  // top leaf: script strokes written in two passes
+  const q=(p*2)%1;script(560,240,520,4,q,'rgba(60,40,20,.85)',13,18);
+  // bottom leaf: the mongoose, the cradle and the snake (ink), eye glints
+  ctx.fillStyle='rgba(60,40,20,.9)';ctx.fillRect(580,386,90,4);ctx.fillRect(590,360,4,26);ctx.fillRect(656,360,4,26);ctx.beginPath();ctx.moveTo(575,392);ctx.quadraticCurveTo(625,410,675,392);ctx.lineWidth=3;ctx.strokeStyle='rgba(60,40,20,.9)';ctx.stroke();
+  mongooseInk(910,386,1.25);
+  ctx.strokeStyle='rgba(60,40,20,.9)';ctx.lineWidth=2.6;ctx.beginPath();ctx.moveTo(1010,392);for(let x=0;x<=120;x+=6)ctx.lineTo(1010+x,392-10*Math.sin(x*.12));ctx.stroke();
+  const gl=.3+.7*ease(p,3);glow(ctx,960,368,16,'255,220,120',.6*gl);
+  script(560,340,420,1,1,'rgba(60,40,20,.7)',29,18);
+  // the oil lamp (brass diya) at right with a moth circling in an integer orbit
+  ctx.fillStyle='#8a6a2a';ctx.beginPath();ctx.ellipse(1130,430,34,12,0,0,TAU);ctx.fill();ctx.fillStyle='#a07a30';ctx.beginPath();ctx.ellipse(1130,422,30,8,0,0,TAU);ctx.fill();flame(1154,418,1.2,p,5);glow(ctx,1154,400,340,'255,190,100',.36*li);glow(ctx,1154,400,110,'255,230,170',.5*li);
+  const ma=TAU*p*2;ctx.fillStyle='rgba(40,30,20,.9)';ctx.beginPath();ctx.ellipse(1154+70*Math.cos(ma),382+26*Math.sin(ma),5,3,ma,0,TAU);ctx.fill();
+  // clay pot at lower left (out of the telop corner)
+  ctx.fillStyle='#6a3a1e';ctx.beginPath();ctx.ellipse(170,470,60,46,0,0,TAU);ctx.fill();ctx.fillStyle='#4a2a14';ctx.beginPath();ctx.ellipse(170,430,34,10,0,0,TAU);ctx.fill();
+  ctx.restore();finish(f,p,.6)};
+
+// ---------- ch3b: a Manx hay meadow under the moon — stooks stack themselves (the invisible helper), a ruined cottage, mist ----------
+S.ch3b=(p,f)=>{const pan=-12+24*ease(p);ctx.save();ctx.translate(pan,0);
+  let g=ctx.createLinearGradient(0,0,0,300);g.addColorStop(0,'#0e1424');g.addColorStop(1,'#2a3448');ctx.fillStyle=g;ctx.fillRect(-80,-60,W+160,380);
+  // stars (static)
+  const r=rng(21);ctx.fillStyle='rgba(255,255,240,.7)';for(let i=0;i<40;i++){ctx.fillRect(-60+r()*1400,-40+r()*220,1.6,1.6)}
+  // moon with a cloud crossing once per loop; moonlight on the field follows
+  const cl=((p+.3)%1);const cx=-200+1700*cl;const cover=clamp(1-Math.abs(cx-980)/180);const ml=1-.5*cover;
+  ctx.fillStyle='#e8e4d0';ctx.beginPath();ctx.arc(980,130,34,0,TAU);ctx.fill();glow(ctx,980,130,200,'220,225,240',.26*ml);
+  ctx.fillStyle='rgba(30,36,50,.9)';ctx.beginPath();ctx.ellipse(cx,138,150,24,0,0,TAU);ctx.ellipse(cx-90,150,90,18,0,0,TAU);ctx.fill();
+  // distant hills
+  ctx.fillStyle='#1a2230';ctx.beginPath();ctx.moveTo(-80,300);ctx.quadraticCurveTo(300,220,700,270);ctx.quadraticCurveTo(1000,300,W+80,240);ctx.lineTo(W+80,320);ctx.lineTo(-80,320);ctx.fill();
+  // far cottage with one lit window (second light source)
+  ctx.fillStyle='#141a24';ctx.fillRect(1120,262,60,30);ctx.beginPath();ctx.moveTo(1114,262);ctx.lineTo(1150,240);ctx.lineTo(1186,262);ctx.fill();const wl=.8+.2*cyc(p,1,.3);ctx.fillStyle=`rgba(255,200,120,${.9*wl})`;ctx.fillRect(1140,274,10,9);glow(ctx,1145,278,60,'255,190,110',.4*wl);
+  // field
+  g=ctx.createLinearGradient(0,300,0,720);g.addColorStop(0,`rgb(${Math.round(70*ml+20)},${Math.round(88*ml+22)},${Math.round(50*ml+18)})`);g.addColorStop(1,'#141a10');ctx.fillStyle=g;ctx.fillRect(-80,300,W+160,420);
+  // ruined cottage (tholtan) at right-middle, roofless gable
+  ctx.fillStyle='#3a3a36';ctx.fillRect(1000,250,170,110);ctx.fillStyle='#2a2a28';ctx.beginPath();ctx.moveTo(1000,250);ctx.lineTo(1085,196);ctx.lineTo(1170,250);ctx.fill();ctx.fillStyle='#0e1424';ctx.beginPath();ctx.moveTo(1012,250);ctx.lineTo(1085,206);ctx.lineTo(1158,250);ctx.fill();ctx.fillStyle='#0a0c12';ctx.fillRect(1060,300,34,60);ctx.fillRect(1120,290,24,26);
+  ctx.strokeStyle='rgba(0,0,0,.3)';for(let i=0;i<6;i++){ctx.beginPath();ctx.moveTo(1000,268+i*16);ctx.lineTo(1170,268+i*16);ctx.stroke()}
+  // scythe leaning on the wall
+  ctx.strokeStyle='#5a4a30';ctx.lineWidth=4;ctx.beginPath();ctx.moveTo(1185,360);ctx.lineTo(1215,250);ctx.stroke();ctx.strokeStyle='#b8bcc0';ctx.lineWidth=3;ctx.beginPath();ctx.moveTo(1215,250);ctx.quadraticCurveTo(1190,236,1160,250);ctx.stroke();
+  // stooks: appear one by one along the field (position based), fade all in the last sixth
+  const n=9,fa=p>5/6?1-(p-5/6)*6:1;
+  for(let i=0;i<n;i++){const t=clamp(p*6/5*(n+.6)-i*1.05);if(t<=0)continue;const x=300+((i*137)%820),y=350+((i*61)%110),s=.7+y/400;stook(x,y,s*Math.min(1,.6+.4*t),fa*t)}
+  // cut stubble rows (coarse)
+  ctx.strokeStyle='rgba(0,0,0,.2)';ctx.lineWidth=2;for(let i=0;i<8;i++){ctx.beginPath();ctx.moveTo(-80,330+i*24);ctx.quadraticCurveTo(600,320+i*26,W+80,340+i*24);ctx.stroke()}
+  // low mist drifting in integer tiles
+  for(let i=0;i<4;i++){const x=((i*420+p*W*(i%2?1:-1))%(W+600))-300;ctx.save();ctx.globalCompositeOperation='lighter';const mg=ctx.createRadialGradient(x,420+i*18,0,x,420+i*18,240);mg.addColorStop(0,'rgba(160,180,200,.10)');mg.addColorStop(1,'rgba(160,180,200,0)');ctx.fillStyle=mg;ctx.fillRect(x-240,380,480,120);ctx.restore()}
+  ctx.restore();finish(f,p,.6)};
+
+// ---------- ch4: Harry Price's desk, 1935 — the microscope's circular view with two identical hairs (GEF / MONA), clay casts, the book manuscript ----------
+S.ch4=(p,f)=>{ctx.fillStyle='#262420';ctx.fillRect(-80,-60,W+160,H+120);
+  const li=.92+.08*cyc(p,1);
+  let g=ctx.createLinearGradient(0,0,0,330);g.addColorStop(0,'#2a2622');g.addColorStop(1,'#3a3630');ctx.fillStyle=g;ctx.fillRect(-80,-60,W+160,400);
+  g=ctx.createLinearGradient(0,330,0,760);g.addColorStop(0,'#2e4a3a');g.addColorStop(1,'#14201a');ctx.fillStyle=g;ctx.fillRect(-80,330,W+160,430);
+  // banker's lamp at right
+  banker(1200,330,1.0,p);glow(ctx,1000,360,380,'255,210,130',.16*li);
+  // microscope (brass) at centre-left of the desk
+  ctx.fillStyle='#3a2e16';ctx.beginPath();ctx.ellipse(650,440,70,14,0,0,TAU);ctx.fill();ctx.fillStyle='#7a6230';ctx.fillRect(636,300,28,140);ctx.beginPath();ctx.moveTo(650,300);ctx.quadraticCurveTo(700,280,696,220);ctx.lineTo(676,220);ctx.quadraticCurveTo(676,290,650,300);ctx.fill();ctx.fillStyle='#8a7238';ctx.fillRect(668,150,24,80);ctx.fillStyle='#9a8248';ctx.fillRect(660,140,40,12);ctx.fillStyle='#6a5428';ctx.fillRect(600,360,100,10);ctx.fillStyle='#c8d0d8';ctx.fillRect(630,354,60,6);
+  // the big circular eyepiece view: two hairs side by side, sliding across the field
+  const vx=850,vy=290,vr=130;ctx.fillStyle='#111';ctx.beginPath();ctx.arc(vx,vy,vr+8,0,TAU);ctx.fill();
+  ctx.save();ctx.beginPath();ctx.arc(vx,vy,vr,0,TAU);ctx.clip();const vg=ctx.createRadialGradient(vx,vy,20,vx,vy,vr);vg.addColorStop(0,'#e8e4d8');vg.addColorStop(1,'#a8a498');ctx.fillStyle=vg;ctx.fillRect(vx-vr,vy-vr,2*vr,2*vr);
+  const sl=-40+80*ease(p);const r=rng(31);
+  for(let h=0;h<2;h++){const y0=vy-34+h*68;ctx.strokeStyle=h?'#6a5a40':'#6a5a40';ctx.lineWidth=7;ctx.beginPath();for(let x=-200;x<=200;x+=8){const yy=y0+9*Math.sin((x+sl)*.03+h*1.3)+3*Math.sin((x+sl)*.11+h);if(x===-200)ctx.moveTo(vx+x+sl,yy);else ctx.lineTo(vx+x+sl,yy)}ctx.stroke();ctx.strokeStyle='rgba(40,30,20,.5)';ctx.lineWidth=1.5;ctx.beginPath();for(let x=-200;x<=200;x+=8){const yy=y0+9*Math.sin((x+sl)*.03+h*1.3)+3*Math.sin((x+sl)*.11+h);if(x===-200)ctx.moveTo(vx+x+sl,yy);else ctx.lineTo(vx+x+sl,yy)}ctx.stroke();
+    ctx.strokeStyle='rgba(60,50,40,.35)';ctx.lineWidth=1;for(let x=-200;x<=200;x+=14){const yy=y0+9*Math.sin((x+sl)*.03+h*1.3)+3*Math.sin((x+sl)*.11+h);ctx.beginPath();ctx.moveTo(vx+x+sl,yy-4);ctx.lineTo(vx+x+sl+3,yy+4);ctx.stroke()}}
+  ctx.strokeStyle='rgba(0,0,0,.35)';ctx.lineWidth=1;ctx.beginPath();ctx.moveTo(vx-vr,vy);ctx.lineTo(vx+vr,vy);ctx.moveTo(vx,vy-vr);ctx.lineTo(vx,vy+vr);ctx.stroke();
+  ctx.restore();
+  ctx.strokeStyle='#8a7238';ctx.lineWidth=4;ctx.beginPath();ctx.arc(vx,vy,vr+4,0,TAU);ctx.stroke();
+  // labels appear once the slide has moved
+  const lt=clamp((ease(p)-.2)/.3);ctx.fillStyle=`rgba(240,235,220,${lt})`;ctx.font=`bold 15px ${MONO}`;ctx.textAlign='left';ctx.fillText('A: "GEF"',vx+vr+16,vy-30);ctx.fillText('B: MONA (sheepdog)',vx+vr+16,vy+40);ctx.fillStyle=`rgba(255,170,60,${lt})`;ctx.fillText('A = B : dog hair',vx+vr+16,vy+62);
+  // slide box, envelope, clay casts with paw prints
+  ctx.fillStyle='#d8d4c8';ctx.fillRect(760,380,80,30);ctx.fillStyle='#bcb8ac';ctx.fillRect(764,384,72,22);
+  ctx.fillStyle='#e8e0c8';ctx.save();ctx.translate(860,400);ctx.rotate(.08);ctx.fillRect(0,0,120,70);ctx.strokeStyle='#8a7a60';ctx.beginPath();ctx.moveTo(0,0);ctx.lineTo(60,36);ctx.lineTo(120,0);ctx.stroke();ctx.restore();
+  for(let i=0;i<2;i++){const x=1020+i*110,y=405;ctx.fillStyle='#6a6258';ctx.beginPath();ctx.ellipse(x,y,46,26,0,0,TAU);ctx.fill();ctx.fillStyle='#4a443c';ctx.beginPath();ctx.ellipse(x,y+4,14,10,0,0,TAU);ctx.fill();for(let k=0;k<4;k++){ctx.beginPath();ctx.ellipse(x-18+k*12,y-10-(k%2)*4,5,6,0,0,TAU);ctx.fill()}}
+  // the manuscript at lower left (out of the telop corner)
+  ctx.fillStyle='#e8e2d2';for(let i=0;i<6;i++)ctx.fillRect(110+(i%2)*3,420-i*4,300,6);ctx.fillRect(110,396,300,26);ctx.fillStyle='#222';ctx.font=`bold 13px ${MONO}`;ctx.fillText('THE HAUNTING OF CASHEN\'S GAP',122,412);ctx.font=`11px ${MONO}`;ctx.fillText('by Harry Price & R. S. Lambert — 1936',122,424);
+  // shadow of a cast shifting with the lamp
+  ctx.fillStyle='rgba(0,0,0,.22)';ctx.beginPath();ctx.ellipse(1130-6*cyc(p,1),438,50,8,0,0,TAU);ctx.fill();
+  finish(f,p,.6)};
+
+// ---------- ch4b: blueprint cross-section of the farmhouse wall — sound pulses travel through the air space from one room to another ----------
+const PATH=[[560,300],[772,300],[810,300],[810,150],[1050,150],[1050,300],[1160,300]];
+function pathPt(s){let tot=0,segs=[];for(let i=1;i<PATH.length;i++){const l=Math.hypot(PATH[i][0]-PATH[i-1][0],PATH[i][1]-PATH[i-1][1]);segs.push(l);tot+=l}let d=s*tot;for(let i=0;i<segs.length;i++){if(d<=segs[i]){const t=d/segs[i];return[PATH[i][0]+(PATH[i+1][0]-PATH[i][0])*t,PATH[i][1]+(PATH[i+1][1]-PATH[i][1])*t]}d-=segs[i]}return PATH[PATH.length-1]}
+S.ch4b=(p,f)=>{let g=ctx.createLinearGradient(0,0,0,H);g.addColorStop(0,'#1c3a6a');g.addColorStop(1,'#15305a');ctx.fillStyle=g;ctx.fillRect(-80,-60,W+160,H+120);
+  // grid
+  ctx.strokeStyle='rgba(255,255,255,.07)';ctx.lineWidth=1;for(let x=0;x<W;x+=40){ctx.beginPath();ctx.moveTo(x,0);ctx.lineTo(x,H);ctx.stroke()}for(let y=0;y<H;y+=40){ctx.beginPath();ctx.moveTo(0,y);ctx.lineTo(W,y);ctx.stroke()}
+  // sweeping lamp band
+  const bx=560+560*ease(p);ctx.save();ctx.globalCompositeOperation='lighter';const bg=ctx.createLinearGradient(bx-160,0,bx+160,0);bg.addColorStop(0,'rgba(255,230,170,0)');bg.addColorStop(.5,'rgba(255,230,170,.16)');bg.addColorStop(1,'rgba(255,230,170,0)');ctx.fillStyle=bg;ctx.fillRect(bx-160,0,320,H);ctx.restore();
+  const Wt='rgba(230,240,255,.95)';ctx.strokeStyle=Wt;ctx.lineWidth=2;
+  // frame: floor, ceiling, roof void
+  ctx.beginPath();ctx.moveTo(500,470);ctx.lineTo(1240,470);ctx.moveTo(500,170);ctx.lineTo(1240,170);ctx.moveTo(500,120);ctx.lineTo(1240,120);ctx.stroke();
+  // stone outer wall at far right (hatched)
+  ctx.strokeStyle='rgba(230,240,255,.8)';ctx.strokeRect(1200,120,40,350);for(let y=124;y<470;y+=14){ctx.beginPath();ctx.moveTo(1200,y);ctx.lineTo(1240,y+12);ctx.stroke()}
+  // double panelling with air space between the two rooms
+  ctx.strokeStyle=Wt;ctx.lineWidth=2;ctx.strokeRect(760,170,12,300);ctx.strokeRect(848,170,12,300);
+  for(let y=176;y<470;y+=10){ctx.beginPath();ctx.moveTo(760,y);ctx.lineTo(772,y+6);ctx.moveTo(848,y);ctx.lineTo(860,y+6);ctx.stroke()}
+  ctx.setLineDash([6,6]);ctx.strokeStyle='rgba(255,210,120,.8)';ctx.strokeRect(772,170,76,300);ctx.strokeRect(500,120,740,50);ctx.setLineDash([]);
+  // doors/openings in the rooms (simple)
+  ctx.strokeStyle='rgba(230,240,255,.6)';ctx.strokeRect(1100,330,60,140);ctx.strokeRect(600,330,60,140);
+  // sound pulses along the path, 2 passes per loop with 5 pulses in train
+  for(let i=0;i<5;i++){const s=((p*2)+i/5)%1;const [x,y]=pathPt(s);const a=.9*(1-Math.abs(s-.5)*.6);ctx.strokeStyle=`rgba(255,200,90,${a})`;ctx.lineWidth=2;for(let k=1;k<=3;k++){ctx.beginPath();ctx.arc(x,y,6*k,0,TAU);ctx.stroke()}}
+  // source and listener marks
+  glow(ctx,560,300,30,'255,200,90',.6);ctx.fillStyle='#ffd080';ctx.beginPath();ctx.arc(560,300,4,0,TAU);ctx.fill();glow(ctx,1160,300,30,'255,200,90',.5+.3*cyc(p,4));ctx.beginPath();ctx.arc(1160,300,4,0,TAU);ctx.fill();
+  // labels (light up as the band passes)
+  ctx.font=`bold 15px ${MONO}`;ctx.textAlign='left';
+  const lab=[['ROOM A',520,460],['ROOM B',880,460],['PANELLING',742,500],['AIR SPACE  (12–20 in.)',772,196],['CEILING VOID',520,146],['STONE WALL',1130,500],['"ONE GREAT SPEAKING-TUBE"  — H. Price, 1936',560,560]];
+  for(const [t,x,y] of lab){const d=clamp(1-Math.abs(x+60-bx)/300);ctx.fillStyle=`rgba(255,235,190,${.55+.45*d})`;ctx.fillText(t,x,y)}
+  // title block (bottom right)
+  ctx.strokeStyle='rgba(230,240,255,.7)';ctx.strokeRect(900,590,330,90);ctx.fillStyle='rgba(230,240,255,.85)';ctx.font=`bold 14px ${MONO}`;ctx.fillText('DOARLISH CASHEN — WALL SECTION',912,614);ctx.font=`12px ${MONO}`;ctx.fillText('Dalby, Isle of Man   scale 1:20   1935',912,636);ctx.fillText('sheet 3 of 3',912,658);
+  finish(f,p,.5)};
+
+// ---------- ch5: a London courtroom bench, 1936 — gavel, scales, The Listener, a BBC memorandum; grey daylight breathing through the arched window ----------
+S.ch5=(p,f)=>{const pan=-14+28*ease(p);ctx.save();ctx.translate(pan,0);
+  const dl=.85+.15*ease(p);
+  let g=ctx.createLinearGradient(0,0,0,H);g.addColorStop(0,'#2a2018');g.addColorStop(1,'#1a140e');ctx.fillStyle=g;ctx.fillRect(-80,-60,W+160,H+120);
+  // oak wall panels (coarse, plain in the telop corner)
+  for(let i=0;i<7;i++){ctx.fillStyle=i%2?'#3a2c1e':'#34281c';ctx.fillRect(-80+i*200,-60,200,360);ctx.strokeStyle='rgba(0,0,0,.35)';ctx.strokeRect(-60+i*200,40,160,220)}
+  // arched window with grey daylight
+  ctx.fillStyle='#4a3a28';ctx.beginPath();ctx.moveTo(960,300);ctx.lineTo(960,170);ctx.arc(1070,170,110,Math.PI,0);ctx.lineTo(1180,300);ctx.closePath();ctx.fill();
+  const wg=ctx.createLinearGradient(0,60,0,300);wg.addColorStop(0,`rgba(${Math.round(170*dl)},${Math.round(180*dl)},${Math.round(195*dl)},1)`);wg.addColorStop(1,`rgba(${Math.round(120*dl)},${Math.round(130*dl)},${Math.round(145*dl)},1)`);ctx.fillStyle=wg;ctx.beginPath();ctx.moveTo(972,300);ctx.lineTo(972,170);ctx.arc(1070,170,98,Math.PI,0);ctx.lineTo(1168,300);ctx.closePath();ctx.fill();
+  ctx.fillStyle='#3a2c1e';ctx.fillRect(1066,72,8,228);ctx.fillRect(972,200,196,6);ctx.fillRect(972,250,196,6);
+  glow(ctx,1070,200,340,'200,210,230',.16*dl);glow(ctx,900,340,520,'220,210,190',.14*dl);
+  // the bench (front panel and top)
+  g=ctx.createLinearGradient(0,300,0,470);g.addColorStop(0,'#5a4028');g.addColorStop(1,'#3a2816');ctx.fillStyle=g;ctx.fillRect(480,300,820,170);ctx.fillStyle='#6a4e30';ctx.fillRect(480,296,820,14);
+  ctx.strokeStyle='rgba(0,0,0,.35)';for(let i=0;i<4;i++)ctx.strokeRect(500+i*200,330,160,110);
+  // light patch from the window moving on the bench
+  const px=1000+30*cyc(p,1);ctx.save();ctx.globalCompositeOperation='lighter';ctx.fillStyle=`rgba(200,210,230,${.10*dl})`;ctx.beginPath();ctx.moveTo(px-70,300);ctx.lineTo(px+90,300);ctx.lineTo(px+150,470);ctx.lineTo(px-10,470);ctx.closePath();ctx.fill();ctx.restore();
+  // gavel and block, shadow shifting
+  ctx.fillStyle='rgba(0,0,0,.3)';ctx.beginPath();ctx.ellipse(892+6*cyc(p,1),300,60,8,0,0,TAU);ctx.fill();
+  ctx.fillStyle='#2a1a0e';ctx.beginPath();ctx.ellipse(880,296,42,9,0,0,TAU);ctx.fill();ctx.save();ctx.translate(900,282);ctx.rotate(-.5);ctx.fillStyle='#4a3018';ctx.fillRect(-4,0,8,90);ctx.fillStyle='#5a3a1a';rr(ctx,-30,-14,60,28,6);ctx.fill();ctx.restore();
+  // brass scales
+  ctx.fillStyle='#8a7238';ctx.fillRect(1116,236,6,64);ctx.beginPath();ctx.ellipse(1119,300,30,6,0,0,TAU);ctx.fill();const tilt=.06*cyc(p,2);ctx.save();ctx.translate(1119,238);ctx.rotate(tilt);ctx.fillRect(-60,-3,120,5);for(const sx of[-56,56]){ctx.strokeStyle='#8a7238';ctx.lineWidth=1.2;ctx.beginPath();ctx.moveTo(sx,0);ctx.lineTo(sx-10,34);ctx.moveTo(sx,0);ctx.lineTo(sx+10,34);ctx.stroke();ctx.fillStyle='#9a8248';ctx.beginPath();ctx.ellipse(sx,36,16,5,0,0,TAU);ctx.fill()}ctx.restore();
+  // The Listener magazine (page corner lifts once per loop) and a typed memorandum
+  ctx.fillStyle='#d8d0b8';ctx.save();ctx.translate(640,286);ctx.rotate(-.06);ctx.fillRect(0,0,120,16);ctx.restore();
+  ctx.fillStyle='#e8e2d2';ctx.save();ctx.translate(690,270);ctx.rotate(.04);ctx.fillRect(0,0,110,30);ctx.fillStyle='#2a2a2a';ctx.font=`bold 12px ${SERIF}`;ctx.fillText('THE LISTENER',8,19);ctx.restore();
+  const lift=ease(p,1);ctx.fillStyle='#f0ead8';ctx.beginPath();ctx.moveTo(800,270);ctx.lineTo(800,300);ctx.lineTo(788-14*lift,296-18*lift);ctx.closePath();ctx.fill();
+  ctx.fillStyle='#ece8dc';ctx.fillRect(560,268,80,30);ctx.fillStyle='#333';ctx.font=`9px ${MONO}`;ctx.fillText('B.B.C.  MEMORANDUM',564,280);ctx.fillRect(564,286,60,1);ctx.fillRect(564,290,50,1);
+  // chairs behind (backs) — plain
+  ctx.fillStyle='#3a2816';ctx.fillRect(760,210,110,90);ctx.fillRect(1000,290,0,0);
+  ctx.restore();finish(f,p,.6)};
+
+// ---------- ch5b: an archive reading room today — Harry Price boxes, the Irving diary under a sliding magnifier, a blurry framed photograph ----------
+S.ch5b=(p,f)=>{let g=ctx.createLinearGradient(0,0,0,H);g.addColorStop(0,'#3a3c40');g.addColorStop(1,'#1e2024');ctx.fillStyle=g;ctx.fillRect(-80,-60,W+160,H+120);
+  const li=.92+.08*cyc(p,1);
+  // shelving with archive boxes at right (coarse blocks ≥40px)
+  ctx.fillStyle='#2a2c30';ctx.fillRect(1000,60,290,420);for(let r=0;r<4;r++){ctx.fillStyle='#4a4c50';ctx.fillRect(1000,150+r*100,290,6);for(let c=0;c<3;c++){ctx.fillStyle=(r+c)%2?'#8a8378':'#7a7368';ctx.fillRect(1010+c*94,96+r*100,86,54);ctx.fillStyle='#e8e2d2';ctx.fillRect(1020+c*94,110+r*100,66,22)}}
+  ctx.fillStyle='#222';ctx.font=`bold 10px ${MONO}`;ctx.textAlign='left';ctx.fillText('HARRY PRICE',1024,124);ctx.fillText('IRVING DIARIES',1118,124);ctx.fillText('CASHEN\'S GAP',1212,124);ctx.fillText('1935–1937',1024,224);ctx.fillText('LAMBERT v LEVITA',1118,224);ctx.fillText('PRESS CUTTINGS',1212,224);
+  // framed blurry photograph on the wall (a hedge where nothing can be made out)
+  ctx.fillStyle='#1a1a1c';ctx.fillRect(610,104,160,112);ctx.fillStyle='#8a8478';ctx.fillRect(620,114,140,92);for(let i=0;i<9;i++){ctx.fillStyle=`rgba(${60+(i*17)%40},${70+(i*23)%40},${50+(i*11)%30},.8)`;ctx.beginPath();ctx.ellipse(640+(i*31)%110,150+(i*19)%40,34,22,0,0,TAU);ctx.fill()}
+  ctx.fillStyle='rgba(120,110,90,.6)';ctx.beginPath();ctx.ellipse(700,176,14,8,0,0,TAU);ctx.fill();
+  const rx=620+140*ease(p,1,.5);ctx.save();ctx.beginPath();ctx.rect(620,114,140,92);ctx.clip();ctx.globalCompositeOperation='lighter';ctx.fillStyle='rgba(255,255,255,.12)';ctx.beginPath();ctx.moveTo(rx-20,114);ctx.lineTo(rx+10,114);ctx.lineTo(rx-30,206);ctx.lineTo(rx-60,206);ctx.fill();ctx.restore();
+  ctx.fillStyle='#e8e2d2';ctx.fillRect(650,222,80,12);ctx.fillStyle='#333';ctx.font=`8px ${MONO}`;ctx.fillText('"Gef", 1932 (?)',654,231);
+  // table
+  g=ctx.createLinearGradient(0,330,0,760);g.addColorStop(0,'#6a5a46');g.addColorStop(1,'#2a2420');ctx.fillStyle=g;ctx.fillRect(-80,330,W+160,430);ctx.fillStyle='#7a6a54';ctx.fillRect(-80,330,W+160,8);
+  // reading lamp at right of the table
+  banker(960,340,1.0,p);glow(ctx,760,350,360,'255,215,150',.16*li);
+  // the open diary
+  ctx.fillStyle='rgba(0,0,0,.3)';ctx.fillRect(566,262,352,170);ctx.fillStyle='#3a2a1a';ctx.fillRect(556,250,352,170);ctx.fillStyle='#efe6d2';ctx.fillRect(566,258,166,154);ctx.fillRect(738,258,160,154);ctx.fillStyle='rgba(0,0,0,.15)';ctx.fillRect(730,258,10,154);
+  script(576,276,146,7,1,'rgba(80,60,40,.6)',41,19);script(748,276,140,7,1,'rgba(80,60,40,.6)',43,19);
+  ctx.fillStyle='#4a3a28';ctx.font=`italic 11px ${SERIF}`;ctx.fillText('Sept. 1931 — strange noises behind the match-boarding',576,272);
+  // the sliding magnifying glass: enlarged writing inside
+  const mx=640+200*ease(p),my=340;ctx.save();ctx.beginPath();ctx.arc(mx,my,58,0,TAU);ctx.clip();ctx.fillStyle='#f6efe0';ctx.fillRect(mx-60,my-60,120,120);ctx.save();ctx.translate(mx,my);ctx.scale(2.1,2.1);ctx.translate(-mx,-my);script(576,276,330,7,1,'rgba(80,60,40,.75)',41,19);ctx.restore();ctx.restore();
+  ctx.strokeStyle='#2a2a2a';ctx.lineWidth=6;ctx.beginPath();ctx.arc(mx,my,60,0,TAU);ctx.stroke();ctx.lineWidth=10;ctx.beginPath();ctx.moveTo(mx+44,my+42);ctx.lineTo(mx+110,my+100);ctx.stroke();ctx.strokeStyle='rgba(255,255,255,.25)';ctx.lineWidth=2;ctx.beginPath();ctx.arc(mx-18,my-20,30,3.6,4.6);ctx.stroke();
+  // box lid on the table (shadow shifts), pencil, cotton gloves
+  ctx.fillStyle='rgba(0,0,0,.25)';ctx.beginPath();ctx.ellipse(1130+8*cyc(p,1),445,90,12,0,0,TAU);ctx.fill();ctx.fillStyle='#8a8378';ctx.fillRect(1050,380,160,60);ctx.fillStyle='#e8e2d2';ctx.fillRect(1070,396,80,22);ctx.fillStyle='#222';ctx.font=`bold 10px ${MONO}`;ctx.fillText('HPC 4B/1',1078,411);
+  ctx.fillStyle='#f0f0ee';ctx.beginPath();ctx.ellipse(420,420,46,16,-.3,0,TAU);ctx.fill();ctx.fillStyle='#e0e0dc';ctx.beginPath();ctx.ellipse(470,436,40,14,.2,0,TAU);ctx.fill();
+  // chair back at lower left (out of the telop corner)
+  ctx.fillStyle='#2a2a2e';ctx.fillRect(150,330,160,12);ctx.fillRect(150,330,14,150);ctx.fillRect(296,330,14,150);
+  finish(f,p,.58)};
+
+function draw(key,f){ctx.setTransform(1,0,0,1,0,0);ctx.globalAlpha=1;ctx.filter='none';ctx.globalCompositeOperation='source-over';ctx.fillStyle='#070608';ctx.fillRect(0,0,1920,1080);
+  ctx.setTransform(1.5*SC,0,0,1.5*SC,1.5*OX,1.5*OY);ctx.save();ctx.beginPath();ctx.rect(0,0,W,H);ctx.clip();S[key](f/N,f);ctx.restore();
+  for(const [x0,y0,x1,y1,rx,ry,rw,rh] of [[0,0,70,0,0,0,70,H],[W,0,W-70,0,W-70,0,70,H],[0,0,0,50,0,0,W,50],[0,H,0,H-70,0,H-70,W,70]]){const g=ctx.createLinearGradient(x0,y0,x1,y1);g.addColorStop(0,'rgba(7,6,8,1)');g.addColorStop(1,'rgba(7,6,8,0)');ctx.fillStyle=g;ctx.fillRect(rx,ry,rw,rh)}}
+function frame(key,f,q){draw(key,f);return cv.toDataURL('image/jpeg',q||0.9).slice(23)}
+window.KEYS=Object.keys(S);
+</script></body></html>

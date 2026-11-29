@@ -1,0 +1,382 @@
+{
+ "id": "gef",
+ "title": "しゃべるマングース・ゲフ",
+ "subtitle": "残ったのは犬の毛と、声を運ぶ二重の板壁だけ",
+ "thumb_text": "喋るマングース／誰が喋った？",
+ "category": "怪異新聞",
+ "summary": "1931年9月、アイリッシュ海のマン島、ダルビー村外れの孤立した農家アーヴィング家で、板壁の裏から「僕はマングースだ」と名乗る甲高い声が聞こえ始めた。「ゲフ」と呼ばれたその声は童謡を真似し、噂話を持ち帰り、「僕は五次元だ」と嘯いた。1932年に大衆紙が「人間イタチの謎」と報じ、心霊研究家ハリー・プライスやナンドール・フォドーが島へ渡るが、家族以外にゲフの姿を確かめた者はいない。残った物証は飼い犬の毛とマングースではない足跡、そして家中に声を運ぶ二重の板壁だけ。孤立した農家の物語が、新聞と心霊研究者の手で怪異に育った仕組みを部品ごとに分解します。場面は当チャンネルのイメージアニメーションで、実在の人物の姿は再現していません。",
+ "sources": [
+  "Wikipedia (en)「Gef」 https://en.wikipedia.org/wiki/Gef",
+  "Erin Blakemore「The talking mongoose that mystified Britain」National Geographic 2023-09-19 https://www.nationalgeographic.com/history/article/gef-talking-mongoose-isle-of-man",
+  "Anna Green「The Strange Story of Gef the Talking Mongoose」Mental Floss 2015-12-27 https://www.mentalfloss.com/article/71816/strange-story-gef-talking-mongoose",
+  "Bee Wilson「I am the fifth dimension」London Review of Books Vol.39 No.15 2017（Christopher Josiffe『Gef! The Strange Tale of an Extra Special Talking Mongoose』Strange Attractor 2017 の書評） https://www.lrb.co.uk/the-paper/v39/n15/bee-wilson/i-am-the-fifth-dimension",
+  "Simon Gold「Gef the Talking Mongoose: The Extraordinary 1930s Mystery」Discovery UK 2024-09-03 https://www.discoveryuk.com/mysteries/gef-the-talking-mongoose-the-extraordinary-1930s-mystery/",
+  "Atlas Obscura「The Bizarre, True Story of Gef the Talking Mongoose」 https://www.atlasobscura.com/articles/gef-the-talking-mongoose-true-story-nandor-fodor",
+  "Harry Price & R. S. Lambert『The Haunting of Cashen's Gap』Methuen 1936（Senate House Library ハリー・プライス文庫） https://www.senatehouselibrary.ac.uk/",
+  "Nandor Fodor『Haunted People』1951（ゲフの章）"
+ ],
+ "scenes": {
+  "hook": "Night inside a 1931 Manx farmhouse: a dark wall of old wooden panelling with a narrow black gap along its top edge, a paraffin lamp on a table as the single light source, a tin saucer hanging from the ceiling on a string, a rain-streaked window at left. In the black gap two tiny yellow points (eyes) glint once per loop and vanish. No people, no animal body shown.",
+  "ch1": "Doarlish Cashen at autumn dusk, 1931: a lone stone farmhouse on a bare windswept slope above the Irish Sea, Isle of Man. Low streaming clouds, waving grass, a slate roof, one lit window as the light source, a fence of leaning posts, gorse, the sea as a band of waves far below. No people.",
+  "ch1b": "The farmhouse kitchen: a black iron range with a glowing firebox as light source, a kettle, a plain table with three chairs (empty), the panelled wall with its dark gap, a tin saucer hung from the ceiling swinging gently, a shaggy sheepdog lying asleep by the range (faceless black silhouette), a wall clock. No people.",
+  "ch2": "A 1932 Manchester newspaper office at night: a typewriter on a desk with a sheet on which the headline MAN-WEASEL MYSTERY / TALKING MONGOOSE OF THE ISLE OF MAN is typed letter by letter, a green banker's lamp as light source, a pile of newspapers, a wall calendar 1932, a telephone. No people.",
+  "ch2b": "An old printed map of the British Isles and the Irish Sea on a desk: the Isle of Man small in the middle. A ring of light spreads from the island and cities light up in order as the news travels: Douglas, Liverpool, Manchester, Dublin, Belfast, Glasgow, Birmingham, London. A desk lamp at right is the light source. No people.",
+  "ch3": "An ancient Indian palm-leaf manuscript (the Panchatantra) open on a low table: an oil lamp as light source, a simple ink illustration of a small long-bodied mongoose beside a cradle and a snake drawn as a curling line, Sanskrit-like strokes written by an unseen hand. Warm sandstone wall behind. No people.",
+  "ch3b": "A Manx hay meadow under the moon, mist in the hollows, a ruined stone cottage (tholtan) at the edge: hay stooks that stack themselves one by one as if by an invisible helper (the fenodyree), a scythe leaning on a wall, a lit cottage window far away as a second light source. No people, no figure of the spirit.",
+  "ch4": "Harry Price's investigation desk, 1935: a brass microscope, a circular magnified view in which two hairs lie side by side (one labelled GEF, one labelled MONA — sheepdog) and look identical, a glass slide, clay casts of paw prints, an envelope, a green desk lamp as light source, the book manuscript THE HAUNTING OF CASHEN'S GAP. No people.",
+  "ch4b": "A blueprint cross-section of the farmhouse wall: stone outer wall, a wide air cavity, double wooden panelling, a ceiling void. Sound waves (concentric arcs) travel from a small source in one room through the cavity and emerge in another room; labels STONE / AIR SPACE / PANELLING / SPEAKING TUBE. A lamp band sweeps the drawing. No people.",
+  "ch5": "A London courtroom bench in 1936 seen from the empty well of the court: an oak bench, a gavel, a brass scale, a copy of The Listener magazine, a typed BBC memorandum, a tall arched window with grey daylight as light source. No people.",
+  "ch5b": "A library archive room in the present day (Senate House): grey archive boxes labelled HARRY PRICE / IRVING DIARIES, an open diary with faded handwriting, a magnifying glass sliding over it, a reading lamp as light source, a framed blurry photograph of a hedge where nothing can be made out, dust-free. No people."
+ },
+ "motion": {
+  "hook": "The lamp flame breathes and the wall brightness follows it; the hanging saucer swings in a slow integer period; rain runs down the window; in a short window around mid-loop two yellow eyes blink open in the gap, hold, and vanish; slow 7% push-in toward the gap.",
+  "ch1": "Clouds stream across the sky in integer tiles; the grass and gorse sway; the window light breathes; the sea band of waves moves; slow pan right.",
+  "ch1b": "The firebox glow breathes and the floor reflection with it; the saucer swings; the sleeping dog's flank rises and falls; the clock's second hand turns once per loop; the panel gap is a steady black line.",
+  "ch2": "The headline is typed in two passes per loop with a blinking cursor; the lamp breathes; a telephone trembles for a few frames once per loop; a loose sheet lifts at one corner.",
+  "ch2b": "A ring of light expands from the Isle of Man once per loop; cities light in order of distance and lines reach them; the lamp band breathes; the ring and lines fade in the last sixth of the loop.",
+  "ch3": "The oil lamp flame flickers and the wall glow follows; strokes of script write themselves across the leaf in two passes; the mongoose drawing's eye glints; a moth circles the flame in an integer orbit.",
+  "ch3b": "Mist drifts across the hollows in integer tiles; hay stooks appear one by one along the field (position-based so the loop closes); the far window light breathes; a cloud covers and uncovers the moon once per loop.",
+  "ch4": "The circular microscope view slides slowly so the two hairs cross the field; the hair labels appear; the lamp breathes; a paw-print cast's shadow shifts with the lamp.",
+  "ch4b": "Concentric sound arcs travel along the cavity from one room to the other in integer periods; the lamp band sweeps left-right with ease; the labels light as the band passes.",
+  "ch5": "Grey daylight through the window breathes with passing clouds; a window pane's light moves on the bench; the gavel's shadow shifts; the pages of The Listener lift at a corner once per loop.",
+  "ch5b": "The magnifying glass slides across the diary and the writing inside it is enlarged; the reading lamp breathes; a box lid's shadow shifts; the framed photo's glass reflection slides once per loop."
+ },
+ "lines": [
+  {
+   "c": "mimei",
+   "bgm": "ominous",
+   "scene": "hook",
+   "telop": "マン島",
+   "fx": "pulse,flicker",
+   "t": "壁の中から、子どもの声がした。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "ominous",
+   "t": "1931年、マン島の一軒家。板壁の隙間で何かが囁き、やがて家族の名前を呼んだ。『僕はマングースだ』と。"
+  },
+  {
+   "c": "hasu",
+   "bgm": "ominous",
+   "fx": "pulse,red",
+   "t": "……誰が、喋ってる……"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "telop": "犬の毛",
+   "fx": "zoom",
+   "t": "先に結論。ゲフを家族以外が確かめた記録はない。残ったのは飼い犬の毛と、家中に声を運ぶ二重の板壁だけ。孤立した農家の物語を、新聞と心霊研究者が怪異に育てたのです。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "scene": "",
+   "t": "未明新聞のミメイです。今日は「しゃべるマングース・ゲフ」を部品ごとに分解します。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "chapter": "出来事：板壁の声",
+   "scene": "ch1",
+   "telop": "1931年9月",
+   "fx": "fog",
+   "t": "第一面。出来事の詳細です。1931年9月、アイリッシュ海に浮かぶマン島、ダルビー村の外れ。海を見下ろす斜面に、ドアリッシュ・カシェンという石造りの農家が一軒だけ建っていた。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "住むのはジェームズ・アーヴィング、妻のマーガレット、十三歳の娘ヴォイリー。父はリバプールでピアノやオルガンを売っていたが、第一次大戦のころに商売が傾き、この荒れた農場へ移っていた。隣家まで一マイル以上ある。"
+  },
+  {
+   "c": "yomi",
+   "bgm": "normal",
+   "t": "最初から、喋ったんですか。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "scene": "ch1b",
+   "telop": "天井の皿",
+   "fx": "flicker",
+   "t": "最初は音だった。板壁の裏で何かが引っ掻き、走り回り、唸る。フェレットのようでも、犬のようでも、赤ん坊のようでもあった。父は毒を撒き、罠を仕掛けたが、何も掛からない。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "やがて音は言葉になる。家族が教えた童謡を真似し、名前を呼び、自分を語り始めた。『僕はマングース。1852年6月7日、インドのデリー生まれ』。甲高い、人より一、二オクターブ高い声だったという。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "家族はゲフと呼び、天井から吊るした皿にベーコンやソーセージを置いた。ゲフは来客を知らせ、村の噂話を持ち帰る。『僕は五次元だ。世界八番目の不思議だ』。そして『お前たちを皆殺しにもできる。しないけどね』。"
+  },
+  {
+   "c": "hasu",
+   "bgm": "normal",
+   "fx": "flicker,red",
+   "t": "……しないけどね……"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "chapter": "初出：新聞が運んだ声",
+   "scene": "ch2",
+   "telop": "1932年",
+   "fx": "flicker",
+   "t": "第二面。初出と広まり方です。話が外に出たのは翌1932年。マンチェスターの大衆紙デイリー・ディスパッチが父の談話を載せ、「人間イタチの謎」と見出しを打った。孤島の農家の怪談は、一夜で人気記事になる。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "見出しの引力は三つ。まず「喋る」こと。幽霊屋敷は珍しくないが、冗談を言い、歌い、悪態をつく動物はいない。次に「田舎の娘」。十代の少女のいる家で起きる怪異は、当時の心霊研究の定番だった。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "三つ目は時代。世界恐慌の真っただ中、暗い紙面で、かまどの火の番までしてくれるマングースの話は、読者がほっと息をつける一コマだった。悪い知らせへの解毒剤、と後の歴史家は書いている。"
+  },
+  {
+   "c": "yomi",
+   "bgm": "normal",
+   "t": "記者は、見たんですか。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "scene": "ch2b",
+   "telop": "ロンドンへ",
+   "fx": "flicker",
+   "t": "見ていない。記者が来ると、ゲフは黙るか、壁の奥から一言だけ投げた。それでも話はロンドンへ届く。1935年7月、英国で最も有名な心霊研究家ハリー・プライスと、BBCの雑誌リスナーの編集長レックス・ランバートが島へ渡った。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "二人は農家に泊まり、壁に耳を当て、家族の日記を読んだ。ゲフは一言も喋らなかった。翌1936年、二人は『カシェンズ・ギャップの怪』という本を出す。信じるとも信じないとも書かない、慎重な一冊だった。"
+  },
+  {
+   "c": "hasu",
+   "bgm": "normal",
+   "fx": "flicker,red",
+   "t": "……客が来ると、黙る……"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "chapter": "古い部品：喋る獣と見えない働き手",
+   "scene": "ch3",
+   "telop": "二千年前",
+   "fx": "flicker",
+   "t": "第三面。古い部品です。喋るマングースは、ゲフが初めてではない。インドの古い説話集パンチャタントラには、家を守る忠実なマングースの話がある。赤子を蛇から救ったのに、血に汚れた口を見た母親に殺されてしまう。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "動物が人の言葉で善悪を語る物語は、二千年前から人を惹きつけてきた。英国では、マングースは帝国から来た賢い小動物の代名詞だった。ゲフの『インド生まれ』は、偶然ではないかもしれない。"
+  },
+  {
+   "c": "yomi",
+   "bgm": "normal",
+   "t": "マン島にも、何かあるんですか。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "scene": "ch3b",
+   "telop": "フィノディリー",
+   "fx": "fog",
+   "t": "ある。マン島には、夜のうちに干し草を刈り、羊を集めてくれる毛むくじゃらの精霊フィノディリーの伝承がある。姿は見せず、働き、気まぐれで、怒ると去る。ゲフが『かまどの火を見ていた』『来客を知らせた』と語ったのは、この型だ。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "もう一つ、声だけの怪異。1817年のアメリカ・テネシー州では、ベル家の農家で「見えない何か」が家族と会話し、歌い、噂話をした「ベルの魔女」の話が広まった。農家、娘、見えない声。部品はよく似ている。"
+  },
+  {
+   "c": "hasu",
+   "bgm": "normal",
+   "fx": "fog,red",
+   "t": "……姿を見せない、働き手……"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "chapter": "決め手：犬の毛と二重の壁",
+   "scene": "ch4",
+   "telop": "顕微鏡",
+   "fx": "scan",
+   "t": "第四面。決め手です。プライスたちが持ち帰った物証は三つ。ゲフが自分で切ったという毛、粘土に残した足跡と歯形、そして数枚の写真。毛は、生物学者ジュリアン・ハクスリーを通じて専門家の顕微鏡にかけられた。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "short": true,
+   "t": "結果は、犬の毛。アーヴィング家の牧羊犬モナの毛と、見分けがつかなかった。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "short": true,
+   "t": "足跡と歯形も、自然史博物館の専門家が「マングースのものではない」と断じた。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "写真はどれもピントが合わず、何かが写っているとしか言えない。ゲフの実在を家族の外へ持ち出せる物は、結局ひとつも残らなかった。しかし、本当の決め手は物証ではなく、家そのものにある。"
+  },
+  {
+   "c": "yomi",
+   "bgm": "normal",
+   "t": "家、ですか。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "scene": "ch4b",
+   "telop": "二重の板壁",
+   "fx": "scan",
+   "t": "そう、家だ。この農家は石の外壁の内側に、木の板を二重に張っていた。板と板の間には広い空洞がある。プライスはこう書いた。『家全体が一本の伝声管で、壁は響板のようだった』。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "つまり、どこかの部屋で小さく出した声が、壁の中を伝って別の部屋から聞こえる。ゲフが「壁の中にいる」のは、声が壁の中から来るからだった。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "fx": "scan,shake",
+   "t": "地元紙の記者は、娘が音を出している現場を見たと書いたとされる。父は、音は別の場所から来たと言い張った。多くの研究者は、十代の娘の腹話術と仕掛けを、家族と記者と信じたい人々が膨らませた、と結論づけている。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "fx": "scan,red",
+   "t": "ただし、注意がいる。娘ヴォイリーは生涯、自分が作ったものではないと言い続けた。嘘と断じる決定的な証拠も残っていない。分かっているのは、声を家族の外で確かめた人が、誰もいないということだけだ。"
+  },
+  {
+   "c": "hasu",
+   "bgm": "normal",
+   "fx": "scan,red",
+   "t": "……壁が、喋った……"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "chapter": "その後：裁判と精神分析医",
+   "scene": "ch5",
+   "telop": "名誉毀損",
+   "fx": "flicker",
+   "t": "第五面。その後の展開。話は思わぬ場所へ飛び火する。ロンドンで、ランバートが「マングースを信じるとは頭がおかしい」と陰口を叩かれ、名誉毀損で訴えた。1936年、裁判所は七千ポンドを超える賠償を認める。当時としては破格の額だった。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "マングース裁判と呼ばれたこの一件で、BBCの内部文書まで法廷に出され、首相が調査委員会を作る騒ぎになった。農家の壁の声が、国の放送局を揺らしたのです。"
+  },
+  {
+   "c": "yomi",
+   "bgm": "normal",
+   "t": "研究者は、諦めなかったんですか。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "scene": "ch5b",
+   "telop": "1937年2月",
+   "fx": "flicker",
+   "t": "1937年2月、心霊研究家で精神分析医のナンドール・フォドーが、農家に一週間泊まり込んだ。下宿代は五ポンド。ゲフは一度も声を出さなかった。帰り際、彼はゲフ宛てに『話してくれなくて残念だ』と手紙を残している。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "フォドーは後年、ゲフを「退屈した父ジェームズの心が外へ投げ出したもの」と解釈した。かつて都会で商売をしていた教養ある男が、孤島の荒れた農場に閉じ込められ、家族の物語を必要とした、と。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "telop": "1945年",
+   "t": "1945年に父が亡くなると、母と娘は農場を安く手放して島を出た。戦後、家を買った退役軍人が「ゲフを仕留めた」と黒白の毛の獣を見せたが、娘は「あれは違う」と言った。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "1970年、ヴォイリーは雑誌の取材に一度だけ応じ、ゲフのせいで島の子どもたちに「スプーク」と呼ばれ、人生を台なしにされたと語った。2005年に亡くなるまで、作り話だとは認めなかった。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "telop": "2023年の映画",
+   "t": "2017年には七年がかりの研究書が出て、2023年にはフォドーを主人公にした映画も作られた。九十年たっても、ゲフは誰にも姿を見せていない。"
+  },
+  {
+   "c": "hasu",
+   "bgm": "normal",
+   "fx": "flicker,red",
+   "t": "……まだ、壁の中……"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "chapter": "まとめ：怪異が育つ条件",
+   "scene": "",
+   "fx": "",
+   "t": "最終面。まとめです。ゲフの話から、怪異が本物に育つ条件を四つ取り出せます。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "一つ、閉じた家。隣家まで一マイル、証人は家族だけ。外の目が届かない場所では、物語は訂正されないまま大きくなる。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "二つ、声だけの存在。姿を見せないものは、否定できない。見えないことは、嘘の証拠にも本物の証拠にもならず、話だけを長持ちさせる。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "三つ、運び手。新聞は「喋る」「田舎の娘」「不況の息抜き」を見出しにし、心霊研究家は調べに行くことで話に格を与えた。調べれば調べるほど、ゲフは有名になった。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "四つ、守る理由。訂正すれば、娘は嘘つきになり、父は騙された男になる。家族には、最後まで物語を守る理由があった。"
+  },
+  {
+   "c": "yomi",
+   "bgm": "normal",
+   "t": "じゃあ、ゲフはいなかったんですか。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "いなかった、と証明した人もいない。ただ、いたと証明できる物も一つもない。残っているのは、犬の毛と、声を運ぶ壁と、守り続けられた物語だけです。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "ending",
+   "t": "今日の結論。ゲフを家族以外が確かめた記録はない。残ったのは飼い犬の毛と、家中に声を運ぶ二重の板壁だけ。孤立した農家の物語を、新聞と心霊研究者が怪異に育てたのです。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "ending",
+   "t": "壁の中から声がしたら、まず壁の構造を調べてください。それでも声が続くなら、誰がその物語を必要としているのかを考えてください。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "ending",
+   "t": "次回は「ネッシーの「外科医の写真」」。1934年に世界へ広まった一枚の写真と、六十年後に明かされた模型。怪物が観光になるまでを、部品ごとに分解します。"
+  },
+  {
+   "c": "yomi",
+   "bgm": "ending",
+   "t": "……選ばれたのは、あなたです。チャンネル登録、お願いします。"
+  },
+  {
+   "c": "hasu",
+   "bgm": "ending",
+   "t": "……壁の裏で、聞いてるよ……"
+  }
+ ]
+}

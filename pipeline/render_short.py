@@ -67,6 +67,8 @@ def header(d, script):
     d.line([(50, 160), (SW - 50, 160)], fill=R.RULE, width=1)
     d.text((60, 190), R.LABEL, font=R.F(R.SANS, 30), fill=R.SEAL)
     tf = R.F(R.SERIF, 92); y = 240
+    if d.textlength(script["title"], font=tf) > SW - 120:   # 12 字超の題名は字を小さくして 1 行に収める（2026-11-29 PDCA）
+        tf = R.F(R.SERIF, max(66, int(92 * (SW - 120) / d.textlength(script["title"], font=tf))))
     for ln in R.wrap(script["title"], tf, SW - 120, d)[:2]:
         d.text((60, y), ln, font=tf, fill=R.INK); y += 108
     hf = R.F(R.SERIF, 36)
