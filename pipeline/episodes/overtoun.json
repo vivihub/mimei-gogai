@@ -1,0 +1,414 @@
+{
+ "id": "overtoun",
+ "title": "オーバートゥン橋",
+ "subtitle": "犬が飛ぶ橋の正体は、見えない谷と作られた数字",
+ "thumb_text": "犬はなぜ／橋から飛ぶ？",
+ "category": "怪異新聞",
+ "summary": "スコットランド西部ダンバートン近郊のオーバートゥン橋は、1950年代から何百匹もの犬が同じ場所から谷へ飛んだと語られ、「犬が飛び込む橋」として世界に知られる。しかし「六百匹」は仮定の掛け算から生まれた数字とされ、動物保護団体にも事故の記録は無く、厚い石の欄干で谷が見えないことと、茂みの獣の匂いを追ったという説明が有力だ。2005年以降の報道の広がり、白い貴婦人と「薄い場所」の言い伝え、匂いの実験と反論、看板と引き綱までを部品ごとに分解します。場面は当チャンネルのイメージアニメーションで、実在の人物や事故の様子は描いていません。",
+ "sources": [
+  "Wikipedia (en)「Overtoun Bridge」 https://en.wikipedia.org/wiki/Overtoun_Bridge",
+  "Ceylan Yeginsu「'Dog Suicide Bridge': Why Do So Many Pets Keep Leaping Into a Scottish Gorge?」The New York Times 2019-03-27 https://www.nytimes.com/2019/03/27/world/europe/scotland-overtoun-bridge-dog-suicide.html （SBS News 転載 2019-03-28 https://www.sbs.com.au/news/dateline/article/dog-suicide-bridge-why-do-so-many-pets-keep-leaping-into-a-scottish-gorge/rel3aowgr ）",
+  "Brian Eggo「Despite the media reporting, the 'dog suicide bridge' is just an urban legend」The Skeptic 2021-04-19 https://www.skeptic.org.uk/?p=40528",
+  "James McMahon「The Mystery of the 'Dog Suicide' Bridge」VICE 2018-04-24 https://www.vice.com/en/article/the-mystery-of-the-dog-suicide-bridge/",
+  "Ella Morton「The Dog Suicide Bridge of Dunbartonshire」Atlas Obscura / Slate 2014-11-05 https://slate.com/life/2014/11/the-dog-suicide-bridge-of-dunbartonshire.html",
+  "Nathan Chandler「What's Really Going on at the 'Dog Suicide Bridge'?」HowStuffWorks 2019-12-30 https://science.howstuffworks.com/science-vs-myth/unexplained-phenomena/dog-suicide-bridge.htm",
+  "Benjamin Taub「Why Do Dogs Keep Jumping Off Scotland's 'Dog Suicide Bridge'?」IFLScience 2019-12-31 https://www.iflscience.com/plants-and-animals/why-do-dogs-keep-jumping-off-scotlands-dog-suicide-bridge/",
+  "Kristine De Abreu「Overtoun Bridge: Where Dogs Jump To Their Death」ExplorersWeb 2023-08-30 https://explorersweb.com/overtoun-bridge-where-dogs-jump-to-their-death/",
+  "Wikiwand「Overtoun House」 https://www.wikiwand.com/en/Overtoun_House",
+  "中野京子「犬が自殺…？ 数百匹が飛び降り死んだ「謎の橋」その怖すぎる噂」現代ビジネス 2020-10-30 https://gendai.media/articles/-/76650",
+  "パルモ「同じ場所で犬たちが謎の墜落死。犬の自殺スポット、スコットランド「オーヴァートン橋」」カラパイア 2013-01-18 https://karapaia.com/archives/52115226.html"
+ ],
+ "scenes": {
+  "hook": "The roadway of a Victorian stone bridge at dusk in one-point perspective: thick waist-high parapets with rounded bastions on both sides, dark trees, the towers of a baronial house at the far end with one lit window as the light source. A faceless dog silhouette stands on the road, ears pricked, and turns its head toward the right parapet. No people, no fall shown.",
+  "ch1": "Side view of the three-arch ashlar bridge over a wooded gorge under an overcast sky: a burn flowing below, mossy rocks, trees, a pale break in the cloud as light source, a dimension line reading 15 m.",
+  "ch1b": "A chalkboard plan of the bridge seen from above: the roadway, the bastions, the house direction; one spot on the right side near the end pulses; a sun icon, and three long-nosed dog silhouettes light in turn.",
+  "ch2": "A mid-2000s CRT monitor on a desk at night: a web page where a comment is typed, then newspaper-style headline cards for 2005, 2006, 2008 stack up; desk lamp.",
+  "ch2b": "A desk with an adding machine printing a paper tape: 1 x 12 x 50 = 600; tabloid cards stamped 600 pile up on the right; a thin folder labelled RECORDS stays empty; banker lamp.",
+  "ch3": "Overtoun House at night: a Scottish baronial mansion with turrets on a hill, moon behind drifting clouds, one upper window with a pale white glow (no figure), mist on the lawn.",
+  "ch3b": "A misty glen at dawn: a burn winding between standing stones and bare trees, a pale band of light on the horizon where the 'veil' is thin, slow fog ellipses.",
+  "ch4": "A top-view diagram of the scent test on grass: three canisters labelled MOUSE, SQUIRREL, MINK; ten small dog markers walk from a start line, seven go to MINK; tally bars.",
+  "ch4b": "A blueprint cross-section of the parapet: road, 46 cm thick wall, the drop behind it hidden; a dog-eye sight line hits the wall; wavy scent lines rise from the bank below where a small mink silhouette sits; foliage masks the gap.",
+  "ch5": "The bridge in grey daylight: a sign on the parapet reading PLEASE KEEP YOUR DOG ON A LEAD, a taut lead from the left edge to a calm sitting dog silhouette, a few falling leaves, drifting clouds.",
+  "ch5b": "A vet's desk in the evening: an open ledger with only two entries, a thin file, a stack of tabloids beside it, a desk lamp whose band sweeps the page, a window with the distant bridge."
+ },
+ "motion": {
+  "hook": "Slow 7% dolly-in along the roadway; the house window breathes; the dog's head turns to the parapet once per loop and ears twitch; a low mist band drifts in integer tiles; tree tops sway.",
+  "ch1": "Clouds drift in integer tiles and the light break breathes; the burn's wave lines flow; trees sway; the 15 m dimension line draws and fades; slow pan.",
+  "ch1b": "The marked spot pulses with rings; the sun icon's rays rotate; three dog silhouettes light in turn; chalk arrow draws toward the spot.",
+  "ch2": "A comment is typed character by character in two passes; headline cards slide in one by one and fade in the last sixth; the cursor blinks; scanlines inside the screen only.",
+  "ch2b": "The paper tape feeds upward as figures print; the machine handle pulls in a short window; tabloid cards drop onto the pile in sequence; the lamp breathes.",
+  "ch3": "Clouds cross the moon once and the lawn brightness follows; the white window glow breathes and flickers once; mist ellipses drift; slow push-in.",
+  "ch3b": "The horizon light band shimmers and widens with ease; the burn's lines flow; fog ellipses drift in integer periods; a bird crosses once.",
+  "ch4": "Ten dog markers walk out in sequence, seven curve to MINK, two to SQUIRREL, one to MOUSE; tally bars grow; scent rings pulse from each canister; all fade in the last sixth.",
+  "ch4b": "The sight line sweeps up and down and stops at the wall; scent lines rise in integer periods; a lamp band sweeps the drawing and labels brighten by distance; the dimension 46 cm draws.",
+  "ch5": "The lead sways slightly, the dog's tail wags and ear twitches; three leaves fall in integer periods; clouds drift; the sign catches a moving light band; slow pan.",
+  "ch5b": "The lamp band sweeps across the ledger and the two entries light; the tabloid corner lifts; the window light fades from dusk to night and back; the pen rolls slightly."
+ },
+ "lines": [
+  {
+   "c": "mimei",
+   "bgm": "ominous",
+   "scene": "hook",
+   "telop": "スコットランド",
+   "fx": "pulse,flicker",
+   "t": "石の橋で、犬が急に欄干へ跳んだ。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "ominous",
+   "t": "スコットランドの古い橋。1950年代から何百匹もの犬が、同じ場所から谷へ飛んだと語られてきた。"
+  },
+  {
+   "c": "hasu",
+   "bgm": "ominous",
+   "fx": "pulse,red",
+   "t": "……なにを、見たの……"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "telop": "記録なし",
+   "fx": "zoom",
+   "t": "先に結論。犬に死ぬ気はない。厚い石の欄干で谷が見えず、獣の匂いを追って越えた、が有力。そして「六百匹」という数字には、記録が見つかっていない。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "scene": "",
+   "t": "未明新聞のミメイです。今日は「オーバートゥン橋」を部品ごとに分解します。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "chapter": "出来事：同じ場所から跳ぶ",
+   "scene": "ch1",
+   "telop": "高さ15メートル",
+   "fx": "fog",
+   "t": "第一面。出来事の詳細です。舞台はスコットランド西部、ダンバートンの町はずれ。丘の上の屋敷オーバートゥン・ハウスへ続く道に、深い谷川をまたぐ、三連アーチの石橋が架かっている。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "橋から川床までは、およそ15メートル。この橋を散歩していた犬が、前ぶれもなく欄干に跳び乗り、そのまま谷へ落ちる。そういう話が、地元で繰り返し語られてきた。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "橋の両側には、腰より高い石の欄干が続き、ところどころが半円形に外へふくらんでいる。立ち止まって谷を眺めるための場所で、噂の「同じ場所」は、その一つの脇にあたる。"
+  },
+  {
+   "c": "yomi",
+   "bgm": "normal",
+   "t": "どの犬でも、起きるんですか。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "scene": "ch1b",
+   "telop": "右側の同じ場所",
+   "fx": "flicker",
+   "t": "語られる条件は、妙にそろっている。屋敷に向かって右側、橋の端に近い、欄干のふくらみの間。晴れて乾いた日。そして、コリーやレトリバーのような、鼻の長い犬種だという。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "2004年には、家族と歩いていたゴールデンレトリバーが跳び、けがをしながらも助かったと報じられた。翌2005年には、半年のうちに少なくとも五匹が続いた、とされる。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "telop": "もう一度跳んだ",
+   "t": "助かった犬が斜面を駆け上がり、もう一度跳んだ、という話まである。飼い主たちは口をそろえる。直前まで、いつもと何も変わらなかった、と。"
+  },
+  {
+   "c": "hasu",
+   "bgm": "normal",
+   "fx": "flicker,red",
+   "t": "……呼ばれたんだよ……"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "chapter": "初出：数字はどこから来た",
+   "scene": "ch2",
+   "telop": "2005年",
+   "fx": "scan",
+   "t": "第二面。初出と広まり方です。噂は1950年代から、とよく書かれる。ところが、当時の新聞記事や役所の記録として確認できるものは、今のところ示されていない。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "英国の懐疑主義団体の調べでは、ネットで確認できる最初の言及は、2005年に書かれたブログのコメント。翌2006年に大衆紙デイリー・メールが「死んだ犬は五十匹」と報じ、話は全国区になったという。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "2008年にはテレビのドキュメンタリーが作られ、橋は「犬の自殺橋」というあだ名で世界に知られていく。日本でも2013年には、ネットの不思議ニュースとして紹介されている。"
+  },
+  {
+   "c": "yomi",
+   "bgm": "normal",
+   "t": "五十匹とか六百匹とか、誰が数えたんですか。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "scene": "ch2b",
+   "telop": "600匹",
+   "fx": "scan",
+   "t": "そこが核心です。「六百匹」は、2009年に米国の娯楽サイトが載せた記事にさかのぼる、と指摘されている。1960年代から月に一匹、という仮定で掛け算をした数字だった。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "fx": "scan,shake",
+   "t": "つまり、数えた数字ではなく、計算で作った数字。それが2015年以降、英国の大衆紙に繰り返し載り、2019年にはニューヨーク・タイムズも「タブロイドによれば六百」と紹介した。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "fx": "scan",
+   "t": "同じ記事は「地元の研究者の推計では三百匹以上、死んだのは少なくとも五十匹」とも伝える。ただ懐疑主義団体は、裏づけとなる記録は見当たらない、としている。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "動物保護団体スコットランドSPCAには、この橋での犬の事故の記録が無いという。近くで二十年以上働く獣医師が把握していたのも、二件だけだった。"
+  },
+  {
+   "c": "hasu",
+   "bgm": "normal",
+   "fx": "scan,red",
+   "t": "……数えたひとは、いない……"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "chapter": "古い部品：白い貴婦人",
+   "scene": "ch3",
+   "telop": "1895年完成",
+   "fx": "fog",
+   "t": "第三面。古い部品です。屋敷を建てたのは、化学工業で財を成したホワイト家。1860年代に館が建ち、跡を継いだジョンが1895年、造園家ミルナーの設計でこの橋を完成させた。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "ジョンは男爵、オーバートゥン卿となり、1908年に亡くなる。残された夫人は三十年あまり、悲しみの中で暮らしたと語られ、その姿が「白い貴婦人」として窓辺や敷地に現れるという。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "屋敷はその後、1938年に町へ譲られ、戦後は産院として使われた。2001年からは米国テキサス出身の牧師夫妻が借り、キリスト教の施設として開いている。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "telop": "白い貴婦人",
+   "t": "白い貴婦人は、英国の古い館につきものの幽霊の型だ。そこへ「犬は人に見えないものを感じ取る」という俗信が重なると、犬が跳ぶ理由の席に、幽霊が座る。"
+  },
+  {
+   "c": "yomi",
+   "bgm": "normal",
+   "t": "土地そのものが特別だ、という話も聞きました。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "scene": "ch3b",
+   "telop": "シン・プレイス",
+   "fx": "fog",
+   "t": "ケルトの言い伝えにある「シン・プレイス」、薄い場所ですね。この世とあの世の境が薄い土地、という考え方で、この谷がそれに当たる、と語る人がいる。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "屋敷を借りて暮らす牧師も、ここは他より霊的な場所だと語っている。グラスゴーの教師は、十一年調べた末に「幽霊だと確信した」と本に書いた。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "1994年には、この橋で幼い命が失われる痛ましい事件も起きた。詳しくは語りませんが、これも後から「呪われた橋」という物語の部品に組み込まれていった。"
+  },
+  {
+   "c": "hasu",
+   "bgm": "normal",
+   "fx": "fog,red",
+   "t": "……薄いところは、破れやすい……"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "chapter": "決め手：欄干と獣の匂い",
+   "scene": "ch4",
+   "telop": "十匹中七匹",
+   "fx": "scan",
+   "t": "第四面。決め手です。2000年代の半ばとされるが、犬の行動の専門家サンズ博士と、野生動物の専門家セクストンが、保護団体の依頼を受け、テレビの取材班とともに橋を調べた。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "short": true,
+   "t": "橋の下の茂みには、ネズミとリスとミンクの痕跡があった。三つの匂いを十匹の犬にかがせると、七匹がミンクへ向かった。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "short": true,
+   "telop": "谷が見えない",
+   "t": "欄干は厚さ約46センチの石。犬の目の高さからは谷が見えず、壁の向こうは地続きに見える。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "short": true,
+   "t": "匂いは晴れて乾いた日ほど強く残り、鼻の長い犬ほど強く引かれる。噂の条件は、この説明と重なる。"
+  },
+  {
+   "c": "yomi",
+   "bgm": "normal",
+   "t": "じゃあ、ミンクが犯人で決まりですね。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "scene": "ch4b",
+   "telop": "厚さ46センチ",
+   "fx": "scan",
+   "t": "そう単純でもない。地元で五十年狩りをしてきた男性は「この辺りにミンクはいない」と反論している。ミンクの住む川は各地にあるのに、なぜこの橋だけなのか、という疑問も残る。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "博士は、匂いだけでなく橋の形との組み合わせだと説明する。欄干は先すぼまりで、跳び乗った犬は止まれない、という見方もある。屋敷の牧師は「そのまま転げ落ちる」と語っている。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "telop": "異常なし",
+   "t": "音の説も調べられた。近くの海軍基地の潜水艦が原因だという噂に対し、音響の専門家が橋で測ったが、異常は何も出なかった。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "fx": "scan,red",
+   "t": "正直に言えば、匂いの実験は十匹で、決定的な証明ではない。確かなのは、谷の見えない厚い欄干があり、犬は好奇心で壁を越える生き物だ、ということです。"
+  },
+  {
+   "c": "hasu",
+   "bgm": "normal",
+   "fx": "scan,red",
+   "t": "……好奇心が、犬を……"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "chapter": "その後：看板と引き綱",
+   "scene": "ch5",
+   "telop": "犬にリードを",
+   "fx": "fog",
+   "t": "第五面。その後の展開。橋には今、犬にリードを付けるよう呼びかける看板が立っている。動物保護団体の助言も同じで、対策はつまり、引き綱一本です。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "それでも物語は育ち続けた。米国のテレビ番組が取り上げ、2019年には米国の有力紙ニューヨーク・タイムズが現地を取材した。2023年には、橋を題材にした短編映画まで作られている。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "日本でも、作家の中野京子さんが西洋の奇譚として取り上げるなど、「犬が自ら飛ぶ橋」は定番の不思議話になった。"
+  },
+  {
+   "c": "yomi",
+   "bgm": "normal",
+   "t": "地元の人は、どう見ているんでしょう。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "scene": "ch5b",
+   "telop": "獣医師の証言",
+   "fx": "flicker",
+   "t": "温度差がある。橋の近くに住み、毎日犬と渡っている獣医師は、橋が目の錯覚を起こすだけだと話す。犬は障害物を跳び越えるつもりで、向こう側に地面が無いとは知らない。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "グラスゴーの懐疑主義団体は2021年、数字の出どころをたどり、「これは都市伝説だ」と結論づけた。犬が落ちた事例はある。けれど、何百匹という規模を支える記録は無い。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "ここからは推測です。記事が増えるほど訪れる人が増え、連れて来られる犬が増えれば、事故の機会も増える。噂が、噂の証拠を自分で作っていく形になりうる。"
+  },
+  {
+   "c": "hasu",
+   "bgm": "normal",
+   "fx": "flicker,red",
+   "t": "……見に来たね、きみも……"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "chapter": "まとめ：数字が育つ条件",
+   "scene": "",
+   "fx": "",
+   "t": "最終面。まとめです。オーバートゥン橋から、小さな事故が「呪われた橋」に育つ条件を四つ取り出せます。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "一つ、本当の核。犬が落ちた事例は実際にある。ゼロから作った話ではないから、否定されても消えない。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "二つ、数えた人のいない数字。月に一匹という仮定の掛け算が、引用を重ねるうちに「記録」の顔をし始めた。数字は、出どころまでさかのぼらないと重さが分からない。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "三つ、舞台装置。古い屋敷、亡き卿の夫人、霧の谷。説明の席が空いていると、そこに幽霊が座る。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "四つ、動機の読み替え。犬は匂いを追って壁を越えただけかもしれない。それを「自ら死を選んだ」と人の言葉で語り直した瞬間、事故は怪異になる。"
+  },
+  {
+   "c": "yomi",
+   "bgm": "normal",
+   "t": "結局、橋に何かいるんですか。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "いるとすれば、茂みの小さな獣でしょう。幽霊を否定しきる証拠はありませんが、欄干と匂いで説明がつく以上、先に疑うべきはそちらです。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "ending",
+   "t": "今日の結論。犬に死ぬ気はない。厚い石の欄干で谷が見えず、獣の匂いを追って越えた、が有力。そして「六百匹」という数字には、記録が見つかっていない。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "ending",
+   "t": "恐ろしい数字に出会ったら、誰がどうやって数えたのかを確かめてください。そして高い橋では、犬の引き綱を短く。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "ending",
+   "t": "次回は「エンフィールドのポルターガイスト」。1977年、ロンドン北部の公営住宅で家具が動き、少女がしわがれ声で話したという騒動を、部品ごとに分解します。"
+  },
+  {
+   "c": "yomi",
+   "bgm": "ending",
+   "t": "……選ばれたのは、あなたです。チャンネル登録、お願いします。"
+  },
+  {
+   "c": "hasu",
+   "bgm": "ending",
+   "t": "……リード、離さないでね……"
+  }
+ ]
+}
