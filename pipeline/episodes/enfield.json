@@ -1,0 +1,423 @@
+{
+ "id": "enfield",
+ "title": "エンフィールドのポルターガイスト",
+ "subtitle": "老人の声は少女の喉から。記録二千件の中身",
+ "thumb_text": "少女の声は／誰のもの？",
+ "category": "怪異新聞",
+ "summary": "1977年8月、ロンドン北部エンフィールドの公営住宅で、家具が動き、物が飛び、十一歳の少女が老人の声で話し始めたとされる騒動は、警察官の目撃と新聞報道、心霊現象研究協会（SPR）の一年を超える調査で「最もよく記録された幽霊屋敷」と呼ばれるようになった。しかし声は仮声帯を使った発声で説明でき、隠しカメラはいたずらの現場を捉え、本人も一部は芝居だったと認めている。警官の供述、二千件という数字の出どころ、何百年も続く「騒がしい霊」の型、喉の測定と連続写真、映画化までを部品ごとに分解します。本編の映像は使用せず、場面は当チャンネルのイメージアニメーションです。実在の人物の姿は描いていません。",
+ "sources": [
+  "Wikipedia (en)「Enfield poltergeist」 https://en.wikipedia.org/wiki/Enfield_poltergeist",
+  "Melvyn Willin「Enfield Poltergeist」Psi Encyclopedia（Society for Psychical Research）2015-10-01 https://psi-encyclopedia.spr.ac.uk/articles/enfield-poltergeist/",
+  "Joe Nickell「Enfield Poltergeist」Skeptical Inquirer Vol.36 No.4 2012年7・8月号 https://cdn.centerforinquiry.org/wp-content/uploads/sites/29/2012/07/22164252/p12.pdf",
+  "Time Out London Film「Five reasons why London's most famous poltergeist case is a hoax」（Chris French 教授への取材）Time Out 2016-06-17 https://www.timeout.com/london/blog/five-reasons-why-londons-most-famous-poltergeist-case-is-a-hoax-061616",
+  "John Saavedra「The Conjuring 2's Enfield Case: A True Story That Still Haunts Us Today」Den of Geek 2021-02-26 https://www.denofgeek.com/movies/the-conjuring-2-enfield-case-true-story-janet-bill-wilkins-tape",
+  "Roger Clarke「1977: The Amityville Haunting and the Enfield House」The History Reader 2014-11-05 https://www.thehistoryreader.com/cultural-history/1977-the-amityville-haunting-and-the-enfield-house/",
+  "「After 40 Years The Enfield Poltergeist Is Still Britain's Best Ghost Story」Higgypop 2017-08-03 https://www.higgypop.com/news/the-enfield-poltergeist/",
+  "「Enfield Poltergeist」Mysterious Britain & Ireland（Zoe Brennan, Daily Mail 2011-10-28 ほかを再録） https://www.mysteriousbritain.co.uk/?p=3659",
+  "Wikipedia (en)「Anita Gregory」 https://en.wikipedia.org/wiki/Anita_Gregory",
+  "Wikipedia (en)「Poltergeist」 https://en.wikipedia.org/wiki/Poltergeist"
+ ],
+ "scenes": {
+  "hook": "A children's bedroom at night in a 1970s council house: patterned wallpaper, two beds with rumpled blankets (nobody visible), a bedside lamp as the light source, a reel-to-reel tape recorder on the floor, a curtain. No people.",
+  "ch1": "A row of 1920s semi-detached council houses at night seen from the street: one upstairs window lit, a street lamp, a police car's blue light at the kerb, drifting clouds.",
+  "ch1b": "A dark living room: an armchair on a carpet, a torch beam, the kitchen wall at the right; a dashed measure on the floor reading about 1 m; four knock rings on the wall.",
+  "ch2": "A newsroom desk: an original tabloid front page being typeset with our own headline, a camera with a flash, a few toy bricks flying across; desk lamp.",
+  "ch2b": "The investigators' table: a reel-to-reel recorder with turning reels, a stack of tape boxes that grows, a notebook with tally counters VISITS 180 / NIGHTS 25; lamp.",
+  "ch3": "A 17th-century woodcut on aged paper: a drum hovering above a timber house with drumsticks beating by themselves, hatched clouds, a candle.",
+  "ch3b": "A chalkboard: four boxes (17C DRUM, 18C RECTORY, 18C LONDON LANE, 1977 ENFIELD) light in turn and dashed lines converge on the centre label A CHILD AT THE CENTRE.",
+  "ch4": "A blueprint-style schematic of a throat as an abstract tube: the true vocal folds and, above them, the false folds vibrating; an oscilloscope trace switching between a smooth and a rough wave. No face.",
+  "ch4b": "A light table with a contact sheet of six frames from a motor-drive camera: a small faceless silhouette rises and falls above a bed in an arc; a red frame marker steps along; a loupe.",
+  "ch5": "A dark shelf of media in a row: a 1980 paperback, a 1992 television set, a 2015 TV slate, a 2016 cinema clapperboard; each lights in turn under a moving spotlight.",
+  "ch5b": "A reel-to-reel tape on an archive desk beside a pie chart that swings between 2% and 100%; boxes of tapes, a reading lamp, a window going from dusk to night."
+ },
+ "motion": {
+  "hook": "Slow 7% push-in; the lamp breathes and dips once; reels turn at integer speed; the VU needle jumps in a short window; the curtain sways; a slipper slides across the floor once.",
+  "ch1": "Clouds drift in integer tiles; the upstairs window flickers; the blue police light pulses at an integer rate and sweeps the facades; slow pan.",
+  "ch1b": "The armchair wobbles then slides about a metre with ease and returns; the torch beam sweeps; four knock rings pulse on the wall in sequence; the measure line draws.",
+  "ch2": "The headline is typed in two passes; the flash fires once (a few frames); five bricks arc across in integer periods; the lamp breathes.",
+  "ch2b": "Reels turn; tape boxes stack up one by one and fade in the last sixth; the tally numbers count up; the lamp band sweeps the notebook.",
+  "ch3": "The drumsticks beat alternately; impact rings spread from the drum; the drum bobs; the candle flame flickers and the paper light breathes.",
+  "ch3b": "Boxes light in turn; dashed lines grow to the centre; the centre label pulses; a slow drift.",
+  "ch4": "The lower folds vibrate fast and fine, then the upper folds vibrate coarse; the trace morphs between smooth and rough; a lamp band sweeps and labels brighten by distance.",
+  "ch4b": "The red marker steps frame to frame (6 per loop, twice); the silhouette in the big preview bounces in an arc; the loupe slides with ease; the light table breathes.",
+  "ch5": "A spotlight slides along the shelf with ease and each item brightens by distance; the TV screen flickers with scanlines inside it; the clapper snaps in a short window.",
+  "ch5b": "The reels turn; the pie wedge eases from 2% to 100% and back; the window fades from dusk to night; the lamp breathes."
+ },
+ "lines": [
+  {
+   "c": "mimei",
+   "bgm": "ominous",
+   "scene": "hook",
+   "telop": "1977年",
+   "fx": "pulse,flicker",
+   "t": "少女の口から、老人の声がした。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "ominous",
+   "t": "1977年のロンドン。家具が動き、十一歳の少女が、この家で死んだ男を名乗って話し始めた。"
+  },
+  {
+   "c": "hasu",
+   "bgm": "ominous",
+   "fx": "pulse,red",
+   "t": "……だれの、声……"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "telop": "声は本人の喉",
+   "fx": "zoom",
+   "t": "先に結論。声は、少女自身の喉から出たと見るのが有力。いたずらの現場は何度も押さえられた。ただし、すべてが芝居だったと証明した人もいない。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "scene": "",
+   "t": "未明新聞のミメイです。今日は「エンフィールド事件」を部品ごとに分解します。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "chapter": "出来事：動いた家具と声",
+   "scene": "ch1",
+   "telop": "公営住宅",
+   "fx": "fog",
+   "t": "第一面。出来事の詳細です。舞台はロンドン北部のエンフィールド、グリーン通り284番地の公営住宅。母親のペギー・ホジソンさんが、四人の子どもと暮らしていた。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "1977年8月の終わりの夜。子ども部屋で壁を叩く音がして、重いタンスが、誰も触れていないのに床を滑ったという。一家は隣の家へ逃げ込み、隣人が警察を呼んだ。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "scene": "ch1b",
+   "telop": "約1メートル",
+   "fx": "flicker",
+   "t": "9月1日の午前1時ごろ、警官が到着する。女性警官のヒープス巡査は、明かりを消した居間で壁を叩く音を四回聞き、続いて椅子が揺れ、台所の壁の方へ1メートルほど滑るのを見た。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "巡査は椅子を調べたが、動いた理由は見つからなかった。この目撃は、署名入りの供述書として残っている。事件が「ただの噂」で終わらなかった、最初の理由です。"
+  },
+  {
+   "c": "yomi",
+   "bgm": "normal",
+   "t": "警察官が見たなら、もう本物じゃないですか。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "見たのは事実でしょう。ただ、暗い部屋で一度きりです。心理学のフレンチ教授は、目撃証言はもともと当てにならないとして、この場面を例に挙げている。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "その後の数日、ビー玉やレゴのブロックが部屋を飛び交ったとされる。騒ぎの中心にいたのは、十一歳の次女ジャネットさんと、十二、三歳の姉マーガレットさんだった。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "12月には、ジャネットさんの口から、しわがれた老人の声が出始める。声は「ビル」と名乗り、目が見えなくなって、一階の椅子で死んだ、と語った。"
+  },
+  {
+   "c": "hasu",
+   "bgm": "normal",
+   "fx": "flicker,red",
+   "t": "……ここは、わたしの家……"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "chapter": "初出：新聞が呼んだ調査員",
+   "scene": "ch2",
+   "telop": "9月4日",
+   "fx": "flicker",
+   "t": "第二面。初出と広まり方です。9月4日、隣人が大衆紙デイリー・ミラーに電話をかける。記者と写真家が駆けつけ、写真家のモリスさんは、飛んできたレゴが額に当たったと語っている。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "9月10日、同紙が大きく報じる。数日のうちに、BBCのラジオ記者も家に入った。最初の物音から二週間たらずで、一軒の公営住宅が、全国の話題になった。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "記者は心霊現象研究協会、略称SPRにも連絡していた。入会したばかりの発明家、モーリス・グロスさんが9月5日に、作家のガイ・プレイフェアさんが12日に、この家を訪れる。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "scene": "ch2b",
+   "telop": "訪問180回",
+   "fx": "flicker",
+   "t": "二人の調査は一年を超えた。訪問は百八十回、泊まり込みは二十五夜。録音機を回し続け、目撃者は三十人以上、記録された出来事は二千件にのぼる、という見積もりもある。"
+  },
+  {
+   "c": "yomi",
+   "bgm": "normal",
+   "t": "二千件！ それだけ記録があれば、決まりですよね。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "数は多い。ただ、作家のロジャー・クラークは、詳しい経過の出どころが、プレイフェアさん自身の本にほぼ限られる、と指摘する。数えたのは、信じる側の人だった。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "telop": "疑う会員",
+   "t": "一方で、疑う会員も家を訪れている。12月、同じSPRのグレゴリーさんとベロフさんは現場を見て、少女たちがいたずらをしている、と結論した。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "同じ協会の中で、評価が割れた。1978年にSPRが設けた委員会は「超常現象の良い証拠がある」としつつ、あの声については判断を控えている。"
+  },
+  {
+   "c": "hasu",
+   "bgm": "normal",
+   "fx": "flicker,red",
+   "t": "……信じたい人が、数える……"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "chapter": "古い部品：騒がしい霊の型",
+   "scene": "ch3",
+   "telop": "騒がしい霊",
+   "fx": "flicker",
+   "t": "第三面。古い部品です。ポルターガイストはドイツ語で「騒がしい霊」。物音がして、物が飛ぶ。この型の話は、何百年も前から、繰り返し記録されてきた。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "十七世紀のイングランドには「テッドワースの太鼓」、十八世紀にはエプワースの牧師館の騒ぎがある。ロンドンのコック・レーンの幽霊騒動は、文豪ジョンソン博士まで巻き込んだ。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "scene": "ch3b",
+   "telop": "中心に子ども",
+   "fx": "scan",
+   "t": "研究者が早くから気づいた共通点がある。騒ぎの中心に、思春期の子ども、とくに少女がいることが多い。エンフィールドの中心も、十一歳と十二、三歳の姉妹だった。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "十九世紀の研究者フランク・ポドモアは、これを「いたずらな少女」の説としてまとめた。子どもが音を立て、信じやすい大人がそれを膨らませていく、という見方です。"
+  },
+  {
+   "c": "yomi",
+   "bgm": "normal",
+   "t": "でも、子どもにそんなに長く、大人をだませますか。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "telop": "約四割",
+   "t": "だます必要は、あまり無いんです。大人の側が、見たい物を補ってくれる。フレンチ教授は、曲げた鍵を見せると、約四割の人が「まだ曲がり続けている」と答えた実験を挙げている。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "時代の空気もあった。クラークによれば、同じ1977年、アメリカのアミティヴィルの幽霊屋敷を描いた本がイギリスで出ている。「家が人を襲う」物語を、人々は待っていた。"
+  },
+  {
+   "c": "hasu",
+   "bgm": "normal",
+   "fx": "scan,red",
+   "t": "……見たいものを、見る……"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "chapter": "決め手：喉とカメラ",
+   "scene": "ch4",
+   "telop": "仮声帯",
+   "fx": "scan",
+   "t": "第四面。決め手です。まず、あの声。物理学者と音声学者が、ジャネットさんの喉を測定器で調べている。結果が指したのは、声帯のすぐ上にある、もう一組のひだだった。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "short": true,
+   "t": "老人の声は、声帯の上にある「仮声帯」を使えば出せる。プロの腹話術師も家を訪れ、声の芸だと判断した。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "声の主「ビル」については、後に息子だという男性が、父は確かにあの家で亡くなった、と証言した。ただ、声の言葉づかいは子どものもので、話題の飛び方まで本人とそっくりだった、と記録されている。"
+  },
+  {
+   "c": "yomi",
+   "bgm": "normal",
+   "t": "じゃあ、宙に浮いた写真は？ あれは有名ですよね。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "scene": "ch4b",
+   "telop": "連続写真",
+   "fx": "scan",
+   "t": "あれは、新聞社が据えた自動のカメラが連続で撮ったものです。検証した研究者は、ベッドで跳ねた途中に見える、と指摘した。ジャネットさんは、学校の運動競技で一番の選手だった。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "short": true,
+   "t": "隣の部屋に隠したビデオには、少女が自分の手でスプーンを曲げ、鉄の棒を曲げようとする姿が映っていた。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "手品師のミルボーン・クリストファーも家を調べ、とても賢い少女のしわざだ、と見た。調査員の二人でさえ、姉妹がときどき自分たちをだまそうとしたことは認めている。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "short": true,
+   "fx": "scan,shake",
+   "t": "本人も後年、一部は芝居だったと認めた。調査員が気づくか試した、と。その割合を本人は「2パーセント」と語る。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "telop": "2％",
+   "fx": "scan",
+   "t": "最初の告白は1980年のテレビ、「2パーセント」は2011年の新聞の取材です。懐疑派の調査家ジョー・ニッケルは、実際は100パーセントに近いだろう、と書いている。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "fx": "scan,red",
+   "t": "正直に言えば、残りの98パーセントが本物だという証明も、すべてが芝居だという証明も、どちらも無い。確かなのは、検証できた場面では、いたずらが見つかった、ということです。"
+  },
+  {
+   "c": "hasu",
+   "bgm": "normal",
+   "fx": "scan,red",
+   "t": "……のこりは、ほんもの……？"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "chapter": "その後：映画になった家",
+   "scene": "ch5",
+   "telop": "1978年秋",
+   "fx": "flicker",
+   "t": "第五面。その後の展開です。騒ぎは1978年の秋ごろから収まっていき、79年までには止んだとされる。ジャネットさんは病院で検査を受けたが、異常は見つからなかった。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "1980年、プレイフェアさんが記録を本にまとめる。92年にはBBCが、この事件を下敷きにした偽の生中継ドラマを放送し、2015年には連続ドラマにもなった。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "telop": "映画化",
+   "t": "2016年の映画『死霊館 エンフィールド事件』は、アメリカの心霊研究家ウォーレン夫妻を主役にした。ただ、夫妻が実際にこの家にいたのは、短い訪問だけだったとされている。"
+  },
+  {
+   "c": "yomi",
+   "bgm": "normal",
+   "t": "映画だと、夫妻が解決したことになってますよね。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "物語としてはそうです。実際に一年以上通ったのは、SPRの二人でした。映画が有名になるほど、元の出来事の姿は、映画の方へ引っぱられていく。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "scene": "ch5b",
+   "telop": "録音テープ",
+   "fx": "flicker",
+   "t": "2023年には、当時の録音テープに俳優が口の動きを合わせるドキュメンタリーも作られた。四十年以上たって、あの声が、もう一度主役になった。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "母親のペギーさんは2003年に亡くなった。あの家は今も、人が暮らしている普通の住宅です。訪ねたり、のぞいたりする場所ではありません。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "ジャネットさんは後に、学校で「幽霊少女」とからかわれた、と語っている。騒ぎの真偽がどうであれ、十一歳の子どもが全国の見世物になったことは、事実です。"
+  },
+  {
+   "c": "hasu",
+   "bgm": "normal",
+   "fx": "flicker,red",
+   "t": "……テープは、まだ回ってる……"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "chapter": "まとめ：幽霊屋敷が育つ条件",
+   "scene": "",
+   "fx": "",
+   "t": "最終面。まとめです。エンフィールドが「最もよく記録された幽霊屋敷」と呼ばれるまでに育った条件は、三つあります。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "一つめ。最初の数日に、警察官という信用できる目撃者がいた。二つめ。二週間たらずで新聞とラジオが入り、家族は「見られる側」になった。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "三つめ。信じる調査員が一年以上通い、録音し、数え続けた。記録の量が、そのまま証拠の重さに見えてしまう。"
+  },
+  {
+   "c": "yomi",
+   "bgm": "normal",
+   "t": "量が多いのと、確かなのとは、別なんですね。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "そうです。二千件の報告より、一本の隠しカメラの方が、多くを語ることがある。怖い話に出会ったら、誰が、どんな条件で記録したのかを見てください。"
+  },
+  {
+   "c": "yomi",
+   "bgm": "normal",
+   "t": "結局、幽霊は……いなかった？"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "いたずらがあったことは確かです。それ以外は、わからない。わからないものを、わからないまま置いておくのも、新聞の仕事です。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "ending",
+   "t": "今日の結論。声は、少女自身の喉から出たと見るのが有力。いたずらの現場は何度も押さえられた。ただし、すべてが芝居だったと証明した人もいない。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "ending",
+   "t": "記録の多さに圧倒されたら、その記録を取ったのが誰なのかを、確かめてください。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "ending",
+   "t": "次回は「カシマさん」。この話を聞いた人のところへ来る、と語り継がれてきた足のない女の噂を、部品ごとに分解します。"
+  },
+  {
+   "c": "yomi",
+   "bgm": "ending",
+   "t": "……選ばれたのは、あなたです。チャンネル登録、お願いします。"
+  },
+  {
+   "c": "hasu",
+   "bgm": "ending",
+   "t": "……録音、止めないでね……"
+  }
+ ]
+}
