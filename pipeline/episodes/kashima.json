@@ -1,0 +1,431 @@
+{
+ "id": "kashima",
+ "title": "カシマさん",
+ "subtitle": "聞くと来る怪談の正体は「伝える仕組み」",
+ "thumb_text": "なぜ聞くと／来るのか？",
+ "category": "怪異新聞",
+ "summary": "「この話を聞くと、三日以内に足のない女がやって来る」と語り継がれてきた学校の怪談・カシマさんは、いま確認できる最古の記録が1972年の雑誌記事（札幌の「化神魔サマ」）で、その時点で「問いと答え」と「三日以内に五人へ伝える」という条件が揃っていたとされる。怪異研究家の朝里樹はこれを不幸の手紙の口頭版と位置づけ、名前の由来（鹿島様・鹿島神宮など）には定説が無い。問いと答え、期限、合言葉という部品がどう話を運んだのか、口裂け女・テケテケ・チェーンメール・映画へと乗り換えていった経路までを部品ごとに分解します。本編の映像は使用せず、場面は当チャンネルのイメージアニメーションです。実在の人物の姿は描いていません。",
+ "sources": [
+  "Wikipedia (ja)「カシマさん」 https://ja.wikipedia.org/wiki/カシマさん",
+  "朝里樹「「このメールを10人以上に送らないと…」不幸の手紙が「チェーンメール」に変わるまで」現代ビジネス 2022-01-09 https://gendai.media/articles/-/90954",
+  "文春オンライン編集部「「LINEわらし」を知っていますか？ 28歳妖怪マニアが語る“怪異トレンド今昔物語”」（朝里樹インタビュー）文春オンライン 2018-06-10 https://bunshun.jp/articles/-/7668?page=4",
+  "朝里樹「夏の定番「怖い話」がイマドキっぽく変化している深〜いワケ」現代ビジネス 2019-07-12 https://gendai.media/articles/-/65779",
+  "「かしまさん関連年表」（個人サイト。松山ひろし『呪いの都市伝説 カシマさんを追う』アールズ出版 2004 ほかに基づく年表） http://go_raptor.tripod.com/history.htm",
+  "taraiochi「都市伝説・テケテケとカシマさんの元ネタを探してみました！」note 2021-05-26 https://note.com/taraiochi/n/n59bcf063703b",
+  "益子清孝・伊藤正祥「秋田県の鹿嶋行事」『秋田県立博物館研究報告』8号 1983-03 https://www.akihaku.jp/cms/wp-content/uploads/2023/12/aktpmrep08_057-080.pdf",
+  "「秋田の落穂(4) アマビエよりもカシマサマでしょ」秋田魁新報 2021-04-24 https://www.sakigake.jp/news/article/20210424AK0035/",
+  "Wikipedia (ja)「口裂け女」 https://ja.wikipedia.org/wiki/口裂け女",
+  "Wikipedia (ja)「テケテケ」 https://ja.wikipedia.org/wiki/テケテケ",
+  "Wikipedia (en)「Teke Teke」 https://en.wikipedia.org/wiki/Teke_Teke",
+  "JFDB（日本映画データベース）「TEKETEKE」 https://jfdb.jp/en/title/1898",
+  "国立国会図書館サーチ「カシマさんの呪い 封印された都市伝説」（2011年7月） https://ndlsearch.ndl.go.jp/en/books/R100000002-I023242532"
+ ],
+ "scenes": {
+  "hook": "A Japanese child's tatami bedroom at night in the 1970s: an empty futon with a rumpled quilt, a small night lamp as the light source, an alarm clock, and a shoji paper door lit by moonlight on which a faceless legless silhouette appears briefly. No faces.",
+  "ch1": "A classroom after school at dusk: rows of empty desks, a big window with orange sunset light, a blackboard; whisper rings pass from desk to desk.",
+  "ch1b": "Three question cards on a dark desk under a lamp, each flipping to its answer card in turn (hand / leg / who told you).",
+  "ch2": "An original 1972 weekly-magazine spread on a desk with our own headline being typeset, beside a simple map of Hokkaido with a pin on Sapporo and spreading rings; desk lamp.",
+  "ch2b": "A chalk map of Japan on a blackboard: Sapporo and Itoigawa light up in the same year and a dashed line joins them; a small bell swings.",
+  "ch3": "Chain letters on a wooden desk: one postcard copies into two, four, eight in a branching tree; an ink bottle and a lamp.",
+  "ch3b": "A snowy village entrance at dusk in Akita: a giant faceless straw guardian effigy with a wooden sword stands by the road; a lantern as the light source, distant houses.",
+  "ch4": "A blackboard flow diagram that closes into a loop: HEAR -> 3 DAYS -> QUESTION -> ANSWER -> TELL 5 -> (next child) HEAR; nodes light in turn.",
+  "ch4b": "Three large flash cards KA / SHI / MA on a desk that flip to their kanji meanings one by one under a sweeping lamp band.",
+  "ch5": "A timeline on a dark wall: 1972 magazine, 1979 mask, 1990s school book, 2002 CRT monitor, 2009 clapperboard; a spotlight slides along and each lights by distance.",
+  "ch5b": "A 2000s flip phone on a desk at night: a mail arrives, FORWARD is pressed and arrows fan out to five smaller phones that light in turn."
+ },
+ "motion": {
+  "hook": "Slow 7% push-in; the night lamp breathes; the clock's second hand turns; the legless silhouette slides across the shoji in a short window and fades; the quilt edge stirs.",
+  "ch1": "Sunset light breathes; curtains sway; whisper rings hop desk to desk in sequence; slow pan.",
+  "ch1b": "Cards flip one by one with ease and flip back in the last sixth; the lamp breathes; a slow push-in.",
+  "ch2": "The headline is typed in two passes; rings spread from the Sapporo pin; the lamp breathes.",
+  "ch2b": "Two city dots light in turn; the dashed line grows; the bell swings at an integer rate; a slow drift.",
+  "ch3": "Postcards slide out along branches generation by generation and fade in the last sixth; the lamp breathes.",
+  "ch3b": "Snow falls sparsely in integer periods; the lantern flame flickers; straw tufts sway; clouds drift; slow push-in.",
+  "ch4": "Nodes light in turn around the loop; a bright dot travels the dashed ring twice per loop; the centre label pulses.",
+  "ch4b": "Each card flips with a short ease window; a lamp band sweeps and brightens by distance; slow drift.",
+  "ch5": "A spotlight slides along the timeline with ease; items brighten by distance; the CRT flickers with scanlines inside it; the clapper snaps once.",
+  "ch5b": "The phone screen lights, a mail icon drops in, arrows grow outward and five phones light in sequence, then all fade in the last sixth."
+ },
+ "lines": [
+  {
+   "c": "mimei",
+   "bgm": "ominous",
+   "scene": "hook",
+   "telop": "三日以内",
+   "fx": "pulse,flicker",
+   "t": "この話を聞くと、来る。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "ominous",
+   "t": "三日以内の夜、足のない女が枕元に立って問う。「足、いるか」。答えを間違えると、連れていかれる。"
+  },
+  {
+   "c": "hasu",
+   "bgm": "ominous",
+   "fx": "pulse,red",
+   "t": "……もう、聞いたね……"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "telop": "来るのは仕組み",
+   "fx": "zoom",
+   "t": "先に結論。来るのは幽霊ではなく、仕組みです。「正しい答え」と「人に伝えれば助かる」が話に組み込まれ、聞いた子が自分で次へ運んだ。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "scene": "",
+   "t": "未明新聞のミメイです。今日は「カシマさん」を部品ごとに分解します。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "chapter": "出来事：聞いたら来る女",
+   "scene": "ch1",
+   "telop": "カシマさん",
+   "fx": "flicker",
+   "t": "第一面。出来事の詳細です。カシマさんは、学校で語り継がれてきた怪談です。過去に起きた悲惨な出来事の話を聞くと、その人のところへ、夜、何かがやって来る。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "来るのは電話のこともあれば、夢の中のこともある。姿は、手や足を失った女性とされることが多い。古い型では、戦争で傷ついた兵士の姿だったとも言われます。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "scene": "ch1b",
+   "telop": "三つの問い",
+   "fx": "flicker",
+   "t": "そして、問いかけてくる。「手をよこせ」には「今使ってます」。「足をよこせ」には「今必要です」。こう答えれば、取られずに済む。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "最後の問いが「その話を誰から聞いた」。答えは「カシマさん」。さらに「カは仮面のカ、シは死のシ、マは魔のマ」と、名前の字解きを添える型もある。"
+  },
+  {
+   "c": "yomi",
+   "bgm": "normal",
+   "t": "答えを知らなかったら、どうなるんですか。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "体の一部を取られる、命を落とす、と語られます。ただし、もう一つ逃げ道がある。決められた日数のうちに、決められた人数へ、この話を伝えることです。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "由来の話も付いている。終戦直後、ひどい目に遭わされた女性が鉄道で命を絶った、という筋が代表的です。ただ、これに当たる出来事の記録は確認されていない、とされる。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "名前も一つではない。カシマレイコ、カシマさま、鹿島大明神。現れる場所も、寝室、電話、学校のトイレと、語る人ごとに違う。変わらないのは、「聞いた人のところへ来る」という一点です。"
+  },
+  {
+   "c": "hasu",
+   "bgm": "normal",
+   "fx": "flicker,red",
+   "t": "……足、いるか……"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "chapter": "初出：1972年の札幌",
+   "scene": "ch2",
+   "telop": "1972年8月",
+   "fx": "flicker",
+   "t": "第二面。初出と広まり方です。いま確認できる最も古い記録は、1972年。若者向けの週刊誌「平凡パンチ」の、8月の合併号に載った記事だとされます。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "舞台は北海道の札幌。市内の中学生のあいだで「化神魔サマ」という噂が広がっている、という内容でした。化けるに神、悪魔の魔と書いてカシマ。夜中に現れ、三つの質問をするという。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "short": true,
+   "telop": "五人に伝える",
+   "t": "最古の記録は1972年の札幌。下半身のない妖怪の噂に、三日以内に五人へ正確に伝えよ、という条件が付いていた。"
+  },
+  {
+   "c": "yomi",
+   "bgm": "normal",
+   "t": "最初から「人に伝えろ」が入ってたんですか！"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "そうなんです。記録に残る最初の形から、問いと答え、そして伝える義務が、もう揃っていた。怪談というより、手順書に近い作りです。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "scene": "ch2b",
+   "telop": "糸魚川",
+   "fx": "flicker",
+   "t": "同じ年の10月には、朝日新聞の新潟版が、糸魚川の子どもたちが「カシマ」を怖がっている、と報じたとされる。こちらは鈴の音とともに現れ、「足、いるか」と問う。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "札幌と糸魚川。離れた二つの町で、同じ年に、同じ名前の噂が記事になった。活字になる前から、子どもの口づたいで、すでに広く動いていたと考えられます。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "この経緯を掘り起こしたのは、都市伝説の研究家、松山ひろしです。2004年の著書「カシマさんを追う」で、古い雑誌や新聞をたどり、噂の移り変わりを整理した。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "telop": "現代の古典",
+   "t": "怪異の事典を編んだ朝里樹は、いちばん多くのページを割いた項目がカシマさんだった、と語っている。その評価は「現代の古典のような話」。"
+  },
+  {
+   "c": "hasu",
+   "bgm": "normal",
+   "fx": "flicker,red",
+   "t": "……五人に、話した……？"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "chapter": "古い部品：手紙と兵士と人形",
+   "scene": "ch3",
+   "telop": "不幸の手紙",
+   "fx": "flicker",
+   "t": "第三面。古い部品です。一つめは「不幸の手紙」。同じ文面を何人かに送らないと不幸になる、という連鎖の手紙で、日本では大正時代の「幸福の手紙」が元になったとされる。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "short": true,
+   "t": "朝里樹は、カシマさんを不幸の手紙の口頭版と見る。文面を写す代わりに語って回し、不幸の代わりに幽霊が来る。"
+  },
+  {
+   "c": "yomi",
+   "bgm": "normal",
+   "t": "手紙が、怪談に化けたってことですか。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "骨組みが同じ、ということです。受け取ったら、期限つきで次へ回す。回せば自分は助かる。違うのは、紙もペンも切手も要らないこと。口だけで足りる。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "scene": "ch3b",
+   "fx": "fog",
+   "t": "二つめは、戦争の記憶です。噂の初めのころ、やって来るのは手足を失った兵士だった、とも言われる。戦後の町で傷ついた元兵士を見た世代の記憶が、子どもの怪談に流れ込んだのかもしれません。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "telop": "鹿島様",
+   "t": "三つめは、名前。秋田には「鹿島様」と呼ばれる、大きなわら人形を村の入口に立てて、疫病を防ぐ習わしがある。人形を舟で流す「鹿島流し」という行事もある。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "茨城の鹿島神宮と結びつける人もいる。ただ、どれも名前が重なるというだけで、噂の元だと裏づける資料は見つかっていない。ここは正直に、わからない、としておきます。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "私の見立てでは、大事なのは「カシマ」という音が、神さまにも名字にも聞こえることです。どこの町にもいそうで、どこか畏れ多い。語る側が、好きな意味を乗せられた。"
+  },
+  {
+   "c": "hasu",
+   "bgm": "normal",
+   "fx": "fog,red",
+   "t": "……名前を、呼んだね……"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "chapter": "決め手：答えが話を運ぶ",
+   "scene": "ch4",
+   "telop": "答えが鍵",
+   "fx": "scan",
+   "t": "第四面。決め手です。この話のいちばん巧みな部品は、「正しい答え」です。口裂け女の「ポマード」のように、怪談の呪文は珍しくない。けれど、カシマさんの答えは働きが違う。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "short": true,
+   "t": "「今使ってます」と答えれば助かる。けれど、その答えを友だちに教えるには、話を全部聞かせるしかない。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "fx": "scan,shake",
+   "t": "つまり、助けようとすると、相手を「聞いた人」にしてしまう。親切が、そのまま感染になる。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "fx": "scan",
+   "t": "そこへ期限が付く。三日以内。記事によっては一週間。今夜かもしれない、という怖さが、明日の休み時間に誰かへ話す理由になる。"
+  },
+  {
+   "c": "yomi",
+   "bgm": "normal",
+   "t": "怖いから話す。話すから広まる……よくできてますね。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "scene": "ch4b",
+   "telop": "仮面・死・魔",
+   "fx": "scan",
+   "t": "もう一つの決め手が、名前の字解きです。カは仮面、シは死、マは魔。これは合言葉であり、同時に、覚えやすい暗記カードにもなっている。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "合言葉は、語る人ごとに少しずつ違う。火事のカ、と言う型もある。それでも困らない。その場にいる全員が同じ文句を覚えていれば、仲間うちの「正解」になるからです。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "fx": "scan,red",
+   "t": "問い、答え、期限、人数、合言葉。部品はどれも、怖がらせるためというより、正確に写して、次へ渡すために働いている。"
+  },
+  {
+   "c": "hasu",
+   "bgm": "normal",
+   "fx": "scan,red",
+   "t": "……カは、仮面のカ……"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "chapter": "その後：口裂け女からメールへ",
+   "scene": "ch5",
+   "telop": "1979年",
+   "fx": "flicker",
+   "t": "第五面。その後の展開です。1978年の暮れに岐阜で生まれ、翌79年に全国を走った口裂け女。その騒ぎの中で、「口裂け女の本名はカシマレイコ」という噂まで現れた。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "昭和のオカルトを調べる初見健一は、カシマさんの流行に、口裂け女の後追いという面があった可能性に触れている。有名な怪談どうしが、名前を貸し借りしたわけです。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "telop": "テケテケ",
+   "t": "もう一人の相手が、テケテケ。上半身だけで這い回る怪談で、その正体はカシマさんだ、と語られることがある。作家の吉田悠軌は、二つの話が互いに影響し合った可能性を唱えている。"
+  },
+  {
+   "c": "yomi",
+   "bgm": "normal",
+   "t": "じゃあ、足のない女の人の話は、ぜんぶ親戚？"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "親戚というより、部品の貸し借りです。90年代の学校の怪談ブームでは、テケテケも「聞いた人の所に来る」話として語られた。そこにカシマさんの影響を見る研究者もいる。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "scene": "ch5b",
+   "telop": "チェーンメール",
+   "fx": "scan",
+   "t": "そして携帯電話の時代。仕組みは、チェーンメールに乗り換えた。「このメールを転送しないと、来る」。口で語る手間さえ、ボタン一つになった。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "朝里によれば、2002年にネットの掲示板で広まった「自己責任」と呼ばれる系統の話では、知ってしまった人に取り憑く形が中心になる。伝えて逃げる道は消え、読んだ時点で手遅れ、になった。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "telop": "2009年",
+   "t": "映像にもなった。2009年、白石晃士監督の映画「テケテケ」では、怪物の正体が、カシマレイコという名の女性とされた。2011年には、カシマさんの名を題に掲げた作品も出ている。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "最近では、人気漫画「ダンダダン」にもカシマレイコが登場する。雑誌の記事になってから半世紀あまり。名前は、まだ現役です。"
+  },
+  {
+   "c": "hasu",
+   "bgm": "normal",
+   "fx": "scan,red",
+   "t": "……転送、した……？"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "chapter": "まとめ：自分で歩く怪談の条件",
+   "scene": "",
+   "fx": "",
+   "t": "最終面。まとめです。カシマさんが半世紀も語られ続けた条件は、三つあります。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "一つめ。聞いた人が当事者になる。怖いのは遠い町の誰かではなく、今夜の自分です。二つめ。助かる方法が、話そのものに書いてある。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "三つめ。その方法が、「人に話す」ことになっている。怖がった子が身を守ろうとするほど、話は遠くへ届く。"
+  },
+  {
+   "c": "yomi",
+   "bgm": "normal",
+   "t": "怖い話っていうより、よくできた伝言ゲームですね。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "ええ。だから、中身は入れ替わってもいい。兵士が女性になり、寝室がトイレになり、口づたいがメールになる。運ぶ仕組みさえ残れば、話は生きのびる。"
+  },
+  {
+   "c": "yomi",
+   "bgm": "normal",
+   "t": "私、もう聞いちゃいましたけど……三日以内に来ます？"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "来ません。半世紀のあいだ、この話を聞いた人は数えきれない。それでも、本当に来たという確かな記録は確認されていません。届いたのは、話だけです。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "ending",
+   "t": "今日の結論。来るのは幽霊ではなく、仕組みです。「正しい答え」と「人に伝えれば助かる」が話に組み込まれ、聞いた子が自分で次へ運んだ。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "ending",
+   "t": "「誰かに伝えないと不幸になる」と言われたら、そこで止めて大丈夫です。止めた人が、いちばん強い。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "ending",
+   "t": "次回は「ターボばあちゃん」。六甲山の道路を時速100キロで走るという老婆の噂を、部品ごとに分解します。"
+  },
+  {
+   "c": "yomi",
+   "bgm": "ending",
+   "t": "……選ばれたのは、あなたです。チャンネル登録、お願いします。"
+  },
+  {
+   "c": "hasu",
+   "bgm": "ending",
+   "t": "……この話、誰から聞いた……？"
+  }
+ ]
+}
