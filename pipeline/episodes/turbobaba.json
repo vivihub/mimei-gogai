@@ -1,0 +1,447 @@
+{
+ "id": "turbobaba",
+ "title": "ターボばあちゃん",
+ "subtitle": "老婆が車を抜く怪談は「速さの物差し」",
+ "thumb_text": "なぜ老婆が／100キロ？",
+ "category": "怪異新聞",
+ "summary": "夜のトンネルや高速道路で、時速100キロの車の窓を叩き、並んで走る老婆——兵庫県の六甲山の噂として知られる「ターボばあちゃん」は、最初の語り手が特定されておらず、1990年代に広まったとされる。1996年の噂話の本に背中へ「ターボ」の紙を貼った型が見え、朝里樹『日本現代怪異事典』（2018年）には高速で走る老婆の仲間が20項目以上並ぶ。山姥の昔話、人面犬、1979年に始まる国産ターボ車という部品が、数字で比べられる怪談にどう組み上がったのか、漫画・アニメ『ダンダダン』までの経路を部品ごとに分解します。本編の映像は使用せず、場面は当チャンネルのイメージアニメーションです。実在の人物・作品のキャラクターは描いていません。",
+ "sources": [
+  "Wikipedia (ja)「ターボばあちゃん」 https://ja.wikipedia.org/wiki/ターボばあちゃん",
+  "Wikipedia (en)「Turbo granny」 https://en.wikipedia.org/wiki/Turbo_granny",
+  "朝里樹「「ターボババア」に「ジェットババア」 怪談界で“高速移動するお婆さん”が大増殖中のワケ」文春オンライン 2020-01-04 https://bunshun.jp/articles/-/22851",
+  "忌川タツヤ「【夜の1冊】走るババア、ついに光速に達する！ あなたが知らない怪談最新事情――『日本現代怪異事典』」GetNavi web 2018-07-16 https://getnavi.jp/book/278944/",
+  "国立国会図書館サーチ「夢で田中にふりむくな : ひとりでは読めない怖い話」（渡辺節子・岩倉千春 編著、ジャパンタイムズ 1996） https://iss.ndl.go.jp/books/R100000002-I000002512324-00",
+  "Wikipedia (en)「Yamauba」 https://en.wikipedia.org/wiki/Yamauba",
+  "くるまのニュース編集部「ターボ装着はパワーアップ目的だけじゃない!? 初期の日産ターボ車5選」くるまのニュース 2020-03-16 https://kuruma-news.jp/post/234743",
+  "松田義人「…高速道路ならではの「催眠現象」その原因と対策とは」乗りものニュース 2025-05-06 https://trafficnews.jp/post/540790",
+  "齋藤隼飛「アニメ『ダンダダン』第1話ネタバレ解説&感想 ターボババア、セルポ星人ほか、都市伝説の元ネタを考察」VG+ 2024-10-04 https://virtualgorillaplus.com/anime/dandadan-ep1/",
+  "Wikipedia (en)「Dandadan」 https://en.wikipedia.org/wiki/Dandadan",
+  "霧島玲奈「ターボババアとは｜高速で追う老婆の正体」百鬼夜話 2026-06-28 https://yokaiarchive.com/urban-legend/turbo-baba"
+ ],
+ "scenes": {
+  "hook": "Driver's-seat view inside a night road tunnel: dashboard with a speedometer needle at 100, a side window through which sodium tunnel lamps streak past; a faceless hunched silhouette of an old woman runs level with the window and knock rings appear on the glass. No faces.",
+  "ch1": "Mount Rokko at night: a winding mountain road with a guardrail and reflector posts, the city lights of Kobe and the bay far below, a small car with headlights climbing the hairpin; moon as the light source.",
+  "ch1b": "Side view of a night expressway: a car silhouette and, level with it, a faceless figure running on all fours with a paper tag reading ターボ on its back; lane dashes streak by; a speed readout.",
+  "ch2": "A 1990s desk: our own original paperback of collected rumours with pages flipping, a pile of readers' postcards sliding in, a desk lamp; a 1996 calendar leaf.",
+  "ch2b": "A chalk map of Japan on a blackboard where pins light up in turn (Rokko, Nagai, Lake Toya, Lake Shikotsu, Namba, Miyazaki) and a counter climbs past 20.",
+  "ch3": "A woodblock-style mountain pass: a tiny ox with a load and its driver as faceless silhouettes hurrying along a ridge path, a faceless long-haired silhouette following behind; a big pale moon.",
+  "ch3b": "A blueprint of a turbocharger: twin snail housings with spinning turbine wheels, airflow arrows, a boost gauge needle rising, and a chrome TURBO badge with the year 1979.",
+  "ch4": "A staircase bar chart on a dark board: JET -> TURBO -> HYPER -> LIGHT SPEED, each step lights and a small running silhouette hops up the steps.",
+  "ch4b": "A row of round Japanese speed-limit signs 40 / 60 / 80 / 100 / 120 on posts at night lit one by one by a sweeping headlight, with a speedometer below.",
+  "ch5": "A two-row shelf timeline: 1990s manga volume, 2003 light streak, 2018 thick encyclopedia, 2021 phone, 2024 TV; a spotlight slides and items brighten.",
+  "ch5b": "A smartphone and a TV on a desk at night: on both screens an original faceless running silhouette crosses a road, a world map of dots lights up behind."
+ },
+ "motion": {
+  "hook": "Tunnel lamps streak past at an integer rate; the speedometer needle trembles at 100; the silhouette slides up level with the window in a window of the loop, knock rings pulse twice, then it drops back; slow 6% push-in.",
+  "ch1": "The car's headlights climb the hairpin once per loop; city lights twinkle; clouds drift; reflector posts glint as the beam passes.",
+  "ch1b": "Lane dashes and lamp posts scroll by integer tile widths; the runner's limbs cycle; the paper tag flutters; the speed readout ticks 100.",
+  "ch2": "Pages flip twice per loop; postcards slide onto the pile one by one and fade in the last sixth; the lamp breathes.",
+  "ch2b": "Pins light in sequence with rings; the counter climbs to 20+; slow drift; all fade in the last sixth.",
+  "ch3": "The ox and driver move along the ridge with a bobbing gait, the follower keeps a constant gap; clouds drift over the moon; grass sways.",
+  "ch3b": "Turbine wheels spin at integer rates; airflow dashes march; the boost needle rises and falls with ease; the badge glints.",
+  "ch4": "Steps light in turn; the runner silhouette hops one step per beat; the top step flashes white; slow push-in.",
+  "ch4b": "A headlight band sweeps across the signs with ease and each brightens by distance; the speedometer needle follows the lit sign.",
+  "ch5": "A spotlight slides with ease along two rows; items brighten by distance; the TV flickers with scanlines inside it.",
+  "ch5b": "The silhouette crosses both screens at integer rates; dots on the world map light in sequence and fade; screens breathe."
+ },
+ "lines": [
+  {
+   "c": "mimei",
+   "bgm": "ominous",
+   "scene": "hook",
+   "telop": "時速100キロ",
+   "fx": "pulse,flicker",
+   "t": "窓を、誰かが叩いた。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "ominous",
+   "t": "夜のトンネル、時速100キロ。横を見ると、老婆が車と並んで走っている。こちらを見て、笑っている。"
+  },
+  {
+   "c": "hasu",
+   "bgm": "ominous",
+   "fx": "pulse,red",
+   "t": "……追いつい、た……"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "telop": "速さの物差し",
+   "fx": "zoom",
+   "t": "先に結論。走っているのは老婆ではなく、時代の物差しです。車が速くなるたび、それを追い抜く役として、いちばん遅そうな人が選ばれた。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "scene": "",
+   "t": "未明新聞のミメイです。今日は「ターボばあちゃん」を部品ごとに分解します。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "chapter": "出来事：窓を叩く老婆",
+   "scene": "ch1",
+   "telop": "六甲山",
+   "fx": "fog",
+   "t": "第一面。出来事の詳細です。ターボばあちゃんは、車で走る人のあいだで語られてきた怪談です。舞台は、兵庫県の六甲山とされることが多い。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "夜、トンネルや高速道路を走っていると、窓をコンコンと叩かれる。見ると、老婆が車と同じ速さで走りながら、じっとこちらを見ている。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "目が合うと、にやりと笑う。そして車を追い抜き、闇の先へ消えていく。話は、たいていここで終わりです。運転していた人は、無事に山を下りている。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "scene": "ch1b",
+   "telop": "背中にターボ",
+   "fx": "fog",
+   "t": "よく知られた型では、老婆は四つん這いで走り、背中に「ターボ」と書いた紙を貼っている。なぜ自己紹介をしているのかは、誰にもわからない。"
+  },
+  {
+   "c": "yomi",
+   "bgm": "normal",
+   "t": "貼り紙って……ちょっと笑っちゃうんですけど。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "そこが大事なところです。この怪談には、怖さと可笑しさが最初から一緒に入っている。ただ並んで走るだけ、追い抜いていくだけ、という型も多いんです。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "もちろん、怖い型もある。追い抜かれた車は事故を起こす。福岡の話では、灰色の着物の老人が四つん這いで追ってきて、窓に飛びつき、車をひっくり返すという。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "呼び名も一つではない。ターボばあちゃん、ターボババア、百キロババア。土地ごとに名前と速さが変わる。変わらないのは、「車より速い老婆」という一点です。"
+  },
+  {
+   "c": "hasu",
+   "bgm": "normal",
+   "fx": "fog,red",
+   "t": "……メーター、見て……"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "chapter": "初出：1990年代のうわさ",
+   "scene": "ch2",
+   "telop": "1996年",
+   "fx": "flicker",
+   "t": "第二面。初出と広まり方です。正直に言うと、最初に誰が語ったのかは、わかっていません。1990年代に流行した噂、とされることが多い。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "手がかりは本です。1996年に出た噂話の本「夢で田中にふりむくな」に、六甲山の話が載っている。背中の「ターボ」の紙は、この本に見える型だとされます。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "子ども向けの「学校の怪談」の本にも、仲間が載っている。山形県の長井市には、80歳くらいの姿で、時速80キロの車を追い抜く「快速バーチャン」がいたという。"
+  },
+  {
+   "c": "yomi",
+   "bgm": "normal",
+   "t": "山形にも！　六甲山だけじゃないんですね。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "1990年代は、学校の怪談の本や映画が人気を集めた時代です。映画に寄せられた噂を集めた本にも、身長30センチで自転車を追い抜く老婆の話が見える。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "scene": "ch2b",
+   "telop": "20項目以上",
+   "fx": "scan",
+   "t": "全国にいます。怪異の研究家、朝里樹が2018年にまとめた「日本現代怪異事典」には、高速で走る老婆の仲間が、20を超える項目で載っている。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "北海道の洞爺湖や支笏湖のそばには「百キロババア」。大阪の難波には「ひじかけババア」。宮崎の海沿いには、三輪車をこぐお婆さんまでいる。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "short": true,
+   "t": "最初の語り手は不明。1996年の本に六甲山の話が載り、のちの事典には仲間が20以上も並んだ。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "telop": "1990年代",
+   "t": "朝里によれば、こうした老婆の噂が大きく増えたのは、1990年代ごろから。口づたいと投稿の本が、土地ごとの「うちの婆さん」を育てていった、と私は見ています。"
+  },
+  {
+   "c": "hasu",
+   "bgm": "normal",
+   "fx": "scan,red",
+   "t": "……次の出口まで、一緒……"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "chapter": "古い部品：山姥と人面犬",
+   "scene": "ch3",
+   "telop": "山姥",
+   "fx": "fog",
+   "t": "第三面。古い部品です。一つめは、山姥。昔話の「牛方と山姥」では、牛で荷を運ぶ男が山道で山姥に出会い、荷を取られ、どこまでも追いかけられる。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "山の道で、運ぶ人が、老いた女に追われる。骨組みはよく似ています。ただし、山姥が直接の先祖だと示す資料は無い。似ている、というところまでです。"
+  },
+  {
+   "c": "yomi",
+   "bgm": "normal",
+   "t": "牛が車に変わっただけ、にも見えますけど。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "そう見えますよね。言えるのは、「山道には、人を追ってくる何かがいる」という想像が、車の時代になっても消えなかった、ということです。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "scene": "ch3b",
+   "telop": "人面犬",
+   "fx": "flicker",
+   "t": "二つめは、人面犬。1989年から90年に日本中で噂になった、人の顔をした犬です。高速道路で車を追い抜き、抜かれた車は事故を起こす、と語られた。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "追い抜く。抜かれると事故。この型は、そのまま老婆の話にも見られます。首なしライダーも、同じ道を走る仲間です。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "telop": "1979年",
+   "t": "三つめは、言葉です。ターボ。日本で最初のターボ付き乗用車は、1979年の日産セドリックとグロリアとされる。80年代、ターボは速さの代名詞になった。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "short": true,
+   "t": "「ターボ」は車の言葉。速さの象徴になった部品の名前を、いちばん遅そうな老婆に貼りつけた。"
+  },
+  {
+   "c": "hasu",
+   "bgm": "normal",
+   "fx": "flicker,red",
+   "t": "……抜いても、いい……？"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "chapter": "決め手：数字で語れる怪異",
+   "scene": "ch4",
+   "telop": "光速ババア",
+   "fx": "scan",
+   "t": "第四面。決め手です。この怪談のいちばん変わった点は、怖さを数字で言えることです。時速100キロ。幽霊に、速度が付いている。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "数字があると、比べられる。うちの峠の婆さんは120キロだ、いや、こっちは光の速さだ。語る人が、より速い型を足していける。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "実際、名前は段階になった。ジェットババアが前身とされ、次がターボババア。その上にハイパーババア、最後は光速ババア。まるで車のグレードです。"
+  },
+  {
+   "c": "yomi",
+   "bgm": "normal",
+   "t": "光速って……もう見えないじゃないですか。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "ええ、怖さより、大喜利に近い。けれど、だから広まった。怖い話が苦手な子も、「じゃあマッハは？」と一言足せば、語り手になれる。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "scene": "ch4b",
+   "telop": "制限速度",
+   "fx": "scan",
+   "t": "道路の決まりも部品になった。40キロ、60キロ、80キロ、120キロ。制限速度ごとに、その名のババアがいる、という話まである。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "北海道の摩周湖の型では、時速100キロ以上を出さないと逃げ切れない。そのうえ、マリモを投げると追い払える、という対処法まで付いている。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "道具を使う型もある。ホッピングで車を飛び越える婆さん。リヤカーを引いて並走する婆さん。バスケットボールをドリブルしながら、バイクを狙う婆さんまでいる。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "short": true,
+   "t": "朝里樹の見立てでは、乗り物が速くなったぶん、それに負けない速さで追ってくる怪異が必要になった。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "fx": "scan,shake",
+   "t": "朝里はもう一つ、落差を挙げています。老婆は走らない、と誰もが思っている。だから追い抜かれた瞬間、恐怖にも、笑いにもなる。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "fx": "scan",
+   "t": "ちなみに、音速で走る「超音速じいさん」もいる。けれど爺さんは少数派です。朝里は、昔から「何々女」「何々婆」という妖怪が多いのと同じ理由だろう、と見ています。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "ここからは私の推測です。夜の高速やトンネルは景色が単調で、ぼんやりしやすい。「高速道路催眠現象」と呼ばれます。窓の外に何か見えた気がする夜は、誰にでもあったのかもしれません。"
+  },
+  {
+   "c": "hasu",
+   "bgm": "normal",
+   "fx": "scan,red",
+   "t": "……隣、空いてる……？"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "chapter": "その後：漫画・事典・アニメ",
+   "scene": "ch5",
+   "telop": "ジェットババア",
+   "fx": "flicker",
+   "t": "第五面。その後の展開です。1990年代、少年漫画「地獄先生ぬ〜べ〜」に、ジェットババアが登場した。噂は、漫画を通じても子どもたちに届くようになった。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "2003年ごろには、光速ババアが現れたとされる。作家の山口敏太郎は、現代の妖怪を集めた本で、走る仲間たちを紹介している。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "telop": "2018年",
+   "t": "そして2018年、朝里樹の事典が、散らばっていた噂を一冊に並べた。ババアと名の付く怪異は、全体で110を超えるという。"
+  },
+  {
+   "c": "yomi",
+   "bgm": "normal",
+   "t": "110！　お婆さん、働きすぎです。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "scene": "ch5b",
+   "telop": "2021年4月",
+   "fx": "scan",
+   "t": "いちばん大きな転機は、漫画「ダンダダン」です。龍幸伸の作品で、2021年4月に少年ジャンプ＋で連載が始まった。主人公が序盤で出会う怪異が、ターボババア。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "2024年10月にはテレビアニメになり、翌年の7月からは第2期も放送された。単行本の累計は、2025年3月の時点で1000万部を超えたとされる。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "峠道の噂は、こうして世界中の画面を走るようになった。英語でも「ターボ・グラニー」の名で紹介されています。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "ただし、作品の中の姿や設定は、作者の創作です。元の噂にあったのは、「車より速い老婆」と、背中の貼り紙くらいのものでした。"
+  },
+  {
+   "c": "hasu",
+   "bgm": "normal",
+   "fx": "scan,red",
+   "t": "……まだ、走ってる……"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "chapter": "まとめ：速さを追う怪談の条件",
+   "scene": "",
+   "fx": "",
+   "t": "最終面。まとめです。ターボばあちゃんが走り続けている条件は、三つあります。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "一つめ。新しい乗り物があること。人が速くなるたび、それを追い抜く怪異が要る。牛方には山姥、車には老婆、です。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "二つめ。数字で比べられること。80キロ、100キロ、光速。語る人が自分の番で、一段だけ速くできる。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "三つめ。落差があること。いちばん遅そうな人が、いちばん速い。この裏返しは、怖くても可笑しくても、人に話したくなる。"
+  },
+  {
+   "c": "yomi",
+   "bgm": "normal",
+   "t": "じゃあ、次に乗り物が速くなったら？"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "朝里は、移動手段が発展するかぎり、走る老婆はこれからも増えるだろう、と書いています。リニアの窓を叩く日が、来るかもしれません。"
+  },
+  {
+   "c": "yomi",
+   "bgm": "normal",
+   "t": "それ、私ちょっと見たいです……。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "本当に見えたら、それは休憩の合図です。次のサービスエリアで、車を止めてください。老婆より先に、眠気が追いついています。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "ending",
+   "t": "今日の結論。走っているのは老婆ではなく、時代の物差しです。車が速くなるたび、それを追い抜く役として、いちばん遅そうな人が選ばれた。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "ending",
+   "t": "夜の道で、窓の外が気になったら、速度を落として、休みましょう。追い抜かせてあげるのが、いちばん安全です。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "ending",
+   "t": "次回は「ブラッディ・メアリー」。鏡の前で名前を三度呼ぶ儀式を、部品ごとに分解します。"
+  },
+  {
+   "c": "yomi",
+   "bgm": "ending",
+   "t": "……選ばれたのは、あなたです。チャンネル登録、お願いします。"
+  },
+  {
+   "c": "hasu",
+   "bgm": "ending",
+   "t": "……バックミラー、見た……？"
+  }
+ ]
+}
