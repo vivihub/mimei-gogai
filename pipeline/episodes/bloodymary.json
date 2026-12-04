@@ -1,0 +1,457 @@
+{
+ "id": "bloodymary",
+ "title": "ブラッディ・メアリー",
+ "subtitle": "鏡に出る女の正体は、崩れて見える自分の顔",
+ "thumb_text": "なぜ鏡に／別の顔が？",
+ "category": "怪異新聞",
+ "summary": "明かりを消した浴室で、鏡に向かって名前を三度呼ぶと女が現れる——アメリカの子どもたちの肝試し「ブラッディ・メアリー」は、研究に現れるのが1978年、活字の記録も1970年代と意外に新しい。16世紀の女王メアリー1世のあだ名、ハロウィーンの鏡占い、そして薄暗い鏡で自分の顔が歪んで見える錯視（カプート2010年の実験、トロクスラー効果）という部品が、どう一つの儀式に組み上がったのかを分解します。本編の映像は使用せず、場面は当チャンネルのイメージアニメーションです。実在の人物・作品のキャラクターは描いていません。",
+ "sources": [
+  "Wikipedia (en)「Bloody Mary (folklore)」 https://en.wikipedia.org/wiki/Bloody_Mary_(folklore)",
+  "Barbara Mikkelson「Bloody Mary」Snopes https://www.snopes.com/fact-check/bloody-mary",
+  "「Faces in the Mirror: The Urban Legend of Bloody Mary」#FolkloreThursday https://folklorethursday.com/halloween/faces-in-the-mirror-the-urban-legend-of-bloody-mary/",
+  "Giovanni B. Caputo「Strange-face-in-the-mirror illusion」Perception 39(7) 2010 https://zenodo.org/records/896651",
+  "Karen Renner「Monster or matrimony? The evolution of a Halloween trick」The NAU Review 2021-10-28 https://in.nau.edu/news/renner-halloween/",
+  "「Locking Eyes with a Monster」Scientific American (Illusion Chasers) https://www.scientificamerican.com/blog/illusion-chasers/locking-eyes-with-a-monster/",
+  "Wikipedia (en)「Troxler's fading」 https://en.wikipedia.org/wiki/Troxler%27s_fading",
+  "「Bloody Mary (folklore)」EBSCO Research Starters https://www.ebsco.com/research-starters/sports-and-leisure/bloody-mary-folklore",
+  "「“Bloody Mary”: From the Bathroom to the Laboratory」The Ohio State University (u.osu.edu) https://u.osu.edu/vanzandt/?p=436",
+  "「The Myth of ‘Bloody Mary’」Smithsonian Magazine https://www.smithsonianmag.com/history/myth-bloody-mary-180974221/",
+  "「Mary I」Encyclopaedia Britannica https://www.britannica.com/biography/Mary-I",
+  "Alan Dundes「Bloody Mary in the Mirror: A Ritual Reflection of Pre-Pubescent Anxiety」Western Folklore 57(2) 1998（書誌のみ確認）"
+ ],
+ "scenes": {
+  "hook": "A dark 1970s bathroom: a large mirror above a sink, one candle on a shelf; in the mirror a faceless head-and-shoulders silhouette whose outline slowly warps into a longer-haired, uneven shape and back. No faces.",
+  "ch1": "A night hallway with a bathroom door ajar, candlelight breathing through the gap; three chalk tally marks appear on the wall; two empty sleeping bags and a flashlight pool on the floor.",
+  "ch1b": "A steamed-up mirror on which names are finger-written in turn: Bloody Mary, Mary Worth, Mary Whales, Hell Mary, Svarta Madam; water drops run down.",
+  "ch2": "A 1978 folklorist's desk: a typewriter typing 'MARY WHALES, I BELIEVE IN YOU / INDIANA FOLKLORE 1978', a cassette recorder with turning reels, index cards, a desk lamp.",
+  "ch2b": "A chalk outline of the contiguous United States on a blackboard; eight schoolhouse marks light up in turn with a spreading ring; '1970s' at upper right.",
+  "ch3": "A 16th-century stone room: an empty throne with a crown on a cushion (no person), light through an arched window, a plaque '1553 – 1558', a thick book marked 1563 on a lectern, a candle.",
+  "ch3b": "A c.1900 Hallowe'en postcard: a faceless silhouette in a dress walks backwards down dark stairs holding a candle and a hand mirror in which a tiny faceless figure appears; moon and a plain pumpkin lantern.",
+  "ch4": "An experiment diagram: side view of a seated faceless figure facing a mirror in dim light, a 10:00 timer, and four bars growing: 66% / 48% / 28% / 18%; heading 'n = 50 / 10 min (Caputo 2010)'.",
+  "ch4b": "A Troxler-fading diagram: a fixation cross with pale blobs that fade and return; an oval mirror outline whose patches fade and are replaced; label 'Troxler 1804'.",
+  "ch5": "A night cinema front with our own marquee 'MIRROR HORROR' and year plates 1992 / 1996 / 1998 / 2021 lighting in turn; wet pavement reflections.",
+  "ch5b": "A present-day school restroom with three mirrors; fluorescent light blinks twice; a phone on the sink scrolls a feed; in one mirror a faceless silhouette moves late."
+ },
+ "motion": {
+  "hook": "Candle flame sways; the mirror silhouette warps in a window of the loop and returns; tap drips make ripples; slow 7% push-in.",
+  "ch1": "Door-gap light breathes; tally marks appear one by one and fade; flashlight pool wobbles; slow pan.",
+  "ch1b": "Names write on and fade in turn; drops run down; lamp above the mirror breathes.",
+  "ch2": "Typewriter types three lines in two passes; cassette reels turn; index cards slide in; lamp glow.",
+  "ch2b": "School marks light in order; a ring spreads from the first; dashed lines extend; fade at loop end.",
+  "ch3": "Window light shafts breathe; pages flip in a short window; candle flickers; slow push-in.",
+  "ch3b": "The figure steps down four stairs and back; the hand-mirror figure appears in a window; candle and moon glow.",
+  "ch4": "Timer runs 00:00 to 10:00; bars grow one by one; floor lamp breathes.",
+  "ch4b": "Blobs fade out in positional order and return twice per loop; mirror patches fade and re-form.",
+  "ch5": "Year plates light in order; marquee bulbs breathe together; reflections shimmer; slow pan.",
+  "ch5b": "Tubes blink twice briefly; phone feed scrolls by whole tiles; the delayed silhouette sways and its hair lengthens."
+ },
+ "lines": [
+  {
+   "c": "mimei",
+   "bgm": "ominous",
+   "scene": "hook",
+   "telop": "鏡の中",
+   "fx": "pulse,flicker",
+   "t": "鏡の中の顔が、歪んだ。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "ominous",
+   "t": "明かりを消した浴室で、名前を三度呼ぶ。すると鏡に、自分ではない誰かが映るという。"
+  },
+  {
+   "c": "hasu",
+   "bgm": "ominous",
+   "fx": "pulse,red",
+   "t": "……呼ん、だ……？"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "telop": "自分の顔",
+   "fx": "zoom",
+   "t": "先に結論。鏡に出るのは、暗がりで崩れて見える自分の顔です。女王の名は後から借りた看板で、仕組みは目と脳の側にある。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "scene": "",
+   "t": "未明新聞のミメイです。今日は「ブラッディ・メアリー」を部品ごとに分解します。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "chapter": "出来事：鏡の前の儀式",
+   "scene": "ch1",
+   "telop": "三度呼ぶ",
+   "fx": "flicker",
+   "t": "第一面。出来事の詳細です。ブラッディ・メアリーは、アメリカの子どもたちに伝わる肝試しです。舞台は、お泊まり会の夜の浴室。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "明かりを消し、ろうそくを一本だけ灯す。鏡の前に立ち、「ブラッディ・メアリー」と名前を唱える。回数は、三度とされることが多い。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "すると、鏡に女が現れる。血まみれの姿だとも、魔女だとも言われる。顔を引っかかれる、鏡の中へ引きずり込まれる、と結末はさまざまです。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "現れた女は、何もせずに消えることもある。良い霊か悪い霊かは、語る人しだいです。そして一人ではなく、仲間と集まって試す遊びとして語られることが多い。"
+  },
+  {
+   "c": "yomi",
+   "bgm": "normal",
+   "t": "三回でいいんですか？　意外と少ないですね。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "土地によって違います。十三回という型もあれば、百回という型もある。その場で回りながら唱える、最後にトイレの水を流す、という作法まで伝わっている。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "scene": "ch1b",
+   "telop": "別の名前",
+   "fx": "flicker",
+   "t": "名前も一つではない。メアリー・ワース、メアリー・ホエールズ、ヘル・メアリー。スウェーデンには「黒い貴婦人」と呼ぶ、よく似た遊びがあるとされます。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "唱える言葉も変わる。「メアリー・ワース、あなたを信じます」と呼びかける型。反対に、わざと怒らせる文句を投げつける型もある。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "変わらないのは、三つだけです。暗い部屋。鏡。そして、名前を繰り返すこと。この骨組みを、覚えておいてください。あとで効いてきます。"
+  },
+  {
+   "c": "hasu",
+   "bgm": "normal",
+   "fx": "flicker,red",
+   "t": "……もう一回、言って……"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "chapter": "初出：1970年代の記録",
+   "scene": "ch2",
+   "telop": "1978年",
+   "fx": "flicker",
+   "t": "第二面。初出と広まり方です。最初に誰が始めたのかは、わかっていません。ただ、記録に現れる時期は、意外なほど新しいんです。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "研究として最初に取り上げたのは、民俗学者のジャネット・ラングロワとされます。1978年、インディアナ州の民俗学の雑誌に、論文を発表した。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "題は「メアリー・ホエールズ、あなたを信じます」。その時点で、この遊びはすでに、アメリカの広い範囲で信じられていたといいます。"
+  },
+  {
+   "c": "yomi",
+   "bgm": "normal",
+   "t": "じゃあ、もっと昔からあったんじゃないですか？"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "口づたえでは、もう少し前からあったはずです。ただ、今の形が整ったのは1960年代の終わりごろ、という見方がある。何百年も前の儀式、ではないんです。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "scene": "ch2b",
+   "telop": "1976年",
+   "fx": "scan",
+   "t": "活字の記録も、1970年代です。1976年に出た、アメリカの子どもの遊びを集めた本に、メアリー・ワースの名が見えるとされる。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "short": true,
+   "t": "記録に現れるのは1970年代。最初の研究は1978年で、何百年も続く古い儀式ではなかった。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "広めたのは、本でもテレビでもありません。お泊まり会と、学校のトイレです。子どもから子どもへ、作法ごと手渡されていった。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "ある研究者は、九歳から十二歳ごろを、暗がりの遊びや、儀式めいた遊びに惹かれる年ごろだと説明しています。怖さを、安全な場所で試す年齢です。"
+  },
+  {
+   "c": "hasu",
+   "bgm": "normal",
+   "fx": "scan,red",
+   "t": "……次は、あなたの番……"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "chapter": "古い部品：女王と鏡占い",
+   "scene": "ch3",
+   "telop": "1553年",
+   "fx": "flicker",
+   "t": "第三面。古い部品です。一つめは、名前。ブラッディ・メアリーは、もともと英国の女王、メアリー一世に付けられたあだ名です。即位は1553年。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "在位は五年ほど。そのあいだに、およそ280人のプロテスタントが火刑にされたとされる。1563年に出た殉教者の本が、その記憶を後の世に刻みました。"
+  },
+  {
+   "c": "yomi",
+   "bgm": "normal",
+   "t": "じゃあ、鏡に出るのは女王の幽霊？"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "そこが違うんです。語られる正体は、処刑された魔女だったり、事故で亡くなった女性だったりと、ばらばら。女王だと決まっているわけではない。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "short": true,
+   "t": "女王メアリー一世と、鏡の遊びを結ぶ証拠は、同じ名前のほかに見つかっていない。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "scene": "ch3b",
+   "telop": "鏡占い",
+   "fx": "flicker",
+   "t": "二つめの部品は、鏡占いです。ハロウィーンの夜、若い女性が暗い家で、ろうそくと手鏡を持ち、階段を後ろ向きに歩く、というものです。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "すると鏡に、未来の夫の顔が映る。スコットランドの詩人バーンズが、1786年に書いた詩「ハロウィーン」の注にも、鏡で結婚相手を見る占いが出てきます。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "telop": "1900年ごろ",
+   "t": "1900年ごろの絵はがきには、この占いの場面がよく描かれた。ただし、夫ではなく死神が映ることもある。結婚の前に死ぬ、という知らせでした。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "鏡そのものも、昔から恐れられてきました。家で人が亡くなると、魂が閉じ込められないように、鏡に布をかける。そんな習わしも伝わっています。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "暗がり、ろうそく、鏡、そして映る誰か。部品は、もう揃っています。変わったのは、映るものが、夫から怪物になったことだけです。"
+  },
+  {
+   "c": "hasu",
+   "bgm": "normal",
+   "fx": "flicker,red",
+   "t": "……誰が、映った……？"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "chapter": "決め手：崩れる自分の顔",
+   "scene": "ch4",
+   "telop": "50人で実験",
+   "fx": "scan",
+   "t": "第四面。決め手です。では、鏡に本当に何かが見えるのか。2010年、イタリアの心理学者ジョバンニ・カプートが、ある実験の結果を報告しました。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "若い健康な50人に、薄暗い部屋で、鏡の中の自分の顔を10分間、見つめてもらった。それだけです。呪文も、名前も、使っていない。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "telop": "66%",
+   "t": "結果。66%の人が、自分の顔が大きく歪むのを見た。48%は、怪物のような存在を見た。知らない人や、動物の顔を見た人もいます。"
+  },
+  {
+   "c": "yomi",
+   "bgm": "normal",
+   "fx": "scan,shake",
+   "t": "半分近くが、怪物を！？"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "fx": "scan",
+   "t": "しかも、ほとんどの人は、一分ほどで見え始めたといいます。カプートはこれを「鏡の中の見知らぬ顔の錯視」と名づけました。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "scene": "ch4b",
+   "telop": "1804年",
+   "fx": "scan",
+   "t": "仕組みの候補の一つが、トロクスラー効果です。1804年にスイスの医師が見つけ、その名が付いた。一点を見つめ続けると、周りの変化のないものが、消えていく。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "目の神経は、変わらない刺激に慣れて、反応をやめてしまう。顔の一部が薄れ、空いたところを、脳が手持ちの記憶と予想で埋めていく。"
+  },
+  {
+   "c": "yomi",
+   "bgm": "normal",
+   "t": "脳が、勝手に顔を作っちゃうんですか。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "人の脳は、顔を見つけるのが得意すぎるんです。壁の染みにも、雲にも、顔を見てしまう。材料が足りなければ、手近な顔で補ってしまう。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "short": true,
+   "t": "薄暗い鏡で自分の顔を見つめ続けると、66%の人は顔が歪んで見えた。呪文は要らなかった。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "つまり儀式の作法は、この錯視が起きやすい条件そのものです。暗くする。ろうそくは一本。鏡を見つめたまま、同じ言葉を繰り返す。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "そこに「女が出る」という予告が加わる。崩れた顔は、予告どおりの誰かに見えてしまう。ここは私の推測ですが、筋は通ります。"
+  },
+  {
+   "c": "hasu",
+   "bgm": "normal",
+   "fx": "scan,red",
+   "t": "……それ、あなたの顔……？"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "chapter": "その後：映画と画面の鏡",
+   "scene": "ch5",
+   "telop": "1992年",
+   "fx": "rain",
+   "t": "第五面。その後の展開です。この型を世界に広めたのは、映画でした。1992年の「キャンディマン」は、鏡に向かって名前を呼ぶと怪人が現れる物語です。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "1996年には、ドラマ「X-ファイル」で、少女たちが浴室でこの儀式をする回が放送された。1998年の映画「ルール」でも、学生が鏡の前で名前を唱えます。"
+  },
+  {
+   "c": "yomi",
+   "bgm": "normal",
+   "t": "鏡のホラー、たしかに多いですよね。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "ある研究者は、この三十年ほどで鏡がホラー映画の定番になり、それが「鏡には何が映るはずか」という期待まで作っている、と指摘しています。2021年には、その新作も公開されています。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "scene": "ch5b",
+   "telop": "花子さん",
+   "fx": "flicker",
+   "t": "日本にも、よく似た型があります。学校のトイレで名前を呼ぶ、花子さん。海外の研究書でも、ブラッディ・メアリーと並べて紹介されている。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "呼ぶ場所は水まわり、呼ぶのは子ども、回数は三度。海を挟んで、同じ骨組みが育った。二つのつながりを示す資料は、私の調べた範囲では見当たりません。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "そして今は、動画の時代です。儀式を試す映像が、世界中から投稿される。画面の中の鏡を、また別の画面で見る。鏡が一枚、増えたわけです。"
+  },
+  {
+   "c": "hasu",
+   "bgm": "normal",
+   "fx": "flicker,red",
+   "t": "……画面も、鏡……"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "chapter": "まとめ：呼べば映る条件",
+   "scene": "",
+   "fx": "",
+   "t": "最終面。まとめです。ブラッディ・メアリーが、半世紀ほど呼ばれ続けている条件は、三つあります。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "一つめ。作法が、そのまま実験になっていること。暗がりと、鏡と、見つめる時間。手順を守れば、本当に何かが見えてしまう。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "二つめ。名前が、借り物であること。女王でも、魔女でもいい。怖い響きの名前を、土地ごとに差し替えられる。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "三つめ。一人ではやらないこと。お泊まり会の仲間の前で、怖さを試す。見えた、と言えば、その夜の主役になれる。"
+  },
+  {
+   "c": "yomi",
+   "bgm": "normal",
+   "t": "じゃあ、やっても呪われたりはしないんですか？"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "見えるのは、自分の顔の変わり方です。ただ、気分が悪くなったら、すぐに明かりをつけてください。まばたきひとつで、元の顔に戻ります。"
+  },
+  {
+   "c": "yomi",
+   "bgm": "normal",
+   "t": "まばたきで帰っていくお化け……ちょっと可愛いかも。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "二百年前の医師なら、こう言うでしょう。それはお化けではなく、あなたの目が、真面目に働いた証拠です、と。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "ending",
+   "t": "今日の結論。鏡に出るのは、暗がりで崩れて見える自分の顔です。女王の名は後から借りた看板で、仕組みは目と脳の側にあった。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "ending",
+   "t": "鏡占いの昔から、人は鏡の中に「誰か」を探してきました。映るのが夫でも、怪物でも、見ているのは、いつも自分です。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "ending",
+   "t": "次回は「ウィンチェスター・ミステリー・ハウス」。三十八年間、建て増しが続いたとされる屋敷を、部品ごとに分解します。"
+  },
+  {
+   "c": "yomi",
+   "bgm": "ending",
+   "t": "……選ばれたのは、あなたです。チャンネル登録、お願いします。"
+  },
+  {
+   "c": "hasu",
+   "bgm": "ending",
+   "t": "……今夜、鏡、見る……？"
+  }
+ ]
+}
