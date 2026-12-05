@@ -1,0 +1,463 @@
+{
+ "id": "winchester",
+ "title": "ウィンチェスター・ミステリー・ハウス",
+ "subtitle": "「霊を欺く迷路」は死後に作られた観光用の台本",
+ "thumb_text": "なぜ38年も／建て続けた？",
+ "category": "怪異新聞",
+ "summary": "カリフォルニア州サンノゼに建つ、およそ160部屋の屋敷「ウィンチェスター・ミステリー・ハウス」。銃で財を成した一族の未亡人サラ・ウィンチェスターが、霊を欺くために38年間建て増し続けた——という有名な伝説は、1895年の地元紙の噂に始まり、1923年の一般公開、1967年の本と、本人の死後に筋書きが足されていったものでした。天井で終わる階段を1906年の地震・関節炎・残された手紙から読み直し、一軒の家が怪談になる条件を分解します。場面は当チャンネルのイメージアニメーションで、実在の人物・映画の画面は描いていません。",
+ "sources": [
+  "「Winchester Mystery House」Wikipedia (en)／Wikiwand https://wikiwand.com/en/articles/Winchester_Mystery_House",
+  "「Timeline」Winchester Mystery House 公式サイト https://winchestermysteryhouse.com/timeline/",
+  "Katie Mingle「Mystery House」99% Invisible（Mary Jo Ignoffo への取材） https://99percentinvisible.org/episode/mystery-house/transcript",
+  "「Winchester Mystery House」KQED News（Mary Jo Ignoffo への取材） https://kqed.org/news/11963206",
+  "Brian Dunning「The Winchester Mystery House」Skeptoid #824 https://skeptoid.com/episodes/824",
+  "Mary Jo Bowling「The Top 10 Lies About the Winchester Mystery House」7x7 2016-10-28 https://www.7x7.com/the-top-10-lies-about-the-winchester-mystery-house-1786563456.html",
+  "Crystal Ponti「Why People Believe California's Winchester Mystery House Is Haunted」HISTORY 2025-07-09 https://www.history.com/articles/winchester-house-haunted",
+  "Gary Riichirō Fox「Winchester Mystery House」SAH Archipedia https://sah-archipedia.org/buildings/CA-01-075-0047",
+  "Barbara Noe Kennedy「Sarah Winchester and Her Mystery House」The Saturday Evening Post 2026-07-27 https://www.saturdayeveningpost.com/2026/07/sarah-winchester-and-her-mystery-house/",
+  "「When Harry Houdini Visited the Winchester Mystery House」Mental Floss https://www.mentalfloss.com/article/654998/when-harry-houdini-visited-winchester-mystery-house",
+  "「日光東照宮 陽明門」旅色 https://tabiiro.jp/kankou/article/nikko-toshogu-yomeimon/",
+  "Mary Jo Ignoffo『Captive of the Labyrinth: Sarah L. Winchester, Heiress to the Rifle Fortune』University of Missouri Press 2010（書誌。上記の取材記事経由で参照）"
+ ],
+ "scenes": {
+  "hook": "Night interior of a Victorian wooden mansion: a narrow staircase that rises straight into the ceiling, and beside it an open door showing only night sky and the tops of palms (no floor beyond). A hanging oil lantern is the light source. No people.",
+  "ch1": "Dusk exterior of a sprawling Queen Anne wooden mansion with many gables, turrets and chimneys behind a row of palms; windows light up one by one; a small plate '160 ROOMS'.",
+  "ch1b": "Night scaffolding against the mansion: hammers swing on their own beside lanterns (faceless carpenter silhouettes at most), a small bell tower with a swinging bell, a clock at midnight, moon.",
+  "ch2": "An 1895 newspaper composing desk: a front page with headline 'STRANGE STORY' and 'MARCH 29, 1895' being inked line by line, type cases, a gas lamp.",
+  "ch2b": "1923 front gate of the mansion turned into an attraction: a ticket booth with a roll of tickets, a banner 'OPEN TO THE PUBLIC 1923', a crossed-out roller-coaster sketch on a board, a queue of small faceless silhouettes.",
+  "ch3": "A 19th-century parlor set for a seance with nobody in it: round table, five empty chairs, a planchette drifting on the table, one candle, heavy curtains.",
+  "ch3b": "A row of ornate gate pillars with repeating spiral patterns in white and gold; one pillar's pattern is upside-down and glows when a light band passes; stone steps, cedar trunks behind.",
+  "ch4": "Blueprint cross-section of the mansion: a seven-story tower that shakes once, then floors 5-7 crumble and fade leaving four; staircases left ending at a red line; labels '1906' and '7 → 4'.",
+  "ch4b": "A writing desk by a window: a letter being written by a quill, a walking cane leaning on the desk, and a side diagram of a low-rise switchback staircase with a dot climbing it, label '44 STEPS'.",
+  "ch5": "A 1924 magician's dressing table with no person: top hat, handcuffs, a deck of cards, a wall calendar 'OCT 1924', and outside the window an electric sign whose bulbs light up to spell 'MYSTERY HOUSE'.",
+  "ch5b": "Present-day night tour: a one-point-perspective corridor of doors inside the mansion, three flashlight beams sweeping the walls from faceless visitor silhouettes in the foreground, a door at the end opening onto a brick wall."
+ },
+ "motion": {
+  "hook": "Lantern swings and its light sweeps the stairs; the door swings open and shut once per loop showing moving clouds; slow 7% push-in; dust-free.",
+  "ch1": "Windows light in order and fade at loop end; clouds scroll by an integer tile; palm fronds sway; slow pan.",
+  "ch1b": "Three hammers swing in opposite phase; bell swings twice per loop; lantern glows breathe; clock hand turns once.",
+  "ch2": "Headline lines ink in two passes; gas lamp flickers slowly; a proof sheet slides in a short window.",
+  "ch2b": "Ticket roll feeds out; queue shuffles forward by one integer step; banner waves; a red cross draws over the coaster sketch.",
+  "ch3": "Planchette drifts on a closed path; candle flame sways; curtain hem moves; chair shadows breathe.",
+  "ch3b": "A light band sweeps the pillars and the inverted one glows; slow pan; cedar shadows drift.",
+  "ch4": "Tower shakes for 8 frames at f=200; upper floors fade by ease; red line and labels appear late; scanning band.",
+  "ch4b": "Quill writes script lines; the dot climbs the switchback stairs and returns; window light breathes.",
+  "ch5": "Sign bulbs light letter by letter and fade; handcuffs swing slightly; calendar page corner lifts; lamp breathes.",
+  "ch5b": "Dolly forward along the corridor and back; flashlight beams sweep in opposite phase; end door opens once to reveal bricks."
+ },
+ "lines": [
+  {
+   "c": "mimei",
+   "bgm": "ominous",
+   "scene": "hook",
+   "telop": "行き止まり",
+   "fx": "pulse,flicker",
+   "t": "その階段は、天井で終わる。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "ominous",
+   "t": "扉を開けると、外。足もとに床は無い。屋敷は三十八年間、建て増しが続いたという。"
+  },
+  {
+   "c": "hasu",
+   "bgm": "ominous",
+   "fx": "pulse,red",
+   "t": "……まだ、建ててる……？"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "telop": "観光用の台本",
+   "fx": "zoom",
+   "t": "先に結論。「霊を欺く迷路」という解説は、死後に観光用として整えられた台本です。行き止まりの多くは、1906年の地震で壊れた階を塞いだ跡とされます。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "scene": "",
+   "t": "未明新聞のミメイです。今日は、この屋敷を部品ごとに分解します。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "chapter": "出来事：160部屋の屋敷",
+   "scene": "ch1",
+   "telop": "160部屋",
+   "fx": "fog",
+   "t": "第一面。出来事の詳細です。舞台は、カリフォルニア州サンノゼ。ウィンチェスター・ミステリー・ハウスと呼ばれる、木造の屋敷です。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "部屋の数は、およそ160。階段は47、扉はおよそ2000枚とされます。もとは、二階建てで八部屋の、ごく普通の農家でした。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "telop": "1886年",
+   "t": "買ったのは、サラ・ウィンチェスター。銃の会社ウィンチェスターの、創業者の息子の妻です。1886年にこの農家を手に入れ、建て増しを始めた。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "彼女は1866年に、生まれて間もない娘を亡くしています。1881年には、夫を結核で失った。残されたのは、会社の株と大きな遺産です。"
+  },
+  {
+   "c": "yomi",
+   "bgm": "normal",
+   "t": "それで、三十八年も家を建て続けたんですか？"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "伝説では、そうです。亡くなる1922年まで、槌の音は昼も夜も、一日も止まらなかった、と語られてきました。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "scene": "ch1b",
+   "telop": "霊媒のお告げ",
+   "fx": "flicker",
+   "t": "伝説は、理由も語ります。夫を亡くしたサラは、ボストンの霊媒を訪ねた。そして、こう告げられたという。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "一族は、ウィンチェスター銃で命を落とした人々の霊に呪われている。西へ行き、霊のために家を建てよ。槌の音が止まれば、あなたは死ぬ。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "だから屋敷は迷路になった。天井で終わる階段も、壁しかない扉も、追ってくる霊を迷わせる仕掛けだ。これが、ツアーで語られてきた物語です。"
+  },
+  {
+   "c": "hasu",
+   "bgm": "normal",
+   "fx": "flicker,red",
+   "t": "……止めたら、死ぬ……"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "chapter": "初出：1895年の新聞",
+   "scene": "ch2",
+   "telop": "1895年",
+   "fx": "flicker",
+   "t": "第二面。初出と広まり方です。この物語は、いつ生まれたのか。たどれる最も古い記事は、1895年3月、地元サンノゼの新聞とされます。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "見出しは、こうです。「家が完成したら死ぬ、と思っている女」。建て増しの続く屋敷を、記者がそう説明した。本人の言葉は、載っていないようです。"
+  },
+  {
+   "c": "yomi",
+   "bgm": "normal",
+   "t": "本人に聞いてないのに、書いちゃったんですか。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "サラは人前にほとんど出ず、記者にも会わなかった。語らない人の家は、周りが語り始める。伝記を書いた歴史家のイグノッフォは、そう指摘しています。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "short": true,
+   "t": "「建てるのを止めると死ぬ」という話の初出は、1895年の地元紙。本人が語った記録は無い。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "この時点の噂の中心は、「完成すると死ぬ」という迷信です。霊媒の名前まで揃った筋書きは、もっと後になって整っていきます。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "scene": "ch2b",
+   "telop": "1923年6月",
+   "fx": "flicker",
+   "t": "物語が商品になるのは、1923年です。サラが亡くなって数か月後、屋敷は競売にかけられ、ブラウン夫妻が借り受けました。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "夫妻は当初、ジェットコースターのある遊園地を計画していたとされます。しかし費用が合わず、屋敷そのものを見せるツアーに切り替えた。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "一般公開は、1923年6月30日。亡くなってから、十か月足らずです。最初の案内役は、妻のメイミー・ブラウンでした。"
+  },
+  {
+   "c": "yomi",
+   "bgm": "normal",
+   "t": "お化け屋敷として、売り出したわけですね。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "「亡くなって数か月のうちに、観光客を呼ぶための幽霊屋敷に変えられた」。歴史家イグノッフォの言葉です。噂は、入場料の取れる台本になった。"
+  },
+  {
+   "c": "hasu",
+   "bgm": "normal",
+   "fx": "flicker,red",
+   "t": "……切符は、一枚……？"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "chapter": "古い部品：降霊と未完成",
+   "scene": "ch3",
+   "telop": "降霊会",
+   "fx": "flicker",
+   "t": "第三面。古い部品です。一つめは、降霊会。十九世紀の後半、死者と交信する心霊主義は、アメリカで当たり前の流行でした。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "家族を亡くした人々が、霊媒を囲んでテーブルにつく。だから「未亡人が霊媒に相談した」という筋書きは、当時の読者には、ありそうな話に聞こえた。"
+  },
+  {
+   "c": "yomi",
+   "bgm": "normal",
+   "t": "じゃあ、サラも降霊会をしていたんですか？"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "証拠は、見つかっていません。降霊会は、客間に人を集める社交の場。人を避けた彼女の暮らしとは合わない。地元の心霊主義の集まりに出た記録も無いといいます。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "ツアーで「降霊の間」と呼ばれる部屋は、使用人が使っていた部屋だった、という証言もあります。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "scene": "ch3b",
+   "telop": "逆さ柱",
+   "fx": "flicker",
+   "t": "二つめの部品は、「完成させない」という考え方です。日本にも例があります。日光東照宮の陽明門には、一本だけ模様を逆さにした柱がある。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "建物は、完成した瞬間から崩れ始める。だから、わざと未完成のままにしておく。そう説明されてきた「魔除けの逆さ柱」です。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "完成は、終わりの始まり。だから「建て終えたら死ぬ」という噂は、国が違っても、すっと腹に落ちる。ここは私の推測です。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "三つめの部品は、一人で建て続ける人です。フランスには、郵便配達人が一人で石を積んで造った「理想宮」がある。サラの屋敷も、こうした独学の建築と並べて論じられています。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "chapter": "決め手：地震と手紙",
+   "scene": "ch4",
+   "telop": "1906年",
+   "fx": "scan",
+   "t": "第四面。決め手です。なぜ階段は天井で終わるのか。鍵は、サンフランシスコを襲った1906年4月の大地震です。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "地震の前、屋敷は最も高いところで七階建てでした。揺れで七階の塔が崩れ、上の階は大きく壊れた。サラ自身も、部屋に数時間、閉じ込められたとされます。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "telop": "七階→四階",
+   "t": "瓦礫は片づけさせましたが、上の階は建て直さなかった。今の屋敷は、四階まで。正面の玄関も、塞いだままにしたといいます。"
+  },
+  {
+   "c": "yomi",
+   "bgm": "normal",
+   "fx": "scan,shake",
+   "t": "じゃあ、行き止まりの階段って！？"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "fx": "scan",
+   "t": "上の階へ続いていた階段が、行き先だけを失った。外へ開く扉は、その先にあった部屋が無くなった跡。そう考えると、筋が通ります。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "short": true,
+   "t": "行き止まりの階段や扉は、1906年の地震で壊れた階を、建て直さずに塞いだ跡とされる。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "scene": "ch4b",
+   "telop": "44段",
+   "fx": "flicker",
+   "t": "低い段が何度も折り返す、奇妙な階段もあります。44段のぼっても、上がるのは三メートルほど。これも、霊よけではありません。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "サラは、重い関節炎を患っていました。一段を低くすれば、痛む足でも上がれる。迷路ではなく、手すりと同じ、暮らしの工夫です。"
+  },
+  {
+   "c": "yomi",
+   "bgm": "normal",
+   "t": "三十八年間、休みなしっていうのは？"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "それも違うようです。残された手紙には、大工を何か月も帰らせた、とある。1910年には別の町にも家を持ち、関心は資産の管理へ移っていたとされます。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "telop": "13の謎",
+   "t": "屋敷のあちこちにある「13」という数も同じです。その多くは、彼女が亡くなった後に足された、と屋敷で働いた大工が証言しています。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "short": true,
+   "t": "降霊会の証拠は無く、工事には何か月もの休みがあり、「13」の仕掛けは死後に足されたという。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "イグノッフォの見立ては、こうです。当時、女性が建築家になる道は狭かった。サラは自分の家を、設計の練習場にした。建てては直し、気に入らなければ壊した。"
+  },
+  {
+   "c": "hasu",
+   "bgm": "normal",
+   "fx": "flicker,red",
+   "t": "……霊は、いなかった……？"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "chapter": "その後：名前と映画",
+   "scene": "ch5",
+   "telop": "1924年",
+   "fx": "flicker",
+   "t": "第五面。その後の展開です。1924年の秋、奇術師のハリー・フーディーニが屋敷を訪れました。心霊術のいかさまを暴く講演旅行の途中です。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "「ミステリー・ハウス」の名は彼が付けた、と語られてきました。ただ、この呼び名は、訪問より前の同じ年の5月に、もう地元の新聞に出ているそうです。"
+  },
+  {
+   "c": "yomi",
+   "bgm": "normal",
+   "t": "名付け親の話まで、盛られてるんですね。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "telop": "1967年",
+   "t": "物語は、その後も育ちます。霊媒の名前が「アダム・クーンズ」と活字になるのは、1967年の本とされる。調べても、そんな霊媒の記録は見つからなかった。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "「13」へのこだわりが記事になるのは、1929年。降霊の間が紹介されるのは、1928年とされます。どれも、本人の死後です。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "scene": "ch5b",
+   "telop": "2018年",
+   "fx": "flicker",
+   "t": "屋敷は、1974年にカリフォルニア州の史跡になりました。2018年には、伝説をもとにしたホラー映画「ウィンチェスターハウス」も公開されています。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "皮肉な話があります。幽霊の物語が客を呼んだから、屋敷は壊されず、百年残った。今も、懐中電灯を手に巡るツアーが開かれています。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "一方で、当時を知る隣人や使用人は、本当のサラを伝えようとした。使用人に家を買い与え、結核の病院に大きな寄付をした人だった、と。けれど、その声は聞き流されたといいます。"
+  },
+  {
+   "c": "hasu",
+   "bgm": "normal",
+   "fx": "flicker,red",
+   "t": "……話は、まだ建て増し中……"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "chapter": "まとめ：家が怪談になる条件",
+   "scene": "",
+   "fx": "",
+   "t": "最終面。まとめです。一軒の家が、百年語られる怪談になる条件は、三つあります。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "一つめ。持ち主が、語らないこと。理由を言わない人の家は、周りが好きな理由で埋めていく。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "二つめ。形が、説明を欲しがること。行き止まりの階段を見れば、人は「なぜ」と問う。地震の跡より、霊の迷路のほうが面白い。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "三つめ。物語に、値段が付くこと。入場料を生む話は、毎日、案内人の口で磨かれる。訂正されるより、盛られるほうが早い。"
+  },
+  {
+   "c": "yomi",
+   "bgm": "normal",
+   "t": "じゃあ、屋敷に幽霊はいないんですか？"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "いるかどうかは、私には確かめられません。ただ、霊のために建てた証拠は見つかっていない。確かなのは、家を建てるのが好きな女性が一人いたことです。"
+  },
+  {
+   "c": "yomi",
+   "bgm": "normal",
+   "t": "趣味のリフォームが、百年の怪談に……。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "ending",
+   "t": "今日の結論。「霊を欺く迷路」は、死後に観光用として整えられた台本でした。行き止まりの階段は、地震の傷あと。屋敷を迷路にしたのは、後から足された物語です。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "ending",
+   "t": "語らなかった人の家に、他人が部屋を建て増していく。噂もまた、止まらない建築なのかもしれません。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "ending",
+   "t": "次回は「スレンダーマン」。2009年、掲示板の画像加工から生まれた顔のない男を、部品ごとに分解します。"
+  },
+  {
+   "c": "yomi",
+   "bgm": "ending",
+   "t": "……選ばれたのは、あなたです。チャンネル登録、お願いします。"
+  },
+  {
+   "c": "hasu",
+   "bgm": "ending",
+   "t": "……その扉、開ける……？"
+  }
+ ]
+}
