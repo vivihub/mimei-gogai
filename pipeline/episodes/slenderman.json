@@ -1,0 +1,455 @@
+{
+ "id": "slenderman",
+ "title": "スレンダーマン",
+ "subtitle": "2009年の画像加工が「昔からいた」になるまで",
+ "thumb_text": "作者がいるのに／なぜ昔話に？",
+ "category": "怪異新聞",
+ "summary": "顔のない長身の男「スレンダーマン」は、2009年6月10日、アメリカの掲示板の画像加工コンテストに投稿された二枚の加工写真から生まれた創作です。十日後には動画シリーズになり、「コンテスト」という前置きが外れ、ファンが作った十六世紀の伝説や偽の木版画によって「昔からいた怪異」に育っていきました。作者の分かっている創作が伝承になる条件を、部品ごとに分解します。本編の映像・ゲーム画面・キャラクターの姿は使用・再現せず、場面は当チャンネルのイメージアニメーションです。",
+ "sources": [
+  "Wikipedia「Slender Man」(英語版) https://en.wikipedia.org/wiki/Slender_Man",
+  "Know Your Meme「Slender Man」 https://knowyourmeme.com/memes/slender-man",
+  "Snopes「Is Slender Man Real?」2017-01-20 https://www.snopes.com/slenderman/",
+  "John Biggs「The Story Of Slenderman, The Internet's Own Monster」TechCrunch 2014-06-30 https://techcrunch.com/2014/06/30/the-story-of-slenderman-the-internets-own-monster",
+  "Trevor J. Blank, Lynne S. McNeill「Boiling Over: Creepypasta, Slender Man, and the New Face of Fear in Folklore」Contemporary Legend series 3 vol.5 2015 https://scholarworks.iu.edu/journals/index.php/cl/article/download/35099/38290/94528",
+  "Andrew Peck「Tall, Dark, and Loathsome: The Emergence of a Legend Cycle in the Digital Age」Journal of American Folklore 2015 https://muse.jhu.edu/article/589184",
+  "NBC News「'Slender Man' Cited in Stabbing Is a Ghoul for the Internet Age」2014-06 https://www.nbcnews.com/storyline/slender-man-stabbing/slender-man-cited-stabbing-ghoul-internet-age-n121741",
+  "Wikipedia「Marble Hornets」(英語版) https://en.wikipedia.org/wiki/Marble_Hornets",
+  "Wikipedia「Slender Man stabbing」(英語版) https://en.wikipedia.org/wiki/Slender_Man_stabbing",
+  "Eden Gordon「Slender Man facts」Mental Floss 2026-08-14 https://www.mentalfloss.com/culture/folklore-mythology/slender-man-facts"
+ ],
+ "scenes": {
+  "hook": "An old black-and-white playground photograph lying on a dark desk under a lamp: swings, a slide, bare trees at the back. No figure is drawn: among the far trees a tall, narrow dashed selection rectangle (image-editor 'marching ants') marks where something was pasted in. A date stamp '1986'. Desk lamp is the light source. No people.",
+  "ch1": "A 2009 desktop at night: an LCD monitor showing an original, generic forum thread titled 'CREATE PARANORMAL IMAGES' with posts stacking, one post containing two small grey photo thumbnails; keyboard, mug, desk lamp.",
+  "ch1b": "Two typewritten archive index cards under a desk lamp: '1983 - photographer unknown' and '1986 - library fire / 14 children', a paperclip and a small print; a red rubber stamp 'FICTION' lands on them late in the loop.",
+  "ch2": "A handheld camcorder viewfinder: a dirt road through ordinary daytime woods, REC dot, timecode, battery icon, 'ENTRY #1 / JUNE 20 2009'; brief tape-glitch bands. No figure.",
+  "ch2b": "A dark network map: a node labelled 'CONTEST THREAD' sends copies of a small photo tile along lines to nodes 'VIDEO', 'IMAGEBOARD', 'STORY WIKI'; at each hop the tag 'contest entry' drops off and becomes 'real?'.",
+  "ch3": "An engraving-style forest at dusk: big trunks in three parallax layers, a path, a ring of pale mushrooms glowing on the ground, a hanging lantern on a branch. No figure.",
+  "ch3b": "A corkboard of parts: index cards 'THE MIST', 'PHANTASM 1979', 'SHADOW PEOPLE', 'MOTHMAN', 'FAIRY LORE', 'HACHISHAKU 2008' with strings converging on a blank dashed card marked '?'. A picture lamp above.",
+  "ch4": "A museum frame holding an original woodcut-style print: a closed-helmet knight with a lance on the left, hatching and a border; on the right a dashed selection rectangle where limbs were 'added'; the brass label flips between '16th CENTURY ?' and 'EDITED, 2009+'.",
+  "ch4b": "A blueprint sheet: an empty dashed outline box labelled 'NO FACE / NO MOTIVE / FRAGMENTS', with many small cursors arriving from all sides and each leaving a short line of text inside; a counter 'AUTHORS: 1 -> many'.",
+  "ch5": "A generic night forest seen at eye level: a flashlight cone sweeping across tree trunks, a blank sheet of paper pinned to one trunk fluttering, drifting mist. No interface, no figure.",
+  "ch5b": "An empty school computer room in early morning light: a row of monitors all showing a grey 'ACCESS BLOCKED' notice, empty chairs, window blinds with light bands, a wall calendar '2014'."
+ },
+ "motion": {
+  "hook": "The selection rectangle's dashes march; lamp light breathes; the photo's swings sway slightly as if the print were alive; a faint static band crosses the selection twice; slow 7% push-in.",
+  "ch1": "Posts slide in one by one and the list scrolls by an integer step; the two thumbnails fade in; cursor blinks; monitor glow breathes.",
+  "ch1b": "Typewriter text types onto both cards; the red stamp drops once and lifts; lamp flickers slowly; the print slides a few pixels.",
+  "ch2": "Trees scroll in three parallax layers by integer tiles (walking forward-left); REC dot blinks 16 times; timecode runs; two short glitch bands; slight handheld sway.",
+  "ch2b": "Photo tiles travel along the links in sequence; nodes pulse when a tile arrives; the tag text swaps; background grid drifts by an integer step.",
+  "ch3": "Slow pan with parallax; mushroom ring glows in a travelling wave; lantern swings twice; mist tiles scroll.",
+  "ch3b": "Strings draw from each card to the blank card in order; cards light as a spotlight slides; the '?' pulses.",
+  "ch4": "The dashes march; extra limb strokes fade in and out inside the selection; the brass label flips once; picture light breathes.",
+  "ch4b": "Cursors arrive in sequence, text lines accumulate then fade at loop end; the counter counts up; scan band.",
+  "ch5": "Flashlight sweeps left-right twice; paper flutters; mist scrolls by integer tiles; trunks parallax slightly.",
+  "ch5b": "Window light bands drift; monitors blink in a wave; a ceiling lamp flickers once; slow push-in."
+ },
+ "lines": [
+  {
+   "c": "mimei",
+   "bgm": "ominous",
+   "scene": "hook",
+   "telop": "顔のない男",
+   "fx": "pulse,scan",
+   "t": "その男には、顔が無い。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "ominous",
+   "t": "古い写真の奥、遊ぶ子どもたちの後ろに立つ、背の高すぎる影。昔から森にいた怪異だと、信じた人がいる。"
+  },
+  {
+   "c": "hasu",
+   "bgm": "ominous",
+   "fx": "pulse,red",
+   "t": "……いつから、そこに……？"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "telop": "2009年6月10日",
+   "fx": "zoom",
+   "t": "先に結論。スレンダーマンは、2009年6月10日に、掲示板の画像加工コンテストで生まれた創作です。「昔からいた」という歴史は、ファンが後から書き足しました。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "scene": "",
+   "t": "未明新聞のミメイです。今日は、スレンダーマンを部品ごとに分解します。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "chapter": "出来事：二枚の加工写真",
+   "scene": "ch1",
+   "telop": "2009年6月",
+   "fx": "flicker",
+   "t": "第一面。出来事の詳細です。舞台は、アメリカの掲示板サイト「サムシング・オーフル」。2009年6月8日、ある遊びのスレッドが立ちました。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "お題は「超常現象の画像を作ろう」。普通の写真を加工して、本物の心霊写真のように見せる。腕自慢が集まる、画像加工のコンテストです。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "telop": "二枚の写真",
+   "t": "二日後の6月10日。「ヴィクター・サージ」と名乗る参加者が、二枚の白黒写真を投稿します。本名は、エリック・クヌーセン。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "写っているのは、遊ぶ子どもたち。その奥に、黒い服を着た、異様に背の高い、細い人影が立っている。もちろん、後から描き足したものです。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "scene": "ch1b",
+   "telop": "偽の資料",
+   "fx": "flicker",
+   "t": "怖さの芯は、写真に添えた説明文でした。一枚めは、1983年の日付。撮影者は不明、死亡したとみられる、と書いてある。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "二枚めは、1986年。図書館の火災現場から回収された写真で、その日、十四人の子どもが消えた。撮影した女性も行方不明。当局は、写真の乱れをフィルムの傷と説明した。"
+  },
+  {
+   "c": "yomi",
+   "bgm": "normal",
+   "t": "えっ、その火事って、本当にあったんですか？"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "ありません。年も、地名も、撮影者の名前も、すべて作り話。写真は加工、資料は創作。それが、このスレッドの遊び方でした。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "名前は、スレンダーマン。細長い男、という意味です。評判が良かったので、作者は翌日も、写真と「医師の証言」という設定の文章を足しています。"
+  },
+  {
+   "c": "hasu",
+   "bgm": "normal",
+   "fx": "flicker,red",
+   "t": "……記録の形をした、嘘……"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "chapter": "初出：十日で森へ出た",
+   "scene": "ch2",
+   "fx": "scan",
+   "t": "第二面。初出と広まり方です。初出は、はっきりしています。2009年6月10日。作者も、場所も、投稿そのものも、記録に残っている。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "telop": "6月20日",
+   "t": "ところが、怪物はすぐに作者の手を離れます。十日後の6月20日。掲示板の参加者たちが、ユーチューブで「マーブル・ホーネッツ」という連続ものの動画を始めます。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "友人が残した撮りかけの映画のテープに、何かが映っている、という設定。手持ちカメラの、ありふれた森や道。そこへ、画面の乱れとともに何かが近づく。"
+  },
+  {
+   "c": "yomi",
+   "bgm": "normal",
+   "t": "写真だったものが、動画になったんですね。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "telop": "登録25万人",
+   "t": "学生たちの自主制作でしたが、2013年までに登録者は25万人を超えました。連載は、2014年まで続きます。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "scene": "ch2b",
+   "fx": "flicker",
+   "t": "ここで、出どころが外れ始めます。画像は、匿名掲示板のオカルト板や、怖い話を集めるサイトへ写されていく。コンテストという前置きは、一緒には運ばれません。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "写真と説明文だけを受け取った人には、それは「古い事件の資料」に見える。作者のクヌーセンは、のちにこう語っています。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "都市伝説には、出どころを知らない聞き手が必要だ。ネットでは出どころが丸見えなのに、それでも広まった、と。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "short": true,
+   "t": "初出は2009年6月10日の掲示板。十日後には動画になり、「コンテスト」という前置きが外れて広まった。"
+  },
+  {
+   "c": "hasu",
+   "bgm": "normal",
+   "fx": "flicker,red",
+   "t": "……名札が、はがれた……"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "chapter": "古い部品：森と背の高い男",
+   "scene": "ch3",
+   "telop": "森の妖精",
+   "fx": "fog",
+   "t": "第三面。古い部品です。新しい怪物なのに、なぜ古く見えるのか。部品が、古いからです。作者自身が、材料を明かしています。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "ラヴクラフトの小説。スティーヴン・キングの「霧」。1979年のホラー映画「ファンタズム」に出てくる、背の高い男。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "さらに、視界の端に立つという「影の人」の目撃談。1960年代のアメリカで騒ぎになった、モスマン。実際に語られた噂話も、材料に挙げています。"
+  },
+  {
+   "c": "yomi",
+   "bgm": "normal",
+   "t": "モスマン、前にこの新聞でも扱いましたね。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "もっと古い層もあります。森で子どもをさらう者。ヨーロッパの妖精の伝承です。研究者は、スレンダーマンを、森に棲む危険な妖精の系譜に重ねています。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "scene": "ch3b",
+   "telop": "八尺様",
+   "fx": "flicker",
+   "t": "日本にも、よく似た怪異がいます。八尺様。異様に背が高く、子どもを狙う。こちらは2008年に、匿名掲示板へ投稿された話でした。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "背が高い。顔がはっきりしない。子どもを連れていく。海を挟んだ二つの掲示板で、一年違いで同じ型が生まれた。古い部品は、国をまたいで共有されている。ここは私の見立てです。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "もう一つの部品は、写真です。1917年にイギリスの少女たちが紙の妖精を撮った、コティングリー妖精事件。写真は「そこにいた証拠」に見える。研究者は、この二つを並べて論じています。"
+  },
+  {
+   "c": "hasu",
+   "bgm": "normal",
+   "fx": "flicker,red",
+   "t": "……写ったものは、いたもの……"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "chapter": "決め手：空白と偽の古文書",
+   "scene": "ch4",
+   "telop": "偽の木版画",
+   "fx": "flicker",
+   "t": "第四面。決め手です。作者の分かっている怪物が、なぜ「昔からいた」ことになったのか。鍵は、後から作られた偽の歴史です。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "ファンは、古い「証拠」を作り始めました。十六世紀のドイツには「デア・グロスマン」、背の高い男の伝説があった。黒い森で子どもをさらった、と。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "その証拠として出回ったのが、一枚の木版画です。騎士と向き合う、手足の長い骸骨のような姿。いかにも、古い。"
+  },
+  {
+   "c": "yomi",
+   "bgm": "normal",
+   "fx": "flicker,shake",
+   "t": "じゃあ、本当に昔からいたんじゃ！？"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "fx": "flicker",
+   "t": "いいえ。あの版画は、十六世紀の本物の木版画を加工したものです。元の絵にいたのは、騎士を襲う「死」の骸骨。手足を描き足して、別の怪物に仕立てた。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "short": true,
+   "t": "十六世紀の伝説「デア・グロスマン」も木版画も、2009年以降にファンが作った偽の歴史だった。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "scene": "ch4b",
+   "telop": "空白",
+   "fx": "scan",
+   "t": "なぜ、ここまで書き足されたのか。民俗学者たちは、最初の投稿の「足りなさ」に注目します。顔が無い。目的が分からない。資料は、断片だけ。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "空白は、埋めたくなる。誰でも、自分の一行を足せる。研究者のチェスは、これをオープンソースの怪物と呼びました。設計図が公開されていて、誰でも手を入れられる。"
+  },
+  {
+   "c": "yomi",
+   "bgm": "normal",
+   "t": "みんなで作った怪談、ってことですか。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "ええ。民俗学者のペックは、焚き火を囲んで怪談を語り継ぐのと同じことが、掲示板で起きたと見ています。語られるたびに、少しずつ変わっていく。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "short": true,
+   "t": "顔も目的も無い「空白」を、大勢が写真と動画と偽の資料で埋めた。作者は一人でも、語り手は無数にいた。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "作者は、こうも言っています。作り話だと信じたくない人がいる。本当だったほうが、ずっと怖いからだ、と。"
+  },
+  {
+   "c": "hasu",
+   "bgm": "normal",
+   "fx": "scan,red",
+   "t": "……嘘だと、困る人がいる……"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "chapter": "その後：ゲーム、事件、映画",
+   "scene": "ch5",
+   "telop": "2012年",
+   "fx": "fog",
+   "t": "第五面。その後の展開です。2012年、無料のゲーム「スレンダー」が公開されます。夜の森で、八枚の紙を集めるだけ。配布サイトは、アクセスが集中して落ちました。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "前の年には、人気ゲーム「マインクラフト」に、細長い怪物「エンダーマン」も登場しています。怪物は、掲示板を知らない子どもたちにまで届きました。"
+  },
+  {
+   "c": "yomi",
+   "bgm": "normal",
+   "t": "作者さん、大もうけですね。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "そうでもありません。権利は作者にあり、無断の映画などは差し止められた。みんなで育てた怪物に、持ち主がいる。ここが、昔話との大きな違いです。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "scene": "ch5b",
+   "telop": "2014年5月",
+   "fx": "flicker",
+   "t": "そして2014年5月31日。アメリカのウィスコンシン州で、十二歳の少女二人が同級生を刃物で襲う事件が起きます。被害者は重傷を負いましたが、一命を取りとめました。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "二人は、スレンダーマンが実在すると信じていた、と報じられています。裁判所は二人に、刑罰ではなく、精神科の施設での長期の治療を命じました。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "作者は、深く悲しんでいる、という声明を出しました。被害者は回復し、のちに、医療の道を目指していると語っています。"
+  },
+  {
+   "c": "yomi",
+   "bgm": "normal",
+   "t": "作り話だって、調べれば分かったのに……。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "出どころは、誰でも調べられた。でも、前置きの外れた物語は、届いた先では「資料」です。確かめる手がかりごと、置いてきてしまう。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "telop": "2018年",
+   "t": "2016年には事件を追ったドキュメンタリーが、2018年にはハリウッド映画「スレンダーマン」が作られました。映画の評判は、厳しいものでした。"
+  },
+  {
+   "c": "hasu",
+   "bgm": "normal",
+   "fx": "flicker,red",
+   "t": "……もう、誰のものでもない……"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "chapter": "まとめ：創作が伝承になる条件",
+   "scene": "",
+   "fx": "",
+   "t": "最終面。まとめです。作者の分かっている創作が、「昔からの伝承」になる条件は、三つあります。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "一つめ。記録の形をしていること。写真、日付、証言。物語ではなく資料の姿で出されると、人は真偽より先に、中身を読んでしまう。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "二つめ。空白があること。顔も目的も無い怪物は、誰でも続きを書ける。書いた人は、もう聞き手ではなく、語り手です。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "三つめ。出どころが、外れること。写されるたびに前置きが落ち、代わりに「昔からある」という偽の歴史が貼られていく。"
+  },
+  {
+   "c": "yomi",
+   "bgm": "normal",
+   "t": "じゃあ、スレンダーマンは、いないんですね？"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "森には、いません。生まれた日も、作者も分かっている。ただ、十数年かけて大勢が語り継いだという事実は、本物の伝承と同じ形をしています。"
+  },
+  {
+   "c": "yomi",
+   "bgm": "normal",
+   "t": "作り話なのに、伝承……。ややこしいですね。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "ending",
+   "t": "今日の結論。スレンダーマンは、2009年6月10日に掲示板で生まれた創作です。「昔からいた」という歴史は、空白を埋めたファンが、後から書き足したものでした。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "ending",
+   "t": "誕生日の分かっている怪物でも、名札がはがれれば昔話になる。伝承の古さは、年数ではなく、語り手の数で作られるのかもしれません。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "ending",
+   "t": "次回は「紫の鏡」。二十歳まで覚えていると不幸になる、という言葉を、部品ごとに分解します。"
+  },
+  {
+   "c": "yomi",
+   "bgm": "ending",
+   "t": "……選ばれたのは、あなたです。チャンネル登録、お願いします。"
+  },
+  {
+   "c": "hasu",
+   "bgm": "ending",
+   "t": "……その写真の奥、見た……？"
+  }
+ ]
+}
