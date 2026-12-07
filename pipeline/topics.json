@@ -1,12 +1,6 @@
 {
  "queue": [
   {
-   "id": "murasakikagami",
-   "title": "紫の鏡",
-   "genre": "都市伝説",
-   "angle": "「二十歳まで覚えていると不幸になる」言葉。忘れろと言われるほど忘れられない仕組みと、助かる合言葉の役割"
-  },
-  {
    "id": "bermuda",
    "title": "バミューダ・トライアングル",
    "genre": "未解決事件",
@@ -353,6 +347,14 @@
    "angle": "2009年、掲示板の画像加工コンテストで生まれた顔のない長身の男。作者が分かっている怪異が「昔からいた」ことになるまで",
    "date": "2026-12-06",
    "note": "全自動（本編10分17秒・ショート54.5秒（v2: 問い→結論→決め手3行→結び）・6章・70行・3,600字・出典10件・コード描画アニメーション 11/11場面（質感「2009年の液晶モニタ／スキャンした古写真」、ループ合計約20MB→本編186MB。キャラクターの姿は一切描かず、「貼り付けた場所」を画像編集ソフトの選択範囲 marquee() と透明の市松模様だけで表した。人物・ゲーム画面・映画の画面は描いていない）・Runway 0/1（コード描画の hook＝古い公園の写真と点滅する選択範囲、で足りた）・サムネ auto・テロップ14・fx 20・結論まで約14秒）本編 https://youtu.be/px7zUn-P0do ／ ショート https://youtu.be/fbgo057dFQ8、2026-12-06 20:00 JST 予約公開。IG 予約 12/6 20:00（Metricool 455935323、方法B＝Chrome 拡張）。TH 予約 12/6 22:00（Metricool 455936448、タイ語吹き替え版 65.9秒・TTS 60.2秒・12行）。GitHub push 成功。"
+  },
+  {
+   "id": "murasakikagami",
+   "title": "紫の鏡",
+   "genre": "都市伝説",
+   "angle": "「二十歳まで覚えていると不幸になる」言葉。忘れろと言われるほど忘れられない仕組みと、助かる合言葉の役割",
+   "date": "2026-12-07",
+   "note": "全自動（本編9分51秒・ショート56.7秒（v2: 問い→結論→決め手3行→結び）・6章・68行・3,487字・出典11件・コード描画アニメーション 11/11場面（質感「色あせた1990年代のカラープリント」、ループ合計約20MB→本編167MB。人物・怪物は描かず、鏡・期限の数字・シロクマ（1987年の実験）・白い水晶で表した）・Runway 0/1（コード描画の hook＝紫の手鏡と20まで数える紙、で足りた）・サムネ auto・テロップ16・fx 20・結論まで約15秒）**YouTube 未投稿**（invalid_grant＝トークン失効。再認証後に `python3 upload_youtube.py --dir out/mimei_murasakikagami_20261207 --publish-at 2026-12-07T20:00:00+09:00`、続けて `--short`。ファイルは Mac の pipeline/out/mimei_murasakikagami_20261207/ に配置済み）。IG 未予約（YouTube 未投稿のため。3MB 版は Drive instagram_media/20261207_murasakikagami_short.mp4 = 1CQe8z9Kke0AunmCuB3rupsQm-d8m1EVk）。TH 未予約（方法A＝Drive 非公開で拒否、方法B＝Claude のブラウザは Metricool がログアウト状態で Google のメール入力画面、Chrome 拡張は接続ブラウザが2つあり選択が必要で無人では不可。Drive 20261207_murasakikagami_short_th_dub.mp4 = 1j7PkGqXwYd3WTa3bihbxEFbcrJPJAcUy、63.6秒・TTS 57.7秒）"
   }
  ]
 }
