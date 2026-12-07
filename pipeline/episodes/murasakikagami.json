@@ -1,0 +1,448 @@
+{
+ "id": "murasakikagami",
+ "title": "紫の鏡",
+ "subtitle": "怖いのは鏡ではなく「忘れられない」仕組み",
+ "thumb_text": "忘れろと言うと／なぜ残るのか？",
+ "category": "怪異新聞",
+ "summary": "「紫の鏡」は、その言葉を二十歳まで覚えていると不幸になる、とされる学校の怪談です。怪物も場所も出てこないこの噂が、なぜ何十年も語り継がれるのか。1987年のシロクマ実験が示した「考えるなと言われるほど考えてしまう」仕組みと、助かる合言葉「白い水晶」の役割を、部品ごとに分解します。",
+ "sources": [
+  "Wikipedia「紫の鏡」(日本語版。脚注: 松山ひろし『3本足のリカちゃん人形』イースト・プレス 2003、木原浩勝ほか『都市の穴』双葉文庫 2003) https://ja.wikipedia.org/wiki/%E7%B4%AB%E3%81%AE%E9%8F%A1",
+  "ピクシブ百科事典「紫鏡」 https://dic.pixiv.net/a/%E7%B4%AB%E9%8F%A1",
+  "【妖怪図鑑】新版TYZ「紫鏡」（朝里樹『日本現代怪異事典 副読本』を参照） https://tyz-yokai.blog.jp/archives/1074776818.html",
+  "妖怪アーカイブ「紫鏡とは｜20歳までに思い出すと死ぬ噂の正体」 https://yokaiarchive.com/urban-legend/murasaki-kagami",
+  "yokai.jp「Murasaki-kagami」（朝里樹『日本現代怪異事典』笠間書院 2018、常光徹『学校の怪談』講談社 1990 を参照） https://yokai.jp/en/yokai/murasaki-kagami",
+  "Wegner, Schneider, Carter, White「Paradoxical effects of thought suppression」Journal of Personality and Social Psychology 53(1) 1987 https://pubmed.ncbi.nlm.nih.gov/3612492/",
+  "Lea Winerman「Suppressing the 'white bears'」Monitor on Psychology (American Psychological Association) 2011-10 https://www.apa.org/monitor/2011/10/unwanted-thoughts",
+  "板倉君枝「「学校の怪談」から見えてくる子どもたちの日常と教師との「分断線」」nippon.com 2023-08-30 https://www.nippon.com/ja/japan-topics/g02322/",
+  "観光庁 地域観光資源の多言語解説文データベース「法輪寺：法輪寺の十三参りと言い伝え」 https://www.mlit.go.jp/tagengo-db/R2-01459.html",
+  "Wikipedia「成人式」(日本語版) https://ja.wikipedia.org/wiki/%E6%88%90%E4%BA%BA%E5%BC%8F",
+  "MyDramaList「Murasaki Kagami (2010)」 https://mydramalist.com/7691-murasaki-kagami"
+ ],
+ "scenes": {
+  "hook": "A small round hand mirror with a purple-tinted glass standing on a school desk at dusk, seen close. The mirror reflects only an empty classroom window. A slip of paper beside it with a hand-drawn calendar counting to '20'. Warm low sun from the window is the light source. No people.",
+  "ch1": "An empty 1990s Japanese elementary classroom after school: rows of desks, a blackboard, tall windows with orange evening light, a wall clock. Two small speech-bubble ripples travel from desk to desk (a whisper). No people.",
+  "ch1b": "A dressing table in a dim room: an oval mirror whose glass is being covered by purple paint strokes, a paint tube and brush, a furisode-pattern cloth folded beside it, a small lamp. No people, no reflection of a face.",
+  "ch2": "A 1990s bookshop children's shelf: rows of paperback spines in three parallax layers, one shelf card reading 'GAKKOU NO KAIDAN 1990', a hanging lamp, dust in the light.",
+  "ch2b": "A map of Japan made of dots at night: school icons light up one after another and thin lines connect them; word tags 'murasaki kagami', 'iruka-jima', 'akai numa', 'purple turtle' float up from the schools.",
+  "ch3": "Togetsukyo-like long wooden bridge over a wide river at dusk, mountains behind, a temple roof with a lantern on the far hill, a row of small footprints going across the bridge away from the temple. No people.",
+  "ch3b": "An 1860s writing desk: an open notebook with handwriting lines, a quill and inkwell, a candle; above the page a thought bubble containing a simple white polar bear silhouette that keeps popping back.",
+  "ch4": "A 1980s psychology lab booth: a table with a desk bell, a cassette recorder with turning reels, a 5:00 timer counting, a tally sheet gaining marks; a thought bubble with a white bear silhouette appears each time the bell rings.",
+  "ch4b": "Two objects side by side on dark velvet: the purple mirror on the left and a glowing white quartz crystal on the right, joined by a thin chain; light moves from the mirror to the crystal and back.",
+  "ch5": "A small cinema projection room in 2010: a projector beam crossing the dark, the screen showing only a purple oval glow (no film image), empty seats in silhouette, a digital clock reading 23:35.",
+  "ch5b": "A city hall notice board in January: a calendar page '2022 / 4 / 1', a sign changing between 'SEIJIN-SHIKI' and 'HATACHI NO TSUDOI', two number plates '20' and '18', winter light from a window, a potted pine."
+ },
+ "motion": {
+  "hook": "Slow push-in on the mirror; the purple glass shimmers with a travelling highlight; the calendar numbers tick up and stop at 20; dust floats in the sunbeam; the sun flickers slowly.",
+  "ch1": "Slow pan across the desks with parallax; whisper ripples hop from desk to desk in sequence; the clock's second hand runs; window light bands drift; a curtain sways.",
+  "ch1b": "Purple paint strokes sweep across the glass one by one then fade at loop end; lamp flickers; the brush rocks; slow push-in.",
+  "ch2": "Book spines scroll sideways in three parallax layers by integer tiles; the lamp swings; dust drifts; one spine glows in turn.",
+  "ch2b": "School dots light in a wave across the map; lines draw between them; word tags rise and fade; background grid drifts by an integer step.",
+  "ch3": "River ripples scroll by integer tiles; mist layers move; the lantern flickers; footprints appear one by one across the bridge; slow pan.",
+  "ch3b": "The bear bubble pops up, is crossed out, fades, and pops up again four times; candle flame flickers; ink lines write across the page.",
+  "ch4": "Cassette reels turn; the timer counts down from 5:00; the bell shakes with ring arcs eight times, each time a tally mark is added and the bear bubble flashes; lamp hum flicker.",
+  "ch4b": "A light bead travels along the chain from mirror to crystal and back twice; the crystal's facets sparkle; the mirror's glass ripples; velvet highlights breathe.",
+  "ch5": "Projector beam flickers with drifting dust; the purple oval on the screen pulses; reel spokes rotate; the clock colon blinks.",
+  "ch5b": "The sign text cross-fades between the two names twice; the '20' plate stays lit while the '18' plate swings; window light drifts; pine needles sway."
+ },
+ "lines": [
+  {
+   "c": "mimei",
+   "bgm": "ominous",
+   "scene": "hook",
+   "telop": "紫の鏡",
+   "fx": "pulse",
+   "t": "この言葉は、忘れて。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "ominous",
+   "t": "紫の鏡。二十歳の誕生日まで覚えていると、不幸になる。そう聞いた瞬間から、あなたはもう、忘れられない。"
+  },
+  {
+   "c": "hasu",
+   "bgm": "ominous",
+   "fx": "pulse,red",
+   "t": "……もう、覚えた……？"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "telop": "怪物は出ない",
+   "fx": "zoom",
+   "t": "先に結論。紫の鏡は、怪物の出ない怪談です。怖いのは鏡ではなく、「忘れろ」と言われるほど忘れられなくなる、私たちの記憶の仕組みでした。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "scene": "",
+   "t": "未明新聞のミメイです。今日は、紫の鏡を部品ごとに分解します。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "chapter": "出来事：言葉だけの呪い",
+   "scene": "ch1",
+   "telop": "学校の怪談",
+   "fx": "flicker",
+   "t": "第一面。出来事の詳細です。舞台は、学校。休み時間や放課後に、友だちからこう耳打ちされます。「紫の鏡って言葉、知ってる？」"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "この言葉を二十歳まで覚えていると、不幸になる。あるいは、死ぬ。結婚できなくなる、という言い方もあります。話は、ほぼこれだけです。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "怖い語り口では、二十歳の誕生日に、鏡の破片が全身に刺さる、と続きます。けれど、どんな姿の何がやって来るのかは、決まっていません。"
+  },
+  {
+   "c": "yomi",
+   "bgm": "normal",
+   "t": "えっ、お化けは出てこないんですか？"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "出てきません。花子さんにはトイレが、口裂け女には通学路がある。でも紫の鏡には、場所も姿もない。あるのは、言葉と期限だけです。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "scene": "ch1b",
+   "telop": "由来は後づけ",
+   "fx": "flicker",
+   "t": "由来の話は、いくつかあります。関東でよく語られるのは、お気に入りの手鏡を紫の絵の具で塗ってしまい、色が落ちないまま、二十歳で亡くなった少女の話。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "関西では、成人式を目前に事故で亡くなった女性の部屋から、紫色の鏡が見つかった、という形が知られています。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "ただし、どちらも裏づけのある出来事ではありません。「覚えているだけで呪われる」という規則に、あとから理由を足した話、と見るのが自然でしょう。ここは推測です。"
+  },
+  {
+   "c": "hasu",
+   "bgm": "normal",
+   "fx": "flicker,red",
+   "t": "……聞いたら、もう始まってる……"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "chapter": "初出：言い出した人は不明",
+   "scene": "ch2",
+   "telop": "初出は不明",
+   "fx": "flicker",
+   "t": "第二面。初出と広まり方です。正直に言うと、この噂の初出は、はっきりしません。誰が、いつ言い出したのか、確かな記録が見つからないのです。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "1960年代からあった、という説もありますが、確かめられる資料は示されていません。確実なのは、もう少し後の時代です。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "telop": "1990年",
+   "t": "1990年、民俗学者の常光徹さんが、子どもたちから集めた噂を「学校の怪談」という本にまとめます。翌年ごろにはポプラ社も同じ題のシリーズを始め、大きなブームになりました。"
+  },
+  {
+   "c": "yomi",
+   "bgm": "normal",
+   "t": "学校の怪談って、その頃に広まった言葉なんですね。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "ええ。映画「学校の怪談」に寄せられた噂を集めた本でも、紫の鏡は紹介されています。少なくとも1990年代の後半には、全国の小中学生によく知られた話だった、とされています。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "scene": "ch2b",
+   "telop": "仲間の言葉",
+   "fx": "scan",
+   "t": "広まるうちに、言葉は増えていきます。「紫鏡」「パープルミラー」。そして、同じ規則を持つ、別の言葉も現れました。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "「イルカ島」。「赤い沼」。「紫の亀」。「血まみれのコックさん」。どれも、二十歳まで覚えていると呪われる、とされる言葉です。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "short": true,
+   "t": "初出は不明。1990年代の学校の怪談ブームの中で全国に広まり、同じ規則を持つ言葉が次々に増えた。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "短い。道具がいらない。試す勇気もいらない。聞かせるだけで、相手を巻き込める。噂としては、これ以上なく運びやすい形です。"
+  },
+  {
+   "c": "hasu",
+   "bgm": "normal",
+   "fx": "scan,red",
+   "t": "……耳から、うつる……"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "chapter": "古い部品：禁止と節目",
+   "scene": "ch3",
+   "telop": "忌み言葉",
+   "fx": "fog",
+   "t": "第三面。古い部品です。新しく見えるこの噂にも、古い部品が三つ入っています。一つめは、口にしてはいけない言葉。忌み言葉です。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "結婚式で「切れる」と言わない。受験生の前で「落ちる」と言わない。言葉そのものに力がある、という感覚は、昔からこの国にあります。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "telop": "十三参り",
+   "t": "二つめは、節目の年齢と、禁止の組み合わせです。京都の嵐山には、十三参りという行事があります。十三歳の子どもが、法輪寺で知恵を授かる。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "帰り道、渡月橋を渡りきるまでに振り返ると、授かった知恵を返さなければならない。大人になる節目に、「してはいけないこと」が一つ、置かれているのです。"
+  },
+  {
+   "c": "yomi",
+   "bgm": "normal",
+   "t": "振り返るなって言われると、振り返りたくなります。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "そこです。見るなと言われた部屋を開けてしまう昔話は、いくつもあります。禁止は、破りたくなる形で置かれる。これが、古い型です。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "scene": "ch3b",
+   "telop": "1863年",
+   "fx": "flicker",
+   "t": "三つめの部品は、ロシアの文豪が書き残しています。ドストエフスキーは1863年の旅行記に、こんな意味のことを書きました。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "シロクマのことを考えないようにしてごらん。すると、そいつは一分ごとに頭に浮かんでくる、と。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "忘れようとするほど、思い出す。紫の鏡の芯にあるこの感覚は、百六十年以上も前から、人が気づいていたことでした。"
+  },
+  {
+   "c": "hasu",
+   "bgm": "normal",
+   "fx": "flicker,red",
+   "t": "……考えるな、と言われても……"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "chapter": "決め手：シロクマと合言葉",
+   "scene": "ch4",
+   "telop": "1987年",
+   "fx": "flicker",
+   "t": "第四面。決め手です。この感覚を実験で確かめたのが、アメリカの心理学者、ダニエル・ウェグナーたち。論文の発表は、1987年です。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "参加者は五分間、頭に浮かんだことを声に出し続けます。条件は一つ。シロクマのことを考えないこと。浮かんでしまったら、ベルを鳴らす。"
+  },
+  {
+   "c": "yomi",
+   "bgm": "normal",
+   "fx": "flicker,shake",
+   "t": "それ、絶対に鳴らしちゃうやつです！"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "telop": "一分に一回",
+   "fx": "flicker",
+   "t": "その通り。参加者は平均して、一分に一回以上、シロクマを思い浮かべました。しかも禁止を解いたあとは、最初から「考えていい」と言われた人たちより、多く考えてしまった。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "ウェグナーはのちに、こう説明します。考えないためには、「考えていないか」を見張る係が、頭の中に要る。その見張りが、かえって言葉を呼び出してしまう。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "short": true,
+   "t": "「考えるな」と言われた人ほど、考えてしまう。1987年のシロクマ実験が、忘れられない仕組みを示した。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "scene": "ch4b",
+   "telop": "白い水晶",
+   "fx": "pulse",
+   "t": "では、助かる合言葉は何をしているのか。紫の鏡には、呪いを解く言葉がセットで語られます。「白い水晶」。「水色の鏡」。「ピンクの鏡」。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "じつは、同じ論文の二つめの実験が、これに似ています。シロクマが浮かびそうになったら、代わりに「赤い車」を考える。そう決めておいた人たちは、あとの反動が小さかった。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "代わりに考える言葉を、一つ決めておく。合言葉は、子どもたちが自分で見つけた、不安の逃がし方だったのかもしれません。ここは私の見立てです。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "short": true,
+   "t": "合言葉「白い水晶」は、代わりに考えるための言葉。ただし覚える言葉は二つに増え、噂は対のまま運ばれていく。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "皮肉なことに、合言葉を覚えるには、元の言葉も一緒に覚えるしかありません。解き方がついたことで、噂はかえって、人に話しやすくなりました。"
+  },
+  {
+   "c": "hasu",
+   "bgm": "normal",
+   "fx": "pulse,red",
+   "t": "……薬と一緒に、毒も渡す……"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "chapter": "その後：動いた「二十歳」",
+   "scene": "ch5",
+   "telop": "2010年",
+   "fx": "flicker",
+   "t": "第五面。その後の展開です。2010年6月には、この噂を題材にしたホラー映画「ムラサキカガミ」が公開されました。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "映画では、決まった時刻に鏡の前で言葉を唱えると何かが現れる、という儀式の話になっています。姿のない呪いに、映像は姿を与える必要があったのでしょう。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "ゲームや漫画でも、名前を借りた敵や小道具として登場しています。言葉が短く、色がついていて、絵にしやすいからでしょう。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "scene": "ch5b",
+   "telop": "十八歳で成人",
+   "fx": "flicker",
+   "t": "一方、現実の側では、期限のほうが動きました。2022年4月、法律上の成人は、二十歳から十八歳に引き下げられます。"
+  },
+  {
+   "c": "yomi",
+   "bgm": "normal",
+   "t": "じゃあ、呪いの期限も十八歳に……？"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "なっていません。多くの自治体は、式典を二十歳のまま続け、名前を「二十歳のつどい」などに変えました。噂のほうも、期限は二十歳のままです。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "telop": "1946年",
+   "t": "そもそも、いまの成人式の始まりは、1946年に埼玉県の蕨で開かれた「青年祭」とされます。成人の日が祝日になったのは、その少しあとです。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "二十歳という線は、法律よりも、「子ども時代が終わる日」という感覚として残っている。だから噂は、その線を期限に選び続けるのでしょう。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "そして実際には、二十歳を過ぎても、何も起きません。覚えていた人は笑い話として、次の世代に話す。こうして噂は、また教室に戻ってきます。"
+  },
+  {
+   "c": "hasu",
+   "bgm": "normal",
+   "fx": "flicker,red",
+   "t": "……期限が来ても、消えない……"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "chapter": "まとめ：言葉が呪いになる条件",
+   "scene": "",
+   "fx": "",
+   "t": "最終面。まとめです。ただの言葉が「呪い」として生き残る条件は、三つあります。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "一つめ。「忘れろ」という命令が入っていること。禁止された考えは、見張られることで、かえって頭に残る。噂が、自分で自分を記憶させるのです。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "二つめ。遠い期限があること。二十歳は、小学生には十年も先です。確かめられない時間が長いほど、言葉は長く持ち歩かれる。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "三つめ。逃げ道がセットになっていること。合言葉があるから、怖がらせた相手を助けることもできる。安心して、人に話せる呪いになります。"
+  },
+  {
+   "c": "yomi",
+   "bgm": "normal",
+   "t": "じゃあ、覚えたままでも、大丈夫なんですね？"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "大丈夫です。忘れようとしなくていい。無理に消そうとしなければ、言葉はそのうち、ただの言葉に戻ります。"
+  },
+  {
+   "c": "yomi",
+   "bgm": "normal",
+   "t": "……でも、もう一生忘れられない気がします。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "ending",
+   "t": "今日の結論。紫の鏡は、怪物の出ない怪談です。怖いのは鏡ではなく、「忘れろ」と言われるほど忘れられなくなる、私たちの記憶の仕組みでした。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "ending",
+   "t": "忘れられないのは、呪いのせいではありません。あなたの頭が、言いつけを守ろうと、見張りを続けている証拠です。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "ending",
+   "t": "次回は「バミューダ・トライアングル」。船と飛行機が消える海を、部品ごとに分解します。"
+  },
+  {
+   "c": "yomi",
+   "bgm": "ending",
+   "t": "……選ばれたのは、あなたです。チャンネル登録、お願いします。"
+  },
+  {
+   "c": "hasu",
+   "bgm": "ending",
+   "t": "……白い水晶、って言った……？"
+  }
+ ]
+}
