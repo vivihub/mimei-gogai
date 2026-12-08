@@ -1,12 +1,6 @@
 {
  "queue": [
   {
-   "id": "bermuda",
-   "title": "バミューダ・トライアングル",
-   "genre": "未解決事件",
-   "angle": "船と飛行機が消える海域。1945年のフライト19と、1964年の雑誌記事・1974年のベストセラーが作った「魔の三角」"
-  },
-  {
    "id": "tsuchinoko",
    "title": "ツチノコ",
    "genre": "奇妙なニュース",
@@ -17,6 +11,36 @@
    "title": "ロズウェル事件",
    "genre": "未解決事件",
    "angle": "1947年、ニューメキシコの牧場に落ちた「円盤」。軍の発表が一日で変わった経緯と、30年後に物語が育ち直した理由"
+  },
+  {
+   "id": "cicada3301",
+   "title": "Cicada 3301",
+   "genre": "奇妙なニュース",
+   "angle": "2012年、匿名掲示板に現れた「優秀な人材を探している」という暗号。世界中の電柱に貼られたQRコードと、名乗り出ない出題者"
+  },
+  {
+   "id": "toynbee",
+   "title": "トインビー・タイル",
+   "genre": "奇妙なニュース",
+   "angle": "1980年代から米国の道路に埋め込まれ続ける謎の文面のタイル。誰が、どうやって、車道の真ん中に貼ったのか"
+  },
+  {
+   "id": "maxheadroom",
+   "title": "マックス・ヘッドルーム電波ジャック事件",
+   "genre": "未解決事件",
+   "angle": "1987年、シカゴのテレビ放送が90秒間乗っ取られた。犯人が捕まらないまま、映像だけが残った理由"
+  },
+  {
+   "id": "sodder",
+   "title": "ゾッダー家の子どもたち",
+   "genre": "未解決事件",
+   "angle": "1945年のクリスマスイブの火事で消えた5人。遺骨が見つからず、両親が40年立て続けた看板"
+  },
+  {
+   "id": "kappa",
+   "title": "河童",
+   "genre": "都市伝説",
+   "angle": "皿と甲羅の姿はいつ決まったのか。江戸の本草学の図と、水難を説明する役割、現代のゆるキャラまで"
   }
  ],
  "done": [
@@ -354,7 +378,15 @@
    "genre": "都市伝説",
    "angle": "「二十歳まで覚えていると不幸になる」言葉。忘れろと言われるほど忘れられない仕組みと、助かる合言葉の役割",
    "date": "2026-12-07",
-   "note": "全自動（本編9分51秒・ショート56.7秒（v2: 問い→結論→決め手3行→結び）・6章・68行・3,487字・出典11件・コード描画アニメーション 11/11場面（質感「色あせた1990年代のカラープリント」、ループ合計約20MB→本編167MB。人物・怪物は描かず、鏡・期限の数字・シロクマ（1987年の実験）・白い水晶で表した）・Runway 0/1（コード描画の hook＝紫の手鏡と20まで数える紙、で足りた）・サムネ auto・テロップ16・fx 20・結論まで約15秒）**YouTube 未投稿**（invalid_grant＝トークン失効。再認証後に `python3 upload_youtube.py --dir out/mimei_murasakikagami_20261207 --publish-at 2026-12-07T20:00:00+09:00`、続けて `--short`。ファイルは Mac の pipeline/out/mimei_murasakikagami_20261207/ に配置済み）。IG 未予約（YouTube 未投稿のため。3MB 版は Drive instagram_media/20261207_murasakikagami_short.mp4 = 1CQe8z9Kke0AunmCuB3rupsQm-d8m1EVk）。TH 未予約（方法A＝Drive 非公開で拒否、方法B＝Claude のブラウザは Metricool がログアウト状態で Google のメール入力画面、Chrome 拡張は接続ブラウザが2つあり選択が必要で無人では不可。Drive 20261207_murasakikagami_short_th_dub.mp4 = 1j7PkGqXwYd3WTa3bihbxEFbcrJPJAcUy、63.6秒・TTS 57.7秒）"
+   "note": "全自動（本編9分51秒・ショート56.7秒（v2: 問い→結論→決め手3行→結び）・6章・68行・3,487字・出典11件・コード描画アニメーション 11/11場面（質感「色あせた1990年代のカラープリント」、ループ合計約20MB→本編167MB。人物・怪物は描かず、鏡・期限の数字・シロクマ（1987年の実験）・白い水晶で表した）・Runway 0/1（コード描画の hook＝紫の手鏡と20まで数える紙、で足りた）・サムネ auto・テロップ16・fx 20・結論まで約15秒）**YouTube 未投稿**（invalid_grant＝トークン失効。再認証後に `python3 upload_youtube.py --dir out/mimei_murasakikagami_20261207 --publish-at 2026-12-07T20:00:00+09:00`、続けて `--short`。ファイルは Mac の pipeline/out/mimei_murasakikagami_20261207/ に配置済み）。IG 未予約（YouTube 未投稿のため。3MB 版は Drive instagram_media/20261207_murasakikagami_short.mp4 = 1CQe8z9Kke0AunmCuB3rupsQm-d8m1EVk）。TH 未予約（方法A＝Drive 非公開で拒否、方法B＝Claude のブラウザは Metricool がログアウト状態で Google のメール入力画面、Chrome 拡張は接続ブラウザが2つあり選択が必要で無人では不可。Drive 20261207_murasakikagami_short_th_dub.mp4 = 1j7PkGqXwYd3WTa3bihbxEFbcrJPJAcUy、63.6秒・TTS 57.7秒）（2026-12-08 補記: Mac の pipeline/published_episodes.json と Obsidian「異界放送投稿状況」によると、12/7 夜に Mac 側で公開済み。本編 https://youtu.be/qF12-s3kz3s ／ ショート https://youtu.be/-MfGsAB2vmQ。TH リールも 12/7 22:00 に Metricool 457627476 で公開済み https://www.instagram.com/reel/DgpgYHFsPPE/ ）"
+  },
+  {
+   "id": "bermuda",
+   "title": "バミューダ・トライアングル",
+   "genre": "未解決事件",
+   "angle": "船と飛行機が消える海域。1945年のフライト19と、1964年の雑誌記事・1974年のベストセラーが作った「魔の三角」",
+   "date": "2026-12-08",
+   "note": "全自動（本編9分51秒・ショート54.4秒（v2: 問い→結論→決め手3行→結び）・6章・67行・3,499字・出典9件・コード描画アニメーション 11/11場面（質感「色あせた1940年代の海軍の航空図／寒色の資料写真」、ループ合計16.3MB→本編177MB。人物は描かず、計器盤・海図・船と飛行機の小さなシルエット・ソナーの反応で表した。映画の画面・実在の雑誌の表紙は再現していない）・Runway 0/1（コード描画の hook＝夕暮れの計器盤で二つの羅針盤が逆向きに回る、で足りた）・サムネ auto・テロップ16・fx 22・結論まで約16秒）**YouTube 未投稿**（Drive の youtube_oauth.json が invalid_grant＝トークン失効。12/7 に mini 側で再認証済みだが Drive のファイルは 11/29 のまま。再認証または Drive のトークン更新後に `python3 upload_youtube.py --dir out/mimei_bermuda_20261208 --publish-at 2026-12-08T20:00:00+09:00`、続けて `--short`。ファイルは Mac の pipeline/out/mimei_bermuda_20261208/ に配置済み）。IG 未予約（YouTube 未投稿のため。3MB 版は Drive instagram_media/20261208_bermuda_short.mp4 = 1rl2J5QLQGHecX-wIlhTH1XKi0WCEIV5s）。TH 未予約（方法A＝Drive 非公開で拒否、方法B＝Claude のブラウザは Metricool がログアウト状態で Google のメール入力画面になり中断、Chrome 拡張は接続ブラウザが2つあり選択が必要で無人では不可。Drive 20261208_bermuda_short_th_dub.mp4 = 1ksmBG6NNdarvWVGx_aXC96hY6iSYDRNC、67.4秒・TTS 61.6秒・13行。予約するなら blogId 8243283・12/8 22:00 JST・リール・AI生成コンテンツ ON）。GitHub push 成功。"
   }
  ]
 }
