@@ -1,0 +1,442 @@
+{
+ "id": "bermuda",
+ "title": "バミューダ・トライアングル",
+ "subtitle": "「魔の三角」を描いたのは、海ではなく雑誌だった",
+ "thumb_text": "船と飛行機は／なぜ消える？",
+ "category": "怪異新聞",
+ "summary": "船と飛行機が跡形もなく消えるとされる「バミューダ・トライアングル」。1945年のフライト19の遭難から、1964年の雑誌記事と1974年のベストセラーが「魔の三角」を作り上げるまでを、海軍の記録と司書ラリー・クシュの検証でたどります。線を引く、引き算をする、比べない――謎が作られる三つの条件を、部品ごとに分解します。",
+ "sources": [
+  "Wikipedia「Bermuda Triangle」(英語版) https://en.wikipedia.org/wiki/Bermuda_Triangle",
+  "Wikipedia「Flight 19」(英語版) https://en.wikipedia.org/wiki/Flight_19",
+  "Naval History and Heritage Command「H-057-4: The Disappearance of “Flight 19” and “Training 49” – 5 December 1945」(H-Gram 057) https://history.navy.mil/about-us/leadership/director/directors-corner/h-grams/h-gram-057/h-057-4.html",
+  "Michael Wright, Joseph Ryan「“Uncertain as to in what position lay the Peninsula of Florida”: The Official Record and the Loss of Flight 19」U.S. National Archives, Pieces of History 2017-10-16 https://prologue.blogs.archives.gov/2017/10/16/uncertain-as-to-in-what-position-lay-the-peninsula-of-florida-the-official-record-and-the-loss-of-flight-19/",
+  "Smithsonian Magazine「How the Disappearance of Flight 19, a Navy Squadron Lost in 1945, Fueled the Legend of the Bermuda Triangle」 https://www.smithsonianmag.com/history/how-the-disappearance-of-flight-19-a-navy-squadron-lost-in-1945-fueled-the-legend-of-the-bermuda-triangle-180987759/",
+  "NOAA National Ocean Service「What is the Bermuda Triangle?」 https://oceanservice.noaa.gov/facts/bermudatri.html",
+  "Vincent H. Gaddis「The Deadly Bermuda Triangle」Argosy 1964年2月号（SMU 物理学科の資料ページに再録） https://www.physics.smu.edu/pseudo/BermudaTriangle/vincentgaddis.txt",
+  "HISTORY.com Editors「Bermuda Triangle」HISTORY 2010-10-07（2025-05-28 更新） https://www.history.com/topics/mysteries/bermuda-triangle",
+  "G. C. Sloan「The Bermuda Triangle」University of North Carolina（Lawrence D. Kusche『The Bermuda Triangle Mystery—Solved』1975 の紹介） https://gcsloan.sites.oasis.unc.edu/science/bermuda.html"
+ ],
+ "scenes": {
+  "hook": "Looking over a 1940s aircraft instrument panel toward a dusk Atlantic horizon: two round compasses with needles swinging in opposite directions, a fuel gauge, the sea with wave lines below a low orange sun. No people.",
+  "ch1": "A 1945 navy navigation chart of Florida and the Bahamas on a plotting table: the planned triangular training route drawn in pencil, a second dotted track drifting away to the north-east, a brass divider and a clock. Desk lamp light. No people.",
+  "ch1b": "Night sea with heavy swell: the dark silhouette of a tanker on the horizon, a small flying-boat light that goes out, one brief orange flare on the horizon, a searchlight beam sweeping the water. No people.",
+  "ch2": "A 1950s newsroom desk: a typewriter typing a wire-story headline, a stack of pulp magazines, a banker's lamp, a wall calendar. No people.",
+  "ch2b": "A map of the western Atlantic on a magazine spread: three lines drawn one after another between Miami, Bermuda and San Juan forming a triangle, incident dots lighting up, some of them far outside the triangle.",
+  "ch3": "A faceless caravel silhouette becalmed on a weed-covered Sargasso sea at night, a compass rose in the sky corner with a wandering needle, one meteor falling into the sea. Moonlight.",
+  "ch3b": "A large 1918 collier ship silhouette steaming through a storm swell, rain inside the frame, one lightning flash, a silent brass telegraph key in the foreground. No people.",
+  "ch4": "A library desk at night: a microfilm reader glowing, a stack of old newspapers, an open book where the words CALM SEA are struck through and a weather map with rotating isobars appears beside it. Green reading lamp.",
+  "ch4b": "A world map on an insurance ledger: shipping-lane dots pulse around the globe, ten red hotspots light up elsewhere, the triangle in the Atlantic stays an ordinary outline. A bar chart at the side.",
+  "ch5": "A 1970s paperback rack slowly turning beside a glowing television; spines with generic words TRIANGLE / MYSTERY / LOST; a counter of copies rising. No real covers.",
+  "ch5b": "A sonar screen of the sea floor: a sweep line reveals five small aircraft-shaped echoes, tags with tail numbers appear and a stamp NOT FLIGHT 19 fades in. Cold green light."
+ },
+ "motion": {
+  "hook": "Slow push-in; the two compass needles swing in opposite directions and briefly spin; the horizon tilts gently; wave lines scroll; the sun breathes; fuel needle sinks.",
+  "ch1": "Slow pan; the planned route draws itself, then the dotted actual track creeps north-east; the clock hand turns; the lamp flickers slowly.",
+  "ch1b": "Swell lines roll; the searchlight sweeps back and forth; the flying-boat light blinks and goes out; one brief flare glows on the horizon in a short window.",
+  "ch2": "Typewriter headline types in two passes with a blinking cursor; a magazine corner lifts; lamp glow breathes; slow push-in.",
+  "ch2b": "The three triangle lines draw in order; dots light up in sequence, the outside ones in a different colour; a lamp band sweeps the page.",
+  "ch3": "Weed patches drift in integer tiles; the ship bobs; the compass needle wanders; one meteor streaks down in a short window; moon glow breathes.",
+  "ch3b": "The ship pitches on the swell; rain falls inside the frame; one lightning flash; waves scroll; the telegraph key stays still under a breathing lamp.",
+  "ch4": "The strike-through line extends across CALM SEA; isobars rotate; microfilm scrolls in integer tiles; lamp breathes; slow push-in.",
+  "ch4b": "Shipping dots pulse in sequence; ten hotspots light one by one; a lamp band sweeps the bars; the triangle outline stays dim.",
+  "ch5": "The rack turns by integer book widths; the TV glow flickers; the counter's last digits roll; slow pan.",
+  "ch5b": "The sonar sweep rotates once per loop; echoes brighten as it passes; tags type in; the stamp fades in and out."
+ },
+ "lines": [
+  {
+   "c": "mimei",
+   "bgm": "ominous",
+   "scene": "hook",
+   "telop": "魔の三角",
+   "fx": "pulse,flicker",
+   "t": "羅針盤が、二つとも狂った。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "ominous",
+   "t": "1945年12月5日、フロリダ沖。五機の雷撃機と十四人が、そのまま戻らなかった。捜しに出た飛行艇も、消えた。"
+  },
+  {
+   "c": "hasu",
+   "bgm": "ominous",
+   "fx": "pulse,red",
+   "t": "……次は、だれ……？"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "telop": "証拠はない",
+   "fx": "zoom",
+   "t": "先に結論。この海で、船や飛行機が特別に多く消えている証拠はありません。「魔の三角」を作ったのは海ではなく、嵐を消して謎を足した、雑誌と本でした。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "scene": "",
+   "t": "未明新聞のミメイです。今日は、バミューダ・トライアングルを部品ごとに分解します。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "chapter": "出来事：消えた五機",
+   "scene": "ch1",
+   "telop": "1945年12月5日",
+   "fx": "flicker",
+   "t": "第一面。出来事の詳細です。伝説の中心にあるのが、フライト19。アメリカ海軍の雷撃機アベンジャー五機による、訓練飛行でした。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "午後2時10分、フロリダのフォートローダーデール基地を離陸。東のバハマへ飛んで爆撃の練習をし、三角形を描いて戻る。ごく普通の航法訓練です。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "telop": "十四人",
+   "t": "乗っていたのは十四人。隊長はチャールズ・テイラー中尉。飛行時間およそ2500時間の、経験を積んだ教官でした。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "ところが午後3時40分ごろ、無線に異変が入ります。「羅針盤が二つとも狂った」。隊長は、自分がフロリダ半島の南、キーズ諸島の上にいると思い込んでいました。"
+  },
+  {
+   "c": "yomi",
+   "bgm": "normal",
+   "t": "えっ、実際はどこにいたんですか？"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "地上からの方位測定では、バハマの北、フロリダの東の大西洋上とされます。西へ飛べば帰れた。けれど隊長は、北へ、東へと、向きを変え続けました。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "scene": "ch1b",
+   "fx": "fog",
+   "t": "日が沈み、海は荒れていきます。最後に聞き取れた交信は、こうです。「最初の一機の燃料が10ガロンを切ったら、全機そろって着水する」"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "telop": "二十七人",
+   "fx": "fog,shake",
+   "t": "さらに午後7時27分。捜索に飛び立った飛行艇マリナーが、離陸の直後に消息を絶ちます。乗員は十三人。合わせて二十七人が、一晩で消えました。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "fx": "fog",
+   "t": "ただ、飛行艇には手がかりがあります。近くにいたタンカーが、高さ30メートルほどの炎を見ていました。燃料が漏れやすく、「空飛ぶガスタンク」と呼ばれた機体です。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "一方、五機のアベンジャーは、破片ひとつ見つかりませんでした。五日間、のべ数百機が海を捜しても、です。"
+  },
+  {
+   "c": "hasu",
+   "bgm": "normal",
+   "fx": "fog,red",
+   "t": "……五機は、まだ、海のどこか……"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "chapter": "初出：三角形を描いた人",
+   "scene": "ch2",
+   "fx": "flicker",
+   "t": "第二面。初出と広まり方です。じつは事故の当時、「魔の三角」という言葉は、どこにもありませんでした。海に名前が付くのは、ずっと後のことです。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "telop": "1950年9月",
+   "t": "始まりは1950年9月。AP通信のジョーンズ記者が、この海で船や飛行機が相次いで消えている、という記事を配信します。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "二年後の1952年。超常現象の雑誌『フェイト』に、ジョージ・サンドの記事が載ります。フロリダ、バミューダ、プエルトリコを結ぶ三角形が、ここで初めて描かれました。"
+  },
+  {
+   "c": "yomi",
+   "bgm": "normal",
+   "t": "まだ「バミューダ・トライアングル」とは呼ばれていないんですね。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "scene": "ch2b",
+   "telop": "1964年2月",
+   "fx": "scan",
+   "t": "名付け親は、作家のヴィンセント・ガディスです。1964年2月、大衆誌『アーゴシー』に載せた記事の題が、「死のバミューダ・トライアングル」でした。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "ガディスは書きます。この海は過去二十年で、千人近い命をのみ込んだ、と。原因の候補に挙げたのは、空にあいた穴のような「大気の異常」でした。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "そして1974年には、チャールズ・バーリッツの本『バミューダ・トライアングル』が、ベストセラーになります。伝説は、世界中に広まりました。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "三角形の頂点は、マイアミ、サンフアン、バミューダ島。ただし広さは、書き手によって130万から390万平方キロまで、三倍も違います。"
+  },
+  {
+   "c": "hasu",
+   "bgm": "normal",
+   "fx": "scan,red",
+   "t": "……線は、あとから引かれた……"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "chapter": "古い部品：迷う海の伝統",
+   "scene": "ch3",
+   "fx": "fog",
+   "t": "第三面。古い部品です。魔の三角は二十世紀の発明ですが、材料は、もっと古い海の話から集められています。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "telop": "コロンブス",
+   "t": "一つ目は、コロンブス。最初の航海でこの海を通ったとき、羅針盤が妙な動きをしたこと、海に落ちる大きな炎や、不思議な光を見たことを、書き残しています。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "炎は流れ星とみられ、羅針盤のずれも、いまでは説明がつきます。けれど後の書き手は、これを「五百年前から続く異変」の証拠として並べました。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "telop": "サルガッソ海",
+   "t": "二つ目は、サルガッソ海。海藻が一面に浮かび、風が止まる海です。帆船の時代から、船が迷い込んで消える場所として、恐れられてきました。"
+  },
+  {
+   "c": "yomi",
+   "bgm": "normal",
+   "t": "幽霊船の話も、このあたりの海が舞台ですよね。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "scene": "ch3b",
+   "telop": "1918年3月",
+   "fx": "rain",
+   "t": "三つ目が、実際の大事故です。1918年3月、アメリカ海軍の石炭運搬船サイクロプスが、バルバドスを出たあと、およそ三百人を乗せたまま消えました。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "遭難信号も、残骸も、見つかっていません。積みすぎによる船体の破損が有力とされますが、断定はできないままです。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "狂う羅針盤。船をのみ込む海。跡を残さない消失。伝説に必要な部品は、ガディスが線を引く前から、そろっていたのです。"
+  },
+  {
+   "c": "hasu",
+   "bgm": "normal",
+   "fx": "rain,red",
+   "t": "……海は、昔から、何も言わない……"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "chapter": "決め手：消された嵐",
+   "scene": "ch4",
+   "fx": "flicker",
+   "t": "第四面。決め手となる謎を解きます。なぜ、この海だけが「魔の海」に見えるのか。答えを出したのは、一人の図書館員でした。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "telop": "司書クシュ",
+   "t": "アリゾナ州立大学の司書、ラリー・クシュ。この伝説について尋ねられることが多く、当時の新聞や公式の記録を、一件ずつ取り寄せて確かめました。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "1975年に出した本で、彼が報告した結果は、こうです。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "short": true,
+   "t": "穏やかな海で消えた、と書かれた船の多くは、当時の記録では、嵐の中にいました。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "太平洋で起きた事故や、三角形から遠く離れた事故まで、数に入っていた。さらに、不思議な細部は元の記録に無く、書き写されるたびに増えていました。"
+  },
+  {
+   "c": "yomi",
+   "bgm": "normal",
+   "t": "じゃあ、フライト19の「海の様子までおかしい」という通信は？"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "fx": "flicker,shake",
+   "t": "ガディスの記事には出てきます。けれど、海軍の調査記録として伝わる交信は、羅針盤と位置の話です。後から足された台詞、と見られています。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "scene": "ch4b",
+   "telop": "ロイズ",
+   "fx": "scan",
+   "short": true,
+   "t": "数字も確かめましょう。保険市場のロイズは、この海で船が特別に多く沈んでいる事実はないとして、保険料を上乗せしていません。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "アメリカ沿岸警備隊の記録も、同じ結論です。2013年の世界自然保護基金の調査でも、船にとって危険な海の上位十か所に、ここは入りませんでした。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "事故そのものは起きます。ハリケーンの通り道で、流れの速いメキシコ湾流が、残骸をすぐに運び去る。船も飛行機も多い海なら、事故の数も多くなります。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "short": true,
+   "t": "司書クシュの結論は、一言でした。バミューダ・トライアングルは、「作られた謎」である。"
+  },
+  {
+   "c": "hasu",
+   "bgm": "normal",
+   "fx": "scan,red",
+   "t": "……嵐は、消された……"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "chapter": "その後：解けても残る謎",
+   "scene": "ch5",
+   "fx": "flicker",
+   "t": "第五面。その後の展開です。答えが出ても、伝説は終わりませんでした。むしろ、ここからが本番です。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "telop": "1977年",
+   "t": "1977年には、消えた五機の乗員が宇宙から帰ってくる場面を描いた、有名なSF映画が公開されます。原因の候補には、宇宙人、アトランティス、時空のゆがみが加わりました。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "海軍の報告も、物語を後押ししました。当初は隊長の判断の誤りとされましたが、遺族の訴えを受けて、1947年に「原因不明」へ改められています。"
+  },
+  {
+   "c": "yomi",
+   "bgm": "normal",
+   "t": "公式に「原因不明」なら、信じたくなります。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "ただしこれは、機体も遺体も見つからない以上、誰の責任とも言えない、という意味でした。謎の力を認めた言葉ではありません。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "scene": "ch5b",
+   "telop": "1991年",
+   "fx": "scan",
+   "t": "1991年には、フロリダ沖の海底でアベンジャー五機が見つかった、と報じられます。しかし機体番号を調べると、フライト19とは別の機体でした。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "海底から湧く泡で船が沈む、というメタンハイドレート説も話題になりました。ただアメリカ地質調査所は、この海域で大きな噴出は、過去一万五千年、起きていないとみています。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "アメリカ海洋大気庁の見解は、いまも変わりません。船や飛行機の多いほかの海と比べて、ここで消失が多いという証拠はない。"
+  },
+  {
+   "c": "hasu",
+   "bgm": "normal",
+   "fx": "scan,red",
+   "t": "……それでも、地図に、三角は残る……"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "chapter": "まとめ：謎が作られる条件",
+   "scene": "",
+   "fx": "",
+   "t": "第六面。まとめです。魔の三角から取り出せる、謎が作られる条件は、三つあります。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "telop": "条件1 線を引く",
+   "t": "一つ目。線を引くこと。広い海に三角形を描けば、その中で起きた事故は、すべて「同じ事件」に見えてきます。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "二つ目。引き算をすること。嵐、暗闇、燃料切れ。当たり前の原因を省くと、どんな事故も、不思議な消失に変わります。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "telop": "条件3 比べない",
+   "t": "三つ目。比べないこと。ほかの海では何隻沈んだのか。その数字が出ないかぎり、「ここだけ多い」は確かめられません。"
+  },
+  {
+   "c": "yomi",
+   "bgm": "normal",
+   "t": "線を引いて、引き算して、比べない。ニュースでも見かける手口ですね。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "だからこそ、元の記録に当たった一人の司書の仕事が、五十年たっても効いています。怖い話ほど、最初の記事を読む。それが一番の魔よけです。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "とはいえ、フライト19の五機と十四人が、いまも見つかっていないのは事実です。伝説は作り物でも、あの夜の海で起きたことは、本物でした。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "ending",
+   "t": "今日の結論。この海で、船や飛行機が特別に多く消えている証拠はありません。「魔の三角」を作ったのは海ではなく、嵐を消して謎を足した、雑誌と本でした。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "ending",
+   "t": "謎は、海の底ではなく、書き写された紙の上で育ちます。その線を引いたのは誰か。まず、そこから確かめてください。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "ending",
+   "t": "次回は「ツチノコ」。胴の太い幻の蛇を、部品ごとに分解します。"
+  },
+  {
+   "c": "yomi",
+   "bgm": "ending",
+   "t": "……選ばれたのは、あなたです。チャンネル登録、お願いします。"
+  },
+  {
+   "c": "hasu",
+   "bgm": "ending",
+   "t": "……羅針盤、いま、どっちを向いてる……？"
+  }
+ ]
+}
