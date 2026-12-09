@@ -104,6 +104,6 @@
  "th_publish": "2026-12-09T22:00:00+09:00",
  "tts": "edge-tts th-TH-NiwatNeural（ミメイ 標準／ハス rate-18% pitch-14Hz／ヨミ rate+6% pitch+22Hz）",
  "drive_file": "instagram_media/20261209_tsuchinoko_short_th_dub.mp4 (1QawVk1xcZf4fF77FXUTIr0V5jdPHIlTP)",
- "metricool_post_id": null,
- "status": "未予約 2026-12-09（方法A: Drive 非公開で拒否／方法B: Claude のブラウザは Metricool がログアウト状態（ログイン画面）、Chrome 拡張は接続ブラウザ2台で選択待ち）。予約するなら blogId 8243283・12/9 22:00 JST・リール・AI生成コンテンツ ON。場面は t_<key>＝英語ラベル版（anim/scenes_tsuchinoko.html の TH=true）"
+ "metricool_post_id": 460159461,
+ "status": "予約済み 2026-12-09 22:00 JST（方法B＝Claude in Chrome「Browser 1」、PENDING・isAiGenerated true・同枠1件）"
 }

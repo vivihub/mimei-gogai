@@ -388,7 +388,7 @@
    "genre": "奇妙なニュース",
    "angle": "胴の太い幻の蛇。1970年代のブームと、懸賞金を掛け続ける町。江戸の「野槌」から続く目撃談の型",
    "date": "2026-12-09",
-   "note": "全自動（本編9分46秒・ショート56.1秒（v2: 問い→結論→決め手3行→結び）・6章・64行・3,440字・出典12件・コード描画アニメーション 11/11場面（質感「色あせた昭和の山里のカラースライド」、ループ合計約20MB→本編144MB。人物は描かず、太い蛇のシルエット tsuchi()・手配書・図解・懸賞金の地図・祭りの小さな顔なし人影で表した。実在の本・漫画・映画の画面は再現していない）・Runway 0/1（コード描画の hook＝月夜の草むらから太い影が一度だけ跳ぶ、で足りた）・サムネ auto・テロップ17・fx 16・結論まで約15秒）**YouTube 未投稿**（Drive の youtube_oauth.json が invalid_grant＝トークン失効、3回連続。再認証または Drive のトークン更新後に `python3 upload_youtube.py --dir out/mimei_tsuchinoko_20261209 --publish-at 2026-12-09T20:00:00+09:00`、続けて `--short`。ファイルは Mac の pipeline/out/mimei_tsuchinoko_20261209/ に配置済み）。IG 未予約（YouTube 未投稿のため。3MB 版は Drive instagram_media/20261209_tsuchinoko_short.mp4 = 1-2ozYJKnVlIqJubXrFTENr3L5SqqJVc3）。TH 未予約（方法A＝Drive 非公開で拒否、方法B＝Claude のブラウザは Metricool がログアウト、Chrome 拡張は接続ブラウザ2台で選択待ち。Drive 20261209_tsuchinoko_short_th_dub.mp4 = 1QawVk1xcZf4fF77FXUTIr0V5jdPHIlTP、65.8秒・TTS 60.0秒・13行。予約するなら blogId 8243283・12/9 22:00 JST・リール・AI生成コンテンツ ON）。"
+   "note": "全自動（本編9分46秒・ショート56.1秒（v2: 問い→結論→決め手3行→結び）・6章・64行・3,440字・出典12件・コード描画アニメーション 11/11場面（質感「色あせた昭和の山里のカラースライド」、ループ合計約20MB→本編144MB。人物は描かず、太い蛇のシルエット tsuchi()・手配書・図解・懸賞金の地図・祭りの小さな顔なし人影で表した。実在の本・漫画・映画の画面は再現していない）・Runway 0/1（コード描画の hook＝月夜の草むらから太い影が一度だけ跳ぶ、で足りた）・サムネ auto・テロップ17・fx 16・結論まで約15秒）本編 https://youtu.be/eHVexR_U1_I ／ ショート https://youtu.be/-eYlHzQJZKA、2026-12-09 20:00 JST 予約公開（サムネ設定済み）。IG 予約 12/9 20:00（Metricool 460162534、方法B＝Chrome 拡張）。TH 予約 12/9 22:00（Metricool 460159461、タイ語吹き替え版 65.8秒・TTS 60.0秒・13行、方法B）。（当初の無人実行では invalid_grant と Metricool ログイン切れで未投稿。同日 Shu 在席でデバイス再認証し、Chrome は「Browser 1」を選択して投稿・予約。Drive の youtube_oauth.json を新トークンに更新、旧ファイルは youtube_oauth_expired_20261209.json）GitHub push 成功。"
   }
  ]
 }
