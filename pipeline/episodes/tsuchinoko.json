@@ -1,0 +1,429 @@
+{
+ "id": "tsuchinoko",
+ "title": "ツチノコ",
+ "subtitle": "捕まらないから続く、懸賞金二億円の蛇",
+ "thumb_text": "幻の蛇は／なぜ捕まらない？",
+ "category": "怪異新聞",
+ "summary": "胴がビール瓶のように太く、跳ねて転がるとされる幻の蛇「ツチノコ」。1959年の釣り人・山本素石の目撃から、1972年の田辺聖子の小説と翌年の漫画が起こしたブーム、『古事記』の野槌までさかのぼる古い部品、鑑定に出された「正体」たち、そして懸賞金を掛け続ける村までをたどります。古い名前・一枚の絵・探す得――幻が生き続ける三つの条件を、部品ごとに分解します。本編の映像は使用せず、場面は当チャンネルのイメージアニメーションです。",
+ "sources": [
+  "Wikipedia「ツチノコ」(日本語版) https://ja.wikipedia.org/wiki/%E3%83%84%E3%83%81%E3%83%8E%E3%82%B3",
+  "Wikipedia「Tsuchinoko」(英語版) https://en.wikipedia.org/wiki/Tsuchinoko",
+  "里山企画菜の花舎「伝説のツチノコの正体って？！UMAブームを起こした山本素石に迫る」和樂web 2022-11-02 https://intojapanwaraku.com/rock/culture-rock/209243/",
+  "古書山たかし「田辺聖子はツチノコブームの火付け役だった 1972年の連載小説『すべってころんで』の意義」東洋経済オンライン 2013-12-14 https://toyokeizai.net/articles/-/26088/",
+  "「これってツチノコ？幻の正体に「新発見」！勘違いでも研究員驚き」神戸新聞NEXT 2022-09-10 https://www.kobe-np.co.jp/news/sougou/202209/0015628702.shtml",
+  "山口敏太郎「目撃多数「ツチノコ」の正体と原型となる妖怪【UMA図鑑#17】」東スポWEB 2013-09-27 https://www.tokyo-sports.co.jp/articles/-/88534",
+  "平野美紀「奇妙な生物の正体…幻のツチノコ現る!?」All About https://allabout.co.jp/gm/gc/78196/2/",
+  "Masayuki Oi「Tsuchinoko contributing to village vitalization」The Japan News（読売新聞） https://www.inkl.com/news/tsuchinoko-contributing-to-village-vitalization",
+  "Kyodo「Mythical Japanese snake creature many villagers swear is real explored in new film」South China Morning Post 2024 https://scmp.com/lifestyle/arts-culture/article/3263041/mythical-japanese-snake-creature-many-villagers-swear-real-explored-new-film-looks-how-japan-has",
+  "「つちのこフェスタ」岐阜の旅ガイド（岐阜県観光連盟） https://www.kankou-gifu.jp/event/detail_4567.html",
+  "「おらが村のツチノコ騒動記」作品情報 映画.com https://eiga.com/movie/101579/",
+  "「Tsuchinoko: mystery snake」yokai.jp（『和漢三才図会』巻四十五「野槌蛇」ほか江戸期文献の紹介） https://yokai.jp/en/yokai/tsuchinoko/tsuchinoko-mystery-snake"
+ ],
+ "scenes": {
+  "hook": "Night mountain grass by a stream under a low moon: tall grass parts, two small glints, and a fat bottle-shaped faceless snake silhouette leaps once in an arc across the frame. A paper lantern on a post. No people.",
+  "ch1": "A hand-drawn wanted poster pinned on a wooden village notice board: a fat snake silhouette with dimension lines 30-80 cm, a beer bottle outline for comparison, a reward line. Lantern light. No people.",
+  "ch1b": "A field-notebook spread with four small diagrams: the snake jumping in a 2 m arc, rolling down a slope as a hoop, snoring Zzz, and a sake flask. Oil-lamp light.",
+  "ch2": "A summer mountain stream in Kyoto's northern hills, 1959: a fishing rod leaning on a rock, a creel, flowing water, a thick short silhouette sliding out of the fern slope and back. Sunlight through cedar trunks. No people.",
+  "ch2b": "A 1970s living room shelf: a newspaper serial column with a small snake illustration, a CRT television glowing, a generic manga magazine; a year stamp 1972 to 1973 and a rising boom graph. No real covers.",
+  "ch3": "An old Japanese book spread under an andon lamp: on the left wild grass waving for the goddess of the fields, on the right a mouth-only shapeless creature in woodcut style; pages turn. No people.",
+  "ch3b": "An Edo encyclopedia page: a woodcut of a mallet-shaped snake beside a real straw mallet, and a slope diagram with a fast arrow downhill and a slow arrow uphill. Candle light.",
+  "ch4": "A museum light table at night: four specimen cards flip over one by one showing silhouettes of a snake with a bulge, a fat viper, a skink and a moth larva; a magnifier slides; a stamp NOT TSUCHINOKO.",
+  "ch4b": "A comparison chart: the bottle-shaped tsuchinoko silhouette and a blue-tongued skink silhouette slide together and overlap; grass hides the short legs; below, two bars PET IMPORT and SIGHTINGS grow together from 1970.",
+  "ch5": "A map of Japan on a village office wall with pins lighting one by one and reward tags: 1,000,000 / 20,000,000 / 100,000,000 / 200,000,000 yen. Fluorescent light.",
+  "ch5b": "A May mountain village festival ground: banners with a snake emblem fluttering, paper lanterns, tiny faceless figures with sticks searching tall grass on a slope, a board with the reward climbing by 10,000 per year and CAPTURED: 0."
+ },
+ "motion": {
+  "hook": "Grass sways in integer cycles; the silhouette leaps once in a short window; two glints blink; lantern glow breathes; slow push-in; moon haze drifts.",
+  "ch1": "The poster corner flutters; dimension lines draw in; the bottle outline fades in beside the snake; reward digits tick; lantern flickers; slow pan.",
+  "ch1b": "The four diagrams animate in turn: the arc draws, the hoop rolls downhill, Zzz rises, the flask tilts; lamp glow breathes.",
+  "ch2": "Water lines scroll; sun shafts breathe; ferns sway; the silhouette slides out and back in a short window; the rod tip trembles.",
+  "ch2b": "TV glow flickers; the serial column highlight moves down; the year stamp switches 1972 to 1973; the graph line climbs; slow push-in.",
+  "ch3": "Grass waves on the left page; the mouth shape opens and closes slowly on the right; a page turns once; lamp flame flickers.",
+  "ch3b": "The mallet and the snake cross-fade to show the same outline; the downhill arrow runs fast, the uphill arrow slow; candle flickers.",
+  "ch4": "Cards flip in order; the magnifier slides across; the stamp fades in; the light table hums with a breathing glow.",
+  "ch4b": "The two silhouettes slide together and apart; grass blades sway over the legs; the two bars grow together; a highlight sweeps.",
+  "ch5": "Pins light in sequence with pulsing rings; reward tags pop in ascending order; the fluorescent light flickers slightly; slow pan.",
+  "ch5b": "Banners flutter; tiny figures sweep sticks; the reward counter steps up year by year; lanterns sway; clouds drift."
+ },
+ "lines": [
+  {
+   "c": "mimei",
+   "bgm": "ominous",
+   "scene": "hook",
+   "telop": "懸賞金二億円",
+   "fx": "pulse",
+   "t": "懸賞金は、最高で二億円。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "ominous",
+   "t": "胴はビール瓶の太さ。跳ねて、転がり、いびきをかく蛇、ツチノコ。半世紀探して、まだ一匹も捕まっていません。"
+  },
+  {
+   "c": "hasu",
+   "bgm": "ominous",
+   "fx": "pulse,red",
+   "t": "……見ても、言っちゃだめ……"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "telop": "捕獲ゼロ",
+   "fx": "zoom",
+   "t": "先に結論。ツチノコは一匹も捕まっていません。それでも消えないのは、山の神の古い名前に、昭和の釣り人と作家が姿を与え、村が懸賞金で探し続けているからです。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "scene": "",
+   "t": "未明新聞のミメイです。今日は、ツチノコを部品ごとに分解します。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "chapter": "出来事：ビール瓶の蛇",
+   "scene": "ch1",
+   "telop": "30〜80センチ",
+   "fx": "flicker",
+   "t": "第一面。出来事の詳細です。ツチノコは、日本各地の山で目撃されてきた、正体不明の蛇です。ただし普通の蛇とは、形がまるで違います。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "体長は30センチから80センチほど。頭は三角で、胴の真ん中だけがビール瓶のように太く、尾は急に細くなる。目撃談は、ほぼこの形でそろっています。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "telop": "呼び名は約40",
+   "t": "呼び名は、地方ごとに違います。東北ではバチヘビ。ほかにノヅチ、ツチンボ、ゴハッスン、コロ。全国でおよそ40種類の名前がある、とされます。"
+  },
+  {
+   "c": "yomi",
+   "bgm": "normal",
+   "t": "名前が40もあるのに、まだ見つかっていないんですか？"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "scene": "ch1b",
+   "fx": "",
+   "t": "見つからないわりに、行動は細かく語られています。まず、跳ぶ。2メートルほど跳ねるという話が多く、中には10メートルという話まであります。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "次に、転がる。自分の尾をくわえて輪になり、坂を転がり落ちてくる。尺取り虫のように、体を縦に曲げて進む、という話もあります。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "telop": "まばたきする蛇",
+   "t": "さらに、いびきをかく。日本酒が好き。まばたきをする。蛇にはまぶたがありませんから、これは蛇らしくない特徴です。あとで効いてきます。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "そして大事なのが、言い伝えです。見たことを人に話してはいけない。触れると祟りがある。山里では、神の使いとして恐れられてきました。"
+  },
+  {
+   "c": "hasu",
+   "bgm": "normal",
+   "fx": "red",
+   "t": "……だから、だれも、言わなかった……"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "chapter": "初出：釣り人が見た夏",
+   "scene": "ch2",
+   "telop": "1959年 夏",
+   "fx": "fog",
+   "t": "第二面。初出と広まり方です。いま私たちが知るツチノコの始まりは、一人の釣り人の体験でした。随筆家の、山本素石です。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "1959年の夏。京都の北、雲ケ畑の谷で、渓流釣りをしていた素石は、太く短い、見たこともない蛇に出くわした、といいます。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "telop": "ノータリンクラブ",
+   "t": "その体験を釣り雑誌に書くと、各地から「自分も見た」という声が届きます。素石は仲間と「ノータリンクラブ」を作り、本気で探し始めました。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "仲間たちは、蛇の似顔絵に懸賞金を付けた「手配書」まで作りました。百貨店が賞金に協力した、とも伝えられます。"
+  },
+  {
+   "c": "yomi",
+   "bgm": "normal",
+   "t": "お尋ね者の扱いなんですね。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "scene": "ch2b",
+   "telop": "1972年",
+   "fx": "scan",
+   "t": "これを全国区にしたのが、作家の田辺聖子です。1972年、新聞の連載小説『すべってころんで』に、ツチノコ探しに熱中する男たちを登場させました。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "翌1973年にはテレビドラマになり、西日本の呼び名だった「ツチノコ」が、全国の共通語になっていきます。それまでは、土地ごとに名前がばらばらでした。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "同じ1973年、漫画家の矢口高雄が『幻の怪蛇バチヘビ』を発表します。子ども向けの雑誌や漫画にも次々に登場し、探検隊ブームが起きました。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "ここが大事な点です。名前がそろい、絵がそろった。ビール瓶の形をした蛇という一枚の絵が、日本中で共有されたのです。"
+  },
+  {
+   "c": "hasu",
+   "bgm": "normal",
+   "fx": "scan,red",
+   "t": "……絵があれば、見える……"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "chapter": "古い部品：山の神・野槌",
+   "scene": "ch3",
+   "telop": "古事記",
+   "fx": "flicker",
+   "t": "第三面。古い部品です。ツチノコは昭和の発明ではありません。材料は、千三百年前からありました。「野槌」、ノヅチです。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "『古事記』と『日本書紀』では、ノヅチは草と野の女神、カヤノヒメの別名です。最初は蛇ではなく、野そのものの神さまでした。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "鎌倉時代の説話集『沙石集』になると、姿が変わります。目も鼻も手足もなく、口だけがある生き物。口先ばかりの僧が、死んでこれに生まれ変わった、という話です。"
+  },
+  {
+   "c": "yomi",
+   "bgm": "normal",
+   "t": "神さまから、急に怖い生き物になりましたね。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "scene": "ch3b",
+   "telop": "1712年",
+   "fx": "",
+   "t": "そして江戸時代。1712年の百科事典『和漢三才図会』に、「野槌蛇」が載ります。深い山の木の穴にすみ、頭と尾の太さが同じで、柄のない槌のようだ、と。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "逃げ方まで書いてあります。坂を下るのは速いが、登るのは遅い。だから出会ったら、高い所へ逃げろ。坂を下ってくる蛇の話は、ここにもう出ています。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "槌とは、藁を打つ太い木の道具です。その子どもで「槌の子」。名前そのものが、形の説明になっています。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "長野の縄文土器にツチノコらしい飾りがある、とも言われますが、こちらは確かめようがありません。確実なのは、太く短い山の蛇という型が、三百年以上前にはできていたことです。"
+  },
+  {
+   "c": "hasu",
+   "bgm": "normal",
+   "fx": "red",
+   "t": "……野の神は、まだ、野にいる……"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "chapter": "決め手：捕まった正体たち",
+   "scene": "ch4",
+   "telop": "持ち込み鑑定",
+   "fx": "flicker",
+   "t": "第四面。決め手となる謎です。これだけ目撃されて、なぜ一匹も捕まらないのか。じつは「捕まったツチノコ」は、何度も鑑定に出されています。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "short": true,
+   "t": "鑑定に出たツチノコは、えさを飲んだヤマカガシ、太ったマムシ、外国産のトカゲ。すべて、知られた生き物でした。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "兵庫県の博物館には、そうした持ち込みが続いています。大きなカエルを飲んで胴がふくれたヤマカガシ。よく太ったマムシ。2022年には、蛾の幼虫まで届きました。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "1992年に岐阜で見つかった死がいは、オーストラリアのマツカサトカゲ。2004年に兵庫で捕まった太い蛇は、卵を産むと普通のヤマカガシに戻った、とされます。"
+  },
+  {
+   "c": "yomi",
+   "bgm": "normal",
+   "t": "トカゲ？ 足があったら、さすがに分かりそうですけど。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "scene": "ch4b",
+   "telop": "アオジタトカゲ",
+   "fx": "scan",
+   "t": "そこが面白いところです。有力な候補のアオジタトカゲは、胴がビール瓶ほど太く、足は短くて、草むらでは見えません。しかも、まばたきをします。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "short": true,
+   "t": "このトカゲがペットとして日本に入ったのは、1970年代。ツチノコの目撃が急に増えた時期と、重なっています。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "蛇の研究者も、1970年代より後の目撃談は、このトカゲの特徴に当てはまる可能性がある、と指摘しています。逃げたペットが、古い名前で呼ばれたのかもしれません。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "もちろん、全部がトカゲだとは言えません。ただ、見間違いは責められない。山で太い影が動いたとき、私たちの頭には、もう「あの絵」が入っているのです。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "short": true,
+   "t": "つまり、新しい生き物が見つかったのではなく、古い名前が、山の太い影をぜんぶ引き受けてきたのです。"
+  },
+  {
+   "c": "hasu",
+   "bgm": "normal",
+   "fx": "scan,red",
+   "t": "……名前が先。姿は、あと……"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "chapter": "その後：懸賞金を掛ける村",
+   "scene": "ch5",
+   "telop": "1989年",
+   "fx": "flicker",
+   "t": "第五面。その後の展開です。ブームが去っても、ツチノコは消えませんでした。昭和の終わりから、山の町や村が、次々に懸賞金を掛け始めます。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "奈良県の下北山村が、1988年に探検隊を募集。翌1989年には、岐阜県の東白川村が続きます。村の広報に載った目撃談がきっかけでした。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "telop": "二億円",
+   "fx": "shake",
+   "t": "金額は上がっていきます。岡山県の旧吉井町が二千万円。新潟県の糸魚川市が、最高で一億円。兵庫県の旧千種町は、生け捕りに二億円を掲げました。"
+  },
+  {
+   "c": "yomi",
+   "bgm": "normal",
+   "fx": "",
+   "t": "二億円！ 村の予算は大丈夫なんですか？"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "払ったことは、一度もありません。2000年に吉井町で見つかった死がいも、大学に持ち込まれましたが、賞金は出ないまま。懸賞金は、払わずに済む広告でもあるのです。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "scene": "ch5b",
+   "telop": "133万円",
+   "t": "東白川村の祭りは、毎年5月3日。賞金は百万円から始まり、毎年一万円ずつ増える決まりで、2025年には133万円。捕まらないかぎり、上がり続けます。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "人口二千人ほどの村に、多い年には、それを超える人が集まります。みんなで棒を持って、草むらを探す。見つからなくても、誰も怒りません。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "2024年には、この村で育った監督が、九年かけて取材した記録映画を公開しました。かつては口に出すのも怖かった蛇が、いまは村の顔になっています。"
+  },
+  {
+   "c": "hasu",
+   "bgm": "normal",
+   "fx": "red",
+   "t": "……見つかったら、祭りは、終わり……"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "chapter": "まとめ：幻が続く条件",
+   "scene": "",
+   "fx": "",
+   "t": "第六面。まとめです。ツチノコから取り出せる、幻の生き物が生き続ける条件は、三つあります。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "telop": "条件1 古い名前",
+   "t": "一つ目。古い名前があること。ゼロから作った怪物は、すぐ忘れられます。千年以上前からある「野槌」という器に、新しい目撃が注がれました。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "二つ目。一枚の絵があること。ビール瓶の形の蛇。子どもでも描けるほど単純な姿が共有されると、山の太い影は、みんなそれに見えてきます。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "telop": "条件3 探す得",
+   "t": "三つ目。探し続けるほうが、得になること。「いない」は証明できません。そして探すかぎり、人が集まり、村がにぎわう。答えが出ないことに、値打ちがあるのです。"
+  },
+  {
+   "c": "yomi",
+   "bgm": "normal",
+   "t": "見つからないほうが、みんな幸せ、ということですか。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "少なくとも、困る人はいません。ただ一つだけ。祟りを恐れて口をつぐんだ昔の人たちが、山で何を見たのか。それだけは、もう確かめられないままです。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "ending",
+   "t": "今日の結論。ツチノコは一匹も捕まっていません。それでも消えないのは、山の神の古い名前に、昭和の釣り人と作家が姿を与え、村が懸賞金で探し続けているからです。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "ending",
+   "t": "幻は、捕まえた瞬間に終わります。だから一番長く生きるのは、誰もが探していて、誰も本気では捕まえたくないものです。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "ending",
+   "t": "次回は「ロズウェル事件」。牧場に落ちた「円盤」を、部品ごとに分解します。"
+  },
+  {
+   "c": "yomi",
+   "bgm": "ending",
+   "t": "……選ばれたのは、あなたです。チャンネル登録、お願いします。"
+  },
+  {
+   "c": "hasu",
+   "bgm": "ending",
+   "t": "……草むら、いま、動かなかった……？"
+  }
+ ]
+}
