@@ -166,7 +166,7 @@ def load_bgm(n):
     raw = subprocess.run(["ffmpeg", "-loglevel", "error", "-i", files[0], "-f", "s16le", "-ac", "1", "-ar", str(SR), "-"],
                          capture_output=True, check=True).stdout
     x = np.frombuffer(raw, np.int16).astype(np.float32) / 32768
-    x = x * (10 ** (-26 / 20) / (np.sqrt(np.mean(x ** 2)) or 1e-6))
+    x = x * (10 ** (-27.9 / 20) / (np.sqrt(np.mean(x ** 2)) or 1e-6))
     x = np.resize(x, n).copy()
     f = int(2.0 * SR); x[-f:] *= np.linspace(1, 0, f)
     return x

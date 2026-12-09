@@ -12,7 +12,7 @@ import numpy as np
 ROOT = os.path.dirname(os.path.abspath(__file__))
 OUT = os.path.join(ROOT, "out"); BGM = os.path.join(ROOT, "bgm")
 SR = 24000
-LEVEL = {"normal": -24, "ominous": -22, "ending": -20}   # dBFS target for the bed
+LEVEL = {"normal": -25.9, "ominous": -23.9, "ending": -21.9}   # dBFS target for the bed（2026-12-10 しゅう指示で20%小さく＝-1.9dB。元は -24/-22/-20）
 DUCK_DB, XFADE, FADE_OUT = -8, 1.2, 2.0
 
 def load_track(scene):
