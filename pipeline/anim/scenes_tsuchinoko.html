@@ -67,6 +67,15 @@ function lantern(x,y,p,ph=0){ctx.strokeStyle='#2a2018';ctx.lineWidth=5;ctx.begin
 function paper(x,y,w,h,col='#ddd2ae',edge='#8a7c58'){ctx.fillStyle='rgba(0,0,0,.25)';ctx.fillRect(x+6,y+8,w,h);ctx.fillStyle=col;ctx.fillRect(x,y,w,h);ctx.strokeStyle=edge;ctx.lineWidth=1.5;ctx.strokeRect(x+.5,y+.5,w-1,h-1)}
 function sweep(x0,x1,y,h,p,a=.14){const lx=x0+(x1-x0)*ease(p);ctx.save();ctx.globalCompositeOperation='lighter';const lg=ctx.createLinearGradient(lx-150,0,lx+150,0);lg.addColorStop(0,'rgba(255,240,200,0)');lg.addColorStop(.5,`rgba(255,240,200,${a})`);lg.addColorStop(1,'rgba(255,240,200,0)');ctx.fillStyle=lg;ctx.fillRect(lx-150,y,300,h);ctx.restore()}
 
+// ---- TH mode (2026-12-09): scenes_tsuchinoko_th.html is this file with TH=true; every on-screen Japanese string is swapped for a short English label, so the Thai dub shows no Japanese text.
+const TH=false;
+const TRD={'手 配 書':'WANTED','30〜80 cm':'30–80 cm','・胴はビール瓶':'· body like a bottle','・跳ぶ ・転がる':'· jumps · rolls','・いびきをかく':'· snores','生け捕り':'ALIVE','100万円':'¥1M','2000万円':'¥20M','1億円':'¥100M','2億円':'¥200M','133万円':'¥1.33M',
+'野槌蛇':'NOZUCHI','槌（わらを打つ道具）':'a straw mallet','柄のない槌のような蛇':'a snake like a mallet','頭と尾の太さが同じ':'head and tail equally thick','深い山の木の穴にすむ':'lives in tree hollows','下り  速い':'downhill: FAST','上り  遅い':'uphill: SLOW','→ 高い所へ逃げろ':'→ climb to escape',
+'ツチノコ？':'TSUCHINOKO?','ヤマカガシ＋カエル':'snake + frog','太ったマムシ':'fat viper','外国産のトカゲ':'pet lizard','ガの幼虫（2022）':'moth larva (2022)','すべて 知られた生き物':'ALL KNOWN ANIMALS',
+'ツチノコ':'TSUCHINOKO','アオジタトカゲ':'BLUE-TONGUED SKINK','形が重なる':'same shape','ペットとして輸入':'pet imports','ツチノコの目撃':'sightings','懸賞金の地図':'REWARD MAP','支払い  0 回':'paid out: 0',
+'下北山村':'Shimokitayama','東白川村':'Higashishirakawa','旧吉井町':'Yoshii','糸魚川市':'Itoigawa','旧千種町':'Chikusa','（毎年 +1 万円）':'(+¥10,000 every year)','捕獲  0 匹':'CAUGHT: 0','連載小説':'serial novel','跳ぶ  約2 m':'jumps 2 m','転がる':'rolls','いびき':'snores','酒が好き':'likes sake','野椎神':'FIELD GODDESS','（草と野の神）':'','野 槌':'NOZUCHI','目も鼻も手足もない':'no eyes, no limbs'};
+function tr(s){if(!TH)return s;if(s in TRD)return TRD[s];let m;if(m=/^(\d+) 年$/.exec(s))return m[1];if(m=/^賞金 (\d+) 万円$/.exec(s))return '¥'+(m[1]*10000).toLocaleString('en-US');return s}
+{const _t=txt,_j=jtxt;txt=function(s,...a){return _t(tr(s),...a)};jtxt=function(s,...a){return _j(tr(s),...a)}}
 // ---------- hook: moonlit grass; two glints; one leap ----------
 S.hook=(p,f)=>{ctx.save();zoomAt(800,330,1.3+0.07*ease(p));
   const g=ctx.createLinearGradient(0,0,0,520);g.addColorStop(0,'#2c4a62');g.addColorStop(1,'#5a7e84');ctx.fillStyle=g;ctx.fillRect(-140,-80,W+280,H+160);
@@ -264,7 +273,7 @@ S.ch5b=(p,f)=>{ctx.save();zoomAt(800,320,1.3+0.03*ease(p));ctx.translate(-6,0);
   // lantern string
   ctx.strokeStyle='#4a4034';ctx.lineWidth=1.5;ctx.beginPath();ctx.moveTo(560,250);ctx.quadraticCurveTo(820,300+6*cyc(p,2),1100,246);ctx.stroke();for(let i=1;i<8;i++){const u=i/8,x=560+540*u,y=250+(1-Math.pow(2*u-1,2))*26+3*cyc(p,2,u);ctx.fillStyle=i%2?'#e8503a':'#f4e0b0';ctx.beginPath();ctx.ellipse(x+2*cyc(p,3,u),y+12,8,11,0,0,TAU);ctx.fill()}
   // board
-  paper(742,150,240,128,'#f0ead2','#6a5a40');const k=Math.min(36,Math.floor(win(p,.06,.86)*37)),yr=1989+k,amt=100+k;txt(`${yr} 年`,862,180,17,'#3a3026');jtxt(`賞金 ${amt} 万円`,862,220,28,'#b0281c');txt('（毎年 +1 万円）',862,244,13,'#5a4a34');txt('捕獲  0 匹',862,268,17,'#3a3026');
+  paper(742,150,240,128,'#f0ead2','#6a5a40');const k=Math.min(33,Math.floor(win(p,.06,.86)*34)),yr=k<=30?1989+k:1992+k,amt=100+k;  /* 2019=130, 2023=131, 2024=132, 2025=133 (no rise in the cancelled years) */txt(`${yr} 年`,862,180,17,'#3a3026');jtxt(`賞金 ${amt} 万円`,862,220,28,'#b0281c');txt('（毎年 +1 万円）',862,244,13,'#5a4a34');txt('捕獲  0 匹',862,268,17,'#3a3026');
   ctx.fillStyle='#5a4a34';ctx.fillRect(772,278,8,170);ctx.fillRect(944,278,8,170);
   [[640,470,.9,.1],[736,486,1,.4],[860,478,.95,.7],[960,490,1,.2],[1040,474,.9,.55]].forEach(([x,y,s,ph])=>fig(x+8*cyc(p,1,ph),y,s,p,ph));
   grass(150,1250,520,60,p,61,'#3f7a3a',2,7,7);grass(150,1250,560,70,p,63,'#2f5f30',3,6,8);
