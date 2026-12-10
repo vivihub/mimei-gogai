@@ -1,0 +1,429 @@
+{
+ "id": "roswell",
+ "title": "ロズウェル事件",
+ "subtitle": "一日で消えた円盤と、三十年後の宇宙人",
+ "thumb_text": "円盤は／なぜ消えた？",
+ "category": "怪異新聞",
+ "summary": "1947年7月、ニューメキシコ州ロズウェルの陸軍基地が「空飛ぶ円盤を回収した」と発表し、翌日には気象観測用の気球だったと訂正しました。忘れられた事件が三十年後の証言と本で「宇宙人の墜落」に育ち、1994年と1997年の空軍報告書が極秘の「モーグル計画」と試験用人形を明かすまでをたどります。本物の秘密・長い空白・時代の空気――陰謀の物語が育つ三つの条件を、部品ごとに分解します。本編の映像は使用せず、場面は当チャンネルのイメージアニメーションです。",
+ "sources": [
+  "Wikipedia「Roswell incident」 https://en.wikipedia.org/wiki/Roswell_incident",
+  "Wikipedia「1947 flying disc craze」 https://en.wikipedia.org/wiki/1947_flying_disc_craze",
+  "Donovan Webster「In 1947, A High-Altitude Balloon Crash Landed in Roswell. The Aliens Never Left.」Smithsonian Magazine 2017-07-05 https://www.smithsonianmag.com/smithsonian-institution/in-1947-high-altitude-balloon-crash-landed-roswell-aliens-never-left-180963917/",
+  "Adam Janos「What Really Happened at Roswell?」HISTORY 2019-12-18 https://www.history.com/articles/roswell-ufo-aliens-what-happened",
+  "Lily Rothman「How the Roswell UFO Theory Got Started」TIME 2015-07-07 https://time.com/3916193/roswell-history/",
+  "U.S. Air Force「The Roswell Report: Case Closed」(1997) https://www.af.mil/The-Roswell-Report/",
+  "Southern Methodist University「The Roswell Myth」 https://www.physics.smu.edu/pseudo/UFOs/rosmyth.html",
+  "ブルーバックス編集部「6月24日 UFOの日」現代ビジネス 2020-06-24 https://gendai.media/articles/-/73481",
+  "Wikipedia「Aurora, Texas, UFO incident」 https://en.wikipedia.org/wiki/Aurora,_Texas,_UFO_incident",
+  "Wikipedia「International UFO Museum and Research Center」 https://en.wikipedia.org/wiki/International_UFO_Museum_and_Research_Center",
+  "「UFOと日本人(1):江戸時代に漂着した謎の美女と円盤型乗り物―「うつろ舟」伝説の謎を追って」nippon.com https://www.nippon.com/ja/japan-topics/g00879/",
+  "国立公文書館「漂流と漂着」デジタル展示 https://www.archives.go.jp/exhibition/digital/hyoryu/contents/12.html"
+ ],
+ "scenes": {
+  "hook": "Night high desert ranch under stars: scattered pale debris (rubber strips, foil, thin sticks with tape) glinting on the ground; far above, a faint vertical string of small balloons drifts; a ranch windmill. No people.",
+  "ch1": "Dawn on a New Mexico sheep ranch: wide desert, fence posts, a windmill, debris strips caught on the fence and fluttering, foil glints catching the low sun.",
+  "ch1b": "A 1947 newsroom desk: a teletype rolling paper; a newspaper front page whose headline flips from FLYING DISC to WEATHER BALLOON; a desk lamp. Original newspaper design, no real paper.",
+  "ch2": "1947 sky over snowy mountain ridge: nine bright crescent shapes skip in a line across the sky; below, a map of the USA filling with sighting dots state by state.",
+  "ch2b": "A 1978 interview table: an open-reel tape recorder turning, a calendar flipping from 1947 to 1978, a stack of paperback books growing 1980, 1991, 1992. Lamp light.",
+  "ch3": "1897 woodcut-style night: a cigar-shaped airship with a propeller drifting over a small Texas town and hitting a windmill; sparks; an old newspaper column beside it.",
+  "ch3b": "Edo-period style scroll on a desk: a round bowl-shaped boat (utsuro-bune) drifting on stylised waves, next to a 1950 book cover silhouette with a saucer. No faces.",
+  "ch4": "Cold-war blueprint: a tall string of balloons (long train) with radar reflectors and a microphone canister; sound waves travel from a far horizon to the microphone; oscilloscope waveform.",
+  "ch4b": "Light table with debris pieces: balsa stick radar reflector kite assembling from pieces, tape strips, rubber fragments, labels; below, a faceless test dummy silhouette descending on a parachute.",
+  "ch5": "Roswell main street at night: dome streetlights shaped like simple alien heads, a neon UFO MUSEUM sign, a saucer-shaped diner sign, a small saucer model bobbing on a wire. No people.",
+  "ch5b": "An archive table: report covers 1994 and 1997 stacked, a CASE CLOSED stamp lands, an old film reel projecting a blurry white rectangle, question marks rising in the projector beam."
+ },
+ "motion": {
+  "hook": "Debris strips flutter; foil glints blink; the balloon string drifts and sways; the windmill turns; stars twinkle; slow push-in.",
+  "ch1": "Windmill turns; strips on the fence flutter; sun glow breathes; slow pan.",
+  "ch1b": "Teletype paper scrolls; headline flips once; lamp flicker.",
+  "ch2": "Nine objects skip across in a loop; dots appear state by state; clouds drift.",
+  "ch2b": "Reels turn; calendar pages flip; books stack up.",
+  "ch3": "Airship drifts and bumps the windmill once; sparks; propeller spins.",
+  "ch3b": "Boat bobs on waves; light sweeps across the scroll.",
+  "ch4": "Balloon train sways; sound waves travel; waveform scrolls.",
+  "ch4b": "Reflector pieces assemble; dummy descends on parachute; years compress.",
+  "ch5": "Neon flickers; saucer model bobs; streetlights pulse.",
+  "ch5b": "Stamp lands; projector beam flickers; question marks rise."
+ },
+ "lines": [
+  {
+   "c": "mimei",
+   "bgm": "ominous",
+   "t": "軍が、円盤を回収した。",
+   "scene": "hook",
+   "telop": "1947年7月8日",
+   "fx": "pulse"
+  },
+  {
+   "c": "mimei",
+   "bgm": "ominous",
+   "t": "1947年、アメリカ陸軍の基地がそう発表し、翌日には「ただの気球だった」と言い直しました。"
+  },
+  {
+   "c": "hasu",
+   "bgm": "ominous",
+   "t": "……一日で、消えた……",
+   "fx": "pulse,red"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "先に結論。落ちたのは、ソ連の核実験を聞くための極秘の気球でした。宇宙人の物語は、軍の嘘と、三十年後の証言と本が、あとから育てたものです。",
+   "telop": "極秘の気球",
+   "fx": "zoom"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "未明新聞のミメイです。今日は、ロズウェル事件を部品ごとに分解します。",
+   "scene": ""
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "第一面。出来事の詳細です。1947年の6月、アメリカ南西部のニューメキシコ州。コロナという町の近くで、牧場の管理人マック・ブレイゼルが、奇妙な残骸を見つけました。",
+   "chapter": "出来事：牧場に落ちた物",
+   "scene": "ch1",
+   "telop": "1947年6月",
+   "fx": "fog"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "広い範囲に散らばっていたのは、ゴムの帯、銀紙、丈夫な紙、そして細い木の棒。のちに本人は地元の新聞に、そう説明しています。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "派手な金属の機体ではありません。軽くて、ぺらぺらで、テープで留めてある。この「地味さ」を、覚えておいてください。"
+  },
+  {
+   "c": "yomi",
+   "bgm": "normal",
+   "t": "それが、どうして円盤になったんですか？"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "ちょうどその頃、全米が「空飛ぶ円盤」の話でもちきりでした。ブレイゼルは残骸のことを町の保安官に届け、保安官は、近くのロズウェル陸軍飛行場に連絡します。",
+   "scene": "ch1b",
+   "fx": "scan"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "基地からは情報将校のジェシー・マーセル少佐が来て、残骸を回収しました。そして7月8日、基地の広報担当が、報道向けの発表を出します。",
+   "telop": "7月8日"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "基地が「空飛ぶ円盤」を手に入れた。地元紙はそう大きく報じ、話は通信社に乗って、一日で国中に広がりました。",
+   "fx": "shake"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "ところが同じ日、上官のレイミー准将がテキサスで記者会見を開き、残骸は気象観測用の気球と、レーダー反射板だと言い直しました。",
+   "fx": "scan"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "翌日の新聞には、陸軍が円盤説を打ち消した、という見出しが並びます。ブレイゼル本人も、大騒ぎしたことを恥ずかしがっていた、と伝えられています。"
+  },
+  {
+   "c": "hasu",
+   "bgm": "normal",
+   "t": "……話は、そこで、眠った……",
+   "fx": "scan,red"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "第二面。初出と広まり方です。じつは事件の二週間前、すべての始まりになる目撃がありました。1947年6月24日、飛行家ケネス・アーノルドの報告です。",
+   "chapter": "初出：円盤の夏と三十年",
+   "scene": "ch2",
+   "telop": "6月24日",
+   "fx": "fog"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "アーノルドは、ワシントン州のレーニア山の近くを、九つの光る物体が飛んでいくのを見た、と報告しました。皿のような飛び方だった、と表現したとされます。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "この話から、新聞は「空飛ぶ円盤」という言葉を広めました。その夏、全米で数百件の目撃報告が続き、7月の初めに頂点を迎えます。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "ロズウェルの発表は、まさにその頂点でした。人々が空ばかり見ていた夏に、軍が「円盤を回収した」と言ったのです。"
+  },
+  {
+   "c": "yomi",
+   "bgm": "normal",
+   "t": "でも、すぐに気球だったって訂正されたんですよね。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "そうです。そして本当に、ロズウェルはそこで忘れられました。次に名前が出るのは三十年あとの1978年。UFO研究家のスタントン・フリードマンが、元情報将校のマーセルに話を聞いたのです。",
+   "scene": "ch2b",
+   "telop": "1978年",
+   "fx": "scan"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "マーセルは、気球という説明は隠すための作り話で、あの残骸は地球の物ではなかったと思う、と語りました。年を重ねた当事者の、一つの証言でした。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "ここから、話は一気に育ちます。1980年、作家チャールズ・バーリッツらの本『ロズウェル事件』が出版され、ここで初めて「宇宙人の遺体」が物語に加わりました。",
+   "telop": "1980年"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "1990年代の初めには、さらに本が続きます。円盤は二機落ちていた、遺体を見た、という証人も増えていきました。三十年の空白が、そのまま語りの余白になったのです。"
+  },
+  {
+   "c": "hasu",
+   "bgm": "normal",
+   "t": "……思い出は、育つ……",
+   "fx": "scan,red"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "第三面。古い部品です。「空から落ちた乗り物を、誰かが葬り、隠す」。この型は、ロズウェルより半世紀も前に、すでにありました。",
+   "chapter": "古い部品：空から落ちた船",
+   "scene": "ch3",
+   "telop": "1897年",
+   "fx": "flicker"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "まだ飛行機も飛んでいない1897年の4月。テキサス州の小さな町オーロラで、飛行船が風車にぶつかって墜落した、という記事が新聞に載ります。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "乗っていた操縦士は「この世の者ではない」、火星から来たのではないか。町の人たちは、その操縦士を墓地に葬った、と記事は続きます。"
+  },
+  {
+   "c": "yomi",
+   "bgm": "normal",
+   "t": "宇宙人のお墓まで、もうあったんですね。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "のちに地元の人が、町を盛り上げるための冗談として書かれた記事だった、と証言しています。それでも、話は百年以上、町に残りました。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "1950年には、作家フランク・スカリーが、円盤が墜落して小さな乗員が回収された、という本を出し、評判になります。この話も、のちに作り話だったとされています。",
+   "scene": "ch3b",
+   "fx": ""
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "日本にも、よく似た部品があります。江戸時代の後期、常陸の浜に、お椀のような形の不思議な舟が流れ着き、見知らぬ女性が乗っていた、という「うつろ舟」の話です。",
+   "telop": "うつろ舟"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "空から、海から、正体の分からない乗り物がやって来る。見た人がいて、証拠は消える。ロズウェルは、この古い型に、ぴたりとはまっていました。"
+  },
+  {
+   "c": "hasu",
+   "bgm": "normal",
+   "t": "……舟は、いつも、どこかに着く……",
+   "fx": "red"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "第四面。決め手となる謎です。なぜ軍は、最初に「円盤」と言い、すぐに「気象観測用の気球」と言い直したのか。答えが公式に出たのは、1994年でした。",
+   "chapter": "決め手：音を聞く気球",
+   "scene": "ch4",
+   "telop": "1994年",
+   "fx": "flicker"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "空軍の報告書によると、落ちたのは「モーグル計画」の気球。ソ連の核実験の音を、遠くから聞き取るための極秘の装置でした。",
+   "short": true
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "当時のソ連は、まだ原爆の実験に成功していませんでした。その日を知るため、軍は空の高いところにマイクを浮かべ、遠い爆発の音を拾おうとしたのです。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "1947年6月4日、近くの基地から、いくつもの気球を縦につないだ長い列が放たれました。途中で追跡が途切れ、その先にあったのが、ブレイゼルの牧場です。",
+   "telop": "6月4日"
+  },
+  {
+   "c": "yomi",
+   "bgm": "normal",
+   "t": "じゃあ、気象観測用の気球っていうのも、嘘だったんですか？"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "半分だけ、です。気球だったのは本当。ただ、何のための気球かは言えなかった。だから「気象観測用」という、ありふれた説明で隠したのです。",
+   "scene": "ch4b",
+   "fx": "scan"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "ゴムの帯は気球の破片。銀紙と木の棒は、レーダーで追うための反射板でした。ブレイゼルが見た地味な残骸と、ぴたりと合います。",
+   "short": true,
+   "telop": "レーダー反射板"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "では、宇宙人の遺体は？ 空軍は1997年、もう一つの報告書を出します。遺体の話は、1950年代に高い空から落とした人の形の試験用人形と、別の年の事故の記憶が混ざったものだろう、と。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "何年にもわたる出来事が、思い出の中で、1947年の数日間に縮んだ。報告書は、これを「時間の圧縮」と呼びました。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "つまり、隠されていたのは宇宙人ではなく、冷戦の秘密でした。その隠し方が、何十年も続く「隠蔽」の物語の種になったのです。",
+   "short": true
+  },
+  {
+   "c": "hasu",
+   "bgm": "normal",
+   "t": "……隠すと、増える……",
+   "fx": "scan,red"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "第五面。その後の展開です。真相が出ても、ロズウェルは止まりませんでした。むしろ町そのものが、物語の舞台に変わっていきます。",
+   "chapter": "その後：宇宙人の町",
+   "scene": "ch5",
+   "telop": "1991年",
+   "fx": "flicker"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "1991年、町に国際UFO博物館ができます。作ったのは、あの日の発表文を出した元広報担当、ウォルター・ハウトたち。ハウトは亡くなるまで、宇宙人説を捨てなかったとされます。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "大通りには、宇宙人の頭の形をした街灯。ハンバーガー店まで、円盤の形をしています。毎年のUFOフェスティバルには、世界中から人が集まります。"
+  },
+  {
+   "c": "yomi",
+   "bgm": "normal",
+   "t": "報告書が出ても、お客さんは減らないんですね。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "1995年には、宇宙人の解剖を撮ったという白黒フィルムが、世界中で放送されました。のちに制作者は、作り直した映像だったと認めた、とされます。",
+   "scene": "ch5b",
+   "telop": "解剖フィルム",
+   "fx": ""
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "空軍の報告書も、信じる人には、もう一つの隠蔽に見えました。説明を出すほど、「やはり何かある」と受け取られる。ロズウェルは、そういう話になっていたのです。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "けれど、元の資料を年の順に並べると、一本の線が見えます。1947年の残骸、1978年の証言、1980年の本、1994年の報告。話は、少しずつ大きくなってきました。"
+  },
+  {
+   "c": "hasu",
+   "bgm": "normal",
+   "t": "……町は、まだ、空を見ている……",
+   "fx": "red"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "第六面。まとめです。ロズウェル事件から取り出せる、陰謀の物語が育つ条件は、三つあります。",
+   "chapter": "まとめ：陰謀が育つ条件",
+   "scene": "",
+   "fx": ""
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "一つ目。本物の秘密があること。モーグル計画は、本当に極秘でした。一度でも嘘の説明があれば、その後のどんな説明も、疑われます。",
+   "telop": "条件1 本物の秘密"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "二つ目。長い空白があること。三十年の沈黙のあいだに、当事者の記憶は薄れ、別の年の出来事と混ざります。空白は、物語にとっての肥料です。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "三つ目。時代の空気に合うこと。1947年は円盤の夏、1970年代の終わりは宇宙のSF映画の時代でした。人が見たいものと、話の形が、ぴたりと重なったのです。",
+   "telop": "条件3 時代の空気"
+  },
+  {
+   "c": "yomi",
+   "bgm": "normal",
+   "t": "じゃあ、宇宙人は、いなかったってことですか？"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "ロズウェルに落ちたのは、気球です。それは記録で確かめられます。ただ、宇宙のどこかに誰かがいるかどうかは、この事件とは、別の問いです。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "ending",
+   "t": "今日の結論。落ちたのは、ソ連の核実験を聞くための極秘の気球でした。宇宙人の物語は、軍の嘘と、三十年後の証言と本が、あとから育てたものです。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "ending",
+   "t": "秘密は、隠した瞬間から語られ始めます。本当に消えたのは円盤ではなく、最初の一日の、正直な説明だったのかもしれません。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "ending",
+   "t": "次回は「Cicada 3301」。ネットに現れた謎の暗号を、部品ごとに分解します。"
+  },
+  {
+   "c": "yomi",
+   "bgm": "ending",
+   "t": "……選ばれたのは、あなたです。チャンネル登録、お願いします。"
+  },
+  {
+   "c": "hasu",
+   "bgm": "ending",
+   "t": "……空の音、まだ、聞いてる……？"
+  }
+ ]
+}

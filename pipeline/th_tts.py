@@ -29,7 +29,7 @@ async def synth(text, st, mp3):
     import edge_tts
     for attempt in range(3):
         try:
-            await edge_tts.Communicate(text, VOICE, rate=st["rate"], pitch=st["pitch"]).save(mp3)
+            await edge_tts.Communicate(text, VOICE, rate=st["rate"], pitch=st["pitch"], proxy=os.environ.get("HTTPS_PROXY") or None).save(mp3)
             if os.path.getsize(mp3) > 1000: return
         except Exception as e:  # NoAudioReceived など → 再試行
             print("retry", attempt, e, file=sys.stderr)
