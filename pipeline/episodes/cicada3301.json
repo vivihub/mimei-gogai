@@ -1,0 +1,415 @@
+{
+ "id": "cicada3301",
+ "title": "Cicada 3301",
+ "subtitle": "名乗らない出題者と、解けない最後の本",
+ "thumb_text": "出題者は／誰だった？",
+ "category": "怪異新聞",
+ "summary": "2012年1月、匿名掲示板に「とても知的な人間を探している」という一枚の画像が現れ、隠された暗号は世界各地の電柱の貼り紙へと続きました。三年続いた署名付きの試験、第二次大戦のクロスワードから続く「解けたら採用」の型、解き手が語った招待の先、そしていまも解けないルーン文字の本までをたどります。本物の証し・参加できること・名乗らないこと――ネットの謎が長生きする三つの条件を、部品ごとに分解します。場面は当チャンネルのイメージアニメーションです。",
+ "sources": [
+  "Wikipedia「Cicada 3301」 https://en.wikipedia.org/wiki/Cicada_3301",
+  "David Kushner「Cicada: Solving the Web's Deepest Mystery」Rolling Stone 2015-01-29 https://davidkushner.com/article/cicada-solving-the-webs-deepest-mystery/",
+  "「Secret society seeks world's smartest: Cicada 3301」The Washington Times 2013-11-26 https://m.washingtontimes.com/news/2013/nov/26/secret-society-seeks-worlds-smartest-cicada-3301-r/",
+  "The Week Staff「Cicada 3301: unravelling the mystery of web's greatest puzzle」The Week 2014-01-07 https://theweek.com/technology/56742/cicada-3301-unravelling-mystery-webs-greatest-puzzle",
+  "Daniel Pullin「Cracking the Enigma Code: The Daily Telegraph's Crossword Challenge」The Gale Review 2016-01-27 https://review.gale.com/2016/01/27/cracking-the-enigma-code-the-daily-telegraphs-crossword-challenge/",
+  "Alan Woodward「How to crack GCHQ's hacker recruitment puzzle」grahamcluley.com 2013-10-22 https://grahamcluley.com/gchq-hacker-recruitment-puzzle/",
+  "Wikipedia「Kryptos」 https://en.wikipedia.org/wiki/Kryptos",
+  "Slashgear「The Strange History Surrounding Cicada 3301」 https://www.slashgear.com/1428322/strange-history-cicada-3301/"
+ ],
+ "scenes": {
+  "hook": "A dark room lit only by a CRT monitor: a black image on screen with white English lines typing in, and a simple cicada emblem glowing; the desk lamp flickers. No people.",
+  "ch1": "Steganography: a big pixel grid image; a magnifier slides over it and hidden pixels light up forming 3301; a hex dump scrolls beside.",
+  "ch1b": "Night street: a telephone pole with a paper poster (cicada drawing and QR code) fluttering under a streetlamp; a small world map inset with pins lighting city by city.",
+  "ch2": "A PGP signature block on a terminal; a key icon turns; a VERIFIED check pulses; fake unsigned notes get stamped REJECTED.",
+  "ch2b": "A wall calendar showing January 4 with three years 2012, 2013, 2014 lighting in turn; a speaker emitting a high-frequency waveform.",
+  "ch3": "1942 newspaper crossword on a desk with a stopwatch counting to 12 minutes; a pencil filling squares; lamp light.",
+  "ch3b": "A generic wall of copper letter plates with a flashlight sweeping; a browser window with a generic recruiting puzzle banner. No real logos.",
+  "ch4": "An email envelope opening to show two questions about privacy and freedom of information with checkboxes ticking.",
+  "ch4b": "A private chat window: member dots go offline one by one until only a blinking cursor remains; a lamp dims.",
+  "ch5": "An old book of runes on a stand; pages turn; runes glow one by one; a page counter.",
+  "ch5b": "Moonlit tree trunk: a cicada nymph climbs up from the soil; prime numbers 13, 17, 3301 float up like spores."
+ },
+ "motion": {
+  "hook": "Integer-cycle loop: camera drift, two moving elements, light flicker.",
+  "ch1": "Integer-cycle loop: camera drift, two moving elements, light flicker.",
+  "ch1b": "Integer-cycle loop: camera drift, two moving elements, light flicker.",
+  "ch2": "Integer-cycle loop: camera drift, two moving elements, light flicker.",
+  "ch2b": "Integer-cycle loop: camera drift, two moving elements, light flicker.",
+  "ch3": "Integer-cycle loop: camera drift, two moving elements, light flicker.",
+  "ch3b": "Integer-cycle loop: camera drift, two moving elements, light flicker.",
+  "ch4": "Integer-cycle loop: camera drift, two moving elements, light flicker.",
+  "ch4b": "Integer-cycle loop: camera drift, two moving elements, light flicker.",
+  "ch5": "Integer-cycle loop: camera drift, two moving elements, light flicker.",
+  "ch5b": "Integer-cycle loop: camera drift, two moving elements, light flicker."
+ },
+ "lines": [
+  {
+   "c": "mimei",
+   "bgm": "ominous",
+   "t": "優秀な人間を、探している。",
+   "scene": "hook",
+   "telop": "2012年1月",
+   "fx": "pulse"
+  },
+  {
+   "c": "mimei",
+   "bgm": "ominous",
+   "t": "2012年、匿名掲示板に、そう書いた画像が現れました。署名は「3301」。出題者は、いまも名乗りません。"
+  },
+  {
+   "c": "hasu",
+   "bgm": "ominous",
+   "t": "……見つけたら、呼ばれる……",
+   "fx": "pulse,red"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "先に結論。出題者の正体は、分かっていません。分かっているのは、暗号とプライバシーの技術を持つ仲間を探す集団だったらしいこと。名乗らないことが、謎を育てました。",
+   "telop": "正体は不明",
+   "fx": "zoom"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "未明新聞のミメイです。今日は、Cicada 3301を部品ごとに分解します。",
+   "scene": ""
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "第一面。出来事の詳細です。2012年の1月、海外の匿名掲示板に、黒い画像が一枚貼られました。白い文字で書かれていたのは、短い英語の文章です。",
+   "chapter": "出来事：黒い画像の招待状",
+   "scene": "ch1",
+   "telop": "匿名掲示板",
+   "fx": "scan"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "私たちは、とても知的な人間を探している。そのための試験を用意した。この画像には、隠されたメッセージがある。それを見つければ、私たちへの道が開ける。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "画像の中に、目に見えない文字を埋め込む。ステガノグラフィーと呼ばれる技術です。一見ただの写真や絵なのに、専用の道具で開くと、別の文章が出てくるのです。",
+   "telop": "隠された文字"
+  },
+  {
+   "c": "yomi",
+   "bgm": "normal",
+   "t": "画像の中に、手紙が入っているんですか？"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "そうです。そして解いた先には、次の問題が待っていました。古いウェールズの物語集、作家ウィリアム・ギブスンの詩、そして電話の録音メッセージ。手がかりは、次々と形を変えます。",
+   "scene": "ch1b",
+   "fx": ""
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "驚かされたのは、画面の外に出たことです。ある段階で、答えは世界の実在の場所を指しました。",
+   "telop": "電柱の貼り紙"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "ワルシャワ、パリ、ソウル、シドニー、そしてアメリカの各地。指定された場所の電柱には、セミの絵とQRコードの紙が、本当に貼られていたのです。",
+   "fx": "shake"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "貼り紙のQRコードを読むと、また新しい問題が出てきます。現地に行ける人と、家で暗号を解く人。役割が自然に分かれ、掲示板やチャットに、写真と答えが次々と上がっていきました。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "各地の解き手が、ネットで情報を持ち寄り、町へ走りました。顔も知らない人たちが、同じ謎で、同時に世界中を動いたのです。",
+   "fx": ""
+  },
+  {
+   "c": "hasu",
+   "bgm": "normal",
+   "t": "……セミは、どこにでも、いる……",
+   "fx": "red"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "第二面。初出と広まり方です。このパズルには、ほかの謎と違う、はっきりした特徴がありました。すべての手がかりに、同じ「電子の署名」が付いていたのです。",
+   "chapter": "初出：三年続いた試験",
+   "scene": "ch2",
+   "telop": "PGP署名",
+   "fx": "scan"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "PGPという暗号の仕組みでは、本物の出題者しか持たない鍵で、文章に署名ができます。だから偽物の手がかりは、すぐに見分けられました。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "この署名のおかげで、悪ふざけの便乗が入り込めません。謎は、本物だけが一本の線でつながったまま、大きくなっていきました。"
+  },
+  {
+   "c": "yomi",
+   "bgm": "normal",
+   "t": "だれかのいたずらではない、ってことですか？"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "少なくとも、本気で作り込まれていました。そして試験は一度では終わりません。2013年の1月4日、二回目の問題が、同じ署名付きで現れます。",
+   "scene": "ch2b",
+   "telop": "2013年",
+   "fx": "flicker"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "二回目には、20世紀の神秘思想家の本を使った暗号や、耳では聞き取りにくい高い音に言葉を隠した曲まで登場した、と伝えられています。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "さらに2014年の1月、三回目が始まりました。海外の新聞や雑誌も記事にし、謎は掲示板の外へ、一気に知られていきます。",
+   "telop": "2014年"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "解き手たちは、チャットに集まって、分担して挑みました。誰かが行き詰まると、別の国の誰かが続きを解く。眠らない研究室のような場所が、ネットの片隅にできたのです。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "三年続けて、同じ時期に、同じ署名で、新しい試験が届く。まるで、季節がくると地上に出てくるセミのように、です。"
+  },
+  {
+   "c": "hasu",
+   "bgm": "normal",
+   "t": "……また、冬に、来る……",
+   "fx": "scan,red"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "第三面。古い部品です。「難しい問題を解かせて、優秀な人を探す」。この方法は、じつはずっと前から使われてきました。",
+   "chapter": "古い部品：解けたら採用",
+   "scene": "ch3",
+   "telop": "1942年",
+   "fx": "flicker"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "1942年の1月、イギリスの新聞デイリー・テレグラフが、クロスワードを12分以内に解く競争を開きました。時間内に解けたのは、ほんの数人だったとされます。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "数週間後、その人たちに、陸軍省から手紙が届きます。国家の重要な仕事のために、と。行き先は、ドイツ軍の暗号を解いていた、ブレッチリー・パークでした。",
+   "telop": "暗号解読班"
+  },
+  {
+   "c": "yomi",
+   "bgm": "normal",
+   "t": "クロスワードが、スパイの採用試験だったんですか。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "暗号を解く仕事に、ぴったりの人を探したのです。そして現代でも、イギリスの通信情報機関は、2011年や2013年に、ネット上で暗号パズルを公開し、解いた人を採用の入り口に招きました。",
+   "scene": "ch3b",
+   "fx": "scan"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "アメリカの情報機関の敷地には、1990年に置かれた、暗号の彫刻もあります。四つの文章のうち、最後の一つは、いまも公には解かれていません。",
+   "telop": "1990年"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "解けたら、あなたは選ばれる。Cicada 3301は、この古い採用の型を、そのまま匿名にして、ネットに持ち込んだものでした。"
+  },
+  {
+   "c": "hasu",
+   "bgm": "normal",
+   "t": "……試されているのは、いつも、こちら……",
+   "fx": "red"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "第四面。決め手となる謎です。では、最後まで解いた人は、どこへ招かれたのか。解き手の一人が、のちに雑誌の取材で、その先を語っています。",
+   "chapter": "決め手：解いた先の問い",
+   "scene": "ch4",
+   "telop": "解き手の証言",
+   "fx": "flicker"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "最初の試験を解いた少数の人には、メールが届きました。そこで聞かれたのは、プライバシーと、情報の自由についての考えだった、とされます。",
+   "short": true
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "すべての人に、匿名でいる権利があると思うか。情報は、自由であるべきだと思うか。答えが合った人は、非公開の場所に招かれ、仲間と一緒に作る道具の課題を出された、といいます。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "つまり、探していたのは、ただ頭のいい人ではありませんでした。ネットの監視や検閲に反対する考えを持ち、暗号の腕もある人だったのです。",
+   "short": true
+  },
+  {
+   "c": "yomi",
+   "bgm": "normal",
+   "t": "じゃあ、その集団は、結局なにをしたんですか？"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "それが、分からないのです。招かれた人たちの作業は、やがて静かに止まり、場所も消えた、と語られています。答えにたどり着いた人さえ、正体は知らされませんでした。",
+   "scene": "ch4b",
+   "fx": "scan"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "国の情報機関では、という説は根強くあります。ただ、アメリカの情報機関の担当者は、うちではないと否定しました。宣伝のための仕掛けにしては、誰もお金を集めていません。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "名乗らない。売らない。署名だけは本物。この三つがそろったせいで、どんな説も、否定しきれなくなったのです。",
+   "short": true
+  },
+  {
+   "c": "hasu",
+   "bgm": "normal",
+   "t": "……答えた人も、まだ、知らない……",
+   "fx": "scan,red"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "第五面。その後の展開です。2014年の三回目には、ルーン文字という古い文字で書かれた、何十ページもの本が出てきました。",
+   "chapter": "その後：解けない最後の本",
+   "scene": "ch5",
+   "telop": "ルーン文字の本",
+   "fx": "flicker"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "リベル・プリムス、「最初の書」と呼ばれるこの本は、ほとんどのページが、いまも解読されていません。世界中の人が、十年以上、挑み続けています。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "その間に、偽物も現れました。出題者を名乗る書き込みや、勝手な続編です。2017年の4月には、署名付きの短い文章で、署名のない問題は本物ではない、と念を押した、とされます。",
+   "telop": "2017年"
+  },
+  {
+   "c": "yomi",
+   "bgm": "normal",
+   "t": "最後の連絡が、偽物に気をつけて、なんですね。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "そうです。それ以来、本物の署名が付いた新しい問題は、確認されていません。一方で謎そのものは、テレビドラマや映画の題材にもなりました。",
+   "scene": "ch5b",
+   "fx": ""
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "3301という数字は、1と自分でしか割り切れない、素数です。そして、13年や17年という、素数の年ごとに一斉に地上へ出るセミがいます。名前に意味を探す人も、後を絶ちません。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "本物の手がかりは、いつも署名付きでした。だから解き手たちは、新しい書き込みを見るたびに、まず署名を確かめます。その習慣だけが、いまも残っています。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "答えが出ないまま、時間だけが過ぎる。それでも人は、本の最後のページに、まだ何かあると信じて、ルーン文字を数え続けています。"
+  },
+  {
+   "c": "hasu",
+   "bgm": "normal",
+   "t": "……セミは、土の中で、待っている……",
+   "fx": "red"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "第六面。まとめです。Cicada 3301から取り出せる、ネットの謎が長生きする条件は、三つあります。",
+   "chapter": "まとめ：謎が長生きする条件",
+   "scene": "",
+   "fx": ""
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "一つ目。本物の証しがあること。電子の署名が、偽物をはじき、謎の芯を守りました。本物だと分かるから、人は本気で挑みます。",
+   "telop": "条件1 本物の証し"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "二つ目。参加できること。読むだけの怪談と違い、誰でも解き手になれます。自分の手で一つ解いた人は、その謎を、もう他人事とは思えません。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "三つ目。名乗らないこと。正体が分かった瞬間、謎はただの採用広告になります。答えを出さないことが、物語を終わらせない一番の方法でした。",
+   "telop": "条件3 名乗らない"
+  },
+  {
+   "c": "yomi",
+   "bgm": "normal",
+   "t": "じゃあ、出題者がいつか名乗ったら、終わっちゃうんですね。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "たぶん、そうです。ただ、解き手たちがネットで集まり、知恵を出し合った経験だけは、正体が分かっても、消えずに残るはずです。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "ending",
+   "t": "今日の結論。出題者の正体は、分かっていません。分かっているのは、暗号とプライバシーの技術を持つ仲間を探す集団だったらしいこと。名乗らないことが、謎を育てました。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "ending",
+   "t": "試されていると思った瞬間、人は本気になります。本当に選ばれたのは、正解にたどり着いた人ではなく、探し続けた人たちだったのかもしれません。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "ending",
+   "t": "次回は「トインビー・タイル」。道路に埋め込まれた謎の文面を、部品ごとに分解します。"
+  },
+  {
+   "c": "yomi",
+   "bgm": "ending",
+   "t": "……選ばれたのは、あなたです。チャンネル登録、お願いします。"
+  },
+  {
+   "c": "hasu",
+   "bgm": "ending",
+   "t": "……次の画像、もう、届いてる……？"
+  }
+ ]
+}
