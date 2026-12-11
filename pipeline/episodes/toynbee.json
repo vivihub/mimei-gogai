@@ -1,0 +1,403 @@
+{
+ "id": "toynbee",
+ "title": "トインビー・タイル",
+ "subtitle": "車道に埋まった、木星への伝言",
+ "thumb_text": "誰が道路に／埋めたのか？",
+ "category": "怪異新聞",
+ "summary": "1980年代から、アメリカと南米の車道に「死者を木星でよみがえらせる」という謎の文面の板が埋め込まれてきました。1983年に新聞に載った「木星を目指す男」、歴史家トインビーと映画『2001年宇宙の旅』という部品、タール紙と車の重みを使ったとされる貼り方、そして舗装の張り替えで消えていく現在までをたどります。日常の場所・分かりそうで分からない意味・見えない作り手――街の謎が長生きする三つの条件を、部品ごとに分解します。場面は当チャンネルのイメージアニメーションです。",
+ "sources": [
+  "Wikipedia「Toynbee tiles」 https://en.wikipedia.org/wiki/Toynbee_tiles",
+  "Wikipedia「Resurrect Dead: The Mystery of the Toynbee Tiles」 https://en.wikipedia.org/wiki/Resurrect_Dead:_The_Mystery_of_the_Toynbee_Tiles",
+  "Jim Saksa「As Toynbee Tiles dwindle, Streets Department surfaces as unlikely hope for preservation」The Philadelphia Inquirer (PlanPhilly) 2015-10-02 https://www.inquirer.com/philly/news/As_Toynbee_Tiles_dwindle_Streets_Department_surfaces_as_a_hope_for_preservation.html",
+  "Jim Saksa「Philly's Toynbee Tiles are slowly dying out. Will the Streets Dept. be able to resurrect a few?」WHYY 2015-10-02 https://whyy.org/articles/philly-s-toynbee-tiles-are-slowly-dying-out-will-the-streets-dept-be-able-to-resurrect-a-few/",
+  "AP「Odd Street Notes Point Toward Jupiter, Kubrick's '2001: A Space Odyssey'」Space.com https://www.space.com/2380-odd-street-notes-point-jupiter-kubrick-2001-space-odyssey.html",
+  "Alan Bellows「The Mysterious Toynbee Tiles」Damn Interesting 2005-09 https://www.damninteresting.com/the-mysterious-toynbee-tiles/",
+  "Shannon Brown「The Tantalizing Mystery of the Toynbee Tiles」Atlas Obscura 2017-08-01 https://www.atlasobscura.com/articles/toynbee-tiles"
+ ],
+ "scenes": {
+  "hook": "Night asphalt road seen from low angle: a hand-made tile embedded in the street with four lines of English text glows under passing headlights; tire shadows roll over it. No people.",
+  "ch1": "Daytime crosswalk in an old brick city: a license-plate-size tile in the asphalt; camera slowly pushes in; pedestrians' shadows only (no figures).",
+  "ch1b": "US map with pins appearing city by city plus small South America inset; a counter ticks up to 'hundreds'.",
+  "ch2": "1983 newspaper page on a desk under lamp; a radio with glowing dial and sound waves; a phone handset.",
+  "ch2b": "1990s computer screen with a pinned map and photo thumbnails of tiles appearing; a phone book page with a dial-tone waveform.",
+  "ch3": "Library desk: a thick history book (generic, no real cover) opens; pages flutter; dust motes in window light.",
+  "ch3b": "Space: a generic planet Jupiter with bands rotating; a tiny generic spacecraft drifts; a film reel spins in the corner. No film frames reproduced.",
+  "ch4": "Early morning street: a black tar-paper bundle lies on the road; cars' headlights pass over it repeatedly; the paper wears away to reveal letters.",
+  "ch4b": "Cutaway of a car (silhouette only) with a hole in the floor; a tile drops onto the road as the road scrolls by.",
+  "ch5": "Road milling machine (generic) grinding asphalt; a tile fragment breaks; orange work lights flash.",
+  "ch5b": "A pinboard of photographs of tiles (generic text) under a lamp; new red pins appear; a camera flash."
+ },
+ "motion": {
+  "hook": "Integer-cycle loop: camera drift, two moving elements, light flicker.",
+  "ch1": "Integer-cycle loop: camera drift, two moving elements, light flicker.",
+  "ch1b": "Integer-cycle loop: camera drift, two moving elements, light flicker.",
+  "ch2": "Integer-cycle loop: camera drift, two moving elements, light flicker.",
+  "ch2b": "Integer-cycle loop: camera drift, two moving elements, light flicker.",
+  "ch3": "Integer-cycle loop: camera drift, two moving elements, light flicker.",
+  "ch3b": "Integer-cycle loop: camera drift, two moving elements, light flicker.",
+  "ch4": "Integer-cycle loop: camera drift, two moving elements, light flicker.",
+  "ch4b": "Integer-cycle loop: camera drift, two moving elements, light flicker.",
+  "ch5": "Integer-cycle loop: camera drift, two moving elements, light flicker.",
+  "ch5b": "Integer-cycle loop: camera drift, two moving elements, light flicker."
+ },
+ "lines": [
+  {
+   "c": "mimei",
+   "bgm": "ominous",
+   "t": "死者を、木星で、よみがえらせる。",
+   "scene": "hook",
+   "telop": "車道のタイル",
+   "fx": "pulse"
+  },
+  {
+   "c": "mimei",
+   "bgm": "ominous",
+   "t": "そう書かれた板が、アメリカの車道に、何百枚も埋め込まれてきました。作った人は、いまも名乗り出ていません。"
+  },
+  {
+   "c": "hasu",
+   "bgm": "ominous",
+   "t": "……足もとに、書いて、ある……",
+   "fx": "pulse,red"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "先に結論。作り手は確定していません。分かっているのは、一人の男の「死者は木星でよみがえる」という信念から始まり、真似する人々に受け継がれて広がったらしいことです。",
+   "telop": "作り手は不明",
+   "fx": "zoom"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "未明新聞のミメイです。今日は、トインビー・タイルを部品ごとに分解します。",
+   "scene": ""
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "第一面。出来事の詳細です。舞台はアメリカ東部の都市、フィラデルフィア。交差点の横断歩道のそばに、車のナンバープレートほどの板が、道路と一体になって貼り付いていました。",
+   "chapter": "出来事：車道に埋まった文章",
+   "scene": "ch1",
+   "telop": "フィラデルフィア",
+   "fx": "fog"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "板には、切り抜いた色付きの文字で、四行の英語が並んでいます。トインビーの考え。キューブリックの2001年に。死者をよみがえらせる。惑星、木星で。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "材料は、床に貼るリノリウムという、やわらかい建材だとされます。文字を一つずつ切り抜き、別の色の板にはめこんで作った、手作りの品です。",
+   "telop": "リノリウム"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "大きな板には、本文の下に小さな文字で、新聞記者への強い恨みや、読んだ人に同じ板を作って貼るよう呼びかける言葉が、添えられていることもありました。"
+  },
+  {
+   "c": "yomi",
+   "bgm": "normal",
+   "t": "道路に、床材を貼ったんですか？"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "そうなんです。しかも一枚ではありません。1980年代から、同じ文面の板が、市内のあちこちの車道で見つかるようになりました。",
+   "scene": "ch1b",
+   "fx": ""
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "やがて板は、ピッツバーグ、ボストン、セントルイス、カンザスシティと、アメリカのおよそ二十数都市に広がります。",
+   "telop": "約二十数都市"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "さらに南米、ブラジルやアルゼンチン、チリの都市でも、同じ文面が見つかったと報じられました。数え方によりますが、これまでに見つかった板は、数百枚にのぼるとされます。",
+   "fx": "shake"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "ただ、誰かが貼っている姿を、はっきり見た人はいません。気がつくと、朝の道路に、新しい一枚が増えているのです。",
+   "fx": ""
+  },
+  {
+   "c": "hasu",
+   "bgm": "normal",
+   "t": "……夜のうちに、増える……",
+   "fx": "red"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "第二面。初出と広まり方です。最初に注目されたのは、板ではなく、一人の男の言葉でした。1983年、地元の新聞フィラデルフィア・インクワイアラーに、ある社会福祉の仕事をする男性の話が載ります。",
+   "chapter": "初出：木星を目指す男",
+   "scene": "ch2",
+   "telop": "1983年",
+   "fx": "flicker"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "彼は、地球の死者を木星に運んでよみがえらせ、木星に人を住まわせる、という考えを、新聞社やラジオ番組に熱心に伝えていました。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "記事は、その小さな団体を、木星への移住をめざす会として紹介しています。ただ、この記事には、タイルのことは一言も出てきません。"
+  },
+  {
+   "c": "yomi",
+   "bgm": "normal",
+   "t": "じゃあ、タイルとその人は、関係ないんですか？"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "そこが謎の入り口です。板の文面と同じ考えを、同じ街の人が、同じころに語っていた。偶然とは思いにくい、と多くの人が感じました。",
+   "scene": "ch2b",
+   "fx": ""
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "新聞がタイルそのものを取り上げたのは、1994年のボルティモアの記事が最初とされます。その後、90年代の後半に、ネットで写真と場所を集めるファンが現れました。",
+   "telop": "1994年"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "見つけた場所を地図に打ち、新しい一枚を報告し合う。地元の画家や映像作家も加わり、謎はネットの片隅で、少しずつ大きくなっていきます。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "2003年には、カンザスシティの新聞の記者が、電話帳でその男性の名前を探して電話をかけました。家族の答えは、本人はその年の春に、88歳で亡くなった、というものでした。",
+   "telop": "2003年"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "しかもその後も、新しいタイルは現れ続けます。作り手は、その男性ではないのかもしれない。謎は、ここでさらに深くなりました。"
+  },
+  {
+   "c": "hasu",
+   "bgm": "normal",
+   "t": "……死んでも、まだ、貼られる……",
+   "fx": "flicker,red"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "第三面。古い部品です。文面に出てくる言葉は、どれも実在するものです。まずトインビー。多くの人は、イギリスの歴史家、アーノルド・トインビーのことだと考えています。",
+   "chapter": "古い部品：歴史家と映画",
+   "scene": "ch3",
+   "telop": "歴史家トインビー",
+   "fx": "flicker"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "トインビーは、文明の盛衰を描いた大著で知られ、死や宗教についても多く書いた人物です。ただし、死者を木星でよみがえらせるとは、書いていません。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "次に、キューブリックの2001年。1968年の映画『2001年宇宙の旅』は、木星へ向かう宇宙船の物語です。けれど映画の中にも、トインビーの名前は出てこない、と指摘されています。",
+   "scene": "ch3b",
+   "telop": "1968年"
+  },
+  {
+   "c": "yomi",
+   "bgm": "normal",
+   "t": "書いてないことを、組み合わせちゃったんですね。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "そうです。さらに、作家レイ・ブラッドベリの短編に、「トインビー・コンベクター」という題の物語があります。これが元だという説もありますが、話の中身は木星とは関係がない、ともいわれます。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "劇作家デヴィッド・マメットの短い劇には、ラジオ番組に電話をかけて、2001年と木星の話をする男が出てくる、とされます。本人も、タイルとのつながりを感じていたそうです。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "実在の歴史家、有名な映画、ラジオへの電話。どれもよく知られた部品なのに、組み合わせた考えだけが、誰にも理解されないまま残りました。"
+  },
+  {
+   "c": "hasu",
+   "bgm": "normal",
+   "t": "……ちぎれた言葉を、つなぎあわせた……",
+   "fx": "red"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "第四面。決め手となる謎です。いちばん不思議なのは、どうやって車道に貼ったのか、という点でした。昼間に道路の真ん中で作業すれば、必ず目立ちます。",
+   "chapter": "決め手：どうやって貼ったのか",
+   "scene": "ch4",
+   "telop": "貼り方の謎",
+   "fx": "scan"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "ファンの一人が、ある朝早く、まだ新しい板を見つけたと語っています。板は、屋根に使う黒いタール紙に、何重にも包まれていたそうです。",
+   "short": true
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "車道に置いておくと、走る車のタイヤが、何週間もかけて板をアスファルトに押し込む。夏の熱で道路がやわらかくなり、上のタール紙はすり減って、文字だけが出てくる、という仕組みです。",
+   "short": true,
+   "telop": "タール紙"
+  },
+  {
+   "c": "yomi",
+   "bgm": "normal",
+   "t": "車が、勝手に貼ってくれるってことですか？"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "そう考えられています。そして2011年のドキュメンタリー映画が、さらに一歩、踏み込みました。作り手は、車の床に穴を開け、そこから走りながら板を落としていたのではないか、という説です。",
+   "scene": "ch4b",
+   "fx": ""
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "映画は、フィラデルフィアに住む一人の男性を、有力な候補として描きました。助手席のない車を見たという近所の話も紹介されます。ただし、本人が認めたわけではありません。",
+   "short": true
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "名前も顔も出さず、仕組みだけを残す。作り手が分からないまま、方法だけが説明されている。そこが、この謎のいちばん奇妙なところです。"
+  },
+  {
+   "c": "hasu",
+   "bgm": "normal",
+   "t": "……車の、床の、下から……",
+   "fx": "scan,red"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "第五面。その後の展開です。タイルは、静かに消えつつあります。理由は、道路の舗装の張り替えです。削って新しくするたびに、板は一緒に削り取られてしまいます。",
+   "chapter": "その後：消えていく文章",
+   "scene": "ch5",
+   "telop": "舗装の張り替え",
+   "fx": "fog"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "シカゴの市は、タイルを落書きと同じ扱いにして、見つけしだい取り除いてきたとされます。一方、2015年のフィラデルフィアの記事では、市の道路局が、一枚か二枚なら保存を考えると話していました。"
+  },
+  {
+   "c": "yomi",
+   "bgm": "normal",
+   "t": "消えちゃう前に、残せないんですか？"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "削らずに切り出すのは難しく、お金もかかります。いま多くのタイルは、ファンが撮った写真の中にだけ、残っています。撮った場所と日付を記録した地図には、六百を超える地点が、いまもある、またはかつてあった場所として並びます。",
+   "scene": "ch5b",
+   "fx": ""
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "その一方で、真似をする人たちも現れました。別の文面の板を作り、各地に置いていく、模倣のグループです。新しい板が本物かどうか、見分けるのはますます難しくなりました。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "2010年代にも、ニューヨークやフィラデルフィアで、新しいタイルが見つかったと報じられています。元の作り手か、受け継いだ誰かか。答えは、まだありません。",
+   "telop": "2010年代"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "車の下で踏まれ続け、削られ、また現れる。木星への願いは、道路の上で、いまも形を変えて生きています。"
+  },
+  {
+   "c": "hasu",
+   "bgm": "normal",
+   "t": "……あなたの、足もとにも……",
+   "fx": "red"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "第六面。まとめです。トインビー・タイルから取り出せる、街の謎が長生きする条件は、三つあります。",
+   "chapter": "まとめ：謎が長生きする条件",
+   "scene": "",
+   "fx": ""
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "一つ目。毎日、目に入る場所にあること。車道や横断歩道は、誰もが通ります。気づいた人だけが、ふと足を止める。その発見の体験が、人を引き込みます。",
+   "telop": "条件1 日常の場所"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "二つ目。意味が分かりそうで、分からないこと。歴史家、映画、木星。知っている言葉の組み合わせなのに、結論だけが、どうしても理解できません。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "三つ目。作り方だけが見えて、作り手が見えないこと。板とタール紙と車の重み。仕組みが分かるほど、それを何十年も続けた人の姿が、かえって気になります。",
+   "telop": "条件3 見えない作り手"
+  },
+  {
+   "c": "yomi",
+   "bgm": "normal",
+   "t": "作った人が見つかっても、謎は残りそうですね。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "そうかもしれません。なぜ木星なのか。その答えは、たぶん本人の頭の中にしかないからです。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "ending",
+   "t": "今日の結論。作り手は確定していません。分かっているのは、一人の男の「死者は木星でよみがえる」という信念から始まり、真似する人々に受け継がれて広がったらしいことです。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "ending",
+   "t": "誰にも聞いてもらえなかった考えを、彼は、誰もが通る道に書きました。踏まれ続けることが、彼にとっての、伝え方だったのかもしれません。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "ending",
+   "t": "次回は「マックス・ヘッドルーム電波ジャック事件」。乗っ取られた90秒の放送を、部品ごとに分解します。"
+  },
+  {
+   "c": "yomi",
+   "bgm": "ending",
+   "t": "……選ばれたのは、あなたです。チャンネル登録、お願いします。"
+  },
+  {
+   "c": "hasu",
+   "bgm": "ending",
+   "t": "……今夜も、どこかの道で、一枚……"
+  }
+ ]
+}
