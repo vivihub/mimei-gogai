@@ -1,0 +1,407 @@
+{
+ "id": "maxheadroom",
+ "title": "マックス・ヘッドルーム電波ジャック事件",
+ "subtitle": "乗っ取られた放送と、仮面の沈黙",
+ "thumb_text": "なぜ捕まら／なかった？",
+ "category": "怪異新聞",
+ "summary": "1987年11月22日の夜、シカゴのテレビ局WGNとWTTWの放送が、仮面の人物の映像に二度乗っ取られました。人工の司会者マックス・ヘッドルームという仮面のモデル、前年のHBO電波ジャック、局の電波をより強い電波で上書きしたとされる手口、そして時効と三十年の沈黙までをたどります。日常の画面・分からない目的・隠れた顔――謎が長生きする三つの条件を、部品ごとに分解します。本編の映像は使用せず、場面は当チャンネルのイメージアニメーションです。",
+ "sources": [
+  "Wikipedia「Max Headroom signal hijackings」 https://en.wikipedia.org/wiki/Max_Headroom_signal_hijackings",
+  "Wikipedia「Max Headroom」 https://en.wikipedia.org/wiki/Max_Headroom",
+  "Jay Shefsky「30 Years Later, Notorious 'Max Headroom Incident' Remains a Mystery」WTTW News 2017-11-21 https://news.wttw.com/2017/11/21/30-years-later-notorious-max-headroom-incident-remains-mystery",
+  "Brandon Wall「27 years ago Saturday: Chicago TV got hacked in the 'Max Headroom Incident'」Chicago Sun-Times 2014-11-22 https://chicago.suntimes.com/2014/11/22/18445550/27-years-ago-saturday-chicago-tv-got-hacked-in-the-max-headroom-incident",
+  "Avery Ellis「30 Years Later, the Max Headroom TV Hackers Remain at Large」Gizmodo 2017-11-22 https://gizmodo.com/30-years-later-the-max-headroom-tv-hackers-remain-at-l-1820677794",
+  "Chris Knittel「The Mystery of the Creepiest Television Hack」Vice (Motherboard) 2013-11-25 https://www.vice.com/en/article/pgay3n/headroom-hacker"
+ ],
+ "scenes": {
+  "hook": "A 1980s living room at night: a CRT TV shows a newscast that suddenly breaks into black and static, then a blank faceless mask silhouette (no features) against a rotating striped metal panel. Lamp light flickers.",
+  "ch1": "Chicago night skyline (generic towers) with a TV studio window; a clock reads 9:14; a news desk graphic glitches.",
+  "ch1b": "CRT TV showing a generic sci-fi program title card that tears into static; a clock reads 11:15; a timer counts 90 seconds.",
+  "ch2": "A generic 1980s TV set displaying a blocky wireframe 'computer host' head made of lines (original, not the real character); scanlines; neon grid.",
+  "ch2b": "Newspaper front page 'TV SIGNAL HIJACKED' on a desk; a VHS tape and recorder with a red REC light.",
+  "ch3": "A satellite dish under a night sky; a TV shows a text-only protest message on a color-bar background (generic).",
+  "ch3b": "A pirate radio rig on a table: knobs, VU meter needles dancing, an antenna on a rooftop with radio waves.",
+  "ch4": "Diagram-style animation: studio building sends a microwave beam to a tall tower; a second stronger beam from a rooftop overrides it.",
+  "ch4b": "Two tall towers in the skyline with blinking aviation lights; a dish on a rooftop aims between them; beams pulse.",
+  "ch5": "Investigation board: case file folder stamped UNSOLVED, a calendar flipping 1987 to 1992, a $100,000 note.",
+  "ch5b": "An old analog TV powering down to a dot; beside it a modern flat digital screen with a lock icon."
+ },
+ "motion": {
+  "hook": "Integer-cycle loop: camera drift, two moving elements, light flicker.",
+  "ch1": "Integer-cycle loop: camera drift, two moving elements, light flicker.",
+  "ch1b": "Integer-cycle loop: camera drift, two moving elements, light flicker.",
+  "ch2": "Integer-cycle loop: camera drift, two moving elements, light flicker.",
+  "ch2b": "Integer-cycle loop: camera drift, two moving elements, light flicker.",
+  "ch3": "Integer-cycle loop: camera drift, two moving elements, light flicker.",
+  "ch3b": "Integer-cycle loop: camera drift, two moving elements, light flicker.",
+  "ch4": "Integer-cycle loop: camera drift, two moving elements, light flicker.",
+  "ch4b": "Integer-cycle loop: camera drift, two moving elements, light flicker.",
+  "ch5": "Integer-cycle loop: camera drift, two moving elements, light flicker.",
+  "ch5b": "Integer-cycle loop: camera drift, two moving elements, light flicker."
+ },
+ "lines": [
+  {
+   "c": "mimei",
+   "bgm": "ominous",
+   "t": "ニュースの画面が、突然、消えた。",
+   "scene": "hook",
+   "telop": "1987年11月",
+   "fx": "pulse,flicker"
+  },
+  {
+   "c": "mimei",
+   "bgm": "ominous",
+   "t": "映ったのは、仮面の男。1987年、シカゴの放送が二度乗っ取られ、犯人はいまも不明です。"
+  },
+  {
+   "c": "hasu",
+   "bgm": "ominous",
+   "t": "……チャンネルを、変えても……",
+   "fx": "pulse,red"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "先に結論。犯人は特定されていません。分かっているのは、局の電波をもっと強い電波で上書きした、技術を持つ誰かだったらしいこと。仮面と沈黙が、謎を育てました。",
+   "telop": "犯人は不明",
+   "fx": "zoom"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "未明新聞のミメイです。今日は、マックス・ヘッドルーム事件を部品ごとに分解します。",
+   "scene": ""
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "第一面。出来事の詳細です。1987年11月22日、日曜日の夜。シカゴの地元局WGNで、夜9時のニュースが流れていました。スポーツコーナーの途中、夜9時14分ごろのことです。",
+   "chapter": "出来事：二度消えた夜の放送",
+   "scene": "ch1",
+   "telop": "WGN",
+   "fx": "scan"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "画面が真っ暗になり、次の瞬間、ゴムの仮面とサングラスの人物が映りました。後ろでは波打つ金属の板が回り、音声はブーンという雑音だけです。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "時間にして、二十数秒から30秒ほど。局の技術者が送信の周波数を切り替えて、ようやく画面はニュースに戻りました。",
+   "fx": "shake"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "戻ってきたキャスターは、何が起きたのか、私にも分かりません、と苦笑いしたと伝えられています。",
+   "fx": ""
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "見ていた人の多くは、局の機械の故障だと思いました。けれど映っていたのは、わざわざ作り込まれた、誰かの意図を感じる映像だったのです。"
+  },
+  {
+   "c": "yomi",
+   "bgm": "normal",
+   "t": "それで、終わりじゃなかったんですか？"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "終わりませんでした。およそ2時間後、夜11時過ぎ。今度は公共放送のWTTWで、イギリスのSFドラマの放送中に、同じ仮面の人物がもう一度現れたのです。",
+   "scene": "ch1b",
+   "telop": "約2時間後"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "二度目には、音声がありました。ゆがんだ声で、局をからかう言葉や、当時のコマーシャルの決まり文句、意味の分からない歌を、ばらばらに口にします。",
+   "fx": ""
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "最後は、品のない悪ふざけで終わりました。時間は、およそ1分半。夜遅くで、送信所に技術者がいなかったため、局は止めることができなかったとされます。",
+   "telop": "約1分半"
+  },
+  {
+   "c": "hasu",
+   "bgm": "normal",
+   "t": "……止められない、夜があった……",
+   "fx": "red"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "第二面。初出と広まり方です。仮面の顔には、モデルがありました。マックス・ヘッドルーム。1985年にイギリスのテレビで生まれた、架空の司会者です。",
+   "chapter": "初出：仮面のモデル",
+   "scene": "ch2",
+   "telop": "1985年",
+   "fx": "scan"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "このキャラクターは、世界初のコンピューターで作った司会者、という触れ込みで売り出されました。ただ実際は、俳優が特殊メイクを付けて演じ、背景だけをコンピューターで描いていたのです。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "当時のアメリカでは、炭酸飲料のコマーシャルにも出ていた人気者でした。カクカクと言葉を繰り返す、少し不気味な人工の顔。それが、事件の仮面に選ばれました。"
+  },
+  {
+   "c": "yomi",
+   "bgm": "normal",
+   "t": "有名なキャラのお面だったんですね。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "そうです。だから翌日の新聞は、この夜の出来事を、マックス・ヘッドルーム事件と呼びました。地元では大きな話題になり、局やFCCと呼ばれる国の電波の役所が、調査に乗り出します。",
+   "scene": "ch2b",
+   "telop": "FCC",
+   "fx": ""
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "その後、事件は長いあいだ、地元の記憶の中に埋もれていました。広く知られるようになったのは、録画された映像が、ネットの動画サイトに上がってからです。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "画質の悪い録画、意味の通らない言葉、揺れる仮面。説明のない90秒は、見た人の想像をかき立て、ネットの怪奇映像の定番になっていきました。"
+  },
+  {
+   "c": "hasu",
+   "bgm": "normal",
+   "t": "……録画だけが、残っている……",
+   "fx": "flicker,red"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "第三面。古い部品です。放送の乗っ取りは、この事件が最初ではありません。前の年、1986年の4月にも、アメリカで有名な事件が起きていました。",
+   "chapter": "古い部品：前年の電波ジャック",
+   "scene": "ch3",
+   "telop": "1986年",
+   "fx": "scan"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "有料の映画チャンネルHBOの画面に、深夜、料金の値上げに抗議する文字が数分間映ったのです。名乗った名前は、キャプテン・ミッドナイト。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "この人物は、衛星放送の仕事をしていた技術者で、数日のうちに特定されました。罰金と保護観察の処分を受けた、と報じられています。",
+   "telop": "数日で特定"
+  },
+  {
+   "c": "yomi",
+   "bgm": "normal",
+   "t": "前の年の犯人は、すぐ捕まったんですね。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "そうです。そしてもう一つの部品が、海賊放送の伝統です。免許を持たずに電波を出し、ふだん聞けない声を届ける。ラジオの時代から、そういう人たちは各地にいました。",
+   "scene": "ch3b",
+   "fx": ""
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "アナログ放送の時代は、強い電波さえ出せれば、誰かの画面や受信機に割り込むことができたのです。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "ただし、キャプテン・ミッドナイトには、はっきりした抗議の目的がありました。マックス・ヘッドルーム事件には、それが見当たりません。要求もなく、名乗りもない。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "目的が分からないことが、この事件を、ただのいたずらから、怪異の話へと変えたのかもしれません。"
+  },
+  {
+   "c": "hasu",
+   "bgm": "normal",
+   "t": "……理由のない声ほど、残る……",
+   "fx": "red"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "第四面。決め手となる謎です。どうやって、放送を乗っ取ったのか。テレビ局は、スタジオで作った映像を、マイクロ波という電波で、高いビルの上の送信所へ送っています。",
+   "chapter": "決め手：電波の上書き",
+   "scene": "ch4",
+   "telop": "マイクロ波",
+   "fx": "scan"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "犯人は、この通り道に向けて、局よりも強い電波を当てたと考えられています。強い方の電波が勝ち、送信所は偽の映像を本物だと思って、そのまま街中に流してしまったのです。",
+   "short": true
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "そのためには、送信所が見通せる高い場所と、大きな出力の機械、そして放送の仕組みをよく知る腕が必要です。専門家は、放送技術者かアマチュア無線家の仕業ではないか、と話しています。",
+   "short": true,
+   "telop": "高い場所"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "WGNの技術の責任者も、とても高度な機械と、かなりの出力が必要だと語りました。思いつきのいたずらで、たまたまできることではなかったのです。"
+  },
+  {
+   "c": "yomi",
+   "bgm": "normal",
+   "t": "じゃあ、技術のある人なら、誰でもできたんですか？"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "誰でも、ではありません。WGNの送信所はジョン・ハンコック・センター、WTTWはシアーズ・タワー。シカゴでいちばん高いビルの上に向けて、正確に狙う必要がありました。",
+   "scene": "ch4b",
+   "fx": ""
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "さらに不思議なのは、二つの局を、同じ夜に、続けて狙ったことです。準備と下調べを重ねた、計画的な犯行だったと見られています。",
+   "short": true
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "機械を持ち、場所を選び、仮面を作って、撮影まで済ませていた。それだけの手間をかけて、名前も要求も残さなかったのです。"
+  },
+  {
+   "c": "hasu",
+   "bgm": "normal",
+   "t": "……ビルの上を、見ていた……",
+   "fx": "scan,red"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "第五面。その後の展開です。FCCは捜査を進め、連邦捜査局も加わったと伝えられています。けれど、犯人にたどり着くことはできませんでした。",
+   "chapter": "その後：時効と三十年",
+   "scene": "ch5",
+   "telop": "連邦捜査局",
+   "fx": "flicker"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "当時の担当者は、情報提供をもとに、ある人物と倉庫のような場所を調べたものの、証拠が足りず、それ以上は進めなかったと振り返っています。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "当局は、最大で10万ドルの罰金か1年の禁錮になる、と説明していました。しかし数年後には時効を迎えたとされ、いま名乗り出ても、罪に問われることはないといわれます。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "犯人については、いくつもの説があります。局の内部に詳しい人ではないか。当時のシカゴにいたハッカー仲間ではないか。ネットに、犯人を知っているという書き込みが出たこともありました。"
+  },
+  {
+   "c": "yomi",
+   "bgm": "normal",
+   "t": "それで、本当の犯人は分かったんですか？"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "分かっていません。名前を挙げられた人が否定したこともあり、どの説も確かめられないままです。事件から30年の節目にも、地元局は、謎は解けていないと伝えました。",
+   "scene": "ch5b",
+   "telop": "30年",
+   "fx": ""
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "いまのテレビ放送はデジタルになり、暗号化も進みました。同じ方法での乗っ取りは、ずっと難しくなったといわれます。あの夜の90秒は、アナログ時代の最後の怪異なのかもしれません。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "仮面の下の顔は、いまもどこかで、普通に暮らしているのでしょうか。それとも、もう誰にも分からない場所にいるのでしょうか。"
+  },
+  {
+   "c": "hasu",
+   "bgm": "normal",
+   "t": "……あの仮面、まだ、持っている……",
+   "fx": "red"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "第六面。まとめです。マックス・ヘッドルーム事件から取り出せる、謎が長生きする条件は、三つあります。",
+   "chapter": "まとめ：謎が長生きする条件",
+   "scene": "",
+   "fx": ""
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "一つ目。日常の画面が、乗っ取られたこと。毎晩見ているニュースが、突然、知らない顔に変わる。安全だと思っていた場所が崩れる体験は、強く記憶に残ります。",
+   "telop": "条件1 日常の画面"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "二つ目。目的が分からないこと。要求も主張もない。だから見た人は、自分で意味を探し始めます。意味を探すほど、映像は不気味に見えてきます。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "三つ目。顔と名前が、最後まで隠れていること。仮面は、誰でもあり得るという不安を生みます。捕まらないかぎり、物語は終わりません。",
+   "telop": "条件3 隠れた顔"
+  },
+  {
+   "c": "yomi",
+   "bgm": "normal",
+   "t": "仮面って、それだけで怖いですもんね。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "ええ。しかもその仮面が、人工の司会者の顔だったことで、人間なのか機械なのか分からない、という怖さまで重なりました。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "ending",
+   "t": "今日の結論。犯人は特定されていません。分かっているのは、局の電波をもっと強い電波で上書きした、技術を持つ誰かだったらしいこと。仮面と沈黙が、謎を育てました。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "ending",
+   "t": "画面の向こうにいるのは、本当に、いつもの人でしょうか。あの夜から、テレビを見る私たちは、ほんの少しだけ疑うようになったのかもしれません。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "ending",
+   "t": "次回は「ゾッダー家の子どもたち」。火事の夜に消えた五人のきょうだいを、部品ごとに分解します。"
+  },
+  {
+   "c": "yomi",
+   "bgm": "ending",
+   "t": "……選ばれたのは、あなたです。チャンネル登録、お願いします。"
+  },
+  {
+   "c": "hasu",
+   "bgm": "ending",
+   "t": "……次の放送、もう、始まってる……"
+  }
+ ]
+}
