@@ -420,7 +420,7 @@
    "genre": "未解決事件",
    "angle": "1987年、シカゴのテレビ放送が90秒間乗っ取られた。犯人が捕まらないまま、映像だけが残った理由",
    "date": "2026-12-13",
-   "note": "全自動（本編9分13秒・120MB・ショート55.0秒・6章・61行・3,414字・出典6件・コード描画アニメーション 11/11場面（質感「紫がかったブラウン管の走査線」。人物の顔は描かず、顔のない楕円の仮面と横一本のバイザー、テレビの中のテレビ、砂嵐、送信塔と電波、夜のシカゴのスカイライン、時計で表した。実際の放送映像や番組キャラクターは再現していない）・Runway 0/1・サムネ auto（長いタイトルが切れたため pipeline.py の文字縮小の下限を60→48に変更）・テロップ15・fx 14）本編 https://youtu.be/ro0xRl6qo1U ／ ショート https://youtu.be/E8rxk7yRPPA、2026-12-13 20:00 JST 予約公開（サムネ設定済み）。Mac の published_episodes.json に登録済み。IG 予約 12/13 20:00（Metricool 465748658、方法B＝Claude in Chrome の Browser 1、リール・AI生成 ON。素材 Drive instagram_media/20261213_maxheadroom_short.mp4 = 19N7bXqQOuGqdf_Gre0pQZdvwBsHuIJda、2.7MB）。タイ語版: edge-tts ホストがクラウドのネットワーク設定で 403 のため未制作。容疑者とされた人物の名前は台本に出していない（未確認のため）。"
+   "note": "全自動（本編9分13秒・120MB・ショート55.0秒・6章・61行・3,414字・出典6件・コード描画アニメーション 11/11場面（質感「紫がかったブラウン管の走査線」。人物の顔は描かず、顔のない楕円の仮面と横一本のバイザー、テレビの中のテレビ、砂嵐、送信塔と電波、夜のシカゴのスカイライン、時計で表した。実際の放送映像や番組キャラクターは再現していない）・Runway 0/1・サムネ auto（長いタイトルが切れたため pipeline.py の文字縮小の下限を60→48に変更）・テロップ15・fx 14）本編 https://youtu.be/ro0xRl6qo1U ／ ショート https://youtu.be/E8rxk7yRPPA、2026-12-13 20:00 JST 予約公開（サムネ設定済み）。Mac の published_episodes.json に登録済み。IG 予約 12/13 20:00（Metricool 465748658、方法B＝Claude in Chrome の Browser 1、リール・AI生成 ON。素材 Drive instagram_media/20261213_maxheadroom_short.mp4 = 19N7bXqQOuGqdf_Gre0pQZdvwBsHuIJda、2.7MB）。TH 予約 12/14 14:00（Metricool 466876798、Mac mini の build_thai.py で制作・56.2秒、Drive 20261213_maxheadroom_short_th_dub.mp4 = 1pBylBUCK-23ZmngKPlb3FdARgGWddqsd）。容疑者とされた人物の名前は台本に出していない（未確認のため）。"
   },
   {
    "id": "sodder",
@@ -428,7 +428,7 @@
    "genre": "未解決事件",
    "angle": "1945年のクリスマスイブの火事で消えた5人。遺骨が見つからず、両親が40年立て続けた看板",
    "date": "2026-12-14",
-   "note": "全自動（本編9分22秒・79MB・ショート55.4秒・6章・63行・3,464字・出典5件・コード描画アニメーション 11/11場面（質感「色あせた1940年代の写真」＋降る雪。人物は描かず、燃える家・鳴る黒電話と1945年の暦・はしごの無い壁・動かないトラックと凍った樽・交換台と時計・灰と煙突・温度計と砂時計・発掘の地層・顔の無い写真枠の看板・地図で表した）・Runway 0/1・サムネ auto・テロップ13・fx 11）本編 https://youtu.be/wCMc0PgtAtI ／ ショート https://youtu.be/YYoN50YUwUY、2026-12-14 20:00 JST 予約公開（サムネ設定済み）。Mac の published_episodes.json に登録済み。IG 予約 12/14 20:00（Metricool 466899739、方法B＝Claude in Chrome、リール・AI生成 ON。素材 Drive instagram_media/20261214_sodder_short.mp4 = 1YEHbKg4IzmISVvfPrIzXfrydp2xD3vz_）。タイ語版: クラウドの TTS は 403 のまま。Mac mini の build_thai.py で制作する（台本 out/mimei_sodder_20261214/script_th.json を Mac に用意、Remote Control の許可待ち）。実在の家族への配慮から、容疑や個人名には触れていない。"
+   "note": "全自動（本編9分22秒・79MB・ショート55.4秒・6章・63行・3,464字・出典5件・コード描画アニメーション 11/11場面（質感「色あせた1940年代の写真」＋降る雪。人物は描かず、燃える家・鳴る黒電話と1945年の暦・はしごの無い壁・動かないトラックと凍った樽・交換台と時計・灰と煙突・温度計と砂時計・発掘の地層・顔の無い写真枠の看板・地図で表した）・Runway 0/1・サムネ auto・テロップ13・fx 11）本編 https://youtu.be/wCMc0PgtAtI ／ ショート https://youtu.be/YYoN50YUwUY、2026-12-14 20:00 JST 予約公開（サムネ設定済み）。Mac の published_episodes.json に登録済み。IG 予約 12/14 20:00（Metricool 466899739、方法B＝Claude in Chrome、リール・AI生成 ON。素材 Drive instagram_media/20261214_sodder_short.mp4 = 1YEHbKg4IzmISVvfPrIzXfrydp2xD3vz_）。TH 予約 12/14 22:00（Metricool 467062165、Mac mini の build_thai.py で制作・54.8秒、Drive instagram_media/20261214_sodder_short_th_dub.mp4 = 1oEMkr-SJ8NOjiAm39HJSFzbh0g6A-mQl。クラウドの TTS は 403 のまま。字幕の改行が2か所不自然、タイ語ネイティブ未確認）。実在の家族への配慮から、容疑や個人名には触れていない。"
   }
  ]
 }
