@@ -1,0 +1,408 @@
+{
+ "id": "sodder",
+ "title": "ゾッダー家の子どもたち",
+ "subtitle": "クリスマスの火事で消えた5人と、40年の看板",
+ "thumb_text": "5人はどこへ／消えたのか？",
+ "category": "怪異新聞",
+ "summary": "1945年のクリスマスの朝、ウェストバージニア州の家が焼け、2階で眠っていた5人の子どもの遺骨は見つかりませんでした。消えたはしご、動かないトラック、7時間後の消防、火の跡のない骨、そして両親が40年近く立て続けた看板と一枚の写真までをたどります。足りない物・重なった偶然・待ち続ける家族――謎が長生きする三つの条件を、部品ごとに分解します。場面は当チャンネルのイメージアニメーションで、実在の人物は描いていません。",
+ "sources": [
+  "Wikipedia「Sodder children disappearance」 https://en.wikipedia.org/wiki/Sodder_children_disappearance",
+  "Abbott Kahler（Meilan Solly 更新）「What Happened to the Sodder Children?」Smithsonian Magazine 2012-12-25（2024-08-21 更新） https://www.smithsonianmag.com/history/what-happened-sodder-children-siblings-who-went-up-in-smoke-west-virginia-house-fire-172429802/",
+  "NPR「Mystery of Missing Children Haunts W. Va. Town」2005-12-23 https://www.npr.org/2005/12/23/5067563/mystery-of-missing-children-haunts-w-va-town",
+  "Jay Serafino「The Enduring Mystery of the Sodder Children's Christmas Disappearance」Mental Floss 2017-12-22 https://www.mentalfloss.com/holidays/christmas/enduring-mystery-sodder-childrens-christmas-disappearance",
+  "Stephanie Abbess「The Sodder Children」Clio 2017 https://www.theclio.com/entry/45724"
+ ],
+ "scenes": {
+  "hook": "A snowy rural two-story wooden house at night, its windows glowing orange with fire; smoke rises; a dark winter sky; a wreath silhouette on the door. No people.",
+  "ch1": "A small Appalachian town at night in snow: hills, a few houses with warm windows, a 1945 calendar page; a rotary telephone on a table rings (vibrating).",
+  "ch1b": "Night exterior of the house side: an empty spot on the wall where a ladder should be (outline), embers drifting, upstairs windows glowing.",
+  "ch2": "Two 1940s coal trucks (silhouettes) in the snow, headlights flicker and die; a frozen rain barrel with ice.",
+  "ch2b": "A dark 1940s fire station: a phone switchboard with blinking jacks, a clock moving from 1:00 toward 8:00, a fire truck silhouette waiting.",
+  "ch3": "A grey morning: ash heap and a chimney standing in snow; a document stamped 'FAULTY WIRING'.",
+  "ch3b": "Scientific scene: a thermometer rising to 2000F, an hourglass running, a furnace glow (no bodies).",
+  "ch4": "An excavation at the site: soil layers, a trowel, coins and a burnt book page appearing; a lab tag 'SMITHSONIAN 1949'.",
+  "ch4b": "A large roadside billboard at dusk with five blank photo frames (no faces) and '$5,000 → $10,000 REWARD', car headlights pass.",
+  "ch5": "A world map from Italy to West Virginia with a dotted line; a newspaper column; question marks drifting.",
+  "ch5b": "The billboard fading over decades: a calendar 1952→1989, grass growing, finally an empty frame under stars."
+ },
+ "motion": {
+  "hook": "Integer-cycle loop: camera drift, two moving elements, light flicker.",
+  "ch1": "Integer-cycle loop: camera drift, two moving elements, light flicker.",
+  "ch1b": "Integer-cycle loop: camera drift, two moving elements, light flicker.",
+  "ch2": "Integer-cycle loop: camera drift, two moving elements, light flicker.",
+  "ch2b": "Integer-cycle loop: camera drift, two moving elements, light flicker.",
+  "ch3": "Integer-cycle loop: camera drift, two moving elements, light flicker.",
+  "ch3b": "Integer-cycle loop: camera drift, two moving elements, light flicker.",
+  "ch4": "Integer-cycle loop: camera drift, two moving elements, light flicker.",
+  "ch4b": "Integer-cycle loop: camera drift, two moving elements, light flicker.",
+  "ch5": "Integer-cycle loop: camera drift, two moving elements, light flicker.",
+  "ch5b": "Integer-cycle loop: camera drift, two moving elements, light flicker."
+ },
+ "lines": [
+  {
+   "c": "mimei",
+   "bgm": "ominous",
+   "t": "クリスマスの朝、家が燃え落ちた。",
+   "scene": "hook",
+   "telop": "1945年12月25日",
+   "fx": "pulse"
+  },
+  {
+   "c": "mimei",
+   "bgm": "ominous",
+   "t": "2階で眠っていた5人の子どもは、見つからなかった。遺骨も、出てこなかったのです。"
+  },
+  {
+   "c": "hasu",
+   "bgm": "ominous",
+   "t": "……どこへ、行ったの……",
+   "fx": "pulse,red"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "先に結論。5人に何が起きたのかは、いまも分かっていません。公式には火事で亡くなったとされ、家族は最後まで、生きていると信じました。二つの見方が、謎を育てています。",
+   "telop": "真相は不明",
+   "fx": "zoom"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "未明新聞のミメイです。今日は、ゾッダー家の子どもたちを、部品ごとに分解します。",
+   "scene": ""
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "第一面。出来事の詳細です。舞台はアメリカ東部、ウェストバージニア州の小さな町、ファイエットビル。1945年、戦争が終わった年のクリスマスです。",
+   "chapter": "出来事：クリスマスの夜の火事",
+   "scene": "ch1",
+   "telop": "ファイエットビル",
+   "fx": "fog"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "父のジョージは、イタリアのサルデーニャ島から渡ってきた移民で、運送の仕事で成功していました。母のジェニーとのあいだに、子どもが10人います。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "その夜、家にいたのは9人の子ども。一人は軍に入っていて留守でした。年下の子どもたちは、もらったばかりのおもちゃで遊び、遅くまで起きていたと伝えられます。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "真夜中を過ぎたころ、電話が鳴りました。知らない女性の声が、聞いたことのない名前を呼び、後ろでは笑い声とグラスの音。母は、間違い電話だと答えて切りました。",
+   "telop": "真夜中の電話"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "母は少し気味が悪くなり、家の中を見て回りました。明かりはついたまま、カーテンも開いたまま。子どもたちは、もう眠っていると思って、もう一度横になります。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "そのあと、屋根の上で、何かがぶつかって転がるような音がした、と母は話しています。そして午前1時ごろ。部屋に煙が流れ込んできました。",
+   "fx": ""
+  },
+  {
+   "c": "yomi",
+   "bgm": "normal",
+   "t": "火は、どこから出たんですか？"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "1階の、父の仕事部屋のあたりからです。火はすぐ階段をふさぎ、2階で寝ていた5人のところへ、行けなくなりました。",
+   "scene": "ch1b",
+   "fx": "shake"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "逃げ出せたのは両親と、19歳の娘、22歳と16歳の息子、そして3歳の末娘。消えたのは、14歳、12歳、9歳、8歳、5歳の5人でした。",
+   "fx": ""
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "父は窓から中へ入ろうと、いつも家の横に立てかけていたはしごを探しました。ところが、はしごが、そこに無かったのです。",
+   "telop": "消えたはしご"
+  },
+  {
+   "c": "hasu",
+   "bgm": "normal",
+   "t": "……いつもの場所に、無かった……",
+   "fx": "red"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "第二面。救えなかった理由です。父は、石炭を運ぶトラックを窓の下へ動かし、荷台に乗って2階へ届こうとしました。けれど、2台とも、エンジンがかかりません。",
+   "chapter": "なぜ救えなかったのか",
+   "scene": "ch2",
+   "fx": "fog"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "前の日までは、普通に動いていたトラックでした。水をかけようにも、雨水をためた樽は凍りついていた、とされます。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "電話も、なかなか通じませんでした。娘が近所の家から交換手を呼ぼうとしても、つながらない。ようやく町から消防に連絡が届きます。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "けれど当時の町の消防は、戦争で人手が足りず、ボランティアの隊員を電話で順番に呼び集める仕組みでした。サイレンもなかったと伝えられます。",
+   "scene": "ch2b",
+   "telop": "朝8時"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "消防が着いたのは、朝の8時ごろ。火が出てから、およそ7時間後です。家はとっくに燃え落ち、灰の山になっていました。"
+  },
+  {
+   "c": "yomi",
+   "bgm": "normal",
+   "t": "7時間……ひどすぎますね。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "ただ、当時の田舎町では、設備も訓練も乏しかったのは確かです。誰かの悪意なのか、悪い偶然が重なっただけなのか。ここが、のちの議論の出発点になります。"
+  },
+  {
+   "c": "hasu",
+   "bgm": "normal",
+   "t": "……偶然は、いくつまで、重なるの……",
+   "fx": "red"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "第三面。公式の結論です。火事の翌日に開かれた調べで、原因は電気の配線の不具合、事故とされました。数日後には、5人の死亡証明書も出されます。",
+   "chapter": "公式の結論と、家族の疑問",
+   "scene": "ch3",
+   "telop": "配線の不具合",
+   "fx": ""
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "ところが、両親はこの説明に納得しませんでした。煙に気づく前の屋根の物音や、真夜中の電話。ただの事故にしては、気になることが多すぎたのです。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "そしてもう一つ。灰の中から、子どもたちの遺骨が見つかっていませんでした。消防の責任者は、火が強くて、すべて燃えてしまったのだろう、と説明しました。"
+  },
+  {
+   "c": "yomi",
+   "bgm": "normal",
+   "t": "家が燃えたら、骨も残らないんですか？"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "母はこれを確かめようと、火葬場の職員に話を聞いています。答えは、高い温度で2時間焼いても、人の骨は残る、というものでした。",
+   "scene": "ch3b",
+   "telop": "骨は残る"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "家が燃えていたのは、長くても数時間。それで5人の骨がすべて消えるのか。両親の疑いは、ここで確信に変わっていきました。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "火事から数日後、父は焼け跡に、1.5メートルほどの土を盛りました。この土が、のちの調査を難しくしたとも言われます。"
+  },
+  {
+   "c": "hasu",
+   "bgm": "normal",
+   "t": "……土の下には、何が、あるの……",
+   "fx": "red"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "第四面。決め手となる記号です。1949年、家族は専門家に頼み、焼け跡をもう一度掘り返してもらいました。出てきたのは、硬貨や燃えかけの辞書、そして小さな骨のかけらです。",
+   "chapter": "決め手：骨と看板と写真",
+   "scene": "ch4",
+   "fx": ""
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "骨は首都ワシントンのスミソニアン博物館で調べられました。結果は、腰の骨が4つ、一人分。年齢は16歳から17歳ほど。そして、火に焼かれた跡が無かったのです。",
+   "telop": "火の跡なし",
+   "short": true
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "報告書には、ほかの骨が一つも見つからないのはとても奇妙だ、という専門家の言葉も添えられていました。家が燃えたなら、骨はもっと残るはずだ、というのです。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "いちばん上の子でも14歳でした。骨は、父が盛った土に、よそから混ざったものだろう、と考えられています。5人の骨は、やはり見つかりませんでした。"
+  },
+  {
+   "c": "yomi",
+   "bgm": "normal",
+   "t": "じゃあ、子どもたちは、どこに？"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "両親の答えは、連れ去られた、でした。1952年、二人は道路沿いに大きな看板を立てます。5人の写真と、情報への謝礼。最初は5,000ドル、のちに1万ドルに上げられました。",
+   "scene": "ch4b",
+   "telop": "1952年 看板",
+   "short": true
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "看板には、各地から目撃の知らせが寄せられました。火事の最中に、車の窓から子どもがのぞいていた。遠くの町で見かけた。けれど、どれも確かめられてはいません。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "雇った探偵が調べに出かけ、町の人に話を聞いて回ったこともあります。けれど決め手になる話は出てこず、時間だけが過ぎていきました。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "いちばん有名なのは、1960年代の終わりに届いた一枚の写真です。20代くらいの男性が写っていて、裏には、ルイス・ゾッダーと名前が書かれていました。",
+   "telop": "謎の写真"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "消印はケンタッキー州。家族は探偵を送りましたが、その探偵からは二度と連絡がなかったといいます。写真は暖炉の上に飾られましたが、本人だと確かめられたことはありません。"
+  },
+  {
+   "c": "hasu",
+   "bgm": "normal",
+   "t": "……写真の人は、こちらを、見ていた……",
+   "fx": "red"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "第五面。その後の展開です。両親が信じたのは、誰かが火をつけ、子どもたちを連れ去った、という見方でした。理由として家族が挙げたのが、父の政治的な発言です。",
+   "chapter": "その後：二つの見方",
+   "scene": "ch5",
+   "fx": ""
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "父は、故郷イタリアの独裁者ムッソリーニを、はっきり批判していました。そのことで恨まれ、脅されていた、と家族は話しています。けれど、それを裏づける証拠は見つかっていません。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "火事の夜、通りかかったバスの運転手が、家に火の玉のような物が投げ込まれるのを見た、と話したという記録もあります。ただし、これも確かめられた話ではありません。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "もう一つの見方は、公式の結論どおり、子どもたちは火事で亡くなった、というものです。ガソリンの缶が置かれていたこと、火が長く燃えたことなどから、遺骨が残らなかった可能性もある、とする意見があります。"
+  },
+  {
+   "c": "yomi",
+   "bgm": "normal",
+   "t": "どっちが本当なんでしょう。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "それを決める証拠が、どちらにもありません。父は1969年に、母は1989年に亡くなりました。母が亡くなるまで、看板は道路沿いに立ち続けたのです。",
+   "scene": "ch5b",
+   "telop": "1989年"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "看板が立っていたのは、およそ40年近く。道路を通る人に、この子たちを見ませんでしたか、と問いかけ続けたのです。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "火事を生き延びた末娘のシルビアは、2021年に亡くなりました。最後のきょうだいでした。子どもや孫の世代が、いまも答えを探しています。",
+   "telop": "2021年"
+  },
+  {
+   "c": "hasu",
+   "bgm": "normal",
+   "t": "……まだ、待っている人が、いる……",
+   "fx": "red"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "最後に、まとめです。ゾッダー家の話が、なぜ80年近く語り継がれるのか。三つの条件に分けてみます。",
+   "chapter": "まとめ：謎が長生きする条件",
+   "scene": ""
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "一つ目は、足りない物です。遺骨という、あるはずの物がない。物がないと、人は物語でその穴を埋めようとします。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "二つ目は、重なった偶然です。間違い電話、屋根の音、消えたはしご、動かないトラック。一つなら事故でも、重なると、誰かの意図に見えてきます。"
+  },
+  {
+   "c": "yomi",
+   "bgm": "normal",
+   "t": "三つ目は？"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "三つ目は、待ち続ける家族の姿です。道路の看板は、何十年も、通る人に問いかけ続けました。問いが目に見える形で残ると、謎は人の記憶から消えません。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "ただ、忘れてはいけないのは、これが実際に起きた悲しい出来事だということです。私たちにできるのは、確かなことと、分からないことを、分けて語ることだけです。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "ending",
+   "t": "もう一度、結論です。5人に何が起きたのかは、分かっていません。公式には火事の犠牲とされ、家族は最後まで、どこかで生きていると信じました。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "ending",
+   "t": "その二つのあいだにある空白こそが、ゾッダー家の子どもたちの謎なのです。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "ending",
+   "t": "次回は、河童。皿と甲羅の姿は、いつ決まったのか。江戸の図鑑から、いまのキャラクターまで分解します。"
+  },
+  {
+   "c": "yomi",
+   "bgm": "ending",
+   "t": "……選ばれたのは、あなたです。チャンネル登録、お願いします。"
+  },
+  {
+   "c": "hasu",
+   "bgm": "ending",
+   "t": "……看板は、まだ、どこかに……"
+  }
+ ]
+}
