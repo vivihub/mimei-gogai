@@ -1,0 +1,425 @@
+{
+ "id": "kappa",
+ "title": "河童",
+ "subtitle": "皿と甲羅の姿は、いつ決まったのか",
+ "thumb_text": "皿はいつ／生えた？",
+ "category": "怪異新聞",
+ "summary": "頭の皿、背中の甲羅、くちばしと水かき。おなじみの河童の姿は、江戸時代の中ごろに本や図で広まったものでした。80以上ある地方の呼び名、猿に近い古い姿、水の神さま・大陸の信仰・人形という三つの起源説、1820年の資料集『水虎考略』、尻子玉や相撲、河童の妙薬、そして遠野のカッパ淵や芥川龍之介の『河童』までをたどります。場面は当チャンネル独自のイメージアニメーションです。",
+ "sources": [
+  "Wikipedia「河童」 https://ja.wikipedia.org/wiki/%E6%B2%B3%E7%AB%A5",
+  "Wikipedia「Kappa (folklore)」 https://en.wikipedia.org/wiki/Kappa_(folklore)",
+  "熊谷市「河童の妙薬」（『熊谷市史』ふるさとのはなし より）2023-06-07 更新 https://www.city.kumagaya.lg.jp/about/soshiki/kyoiku/tiikikouminkan/kappanomyouyaku.html",
+  "シュープレス「カッパや座敷わらしの伝説が息づく民話の里：岩手・遠野を旅する」nippon.com 2019-06-02 https://www.nippon.com/ja/articles/-/7600",
+  "東北観光推進機構「カッパ淵でカッパ釣り体験」旅東北 https://www.tohokukanko.jp/attractions/detail_1002848.html"
+ ],
+ "scenes": {
+  "hook": "A dark river at night under moonlight; ripples spread; a flat round dish shape floats and glints on the water surface; reeds sway. No creature face.",
+  "ch1": "A map of Japan with many small labels popping up (regional names) and dotted water lines; mist.",
+  "ch1b": "An old dictionary scroll opening, brush characters appearing; an otter silhouette by a river bank turns into a question mark.",
+  "ch2": "A riverside shrine at dawn with cucumbers offered on a stand; water flowing; lanterns flicker.",
+  "ch2b": "A craftsman's workshop: wooden doll parts, a straight rod joining two arms (diagram), the doll silhouette floating away down a stream.",
+  "ch3": "An Edo-period natural history book open on a desk; pages turn showing silhouettes changing from ape-like to frog/turtle-like (no faces).",
+  "ch3b": "Many small illustration cards pinned to a board, converging to a common silhouette: dish, shell, webbed hand; a stamp '1820'.",
+  "ch4": "A sumo ring by a riverside at dusk; a dish shape tilts and water spills in slow drops; a bow motion arrow.",
+  "ch4b": "A medicine jar and a written promise scroll with a seal; fish jumping out of the water and landing on a doorstep.",
+  "ch5": "A quiet stream in Tono with a small shrine and stone guardian with a dish on its head; a fishing rod with a cucumber dangling.",
+  "ch5b": "Modern montage: a cucumber sushi roll, a riverside warning sign with a simple kappa silhouette icon, a book cover outline, a sake bottle outline (no logos)."
+ },
+ "motion": {
+  "hook": "Integer-cycle loop: camera drift, two moving elements, light flicker.",
+  "ch1": "Integer-cycle loop: camera drift, two moving elements, light flicker.",
+  "ch1b": "Integer-cycle loop: camera drift, two moving elements, light flicker.",
+  "ch2": "Integer-cycle loop: camera drift, two moving elements, light flicker.",
+  "ch2b": "Integer-cycle loop: camera drift, two moving elements, light flicker.",
+  "ch3": "Integer-cycle loop: camera drift, two moving elements, light flicker.",
+  "ch3b": "Integer-cycle loop: camera drift, two moving elements, light flicker.",
+  "ch4": "Integer-cycle loop: camera drift, two moving elements, light flicker.",
+  "ch4b": "Integer-cycle loop: camera drift, two moving elements, light flicker.",
+  "ch5": "Integer-cycle loop: camera drift, two moving elements, light flicker.",
+  "ch5b": "Integer-cycle loop: camera drift, two moving elements, light flicker."
+ },
+ "lines": [
+  {
+   "c": "mimei",
+   "bgm": "ominous",
+   "t": "河童の頭に、皿が無かった時代がある。",
+   "scene": "hook",
+   "telop": "皿はいつから？",
+   "fx": "pulse"
+  },
+  {
+   "c": "hasu",
+   "bgm": "ominous",
+   "t": "……猿の、顔だったの……",
+   "fx": "pulse,red"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "先に結論。皿と甲羅の河童は、江戸の中ごろに本や図で広まった姿です。それより前は猿に近くも語られ、水の事故を説明する役目を負っていました。",
+   "telop": "江戸で定まる",
+   "fx": "zoom"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "未明新聞のミメイです。今日は、日本でいちばん有名な妖怪の一つ、河童を、部品ごとに分解します。",
+   "scene": ""
+  },
+  {
+   "c": "yomi",
+   "bgm": "normal",
+   "t": "河童って、緑色で、頭にお皿で、きゅうりが好きな、あの河童ですよね？"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "そうです。ただ、その姿がいつ、どうやって決まったのか。そこを順番に見ていきます。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "第一面。河童とは何か、です。川や沼、池に住むとされる妖怪で、大きさは子どもくらい。頭のてっぺんに水をためた皿があり、背中に甲羅、口はくちばし、手足には水かきがある、とされます。",
+   "chapter": "河童とは何か：名前は80以上",
+   "scene": "ch1",
+   "fx": "fog"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "皿の水がこぼれたり、乾いたりすると、力が抜けて弱ってしまう。ここまでは、多くの資料が口をそろえる特徴です。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "ところが名前を見ると、話は急に広がります。地方ごとの呼び名は、少なくとも80以上あると言われています。",
+   "telop": "呼び名80以上"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "関西のカワタロウ、九州のガラッパ、四国や中国地方のエンコウ、東北のメドチ、そして東北から九州まで広く使われるスイコ。呼び名ごとに、姿や性格も少しずつ違います。"
+  },
+  {
+   "c": "yomi",
+   "bgm": "normal",
+   "t": "エンコウって、どういう意味ですか？"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "漢字で書くと猿猴、つまり猿のなかまです。この名前が残る地方では、河童は猿に近い生き物として語られてきました。",
+   "scene": "ch1b"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "古い記録もたどってみます。室町時代、1444年にできた辞書、下学集には、カワウソが年をとると河童になる、という意味の一文が見えます。",
+   "telop": "1444年"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "江戸時代の初めにできた、日本語とポルトガル語の辞書、日葡辞書では、カワラウという言葉が、猿に似た川の生き物として説明されています。"
+  },
+  {
+   "c": "hasu",
+   "bgm": "normal",
+   "t": "……皿の話は、まだ、出てこない……",
+   "fx": "red"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "第二面。なぜ河童が生まれたのか。説は一つではありませんが、代表的なものを三つ紹介します。",
+   "chapter": "なぜ生まれた：三つの説",
+   "scene": "ch2",
+   "fx": ""
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "一つ目は、水の神さまが落ちぶれた姿だ、という説です。昔の人は、川の水を恵みとしても、恐ろしいものとしても見ていました。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "夏の初めに、とれたきゅうりを川の神さまに供える風習がありました。河童がきゅうり好きと言われるのは、この名残だとも考えられています。",
+   "telop": "きゅうりの由来"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "二つ目は、大陸から伝わった考えです。中国の川の神、河伯への信仰や、猿の言い伝えが、西日本の河童に重なっていったと言われます。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "四国や中国地方で河童をエンコウと呼ぶのも、この猿の言い伝えの名残だと考えられています。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "三つ目は、少し変わった話です。東日本には、河童はもともと人形だった、という伝説があります。",
+   "scene": "ch2b"
+  },
+  {
+   "c": "yomi",
+   "bgm": "normal",
+   "t": "人形？　誰が作ったんですか？"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "腕の立つ大工、飛騨の匠や、名人として知られる左甚五郎が、仕事の手伝いに人形を作り、用が済んで川へ流したら河童になった、という筋です。",
+   "telop": "人形だった？"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "河童の左右の腕は体の中でつながっていて、片方を引くともう片方が縮む、とも言われます。それも人形だったからだ、と説明されるのです。"
+  },
+  {
+   "c": "hasu",
+   "bgm": "normal",
+   "t": "……腕が、一本の棒で、つながっている……",
+   "fx": "red"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "第三面。皿と甲羅の姿が決まるまで、です。ここが今日の本題です。",
+   "chapter": "姿が決まる：江戸の図鑑",
+   "scene": "ch3",
+   "fx": "zoom"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "江戸時代、日本では本草学という学問が盛んになりました。薬になる草や動物を調べ、絵と文章で記録する、今で言う博物学です。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "1712年の百科事典、和漢三才図会には、カワタロウが畑のうりやなすを盗む、と書かれています。ただ、この頃の絵の河童は、まだカエルやカメにはあまり似ていません。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "18世紀の中ごろになって、カエルやスッポンに似た、いわば江戸型の河童が描かれるようになります。そして19世紀、出版の広がりとともに、この姿が日本中へ伝わっていきました。",
+   "telop": "18世紀なかば"
+  },
+  {
+   "c": "yomi",
+   "bgm": "normal",
+   "t": "本が、河童の見た目を決めたんですね。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "その代表が、1820年に儒学者の古賀侗庵がまとめた、水虎考略です。各地で見た、捕まえたという話と絵を集めた、河童の資料集でした。",
+   "scene": "ch3b",
+   "telop": "1820年"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "江戸時代には、ほかにも水虎十二品之図という絵図が作られ、いろいろな種類の河童が描き分けられました。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "全国の話を一冊に集めると、ばらばらだった姿が比べられ、よく似た形に寄っていきます。皿、甲羅、くちばし、水かきという組み合わせが、こうして定番になりました。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "それでも、古い姿は消えていません。いま残っている河童の絵のうち、およそ3割は、毛の生えた猿のような姿だと言われています。",
+   "telop": "3割は猿型"
+  },
+  {
+   "c": "hasu",
+   "bgm": "normal",
+   "t": "……絵の数だけ、河童が、いる……",
+   "fx": "red"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "第四面。決め手となる記号です。河童の話には、くり返し出てくる道具立てがあります。",
+   "chapter": "決め手：きゅうりと約束",
+   "scene": "ch4",
+   "fx": ""
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "まず、水の事故です。河童は人や馬を水の中へ引き込む、と言われ、川で人が溺れると、河童のしわざとされてきました。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "人の体の中にある、尻子玉という玉を抜かれると、腑抜けになってしまう。もちろん、そんな臓器は実際にはありません。想像上の玉です。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "溺れて亡くなった人の体の様子から、こうした考えが生まれたのでは、という説もあります。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "河童は相撲が大好きで、子どもに勝負を挑んできます。勝つ方法はかんたん。礼儀正しくお辞儀をすると、河童もお辞儀を返して、皿の水がこぼれてしまうのです。",
+   "telop": "お辞儀で勝つ",
+   "short": true
+  },
+  {
+   "c": "yomi",
+   "bgm": "normal",
+   "t": "礼儀で勝てるんですね。かわいい。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "そして、約束の話。いたずらをして腕を切られた河童が、返してもらう代わりに、二度と悪さをしないと誓う。この形の話が、各地に残っています。",
+   "scene": "ch4b"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "埼玉県の熊谷市には、宿屋の主人が河童の腕を切り落とし、約束と引きかえに返したところ、薬の作り方を教わった、という話が伝わります。これが河童の妙薬です。",
+   "telop": "河童の妙薬"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "福岡の百道の浜には、1783年、河童がこれから80年は溺れる人を出さない、と誓った、という伝えもあります。助けてもらったお礼に、魚を届けたという話も多いのです。"
+  },
+  {
+   "c": "hasu",
+   "bgm": "normal",
+   "t": "……約束を守るのは、どっちだったの……",
+   "fx": "red"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "第五面。その後の展開です。河童は、怖い妖怪から、町の顔へと変わっていきました。",
+   "chapter": "その後：遠野から酒のCMまで",
+   "scene": "ch5",
+   "fx": "fog"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "岩手県の遠野。1910年に出た柳田國男の遠野物語で知られる、民話の里です。常堅寺というお寺の裏手には、河童が住んでいたと伝わるカッパ淵があります。",
+   "telop": "遠野 カッパ淵"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "遠野の河童は、顔が赤い、という言い伝えがよく知られています。口だけが大きく、鳥のような声で鳴く、とも言われます。緑色の河童とは、だいぶ印象が違いますね。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "常堅寺の狛犬は、頭が皿のようにくぼんでいます。お寺が火事になったとき、河童が皿の水で火を消すのを手伝った、という言い伝えから、カッパ狛犬と呼ばれています。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "遠野市観光協会は、カッパ捕獲許可証を出していて、2004年からは誰でも買えるようになりました。裏には捕獲の七か条が書かれています。捕まえた人は、まだいないそうです。",
+   "short": true
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "許可証は毎年の更新が必要で、長く続けると金色の許可証になり、町の施設で割引が受けられる、という遊び心もあります。"
+  },
+  {
+   "c": "yomi",
+   "bgm": "normal",
+   "t": "きゅうりを餌に、釣りをするんですよね。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "はい。カッパ淵では、竿の先にきゅうりをつけたカッパ釣りが、観光の定番になっています。",
+   "scene": "ch5b"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "文学にも登場します。芥川龍之介は、亡くなる直前の代表作として、小説、河童を書きました。命日の7月24日は、今も河童忌と呼ばれています。",
+   "telop": "河童忌"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "お寿司のカッパ巻きは、河童の好物がきゅうりだから。酒造会社の黄桜は、河童をCMのキャラクターにしてきました。そして川辺の注意看板にも、河童がよく描かれています。"
+  },
+  {
+   "c": "hasu",
+   "bgm": "normal",
+   "t": "……危ないよって、河童が、言っている……",
+   "fx": "red"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "最後に、まとめです。河童はなぜ、何百年たっても忘れられないのか。三つの理由に分けてみます。",
+   "chapter": "まとめ：河童が生き残った理由",
+   "scene": ""
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "一つ目は、役目があったことです。子どもに、川や沼は危ない、と伝える。説明のつかない水の事故に、形を与える。河童は、暮らしに必要な妖怪でした。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "二つ目は、姿が決まったことです。江戸の本や図が、皿と甲羅とくちばしという、誰でも描ける形にまとめました。形が決まると、絵にも人形にもなれます。"
+  },
+  {
+   "c": "yomi",
+   "bgm": "normal",
+   "t": "三つ目は？"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "三つ目は、怖さと親しみの両方を持っていることです。人を引き込む怖さがありながら、お辞儀で負け、約束を守り、お礼に魚を届ける。だからキャラクターにもなれたのです。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "水の事故そのものは、昔も今も、とても身近な危険です。河童の話の奥には、そこで亡くなった人と、残された家族の悲しみがあったことも、覚えておきたいと思います。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "ending",
+   "t": "もう一度、結論です。皿と甲羅の河童は、江戸時代の本と図が広めた姿でした。その前には猿に近い姿があり、さらにその奥には、水の神さまへのおそれがありました。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "ending",
+   "t": "姿を変えながら、水辺で人を見守り続ける。それが、河童という妖怪なのです。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "ending",
+   "t": "次回は、Wow!シグナル。1977年、宇宙から72秒だけ届いた強い電波と、記録紙に書かれたワオの文字を分解します。"
+  },
+  {
+   "c": "yomi",
+   "bgm": "ending",
+   "t": "……選ばれたのは、あなたです。チャンネル登録、お願いします。"
+  },
+  {
+   "c": "hasu",
+   "bgm": "ending",
+   "t": "……川べりで、きゅうりの音が、した……"
+  }
+ ]
+}
