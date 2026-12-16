@@ -1,0 +1,396 @@
+{
+ "id": "wowsignal",
+ "title": "Wow!シグナル",
+ "subtitle": "72秒だけ届いた宇宙からの電波",
+ "thumb_text": "なぜ二度と／聞こえない？",
+ "category": "怪異新聞",
+ "summary": "1977年8月15日、オハイオ州の電波望遠鏡ビッグイヤーが、いて座の方向から72秒だけ強い電波をとらえました。記録紙の6EQUJ5を赤いペンで囲んだ「Wow!」の一言、水素の周波数1420メガヘルツ、2本のホーンの片方にしか残らなかった理由、そして2024年の水素雲説までをたどります。場面は当チャンネル独自のイメージアニメーションです。",
+ "sources": [
+  "Wikipedia「Wow! signal」 https://en.wikipedia.org/wiki/Wow!_signal",
+  "Paola Rosa-Aquino「This mysterious radio signal has puzzled astronomers for nearly 50 years」National Geographic 2026-06-30 https://www.nationalgeographic.com/science/article/wow-radio-signal-aliens-mystery",
+  "Planetary Habitability Laboratory（UPR Arecibo）「The Arecibo Observatory Reveals New Explanation for the Wow! Signal」 https://phl.upr.edu/wow/summary",
+  "「The Wow! Signal Might Not Have Been Aliens—But a Weird Cosmic Outburst」Scientific American https://scientificamerican.com/article/the-wow-signal-seti-mystery-might-at-last-be-solved",
+  "Robert Krulwich「Aliens Found In Ohio? The 'Wow!' Signal」NPR 2010-05-28 https://www.npr.org/blogs/krulwich/2010/05/28/126510251/aliens-found-in-ohio-the-wow-signal",
+  "「Wow! signal detected」HISTORY This Day in History https://www.history.com/this-day-in-history/august-15/wow-signal-detected"
+ ],
+ "scenes": {
+  "hook": "Night sky over a flat field; a huge flat metal radio telescope reflector; a faint beam line sweeping; a narrow radio pulse waveform rising and falling.",
+  "ch1": "Big flat reflector field under stars rotating slowly (earth rotation), with a fixed beam cone; stars drift through the cone.",
+  "ch1b": "A 72-second timer bar; a bell-shaped intensity curve drawn as a star passes through the beam.",
+  "ch2": "A kitchen table under a lamp with a long continuous-form printout spread out; columns of characters scrolling.",
+  "ch2b": "Close-up of the printout: the 6EQUJ5 column circled in red, 'Wow!' handwritten; an intensity scale 1-9 then A..U.",
+  "ch3": "A frequency spectrum display with a single sharp spike at 1420 MHz; a hydrogen atom diagram.",
+  "ch3b": "Star map of Sagittarius with the M55 globular cluster; a question mark at the source position; satellites and planes crossed out.",
+  "ch4": "Two feed horns on the telescope; the sky passes horn A (signal) then horn B (nothing); a split-screen comparison.",
+  "ch4b": "Many follow-up observations: dishes pointing at the same spot, empty readouts, 'NO SIGNAL' stamps.",
+  "ch5": "A comet with a hydrogen halo crossing, then crossed out; arxiv-like paper pages.",
+  "ch5b": "A cold hydrogen cloud lit by a flash from a distant magnetar; the cloud briefly glows; a dish catches the flash."
+ },
+ "motion": {
+  "hook": "Integer-cycle loop: camera drift, two moving elements, light flicker.",
+  "ch1": "Integer-cycle loop: camera drift, two moving elements, light flicker.",
+  "ch1b": "Integer-cycle loop: camera drift, two moving elements, light flicker.",
+  "ch2": "Integer-cycle loop: camera drift, two moving elements, light flicker.",
+  "ch2b": "Integer-cycle loop: camera drift, two moving elements, light flicker.",
+  "ch3": "Integer-cycle loop: camera drift, two moving elements, light flicker.",
+  "ch3b": "Integer-cycle loop: camera drift, two moving elements, light flicker.",
+  "ch4": "Integer-cycle loop: camera drift, two moving elements, light flicker.",
+  "ch4b": "Integer-cycle loop: camera drift, two moving elements, light flicker.",
+  "ch5": "Integer-cycle loop: camera drift, two moving elements, light flicker.",
+  "ch5b": "Integer-cycle loop: camera drift, two moving elements, light flicker."
+ },
+ "lines": [
+  {
+   "c": "mimei",
+   "bgm": "ominous",
+   "t": "宇宙から、72秒だけ声が届いた。",
+   "scene": "hook",
+   "telop": "1977年8月15日",
+   "fx": "pulse"
+  },
+  {
+   "c": "mimei",
+   "bgm": "ominous",
+   "t": "記録紙を見た男は、赤いペンで余白に書きました。Wow!と。"
+  },
+  {
+   "c": "hasu",
+   "bgm": "ominous",
+   "t": "……それきり、二度と……",
+   "fx": "pulse,red"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "先に結論。正体はまだ不明です。宇宙人の可能性は低いとみる人が多く、水素の雲が一瞬光ったという新説も出ましたが、確かめるには同じ信号をもう一度とらえるしかありません。",
+   "telop": "正体は不明",
+   "fx": "zoom"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "未明新聞のミメイです。今日は、Wow!シグナルを、部品ごとに分解します。",
+   "scene": ""
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "第一面。出来事の詳細です。舞台はアメリカ中西部、オハイオ州。オハイオ州立大学が持っていた電波望遠鏡、通称ビッグイヤー、大きな耳です。",
+   "chapter": "出来事：72秒の強い信号",
+   "scene": "ch1",
+   "telop": "ビッグイヤー",
+   "fx": "fog"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "大きさは、フットボール場がほぼ三つ分。地上に広げた巨大な金属の板で、宇宙から届く弱い電波を集めていました。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "この望遠鏡は、空のあちこちへ向きを変えることができません。向けられるのは高さだけ。あとは地球の自転にまかせて、空がゆっくり目の前を流れていくのを待つ仕組みです。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "そのため、空のある一点を見ていられるのは、たったの72秒。それを過ぎると、その方向は望遠鏡の視野から出ていってしまいます。",
+   "telop": "見えるのは72秒"
+  },
+  {
+   "c": "yomi",
+   "bgm": "normal",
+   "t": "じゃあ、72秒っていうのは、信号の長さじゃなくて……"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "そうです。望遠鏡がその方向を見ていられた時間、いっぱいいっぱい。信号は、まるでその72秒に合わせたように、弱く始まり、強くなり、また弱まって消えていきました。",
+   "scene": "ch1b"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "1977年8月15日の夜。この望遠鏡は、地球の外の知的生命を探す研究、SETIのために、空を聞き続けていました。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "ビッグイヤーの宇宙人探しは20年以上続き、とても長く続いたSETIの計画として知られています。この夜も、いつもと同じ、静かな観測のはずでした。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "データはコンピューターで処理され、数字や英字の列になって、長い記録紙に印刷されていきます。その夜も、紙はただ静かに積み重なっていきました。"
+  },
+  {
+   "c": "hasu",
+   "bgm": "normal",
+   "t": "……誰も、聞いていなかった……",
+   "fx": "red"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "第二面。発見の瞬間です。信号に気づいたのは、その場ではありませんでした。見つけたのは数日後、ボランティアとしてこの研究を手伝っていた、ジェリー・エーマンという人物です。",
+   "chapter": "発見：赤いペンのWow!",
+   "scene": "ch2",
+   "fx": ""
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "エーマンは、届いた記録紙を自宅の台所のテーブルに広げ、数字の列に目を通していました。ほとんどは、空白や1や2といった小さな数ばかりです。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "そこに、見たことのない並びがありました。6、E、Q、U、J、5。エーマンは、この6文字を赤いペンで丸く囲み、余白に、Wow!と書き込みました。",
+   "telop": "6EQUJ5"
+  },
+  {
+   "c": "yomi",
+   "bgm": "normal",
+   "t": "6EQUJ5って、暗号ですか？"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "いいえ、暗号ではありません。電波の強さを表す目盛りです。数字は9まで。そこから先は、Aが10、Bが11と、アルファベットで大きさを表していました。",
+   "scene": "ch2b"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "つまりUは、30ほど。いつもの雑音、背景のざわざわの、およそ30倍の強さということになります。6EQUJ5は、強さが上がって、てっぺんを越え、また下がっていく様子そのものでした。",
+   "telop": "雑音の30倍"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "そして、Wow!と書かれたこの記録紙の写真が、のちに世界中で知られることになります。信号そのものより、たった一言の走り書きが、この出来事の名前になったのです。"
+  },
+  {
+   "c": "hasu",
+   "bgm": "normal",
+   "t": "……驚きの声だけが、残った……",
+   "fx": "red"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "第三面。なぜ宇宙人だと騒がれたのか。決め手は、周波数です。信号は、およそ1420メガヘルツという、特別な電波の周波数で届いていました。",
+   "chapter": "なぜ騒がれた：水素の周波数",
+   "scene": "ch3",
+   "telop": "1420MHz",
+   "fx": ""
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "1420メガヘルツは、宇宙にいちばんたくさんある元素、水素が自然に出す電波の周波数です。そのため、もし宇宙のどこかに文明があるなら、この周波数を使うかもしれない、と考える研究者がいました。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "しかも信号は、とても狭い周波数の幅に集まっていました。星やガスが出す自然の電波は、ふつう、もっと広い幅にばらけます。狭く鋭い電波は、人工の発信機に近い特徴だったのです。",
+   "fx": "scan"
+  },
+  {
+   "c": "yomi",
+   "bgm": "normal",
+   "t": "それは、たしかに、ワオってなりますね。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "来た方向は、いて座のあたり。球状星団M55と呼ばれる、星の集まりの近くでした。ところが、その方向には、信号の出どころになりそうな天体が見当たりませんでした。",
+   "scene": "ch3b",
+   "telop": "いて座"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "念のため、人工衛星や飛行機、地上の放送、そして宇宙ゴミに電波がはね返った可能性も調べられました。けれど、どれもぴったりとは当てはまらなかったと伝えられます。"
+  },
+  {
+   "c": "hasu",
+   "bgm": "normal",
+   "t": "……出どころの、無い声……",
+   "fx": "red"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "第四面。決め手となる謎です。なぜ、二度と聞こえないのか。手がかりは、望遠鏡の耳の数にあります。",
+   "chapter": "謎：なぜ二度と聞こえない",
+   "scene": "ch4",
+   "fx": ""
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "ビッグイヤーには、電波を受ける受信用の筒、ホーンが2本ありました。空の同じ場所は、まず片方のホーンを通り、数分後にもう片方のホーンを通ります。",
+   "telop": "ホーンは2本"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "ところが、信号が記録されたのは片方だけ。数分後に同じ方向を見たはずのもう片方には、何も残っていませんでした。しかも、どちらのホーンだったのかも分かりません。",
+   "short": true
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "つまり、信号はほんの数分のうちに、現れて消えたことになります。ずっと光り続ける星のような電波なら、両方に残るはずなのです。"
+  },
+  {
+   "c": "yomi",
+   "bgm": "normal",
+   "t": "もう一回、同じところを探せばいいんじゃないですか？"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "もちろん探しました。エーマン自身も、そのあと何か月も同じ方向を聞き続けました。のちに別の研究者たちが、もっと大きな電波望遠鏡を使って何度も探しています。",
+   "scene": "ch4b"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "結果は、すべて空振り。同じ信号は、一度も見つかっていません。科学では、一度きりの観測は、再現されるまで確かな証拠として扱えません。ここが、Wow!シグナルのいちばん大きな壁です。",
+   "telop": "再現できず",
+   "short": true
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "エーマン自身は、地球の電波が宇宙ゴミにはね返った可能性も考えたことがあります。それでも、地球の外からの信号だった可能性は捨てきれない、と語っています。"
+  },
+  {
+   "c": "hasu",
+   "bgm": "normal",
+   "t": "……二度目は、来なかった……",
+   "fx": "red"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "第五面。その後の展開です。正体を説明しようとする説は、いくつも出てきました。",
+   "chapter": "その後：彗星説と水素雲説",
+   "scene": "ch5",
+   "fx": "fog"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "2017年には、近くを通った彗星を包む水素の雲が出した電波だ、という説が発表されました。けれど、その彗星は望遠鏡の視野に入っていなかったなどの理由で、多くの天文学者に退けられています。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "2024年には、新しい説が出ます。中心になったのは、プエルトリコのアレシボ天文台のデータを調べていた研究者、アベル・メンデスたちのチームです。",
+   "telop": "2024年 新説"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "チームは、2020年のアレシボの観測記録の中に、Wow!シグナルによく似た、ずっと弱い信号をいくつも見つけました。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "説明はこうです。宇宙には、冷たい水素の雲が漂っています。そこへ、強い磁場を持つ星、マグネターなどから強い光が当たると、雲が一瞬、1420メガヘルツで明るく輝くことがある。",
+   "scene": "ch5b"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "ビッグイヤーは、たまたまその瞬間、その雲の方向を向いていた。だから一度きりで、二度と聞こえない。この説は、なぜ1420メガヘルツなのか、なぜ一度きりなのか、の両方に答えようとしています。"
+  },
+  {
+   "c": "yomi",
+   "bgm": "normal",
+   "t": "じゃあ、もう解決ですか？"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "まだです。この論文は発表の時点で、専門家の審査を通る前のものでした。期待できるという声がある一方、話がうまくできすぎている、という批判もあります。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "一度きりの奇妙な信号は、実はそれほど珍しくない、と指摘する研究者もいます。2025年には、古いデータを調べ直し、信号は思われていたより強かった、という報告も出ました。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "ビッグイヤーは1998年に取り壊されました。信号をとらえた耳は、もうありません。残ったのは、赤いペンで囲まれた記録紙だけです。",
+   "telop": "1998年"
+  },
+  {
+   "c": "hasu",
+   "bgm": "normal",
+   "t": "……耳だけが、消えた……",
+   "fx": "red"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "最後に、まとめです。Wow!シグナルが、なぜ半世紀近くも語られ続けるのか。三つの条件に分けてみます。",
+   "chapter": "まとめ：謎が続く三つの条件",
+   "scene": ""
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "一つ目は、一度きりだったことです。もう一度とらえられないので、正体を確かめることも、否定することもできません。答えの出ない問いは、人の頭に残ります。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "二つ目は、意味ありげな周波数です。水素の周波数で、しかも鋭い電波。宇宙人が選びそうな条件がそろっていたことが、想像をふくらませました。"
+  },
+  {
+   "c": "yomi",
+   "bgm": "normal",
+   "t": "三つ目は？"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "三つ目は、人の声が残っていることです。数字の列だけなら、誰も覚えていなかったかもしれません。赤いペンのWow!という一言が、驚きをそのまま未来へ運んだのです。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "宇宙人からの声だと言い切れる証拠はありません。けれど、空を聞き続けた人がいて、たった一度の驚きを書き残した。その記録があるから、私たちは今も、空に耳を澄ませているのです。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "ending",
+   "t": "もう一度、結論です。Wow!シグナルの正体は、まだ分かっていません。宇宙人説は少数派で、水素の雲が光ったという新説もありますが、決め手は、同じ信号をもう一度とらえることです。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "ending",
+   "t": "72秒の驚きは、いまも、二度目の返事を待っています。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "ending",
+   "t": "次回は、ヴォイニッチ手稿。誰にも読めない文字と、見知らぬ植物の絵で埋まった古い本を分解します。"
+  },
+  {
+   "c": "yomi",
+   "bgm": "ending",
+   "t": "……選ばれたのは、あなたです。チャンネル登録、お願いします。"
+  },
+  {
+   "c": "hasu",
+   "bgm": "ending",
+   "t": "……いまも、どこかで、呼んでいる……"
+  }
+ ]
+}
