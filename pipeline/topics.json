@@ -1,12 +1,6 @@
 {
  "queue": [
   {
-   "id": "voynich",
-   "title": "ヴォイニッチ手稿",
-   "genre": "奇妙なニュース",
-   "angle": "誰にも読めない文字と見知らぬ植物の絵で埋まった古い本。600年近く解読を拒み続ける理由"
-  },
-  {
    "id": "dancingplague",
    "title": "1518年の踊りの疫病",
    "genre": "奇妙なニュース",
@@ -433,6 +427,14 @@
    "angle": "1977年、電波望遠鏡が72秒だけ捉えた宇宙からの強い信号。記録紙に書かれた「Wow!」と、二度と聞こえない理由",
    "date": "2026-12-16",
    "note": "全自動（本編9分31秒・83MB・ショート56.1秒・6章・61行・3,461字・出典6件・コード描画アニメーション 11/11場面（質感「1970年代の電波天文」の青い夜空＋琥珀の記録紙。人物は描かず、平たい反射板と72秒の波形・地球の自転で流れる星と固定ビーム・72秒の進捗バーと山形の曲線・台所の机とラインプリンタ用紙・6EQUJ5を赤丸で囲むWow!と強さの目盛り・1420MHzの鋭いスペクトルと水素原子・いて座とM55と出どころの？・2本のホーンA/B・再探索のNO SIGNAL・彗星説の×と論文・マグネターの閃光で光る水素雲）・Runway 0/1・サムネ auto・テロップ12・fx 11）本編 https://youtu.be/aN1_GUesmfQ ／ ショート https://youtu.be/DkchJUEEG-0、2026-12-16 20:00 JST 予約公開（サムネ設定済み）。Mac の published_episodes.json に登録済み。IG 予約 12/16 20:00（Metricool 470385228、方法B＝Claude in Chrome、リール・AI生成 ON。素材 Drive instagram_media/20261216_wowsignal_short_ig.mp4）。説明文 Drive 20261216_Wow!シグナル_説明文.txt。タイ語吹き替え版は Mac mini で制作（55.7秒）→ 異界放送 Thailand に 12/16 22:00 予約（Metricool 470389084、AI生成 ON、Drive instagram_media/20261216_wowsignal_short_th_dub.mp4）。"
+  },
+  {
+   "id": "voynich",
+   "title": "ヴォイニッチ手稿",
+   "genre": "奇妙なニュース",
+   "angle": "誰にも読めない文字と見知らぬ植物の絵で埋まった古い本。600年近く解読を拒み続ける理由",
+   "date": "2026-12-17",
+   "note": "全自動（本編9分10秒・83MB・ショート47.3秒・6章・63行・3,434字・出典6件・コード描画アニメーション 11/11場面（質感「ろうそくの灯りと羊皮紙」。人物は描かず、未知の文字を7種の曲線で作り、実在しない草花・MS 408の展示ケース・ローマ近郊の館と古書の箱・プラハ→ローマ→ニューヨーク→イェールの経路と600の金貨・炭素年代の減衰曲線と1404–1438・星の円図・Zipfの棒グラフ・穴あきカード・解読宣言の論文の山・特殊光で浮かぶ文字と書き手5人のインク）・Runway 0/1・サムネ auto・テロップ12・fx 9）。YouTube 未投稿：yt_oauth.json が invalid_grant（トークン失効、Drive に新しいトークン無し）。動画一式は Mac の pipeline/out/mimei_voynich_20261217/ に配置済み、再認証後に upload_youtube.py --dir out/mimei_voynich_20261217 --publish-at <日付>T20:00:00+09:00（＋--short）。IG は YouTube 未投稿のため未予約。説明文 Drive 20261217_ヴォイニッチ手稿_説明文.txt。タイ語吹き替え版は Mac mini で制作（51.7秒）→ 異界放送 Thailand に 12/17 22:00 予約（Metricool 472077502、AI生成 ON、Drive instagram_media/20261217_voynich_short_th_dub.mp4）。"
   }
  ]
 }
