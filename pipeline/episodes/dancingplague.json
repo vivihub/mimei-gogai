@@ -1,0 +1,424 @@
+{
+ "id": "dancingplague",
+ "title": "1518年の踊りの疫病",
+ "subtitle": "街じゅうが踊りをやめられなかった夏",
+ "thumb_text": "なぜ人は／踊り続けた？",
+ "category": "怪異新聞",
+ "summary": "1518年7月、ストラスブールで一人の女性が踊り始め、数日で30人、8月には数百人ともいわれる人々が踊り続けました。音楽で治そうとした街の対応、聖ヴィトゥスの祠と赤い靴、麦角菌説が否定される理由、そして飢饉と病の不安が生んだ集団心因性疾患という見方までをたどります。場面は当チャンネル独自のイメージアニメーションで、人物は顔のないシルエットだけで描いています。",
+ "sources": [
+  "Wikipedia「Dancing plague of 1518」 https://en.wikipedia.org/wiki/Dancing_plague_of_1518",
+  "「What Was the Dancing Plague of 1518?」HISTORY https://www.history.com/articles/what-was-the-dancing-plague-of-1518",
+  "「The dancing plague of 1518」National Geographic https://www.nationalgeographic.com/history/article/dancing-plague-of-1518-strasbourg-choreomania",
+  "Ned Pennant-Rea「The Dancing Plague of 1518」The Public Domain Review 2018 https://publicdomainreview.org/essay/the-dancing-plague-of-1518/",
+  "Sarah Kuta「The mysterious dancing plague that killed people in 1518」Popular Science 2026-10-20 https://www.popsci.com/science/dancing-plague-medieval-strasbourg/",
+  "John Waller「Dancing plagues and mass hysteria」The Psychologist（British Psychological Society）2009 https://www.bps.org.uk/psychologist/dancing-plagues-and-mass-hysteria",
+  "Sam Walters「Dancing 'Till Death: The Mystery Behind Dancing Manias」Discover Magazine https://www.discovermagazine.com/dancing-till-death-the-mystery-behind-dancing-manias-42954"
+ ],
+ "scenes": {
+  "hook": "A narrow night street of half-timbered houses in woodcut style; one faceless silhouette spinning under a lantern; its shadow multiplies on the walls.",
+  "ch1": "A Strasbourg square with a cathedral spire; a growing ring of faceless silhouettes swaying; a counter 1, 30, 400.",
+  "ch1b": "Summer heat: a blazing sun, heat shimmer, rows of stamping feet shadows (feet only) on cobblestones.",
+  "ch2": "A guild hall interior with drums, fiddles and pipes playing by themselves; lantern light.",
+  "ch2b": "A wooden stage on the grain market; instruments; then a proclamation scroll with a ban seal; instruments fading.",
+  "ch3": "Map of the Rhine and Moselle with outbreak dots spreading from 1374.",
+  "ch3b": "A small hilltop chapel at dusk; red shoes with holy water drops; small crosses; incense smoke.",
+  "ch4": "Rye stalks with dark ergot sclerotia; a magnifier; the theory crossed out.",
+  "ch4b": "Famine: empty bowls, shrinking bread, a rising price line, falling snow.",
+  "ch5": "A network of faceless figures where an anxiety wave spreads from node to node.",
+  "ch5b": "A 1960s schoolhouse in Africa (exterior only); 'HA HA' sound waves spreading to other houses."
+ },
+ "motion": {
+  "hook": "Integer-cycle loop: camera drift, two moving elements, light flicker.",
+  "ch1": "Integer-cycle loop: camera drift, two moving elements, light flicker.",
+  "ch1b": "Integer-cycle loop: camera drift, two moving elements, light flicker.",
+  "ch2": "Integer-cycle loop: camera drift, two moving elements, light flicker.",
+  "ch2b": "Integer-cycle loop: camera drift, two moving elements, light flicker.",
+  "ch3": "Integer-cycle loop: camera drift, two moving elements, light flicker.",
+  "ch3b": "Integer-cycle loop: camera drift, two moving elements, light flicker.",
+  "ch4": "Integer-cycle loop: camera drift, two moving elements, light flicker.",
+  "ch4b": "Integer-cycle loop: camera drift, two moving elements, light flicker.",
+  "ch5": "Integer-cycle loop: camera drift, two moving elements, light flicker.",
+  "ch5b": "Integer-cycle loop: camera drift, two moving elements, light flicker."
+ },
+ "lines": [
+  {
+   "c": "mimei",
+   "bgm": "ominous",
+   "t": "1518年の夏、女が一人、踊り始めた。",
+   "scene": "hook",
+   "telop": "1518年7月",
+   "fx": "pulse"
+  },
+  {
+   "c": "mimei",
+   "bgm": "ominous",
+   "t": "音楽はない。止まらない。数日で30人、ひと月後には数百人が、街で踊り続けていた。"
+  },
+  {
+   "c": "hasu",
+   "bgm": "ominous",
+   "t": "……足が、勝手に……",
+   "fx": "pulse,red"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "先に結論。呪いでも毒でもなく、飢えと病に追いつめられた人々の不安が、体に出てしまった集団の心の病だった、という説がいま最も有力です。",
+   "telop": "集団心因性",
+   "fx": "zoom"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "未明新聞のミメイです。今日は、1518年の踊りの疫病を、部品ごとに分解します。",
+   "scene": ""
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "第一面。出来事の詳細です。舞台はストラスブール。今のフランス東部の都市ですが、当時は神聖ローマ帝国に属する、ライン川沿いの豊かな商業都市でした。",
+   "chapter": "出来事：止まらない踊り",
+   "scene": "ch1",
+   "telop": "ストラスブール",
+   "fx": "fog"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "1518年7月14日とされる日。トロフェア夫人と呼ばれる一人の女性が、自宅の前の通りで、ひとりで踊り始めました。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "音楽が流れていたわけではありません。祭りの日でもない。それでも彼女は、何時間も、日が暮れても踊り続けたといいます。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "倒れるように眠り、目を覚ますと、また踊る。それがおよそ一週間続いたと記録されています。",
+   "telop": "約1週間"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "その姿を見ようと、通りには人だかりができました。見物人の中から、一人、また一人と、同じように体を揺らし始める人が出てきたのです。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "場所は人通りの多い街なかです。噂はすぐに広がり、街じゅうがこの奇妙な光景を知ることになりました。"
+  },
+  {
+   "c": "yomi",
+   "bgm": "normal",
+   "t": "一人だけなら、まだ変わった人、で済みそうですけど……",
+   "scene": "ch1b"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "ところが、そうはなりませんでした。数日のうちに、踊る人は30人を超えたとされます。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "そして8月には、その数は400人に達したとも言われます。ただし人数は記録によって差があり、50人ほどだったという見方もあります。",
+   "telop": "最大400人?"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "当時の記録は、踊り手たちが楽しそうではなく、苦しみながら、自分では止められない様子だったと伝えています。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "1日に15人が亡くなったという話もあります。ただ、当時の市の記録には死者のことが書かれていないとされ、本当に死者が出たのかは、はっきりしていません。",
+   "fx": "flicker"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "第二面。街の対応です。ここからが、この事件のいちばん奇妙なところです。",
+   "chapter": "対応：音楽で治そうとした街",
+   "scene": "ch2"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "当時の医者たちは、原因は熱くなりすぎた血だと考えました。悪魔のしわざでも、星のせいでもなく、体の病気だというのです。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "体の熱が原因なら、汗をかかせて熱を外へ逃がせばいい。当時の医学の考え方からすれば、それなりに筋の通った治療法だったのです。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "では、どう治すか。答えは、もっと踊らせること。踊りきって熱を外に出せば、治るはずだ、という考えでした。",
+   "telop": "もっと踊らせる"
+  },
+  {
+   "c": "yomi",
+   "bgm": "normal",
+   "t": "えっ、止めるんじゃなくて、踊らせちゃうんですか？"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "そうなんです。街の議会は、職人組合の集会所を踊りの場として開け、穀物市場には舞台まで組みました。そしてお金を払って、楽師たちを呼んだのです。",
+   "scene": "ch2b"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "街の記録や年代記、医者の書き付け、大聖堂の説教など、この夏の出来事は、いくつもの記録に残されています。だからこそ、作り話ではなく、実際に起きた事件として扱われているのです。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "太鼓や笛が鳴り、踊り手を支える力自慢の男たちも雇われたといいます。街の真ん中で、昼も夜も、音楽と踊りが続きました。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "ところが、これは逆効果でした。音楽と人だかりが、さらに多くの人を踊りの輪に引きこんだと考えられています。",
+   "fx": "shake"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "街はようやく方針を変えます。人前で踊ることを禁じ、やがて音楽そのものも、ほとんど禁止しました。",
+   "telop": "踊り禁止",
+   "fx": ""
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "第三面。古い部品です。実は、踊りが止まらなくなる騒ぎは、この街が初めてではありませんでした。",
+   "chapter": "部品：踊る病の長い歴史",
+   "scene": "ch3"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "1374年ごろから、ライン川やモーゼル川の流域では、似たような踊りの騒ぎが何度も起きていたとされます。",
+   "telop": "1374年"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "つまり、踊りが止まらなくなる病は、この地方の人々にとって、昔から語り伝えられてきた、身近な恐怖だったのです。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "人々はこれを、聖ヴィトゥスの踊りと呼びました。聖ヴィトゥスは、怒らせると人を踊らせる罰を下し、また踊りの病を治す力も持つ聖人だと信じられていたのです。"
+  },
+  {
+   "c": "yomi",
+   "bgm": "normal",
+   "t": "じゃあ、街の人たちは、聖人の罰だって考えたんですか？",
+   "scene": "ch3b"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "そういう受け止め方も広くありました。そこで最後に頼ったのが、聖ヴィトゥスの祠です。踊り手たちは、およそ50キロ離れた町サヴェルヌ近くの山の祠へ運ばれました。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "記録によれば、踊り手には聖水をかけた赤い靴がはかされ、十字架が描かれ、小さな十字架を手に持たされたといいます。香がたかれ、ラテン語の祈りが唱えられました。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "祠での儀式は、踊り手を街の人目から離し、信じていた聖人の力で治してもらう、という意味を持っていたと考えられています。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "そして9月。騒ぎは、始まったときと同じように、少しずつ静まっていきました。",
+   "telop": "9月に終息"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "7月から9月まで、およそ2か月にわたる、長い長い夏でした。"
+  },
+  {
+   "c": "hasu",
+   "bgm": "normal",
+   "t": "……赤い靴は、いまも……",
+   "fx": "pulse,red"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "第四面。決め手となる謎、原因です。いちばんよく知られた説は、毒でした。",
+   "chapter": "謎：毒か、心か",
+   "scene": "ch4",
+   "fx": ""
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "ライ麦に生える麦角菌というカビには、幻覚を起こす物質が含まれます。1950年代、これを食べた人々が踊り出したのではないか、という説が出されました。",
+   "telop": "麦角菌説"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "ところが、医学史の研究者ジョン・ウォーラーは、この説に強く反対しています。麦角の毒は手足の血の流れを悪くするので、何日も踊り続けることはできないはずだ、というのです。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "さらに、ライ麦がどこでも主食だったわけではないことや、麦角の中毒で起きるはずの、手足が腐る症状の記録が見当たらないことも、反対の理由に挙げられています。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "しかも毒なら、症状は人によってばらばらに出るはず。大勢がそろって同じように踊り続ける説明にはなりません。",
+   "short": true
+  },
+  {
+   "c": "yomi",
+   "bgm": "normal",
+   "t": "じゃあ、本当の原因は何なんですか？",
+   "scene": "ch4b"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "ウォーラーが注目したのは、当時の暮らしです。1518年までの数年間、この地方は飢饉と病気、そして厳しい寒さに襲われていました。",
+   "telop": "飢饉と病"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "作物は実らず、新しく広まった梅毒のような病気もありました。人々は、明日をも知れない不安の中で暮らしていたのです。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "思いこみの力は侮れません。今でも、ある症状のうわさが広がると、同じ症状を訴える人が増えることがあると知られています。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "そこへ、怒った聖人が人を踊らせるという強い信仰が重なりました。極度の不安と、こうなるかもしれないという思いこみが、体を動かしてしまった。これが集団心因性疾患という見方です。",
+   "short": true,
+   "fx": "shake"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "第五面。その後の展開です。集団心因性疾患、つまり心の不安が集団で体の症状として広がる現象は、ずっと後の時代にも記録されています。",
+   "chapter": "その後：笑いが止まらない",
+   "scene": "ch5",
+   "fx": ""
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "ストラスブールの事件から8年後、医師のパラケルススがこの街を訪れ、トロフェア夫人の踊りについて書き残したとされます。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "ウォーラーは、この事件についての本を書き、心の病として説明する考えを広めました。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "そして、似たことは近代にも起きました。1962年、アフリカのタンガニーカ、今のタンザニアの学校で、生徒たちの笑いが止まらなくなる騒ぎが広がったのです。",
+   "scene": "ch5b",
+   "telop": "1962年"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "笑いは別の学校や村にも広がったと伝えられています。踊りが笑いに変わっても、仕組みはよく似ている、と考えられています。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "大切なのは、踊り手たちがうそをついていたわけではない、ということです。本人たちにとって、体が勝手に動くのは、本物の苦しみでした。"
+  },
+  {
+   "c": "yomi",
+   "bgm": "normal",
+   "t": "500年前の話なのに、なんだか今の私たちにも起きそうで、ちょっと怖いです。"
+  },
+  {
+   "c": "hasu",
+   "bgm": "normal",
+   "t": "……次に踊るのは……"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "強い不安と、まわりの人がそうなっているという光景。この二つがそろうと、人の体は、自分の意思をこえて動き出すことがあるのです。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "最後に、まとめです。1518年の踊りの疫病が、なぜ500年たっても語られるのか。三つの条件に分けてみます。",
+   "chapter": "まとめ：踊りが広がる三つの条件",
+   "scene": ""
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "一つ目は、追いつめられた暮らしです。飢えと病気と寒さ。逃げ場のない不安が、街じゅうに積み重なっていました。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "二つ目は、信じられていた筋書きです。聖人が人を踊らせる、という話を皆が知っていたから、症状がそろって踊りの形になりました。"
+  },
+  {
+   "c": "yomi",
+   "bgm": "normal",
+   "t": "三つ目は？"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "三つ目は、見せてしまったことです。街は舞台を作り、楽師を呼び、踊りを人前に出しました。見ることが、次の踊り手を生んだのです。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "逆に言えば、どれか一つを断てば、広がりは弱まるのかもしれません。祠へ運び、人目から離したことが、結果として騒ぎを静めた可能性もあります。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "ending",
+   "t": "もう一度、結論です。1518年の踊りの疫病は、呪いや毒ではなく、飢えと病に追いつめられた人々の不安が、体に出た集団の心の病だった、という説が最も有力です。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "ending",
+   "t": "音楽が止まっても、不安が止まらなければ、踊りは終わらないのです。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "ending",
+   "t": "次回は、ジャージー・デビル。アメリカの松林に棲むという、翼のある怪物の伝説を分解します。"
+  },
+  {
+   "c": "yomi",
+   "bgm": "ending",
+   "t": "……選ばれたのは、あなたです。チャンネル登録、お願いします。"
+  },
+  {
+   "c": "hasu",
+   "bgm": "ending",
+   "t": "……ほら、足が、動いた……"
+  }
+ ]
+}
