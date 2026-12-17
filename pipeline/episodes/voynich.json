@@ -1,0 +1,403 @@
+{
+ "id": "voynich",
+ "title": "ヴォイニッチ手稿",
+ "subtitle": "600年誰にも読めない謎の本",
+ "thumb_text": "なぜ誰も／読めない？",
+ "category": "怪異新聞",
+ "summary": "イェール大学バイネキー図書館が所蔵するヴォイニッチ手稿（MS 408）は、未知の文字と実在しない植物のような絵で埋まった約240ページの本です。1912年に古書商ヴォイニッチが手に入れた経緯、皇帝ルドルフ二世の600ダカット伝説、羊皮紙の炭素年代測定、言葉説・暗号説・作り物説、そして書き手5人やページ順の新研究までをたどります。本の画像は使用せず、場面は当チャンネル独自のイメージアニメーションです。",
+ "sources": [
+  "Beinecke Rare Book & Manuscript Library「Voynich Manuscript」Yale University https://beinecke.library.yale.edu/collections/highlights/voynich-manuscript",
+  "University of Arizona「UA Experts Determine Age of Book 'Nobody Can Read'」ScienceDaily 2011-02-10 https://www.sciencedaily.com/releases/2011/02/110210153016.htm",
+  "Wikipedia「Voynich manuscript」 https://en.wikipedia.org/wiki/Voynich_manuscript",
+  "「Unknown history of 600-year-old coded Voynich manuscript revealed by researcher」The Art Newspaper 2023-01-13 https://www.theartnewspaper.com/2023/01/13/unknown-history-of-600-year-old-coded-voynich-manuscript-revealed-by-researcher",
+  "「Voynich manuscript scans reveal early decoding attempt」The Art Newspaper 2024-09-25 https://www.theartnewspaper.com/2024/09/25/voynich-manuscript-scans-reveal-early-decoding-attempt",
+  "「Undeciphered Voynich manuscript may have been bound out of order, study finds」Live Science https://www.livescience.com/archaeology/undeciphered-voynich-manuscript-may-have-been-bound-out-of-order-study-finds"
+ ],
+ "scenes": {
+  "hook": "An old vellum book open on a dark desk under a single candle; lines of unknown looping script glow faintly; a strange plant drawing with tangled roots.",
+  "ch1": "A modern rare-book vault with glowing marble-like panels; a single book in a glass case under a spotlight; label MS 408.",
+  "ch1b": "Pages of imaginary plants: tangled roots, mismatched leaves, swaying; unknown script beside them.",
+  "ch2": "A wooden chest of old books in a villa near Rome at dusk; books lifted out; one with a pale vellum cover glows.",
+  "ch2b": "Old letter with wax seal and a chain map Prague-Rome-New York-Yale; 600 gold coins falling.",
+  "ch3": "Radiocarbon lab: a tiny vellum sample, a decay curve, a time bar marking the early 1400s.",
+  "ch3b": "Comparison of medieval herbal and star-wheel diagrams; circular zodiac-like wheels rotating.",
+  "ch4": "Frequency bar charts and a Zipf curve; codebreaker typewriter-like keys; letters sorting into columns.",
+  "ch4b": "A card with holes sliding over a grid of syllables, producing words (hoax test); three labels: language, cipher, nonsense.",
+  "ch5": "Many 'decoded!' papers piling up and being stamped with question marks.",
+  "ch5b": "Multispectral scan revealing faint letters on the first page; loose bifolio sheets reshuffling; five ink colors for five scribes."
+ },
+ "motion": {
+  "hook": "Integer-cycle loop: camera drift, two moving elements, light flicker.",
+  "ch1": "Integer-cycle loop: camera drift, two moving elements, light flicker.",
+  "ch1b": "Integer-cycle loop: camera drift, two moving elements, light flicker.",
+  "ch2": "Integer-cycle loop: camera drift, two moving elements, light flicker.",
+  "ch2b": "Integer-cycle loop: camera drift, two moving elements, light flicker.",
+  "ch3": "Integer-cycle loop: camera drift, two moving elements, light flicker.",
+  "ch3b": "Integer-cycle loop: camera drift, two moving elements, light flicker.",
+  "ch4": "Integer-cycle loop: camera drift, two moving elements, light flicker.",
+  "ch4b": "Integer-cycle loop: camera drift, two moving elements, light flicker.",
+  "ch5": "Integer-cycle loop: camera drift, two moving elements, light flicker.",
+  "ch5b": "Integer-cycle loop: camera drift, two moving elements, light flicker."
+ },
+ "lines": [
+  {
+   "c": "mimei",
+   "bgm": "ominous",
+   "t": "誰にも読めない本がある。",
+   "scene": "hook",
+   "fx": "pulse"
+  },
+  {
+   "c": "mimei",
+   "bgm": "ominous",
+   "t": "見たことのない文字と、どこにも生えていない草花で、240ページ。",
+   "telop": "約240ページ"
+  },
+  {
+   "c": "hasu",
+   "bgm": "ominous",
+   "t": "……読んでは、いけない……",
+   "fx": "pulse,red"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "先に結論。今も誰にも読めていません。本物の言葉か、暗号か、意味のない文字の列か、決め手が見つからないまま、600年近く答えを拒んでいます。",
+   "telop": "解読者ゼロ",
+   "fx": "zoom"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "未明新聞のミメイです。今日は、ヴォイニッチ手稿を、部品ごとに分解します。",
+   "scene": ""
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "第一面。どんな本なのかです。この本は今、アメリカのイェール大学、バイネキー図書館が持っています。登録番号はMS408。",
+   "chapter": "出来事：読めない240ページ",
+   "scene": "ch1",
+   "telop": "MS 408",
+   "fx": "fog"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "羊皮紙、つまり動物の皮をうすく伸ばした紙に書かれた本で、ページは約240。もとはもっと多く、何枚かは失われているとみられています。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "ページを開くと、左から右へ、流れるような文字が続きます。ところが、この文字は、知られているどの文字とも一致しません。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "単語のように区切られたまとまりは、全部でおよそ3万8千。文章としての形はあるのに、一語も意味が分からないのです。",
+   "telop": "約3万8千語"
+  },
+  {
+   "c": "yomi",
+   "bgm": "normal",
+   "t": "絵もあるんですよね？ 絵を見れば、何の本か分かりそうですけど。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "そこが二つ目の謎です。ページの多くには、草花の絵が描かれています。ところが、その多くは、実在のどの植物とも、はっきりとは特定できていません。",
+   "scene": "ch1b"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "根がからみあった草、ひとつの茎に違う形の葉。図鑑のようでいて、どの図鑑にも載っていない植物です。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "絵の内容から、本はいくつかの部分に分けて呼ばれています。草花の部、星や円の図の部、池のような場所が描かれた部、薬びんの部、そして短い文が並ぶ部です。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "中でも草花の部がいちばん大きく、本のおよそ半分を占めています。ページをめくってもめくっても、見知らぬ植物が現れるのです。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "読めない文字が、見知らぬ植物の説明をしている。そう見えるところが、この本をいっそう不気味にしています。",
+   "fx": "flicker"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "第二面。世に出たいきさつです。この本の名前は、持ち主の名前から来ています。古書商のウィルフリッド・ヴォイニッチです。",
+   "chapter": "初出：古書商と皇帝の伝説",
+   "scene": "ch2",
+   "telop": "1912年"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "ヴォイニッチは1912年、ローマ近郊にあったイエズス会の施設から、古い本をまとめて買い取りました。その中に、この一冊が入っていたとされます。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "本には、一通の古い手紙がはさまっていました。1660年代、プラハの学者マルチが、ローマの学者キルヒャーにこの本を送ったときの手紙です。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "手紙には、こう書かれていました。この本は、かつて神聖ローマ皇帝ルドルフ二世が、600ダカットで買ったものだ、と。",
+   "telop": "600ダカット"
+  },
+  {
+   "c": "yomi",
+   "bgm": "normal",
+   "t": "皇帝が大金で買った、読めない本……。それだけで話ができあがってますね。",
+   "scene": "ch2b"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "そうなんです。さらに手紙には、作者は13世紀の学者ロジャー・ベーコンだと信じられていた、とも書かれていました。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "2023年には、ドイツの研究者が皇帝の宮廷の会計記録を調べ、1599年に皇帝が医師から本のまとまりを買った記録を見つけたと発表しました。伝説の600は、この取引の額のことではないか、という説です。",
+   "telop": "1599年"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "ほかにも持ち主の跡が残っています。1ページ目には、皇帝に仕えたテペネツという人物の名前が、うすく消えかけた形で書かれています。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "1637年ごろにはプラハの錬金術師バレシュが持っていたことも、手紙から分かっています。皇帝、錬金術師、学者。持ち主の顔ぶれが、伝説をふくらませました。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "ヴォイニッチの死後、本は人の手を渡り、1969年にイェール大学へ寄贈されました。今も世界中の研究者や愛好家が、解読に挑み続けています。",
+   "telop": "1969年"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "第三面。本の年代です。長いあいだ、ロジャー・ベーコンが書いたのか、もっと新しい時代の偽物なのかが議論されてきました。",
+   "chapter": "年代：羊皮紙が語ること",
+   "scene": "ch3"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "そこで、アメリカのアリゾナ大学のチームが、羊皮紙のかけらを放射性炭素年代測定で調べました。皮が作られた時代が分かる方法です。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "2011年に発表された結果は、1400年代の前半。ロジャー・ベーコンの時代より、ずっと新しいことになります。",
+   "telop": "1400年代前半",
+   "fx": "shake"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "一方で、16世紀ごろの作だと考えられていた説よりは、およそ百年古い。少なくとも、近代の誰かが作った偽物という線は、ほぼ消えました。",
+   "fx": ""
+  },
+  {
+   "c": "yomi",
+   "bgm": "normal",
+   "t": "でも、紙が古いだけで、文字はあとから書いたかもしれないですよね？"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "いい指摘です。古い羊皮紙に後の時代の人が書いた、という可能性は残ります。だから分かっているのは、羊皮紙が作られたのが1400年代の前半、というところまで。書かれた時期そのものは、まだ確かではありません。",
+   "scene": "ch3b"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "では、似たような本はあるのか。中世のヨーロッパには、薬草の効き目をまとめた本草書や、星の動きを描いた本がたくさんありました。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "ヴォイニッチ手稿の絵も、形だけ見れば、そうした本の作りに似ています。星の部の円い図や、草花の部の描き方です。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "つまり、見た目は当時のふつうの学問の本。それなのに文字だけが、まったく読めない。この食い違いこそが、最大の謎なのです。",
+   "fx": "flicker"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "第四面。決め手になる記号の性質です。この本に挑んだのは、愛好家だけではありません。",
+   "chapter": "謎：言葉に似すぎた文字",
+   "scene": "ch4"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "第二次世界大戦の前後に暗号を破ってきたアメリカの暗号解読者、ウィリアム・フリードマンや、その妻エリザベスたちも、解読を試みて失敗しています。",
+   "telop": "暗号解読者"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "研究者たちは、文字の出方を数えて調べました。すると、よく出る単語と、まれな単語の出方が、ふつうの言葉によく似た法則に従っていることが分かりました。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "その一方で、次に来る文字の予測しやすさは、ふつうの言葉よりずっと高いと分析されています。単語の形も、規則的すぎるほどそろっています。",
+   "short": true
+  },
+  {
+   "c": "yomi",
+   "bgm": "normal",
+   "t": "言葉に似てるけど、言葉にしては変……ってことですか？",
+   "scene": "ch4b"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "そうです。ここから大きく三つの説に分かれます。一つは、知られていない言葉、あるいは珍しい書き方をした実在の言葉だという説。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "二つ目は、暗号だという説。そして三つ目は、意味のない文字の列、つまり作り物だという説です。",
+   "telop": "三つの説"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "イギリスの研究者ゴードン・ラグは、穴をあけたカードを表にかぶせて文字を拾う方法で、この本に似た性質の文を作れると示したとしています。作り物説を支える実験です。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "ただし、作り物だとしても、600年前に、言葉らしい統計の性質まで作りこめたのか、という反論があります。どの説も、決定打にはなっていません。",
+   "short": true,
+   "fx": "shake"
+  },
+  {
+   "c": "hasu",
+   "bgm": "normal",
+   "t": "……文字が、こちらを、読んでいる……",
+   "fx": "pulse,red"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "第五面。その後の展開です。解読できたという発表は、今も続いています。ヘブライ語だという説、ロマンス語の古い形だという説などです。",
+   "chapter": "その後：解読宣言と新発見",
+   "scene": "ch5",
+   "fx": ""
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "2019年には、ロマンス語の古い形で読めたという論文が話題になりましたが、専門家からは、都合のいい読み方を重ねただけだと批判されました。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "いっぽう、確かな前進もあります。中世の写本の研究者リサ・フェイギン・デイヴィスは、筆跡を細かく比べ、書き手が5人いたと分析しました。",
+   "scene": "ch5b",
+   "telop": "書き手5人"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "書き手が何人もいたのなら、一人の変わり者が作った手のこんだいたずら、という見方は、少し考え直す必要が出てきます。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "2024年には、特殊な光で撮った1ページ目の画像から、うすれた文字の列が見つかりました。かつての持ち主マルチが、解読を試みた跡ではないかとみられています。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "さらに最近は、ページがもともとの順番どおりに綴じられていない可能性も指摘されています。順番が違えば、文のつながりも見え方が変わります。"
+  },
+  {
+   "c": "yomi",
+   "bgm": "normal",
+   "t": "読めないうえに、ページの順番までバラバラかもしれない……。"
+  },
+  {
+   "c": "hasu",
+   "bgm": "normal",
+   "t": "……最初から、読ませる気は……"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "それでも研究者たちは、ひとつずつ材料を増やしています。年代、書き手、ページの順番。解読そのものより先に、本の形が少しずつ分かってきたのです。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "最後に、まとめです。ヴォイニッチ手稿が、なぜ600年近くも人を引きつけるのか。三つの条件に分けてみます。",
+   "chapter": "まとめ：謎が続く三つの条件",
+   "scene": ""
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "一つ目は、本物らしさです。羊皮紙は1400年代前半のもの。偽物と言い切れないから、本気で挑む価値が生まれます。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "二つ目は、言葉に似すぎていることです。統計を取ると言葉のように見えるのに、読めない。解けそうで解けない手ごたえが、挑戦者を呼び続けます。"
+  },
+  {
+   "c": "yomi",
+   "bgm": "normal",
+   "t": "三つ目は？"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "三つ目は、持ち主の物語です。皇帝が大金で買った、錬金術師が持っていた。そんな伝説が、ただの古い本を、世界でいちばん謎めいた本に変えました。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "ending",
+   "t": "もう一度、結論です。ヴォイニッチ手稿は、今も読めていません。言葉なのか、暗号なのか、作り物なのか。答えは、まだ240ページの中に閉じこめられています。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "ending",
+   "t": "読めない本は、読まれる日を、600年待ち続けているのです。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "ending",
+   "t": "次回は、1518年の踊りの疫病。人々が何日も踊り続けたという、ストラスブールの記録を分解します。"
+  },
+  {
+   "c": "yomi",
+   "bgm": "ending",
+   "t": "……選ばれたのは、あなたです。チャンネル登録、お願いします。"
+  },
+  {
+   "c": "hasu",
+   "bgm": "ending",
+   "t": "……次のページは、あなたが、書く……"
+  }
+ ]
+}
