@@ -1,0 +1,430 @@
+{
+ "id": "jerseydevil",
+ "title": "ジャージー・デビル",
+ "subtitle": "松林に生まれた翼の怪物の正体",
+ "thumb_text": "怪物を作ったのは／誰？",
+ "category": "怪異新聞",
+ "summary": "1735年、リーズ母さんの13番目の子が翼のある怪物になって煙突から飛び去った、という伝説を分解します。モデルとされるリーズ家への宗教・政治的な悪評、1909年1月の目撃騒ぎと翼をつけたカンガルーの見世物、カナダヅル説や松林の住人への偏見までをたどります。場面は当チャンネル独自のイメージアニメーションで、人物は顔のないシルエットだけで描いています。",
+ "sources": [
+  "Wikipedia「Jersey Devil」 https://en.wikipedia.org/wiki/Jersey_Devil",
+  "Amy Briggs「The Devil went down to … New Jersey?」National Geographic 2022-10-27 https://www.nationalgeographic.com/history/history-magazine/article/the-devil-went-down-to-new-jersey",
+  "「The Jersey Devil」State of New Jersey https://www.nj.gov/nj/about/famous/nj_devil.shtml",
+  "「Running With The Jersey Devil」Rutgers University Libraries 2021 https://libraries.rutgers.edu/exhibits/running-jersey-devil-1",
+  "Joseph A. Gambardello「The Jersey Devil and fake news」The Philadelphia Inquirer 2019-01-23 https://www.inquirer.com/news/new-jersey/jersey-devil-history-fake-news-norman-jeffries-20190123.html",
+  "Benjamin Radford「Jersey Devil: Impossible Animal of Story & Legend」Live Science https://www.livescience.com/28167-jersey-devil.html",
+  "Angela Tung「The mysterious origins of the Jersey Devil」The Week 2014-10-30 https://theweek.com/articles/442631/mysterious-origins-jersey-devil"
+ ],
+ "scenes": {
+  "hook": "A snowy rooftop at night with a line of hoofprints crossing it; a chimney with smoke; a winged dark shape crossing the moon.",
+  "ch1": "Endless pine forest with sandy ground and a swamp; fog drifting; moonlight.",
+  "ch1b": "A colonial cabin on a stormy night; window glow; a chimney; a winged shadow bursting from the chimney into the sky.",
+  "ch2": "An old almanac page with star charts and a printing press; candle light.",
+  "ch2b": "A family crest with dragon-like winged creatures; quill pen; two rival almanacs.",
+  "ch3": "A folk-tale book with a curse motif; swirling smoke forming wings.",
+  "ch3b": "A will document listing 12 names; a 13th empty line; candle.",
+  "ch4": "1909 newspaper front pages fluttering; hoofprints in snow across fences; streetlamp.",
+  "ch4b": "A dime museum stage with a curtain; a caged kangaroo silhouette with fake wings; spotlight.",
+  "ch5": "A sandhill crane silhouette flying over the marsh at dusk; tall reeds.",
+  "ch5b": "Hockey-arena style banner of a stylized red winged devil emblem (original design), ice rink lights."
+ },
+ "motion": {
+  "hook": "Integer-cycle loop: camera drift, two moving elements, light flicker.",
+  "ch1": "Integer-cycle loop: camera drift, two moving elements, light flicker.",
+  "ch1b": "Integer-cycle loop: camera drift, two moving elements, light flicker.",
+  "ch2": "Integer-cycle loop: camera drift, two moving elements, light flicker.",
+  "ch2b": "Integer-cycle loop: camera drift, two moving elements, light flicker.",
+  "ch3": "Integer-cycle loop: camera drift, two moving elements, light flicker.",
+  "ch3b": "Integer-cycle loop: camera drift, two moving elements, light flicker.",
+  "ch4": "Integer-cycle loop: camera drift, two moving elements, light flicker.",
+  "ch4b": "Integer-cycle loop: camera drift, two moving elements, light flicker.",
+  "ch5": "Integer-cycle loop: camera drift, two moving elements, light flicker.",
+  "ch5b": "Integer-cycle loop: camera drift, two moving elements, light flicker."
+ },
+ "lines": [
+  {
+   "c": "mimei",
+   "bgm": "ominous",
+   "t": "雪の朝、屋根の上にひづめの跡。",
+   "scene": "hook",
+   "telop": "1909年1月",
+   "fx": "pulse"
+  },
+  {
+   "c": "mimei",
+   "bgm": "ominous",
+   "t": "足跡は家から家へ。その週、何百もの人が「翼のある何か」を見たと言った。"
+  },
+  {
+   "c": "hasu",
+   "bgm": "ominous",
+   "t": "……煙突から、出ていった……",
+   "fx": "pulse,red"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "先に結論。正体は怪物ではなく、ある一家への悪口と、新聞の大騒ぎと、見世物の詐欺が、200年かけて一匹にまとまった伝説です。",
+   "telop": "合成された怪物",
+   "fx": "zoom"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "未明新聞のミメイです。今日は、ジャージー・デビルを部品ごとに分解します。",
+   "scene": ""
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "第一面。伝説の中身です。舞台はアメリカ東部、ニュージャージー州の南に広がるパイン・バレンズ。松の林と砂地と沼がどこまでも続く、人の少ない土地です。",
+   "chapter": "伝説：13番目の子",
+   "scene": "ch1",
+   "fx": "fog"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "言い伝えでは、1735年。海に近いリーズ・ポイントという場所に、リーズ母さんと呼ばれる女性が住んでいました。",
+   "telop": "1735年"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "彼女にはすでに12人の子どもがいて、13人目を身ごもっていました。暮らしは苦しく、これ以上は育てられない。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "13という数は、昔から不吉な数とされてきました。そこへ、追いつめられた母親の言葉が重なります。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "嵐の夜、お産の痛みの中で、彼女はこう叫んだとされます。「この子は悪魔になればいい」と。"
+  },
+  {
+   "c": "yomi",
+   "bgm": "normal",
+   "t": "自分の子どもに、そんなこと言っちゃったんですか……",
+   "scene": "ch1b"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "生まれた赤ん坊は、最初は普通の姿だったといいます。ところが、みるみるうちに姿が変わっていきました。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "背中にはこうもりのような翼、足にはひづめ、長い尾。頭は馬かヤギのようだった、と語られます。",
+   "telop": "馬の頭と翼"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "その子は甲高い声で叫び、煙突を抜けて夜の空へ飛び去り、松林の奥に消えた。これが伝説の始まりです。",
+   "fx": "shake"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "助産師を襲ったという話もありますが、それは一部の版だけです。語り手によって、話は少しずつ違っています。",
+   "fx": ""
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "目撃者が語る姿も、ばらばらです。背の高さは人ほどとも、もっと小さいとも言われ、赤く光る目だけは、多くの話に共通しています。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "第二面。初出と広まり方です。実はこの伝説には、モデルになったと考えられる実在の一家がいます。リーズ家です。",
+   "chapter": "初出：嫌われた一家",
+   "scene": "ch2"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "17世紀の終わり、ダニエル・リーズという男がこの地に移り住みました。彼は暦、つまり占星術入りのカレンダーを作って売っていました。",
+   "telop": "ダニエル・リーズ"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "暦は当時、農作業の予定や天気の見通しを知るための、どの家にもある大切な本でした。だからこそ、その作り手の評判は、多くの人の口にのぼったのです。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "ダニエルはクエーカー教徒の仲間でしたが、星占いを載せたことなどで、仲間たちから強く非難されます。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "1700年には、彼を悪魔の手先とまで呼ぶ文書が出されたといいます。こうして、リーズ家には悪魔の印がつけられていきました。",
+   "telop": "悪魔の手先"
+  },
+  {
+   "c": "yomi",
+   "bgm": "normal",
+   "t": "暦を作っただけで、悪魔呼ばわりですか？",
+   "scene": "ch2b"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "宗教の対立に、政治の争いも重なっていました。ダニエルは植民地の総督の側について、クエーカーの人々とさらに対立したのです。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "息子のタイタン・リーズが暦を継ぐと、ライバルが現れます。のちに建国の父の一人となる、ベンジャミン・フランクリンです。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "フランクリンは自分の暦でタイタンの死を予言し、本人が否定しても、幽霊だとからかい続けたとされます。リーズの名は、笑いものにされていきました。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "さらにタイタンは、暦の表紙に竜のような生き物の入った家紋を載せていました。翼のある怪物と、リーズの名。部品がそろい始めます。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "リーズの悪魔という呼び名が活字で確認できるのは、1859年の雑誌の記事です。ジャージー・デビルという名前は、20世紀になってから広まったとされます。",
+   "telop": "1859年"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "つまり、伝説の年とされる1735年から、文字に残るまでに、120年以上の空白があるのです。その間、話は人の口から口へ、少しずつ形を変えていったと考えられます。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "第三面。古い部品です。この伝説の骨組みは、ニュージャージーだけのものではありません。",
+   "chapter": "部品：呪われた子の型",
+   "scene": "ch3"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "母親の呪いの言葉が、本当に子どもを化け物にしてしまう。こうした筋書きは、古くからの民話によく見られる型です。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "別の版では、リーズ母さんは魔女で、子の父親は悪魔だったとも語られます。独立戦争のころ、敵のイギリス兵と恋をしたため呪われた、という版まであります。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "親に見放された子が、人ではないものになる。この形は、聞く人に、家族の言葉の重さを思い知らせる、教訓の役割も持っていました。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "つまり、時代ごとに、そのとき嫌われていたものが、呪いの理由に差しこまれてきたのです。"
+  },
+  {
+   "c": "yomi",
+   "bgm": "normal",
+   "t": "じゃあ、リーズ母さんは、本当にいた人なんですか？",
+   "scene": "ch3b"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "候補とされる女性はいます。ダニエルの息子の妻、デボラ・リーズです。ところが、記録では彼女の夫が遺言で名前を挙げた子どもは12人でした。",
+   "telop": "子は12人"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "13人目の子の記録は見つかっていません。そして、当時の資料にリーズ母さんという呼び名も出てこないと指摘されています。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "また、19世紀には海軍の英雄が大砲で撃った、ナポレオンの兄が目撃した、といった話も語られますが、元になる記録は見つかっていないとされます。"
+  },
+  {
+   "c": "hasu",
+   "bgm": "normal",
+   "t": "……名前だけが、残った……",
+   "fx": "pulse,red"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "第四面。決め手となる謎です。伝説を全米に広めたのは、1909年1月の、たった一週間の騒ぎでした。",
+   "chapter": "謎：1909年の一週間",
+   "scene": "ch4",
+   "fx": "",
+   "telop": "1909年1月"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "始まりは雪の上の足跡です。ひづめのような跡が、屋根の上や塀の向こうへと、ありえない場所に続いていたと報じられました。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "それから毎日のように、新聞が目撃談を載せます。路面電車の近くに現れた、クラブの建物を襲った、警官が発砲した。",
+   "fx": "flicker",
+   "short": true
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "フィラデルフィアの新聞は、南ジャージーじゅうに正体不明の何かが現れた、と一面で伝えたといいます。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "目撃の話は、わずか一週間で、川向こうのペンシルベニアや、さらに離れた州にまで広がったとされます。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "新聞にとって、怪物は売れる記事でした。一紙が書けば、別の新聞がもっと派手な話を載せる。騒ぎは紙面の上で大きくなっていった、とも考えられています。",
+   "fx": "scan"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "仕事を休む人が出て、学校を休みにした所もあったとされます。武器を持って松林を見回る人々まで現れました。",
+   "fx": ""
+  },
+  {
+   "c": "yomi",
+   "bgm": "normal",
+   "t": "それで、捕まったんですか？",
+   "scene": "ch4b"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "捕まりました。少なくとも、そういうことになっていました。フィラデルフィアの見世物小屋が、生け捕りにした怪物を公開すると広告を出したのです。入場料を払って見に来た客は、大勢にのぼったとも伝えられます。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "ところが中身は、翼と爪を付けたカンガルーでした。仕掛けたのは、元新聞記者の宣伝マン、ノーマン・ジェフリーズだったとされます。",
+   "telop": "翼のカンガルー",
+   "short": true
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "彼は何年も後にこの仕掛けを認めました。足跡の一部も、自分で付けたと認めた人がいたといいます。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "第五面。その後の展開です。騒ぎが去っても、ジャージー・デビルは消えませんでした。",
+   "chapter": "その後：州の顔になった怪物",
+   "scene": "ch5"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "20世紀を通じて、家畜が襲われた、赤い目を見た、といった話が何度もニュースになりました。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "正体については、いくつかの説明があります。一つは鳥です。迷いこんだカナダヅルは背が人の腰より高く、翼を広げると大きく、鳴き声も甲高いのです。",
+   "telop": "カナダヅル説"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "研究者の中には、1909年の騒ぎを集団ヒステリーの典型的な例だと見る人もいます。不安が広がると、ありふれた物音や影まで、怪物に見えてしまうのです。",
+   "fx": "fog"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "もう一つは、松林の住人への偏見です。貧しい人々が住む土地として見下されたことが、怪物の住む森というイメージを強めた、という指摘があります。",
+   "scene": "ch5b"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "そして今では、ジャージー・デビルは州の顔です。ニュージャージー州のプロアイスホッケーチームの名前にもなりました。",
+   "telop": "州の顔"
+  },
+  {
+   "c": "yomi",
+   "bgm": "normal",
+   "t": "怖がられていた怪物が、応援されるようになっちゃったんですね。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "悪口から生まれた怪物が、地元の誇りに変わった。ここに、この伝説のいちばん面白いところがあります。怖さは、時間がたつと、親しみに変わることもあるのです。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "最後に、まとめです。ジャージー・デビルは、なぜ300年近くも語り継がれたのか。三つの条件に分けてみます。",
+   "chapter": "まとめ：怪物が生まれる三つの条件",
+   "scene": ""
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "一つ目は、嫌われた名前です。宗教と政治の争いで、リーズという名に悪魔の印が先についていました。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "二つ目は、正体の見えない場所です。広く暗い松林は、何が出てもおかしくない舞台を用意しました。"
+  },
+  {
+   "c": "yomi",
+   "bgm": "normal",
+   "t": "三つ目は？"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "三つ目は、売れる物語です。新聞は部数のために目撃談を競い、見世物小屋はそれをお金に変えました。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "どれか一つでも欠けていたら、リーズ家の悪口は、古い町のうわさ話のまま、とうに忘れられていたかもしれません。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "ending",
+   "t": "もう一度、結論です。ジャージー・デビルは、一家への悪口と、新聞の騒ぎと、見世物の詐欺が、長い時間をかけて一匹にまとまった伝説です。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "ending",
+   "t": "怪物を作ったのは松林ではなく、それを語りたがった人の口だったのです。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "ending",
+   "t": "次回は、タオス・ハム。アメリカの小さな町で、一部の人にだけ聞こえるという、謎の低い音を分解します。"
+  },
+  {
+   "c": "yomi",
+   "bgm": "ending",
+   "t": "……選ばれたのは、あなたです。チャンネル登録、お願いします。"
+  },
+  {
+   "c": "hasu",
+   "bgm": "ending",
+   "t": "……屋根の上で、音がした……"
+  }
+ ]
+}
