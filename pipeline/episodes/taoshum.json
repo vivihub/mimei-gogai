@@ -1,0 +1,418 @@
+{
+ "id": "taoshum",
+ "title": "タオス・ハム",
+ "subtitle": "一部の人にだけ聞こえる低いうなり",
+ "thumb_text": "その音は／どこから？",
+ "category": "怪異新聞",
+ "summary": "1990年代のはじめ、米ニューメキシコ州タオスで、一部の住人だけに聞こえる低いうなり音が問題になりました。1993年の科学者チームの調査、約2パーセントという見積もり、ブリストルやココモなど世界のハム、そして外の音と低い耳鳴りという二つの説明までをたどります。場面は当チャンネル独自のイメージアニメーションで、人物は顔のないシルエットだけで描いています。",
+ "sources": [
+  "Wikipedia「The Hum」 https://en.wikipedia.org/wiki/The_Hum",
+  "Benjamin Radford「What is the Taos Hum?」Live Science https://www.livescience.com/43519-taos-hum.html",
+  "Philip Perry「This mysterious sound drives some to insanity」Big Think 2017-11-16 https://bigthink.com/culture-religion/this-mysterious-sound-drives-some-to-insanity-suicide/",
+  "Joe Roberts「The Unusual Humming Noise In New Mexico That Still Baffles Scientists」Sciencing 2025-04-24 https://www.sciencing.com/1837369/unusual-humming-noise-new-mexico-baffles-scientists",
+  "Thomas Begich「The Taos Hum」（1990年代の記事の転載） https://www.qsl.net/w5www/taoshum.html",
+  "Anastasia Scott「People Have Heard an Unexplained Hum for 50 Years」Discover Magazine 2026-06-03 https://www.discovermagazine.com/people-have-heard-an-unexplained-hum-for-50-years-it-may-be-coming-from-inside-their-own-heads-49193"
+ ],
+ "scenes": {
+  "hook": "A dark adobe house at night under stars; one lit window; low-frequency sound rings pulsing out from inside; a faceless silhouette sitting up in bed.",
+  "ch1": "High desert mesa with adobe houses and mountains; a pale moon; slow sine waves drifting across the sky.",
+  "ch1b": "Bedroom interior: two beds, one faceless sleeper calm, one sitting up; a waveform only on one side.",
+  "ch2": "A survey form stack and a map of New Mexico with Taos marked; lamp light.",
+  "ch2b": "Bar chart of 1,440 responses with a 2% highlight; frequency dial 30-80 Hz.",
+  "ch3": "A 1970s British terraced street at night; letters flying into a newspaper office.",
+  "ch3b": "World map with glowing report dots appearing.",
+  "ch4": "An RV with a microphone mast and instruments; oscilloscope showing flat lines with 60 Hz spikes.",
+  "ch4b": "An industrial plant with a cooling tower and fan; sound waves; a red X.",
+  "ch5": "Gas pipeline across desert and a radio antenna; faint waves converging on a house.",
+  "ch5b": "A stylized cross-section of an ear (no face) with a spiral cochlea glowing and emitting faint waves."
+ },
+ "motion": {
+  "hook": "Integer-cycle loop: camera drift, two moving elements, light flicker.",
+  "ch1": "Integer-cycle loop: camera drift, two moving elements, light flicker.",
+  "ch1b": "Integer-cycle loop: camera drift, two moving elements, light flicker.",
+  "ch2": "Integer-cycle loop: camera drift, two moving elements, light flicker.",
+  "ch2b": "Integer-cycle loop: camera drift, two moving elements, light flicker.",
+  "ch3": "Integer-cycle loop: camera drift, two moving elements, light flicker.",
+  "ch3b": "Integer-cycle loop: camera drift, two moving elements, light flicker.",
+  "ch4": "Integer-cycle loop: camera drift, two moving elements, light flicker.",
+  "ch4b": "Integer-cycle loop: camera drift, two moving elements, light flicker.",
+  "ch5": "Integer-cycle loop: camera drift, two moving elements, light flicker.",
+  "ch5b": "Integer-cycle loop: camera drift, two moving elements, light flicker."
+ },
+ "lines": [
+  {
+   "c": "mimei",
+   "bgm": "ominous",
+   "t": "夜、家の中だけで鳴る音。",
+   "scene": "hook",
+   "telop": "ニューメキシコ",
+   "fx": "pulse"
+  },
+  {
+   "c": "mimei",
+   "bgm": "ominous",
+   "t": "遠くでディーゼルエンジンが回り続けるような低いうなり。でも隣で寝る家族には、何も聞こえない。"
+  },
+  {
+   "c": "hasu",
+   "bgm": "ominous",
+   "t": "……ほら、まだ鳴ってる……",
+   "fx": "pulse,red"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "先に結論。音源は今も見つかっていません。ただ多くの研究者は、外の音と耳の中の音、その両方が混ざった現象だと考えています。",
+   "telop": "音源は不明",
+   "fx": "zoom"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "未明新聞のミメイです。今日は、タオス・ハムを部品ごとに分解します。",
+   "scene": ""
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "第一面。出来事の詳細です。舞台はアメリカ南西部、ニューメキシコ州の北にある小さな町、タオス。乾いた高原と山に囲まれた、芸術家の多い静かな町です。",
+   "chapter": "出来事：消えない低い音",
+   "scene": "ch1",
+   "fx": "fog"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "夜になると、車の音も人の声もほとんど聞こえなくなる。都会の騒がしさとは無縁の、そんな土地です。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "1990年代のはじめ、この町の一部の住人が、奇妙な音について訴え始めました。どこからともなく、低い音がずっと鳴っている、というのです。",
+   "telop": "1990年代初め"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "聞こえる人たちは、その音をこう説明しました。遠くでディーゼルエンジンがアイドリングしているような、低いうなり。トラックが近くで止まっているような響き。",
+   "fx": ""
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "音は、昼より夜に強くなると言われました。外よりも、家の中の方がよく聞こえる。窓を閉めても、耳をふさいでも、消えないという人もいました。"
+  },
+  {
+   "c": "yomi",
+   "bgm": "normal",
+   "t": "耳をふさいでも聞こえるって、それ、どこで鳴ってるんですか？",
+   "scene": "ch1b"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "そこが、この話の核心です。同じ家で暮らす家族にも、すぐ隣にいる人にも、聞こえないことが多かったのです。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "眠れない、頭が痛い、いらいらする。体の不調を訴える人も出てきました。聞こえない人には、その苦しみが伝わりません。家族に話しても、気のせいだと言われてしまうのです。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "音そのものよりも、誰にも分かってもらえないことが辛かった、と語る人もいたといいます。",
+   "fx": "flicker"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "やがて、聞こえる人たちは互いを探して集まり、声を上げ始めます。この音を、タオス・ハムと呼ぶようになりました。ハムとは、英語でうなり音という意味です。",
+   "telop": "タオス・ハム",
+   "fx": ""
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "第二面。初出と広まり方です。音の話は、小さな町の悩みでは終わりませんでした。",
+   "chapter": "調査：科学者が町に来た",
+   "scene": "ch2"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "1993年、聞こえる人たちの訴えは、州選出の連邦議員たちに届きます。議員たちは、原因を調べるよう求めました。",
+   "telop": "1993年"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "集まったのは、地元のニューメキシコ大学や、国の研究所の科学者たち。サンディア国立研究所や、ロスアラモス国立研究所の名も挙がっています。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "調査をまとめたのは、ニューメキシコ大学の工学の名誉教授、ジョー・マリンズ。十数人の調査チームでした。",
+   "telop": "十数人の調査団"
+  },
+  {
+   "c": "yomi",
+   "bgm": "normal",
+   "t": "国の研究所まで出てくるなんて、本気ですね。",
+   "scene": "ch2b"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "チームはまず、聞こえる人だけでなく、町の人たちに広くアンケートを取りました。答えたのは、およそ1440人です。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "質問は、いつ聞こえるか、どこで聞こえるか、どんな音か。聞こえる人の答えを、一つずつ集めていきました。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "その結果から、町の人のおよそ2パーセントがこの音を聞いている、と見積もられました。百人に二人ほどです。",
+   "telop": "約2パーセント"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "聞こえる時間は、夜から朝にかけてという答えが多く、ほぼ毎週のように聞いているという人も少なくなかったとされます。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "聞こえる人は、30代から50代くらいの中年の人が多く、男女の差はほとんど無かったとされます。音の高さは人によって違い、およそ30から80ヘルツ。とても低い音です。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "このニュースは新聞やテレビを通じて全米に伝わりました。そして、自分の町でも同じ音が聞こえる、という声が、あちこちから上がり始めたのです。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "第三面。古い部品です。実はこの音には、タオスより前の先輩がいました。",
+   "chapter": "部品：世界のハム",
+   "scene": "ch3"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "1970年代、イギリスのブリストル。ここでも、正体の分からない低い音に悩む人たちが現れました。",
+   "telop": "ブリストル"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "1977年には、地元の新聞に、およそ800通の手紙が届いたと伝えられています。眠れない、音が止まらない、どこから鳴っているのか分からない、という訴えでした。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "近くの工場の換気扇が疑われたこともありました。ところが、その工場が閉まっても、音の訴えは消えなかったといいます。"
+  },
+  {
+   "c": "yomi",
+   "bgm": "normal",
+   "t": "じゃあ、世界中で鳴ってるってことですか？",
+   "scene": "ch3b"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "報告は、イギリス、アメリカ、カナダ、オーストラリア、ニュージーランドなど、各地から寄せられています。どの国でも、低い、うなるような音、夜の家の中でよく聞こえる、という説明はよく似ています。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "2012年には、世界中の報告を集めて地図にする取り組みも始まりました。自分も聞こえる、という人が書き込める仕組みです。",
+   "telop": "世界のハム地図"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "そして多くの場所で、同じことが起きています。聞こえる人は少数で、聞こえない人には分からない。そして、音源が見つからない。"
+  },
+  {
+   "c": "hasu",
+   "bgm": "normal",
+   "t": "……どの町にも、いる……",
+   "fx": "pulse,red"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "第四面。決め手となる謎です。タオスの調査チームは、音を捕まえようとしました。",
+   "chapter": "謎：機械には何も映らない",
+   "scene": "ch4"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "聞こえる人たちの家に、感度の高いマイクや、地面の揺れを測る機械、磁場を測る機械を置いて、記録を取ったのです。",
+   "fx": "scan"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "さらにチームは、聞こえる人に、自分の聞いている音と同じ高さの音を機械で作って合わせてもらう、という実験もしました。音そのものではなく、聞いている人の耳を調べようとしたのです。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "ところが、記録に残ったのは、電線の音や、ラジオやテレビの電波など、どこにでもあるものばかり。ハムと言える特別な音は、見つかりませんでした。",
+   "short": true,
+   "fx": ""
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "つまり、聞こえる人がいるのに、機械には何も映らない。ここが、タオス・ハムのいちばん不気味なところです。",
+   "fx": "shake"
+  },
+  {
+   "c": "yomi",
+   "bgm": "normal",
+   "t": "機械に映らないなら、気のせい、ってことになっちゃうんですか？",
+   "scene": "ch4b",
+   "fx": ""
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "そう簡単ではありません。実際に音源が見つかった町もあるからです。アメリカのインディアナ州ココモでは、2003年に市が調査費を出しました。",
+   "telop": "ココモ"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "調べると、工場の冷却塔や空気を送る機械が、低い音を出していたことが分かりました。ところが対策をした後も、音を訴える人は残ったとされます。",
+   "short": true
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "外に本物の音がある場合と、ない場合。ハムと呼ばれるものの中には、別々の原因が混ざっているのかもしれません。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "第五面。その後の展開です。原因の説明は、大きく分けて二つの方向から出されています。",
+   "chapter": "その後：音は耳の中に",
+   "scene": "ch5"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "一つは、外の音です。高い圧力のガス管、工場の機械、軍の低い周波数の電波。遠くの小さな音が、静かな夜の家の中で増幅される、という説です。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "実際に、高い圧力のガス管の近くで、似た音の訴えが集まっていたという報告もあります。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "もう一つは、耳の中の音です。耳鳴りのように、外に音が無くても、聞こえの仕組みそのものが低い音を作ってしまう、という考えです。",
+   "telop": "低い耳鳴り説"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "実は、健康な耳でも、耳の奥がかすかな音を自分で出していることがあると知られています。これを耳音響放射と呼びます。",
+   "scene": "ch5b"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "健康な大人の多くに、この小さな音があるとも言われます。ふだんは気づきませんが、とても静かな場所では、意識にのぼることがあるのかもしれません。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "一方で、思いこみが町に広がっただけだ、という見方もあります。ただ、多くの専門家は、それだけでは説明できないと考えています。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "最近の研究では、ハムに悩む人の多くは、低い音の耳鳴りの一種ではないか、と考えられ始めています。"
+  },
+  {
+   "c": "yomi",
+   "bgm": "normal",
+   "t": "じゃあ、聞こえてる音は、本物なんですね。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "そうです。たとえ耳の中で生まれた音でも、本人にとっては本物の音です。気のせいでも、うそでもありません。だからこそ、聞こえる人の苦しみは本物なのです。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "最後に、まとめです。タオス・ハムは、なぜ30年以上も語られ続けているのか。三つの条件に分けてみます。",
+   "chapter": "まとめ：ハムの三つの条件",
+   "scene": ""
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "一つ目は、静けさです。夜の家の中、乾いた高原の町。ほかの音が消えたとき、低い音だけが浮かび上がります。昼の町では、決して気づかない音です。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "二つ目は、一部の人にしか聞こえないことです。分かってもらえない苦しみが、人を集め、声を大きくしました。"
+  },
+  {
+   "c": "yomi",
+   "bgm": "normal",
+   "t": "三つ目は？"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "三つ目は、科学が答えを出し切れないことです。調べても音源が見つからない。その空白に、ガス管や軍の電波、さまざまな説が入りこみました。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "そして、聞こえる人どうしがつながり、記録を集め、地図を作った。謎は、人を結びつける力も持っていたのです。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "もし音源がはっきり見つかっていたら、タオス・ハムは、ただの騒音問題として、とうに忘れられていたかもしれません。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "ending",
+   "t": "もう一度、結論です。タオス・ハムの音源は、今も見つかっていません。外の音と耳の中の音、その両方が混ざった現象だと考えられています。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "ending",
+   "t": "いちばん静かな夜にこそ、いちばん消えない音が聞こえるのです。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "ending",
+   "t": "次回は、フェニックスの光。アメリカの夜空に浮かんだ、巨大な光の列の正体を分解します。"
+  },
+  {
+   "c": "yomi",
+   "bgm": "ending",
+   "t": "……選ばれたのは、あなたです。チャンネル登録、お願いします。"
+  },
+  {
+   "c": "hasu",
+   "bgm": "ending",
+   "t": "……今、あなたにも、聞こえた……"
+  }
+ ]
+}
