@@ -1,0 +1,435 @@
+{
+ "id": "phoenixlights",
+ "title": "フェニックスの光",
+ "subtitle": "夜空に並んだ巨大なV字の光",
+ "thumb_text": "あの光は／何だった？",
+ "category": "怪異新聞",
+ "summary": "1997年3月13日の夜、米アリゾナ州フェニックスなどで多くの人が見た「フェニックスの光」。夜8時半ごろのV字の光と、夜10時ごろの光の列という二つの出来事、望遠鏡で飛行機を見たアマチュア天文家、照明弾とシエラ・エストレラの山なみ、州知事の記者会見と10年後の告白までをたどります。場面は当チャンネル独自のイメージアニメーションで、人物は顔のないシルエットだけで描いています。",
+ "sources": [
+  "Wikipedia「Phoenix Lights」 https://en.wikipedia.org/wiki/Phoenix_Lights",
+  "Sky HISTORY「The Phoenix Lights mass UFO sighting」 https://www.history.co.uk/articles/the-phoenix-lights-mass-ufo-sighting",
+  "Phoenix New Times「The 1997 Phoenix Lights are no mystery」 https://www.phoenixnewtimes.com/arts-culture/the-phoenix-lights-are-no-mystery-6661825/",
+  "Cassie Peterson「The Phoenix Lights」Plane & Pilot 2022-09-20 https://planeandpilotmag.com/the-phoenix-lights/",
+  "AP「Former governor says he saw UFO」Deseret News 2007-03-25 https://www.deseret.com/2007/3/25/20009206/former-governor-says-he-saw-ufo/",
+  "NBC News「Former Ariz. governor boosts UFO claims」2007 https://www.nbcnews.com/news/amp/wbna17761943"
+ ],
+ "scenes": {
+  "hook": "Night desert sky over a city skyline; five to seven amber lights in a V formation gliding silently; faceless silhouettes on a rooftop looking up.",
+  "ch1": "Wide desert with saguaro cacti and rocky mountains under a starry sky; a distant city glow; a V of lights crossing.",
+  "ch1b": "Close view of the V formation with a dark suggested shape between the lights blocking stars.",
+  "ch2": "A row of bright lights hovering in an arc low over a mountain ridge to the southwest of a city.",
+  "ch2b": "A handheld 1990s camcorder viewfinder frame showing the row of lights with REC indicator.",
+  "ch3": "A backyard with a large Dobsonian telescope pointed at the sky; a faceless silhouette at the eyepiece.",
+  "ch3b": "Telescope circle view: individual small aircraft silhouettes each with a light, flying in formation.",
+  "ch4": "Flares drifting slowly down under small parachutes, very bright, high above a dark mountain range.",
+  "ch4b": "Side diagram: city on the left, mountain in the middle, flares descending behind the mountain one by one disappearing from sight line.",
+  "ch5": "A press conference podium with microphones and camera flashes; a costumed alien figure silhouette (no face detail).",
+  "ch5b": "A newspaper page dated 2007 with a headline graphic; the V lights reflected faintly."
+ },
+ "motion": {
+  "hook": "Integer-cycle loop: camera drift, two moving elements, light flicker.",
+  "ch1": "Integer-cycle loop: camera drift, two moving elements, light flicker.",
+  "ch1b": "Integer-cycle loop: camera drift, two moving elements, light flicker.",
+  "ch2": "Integer-cycle loop: camera drift, two moving elements, light flicker.",
+  "ch2b": "Integer-cycle loop: camera drift, two moving elements, light flicker.",
+  "ch3": "Integer-cycle loop: camera drift, two moving elements, light flicker.",
+  "ch3b": "Integer-cycle loop: camera drift, two moving elements, light flicker.",
+  "ch4": "Integer-cycle loop: camera drift, two moving elements, light flicker.",
+  "ch4b": "Integer-cycle loop: camera drift, two moving elements, light flicker.",
+  "ch5": "Integer-cycle loop: camera drift, two moving elements, light flicker.",
+  "ch5b": "Integer-cycle loop: camera drift, two moving elements, light flicker."
+ },
+ "lines": [
+  {
+   "c": "mimei",
+   "bgm": "ominous",
+   "t": "夜空に、巨大な光のV字。",
+   "scene": "hook",
+   "telop": "アリゾナ州",
+   "fx": "pulse"
+  },
+  {
+   "c": "mimei",
+   "bgm": "ominous",
+   "t": "音もなく街の上を横切り、やがて山の向こうへ消えた。見上げた人は、数えきれないほどでした。"
+  },
+  {
+   "c": "hasu",
+   "bgm": "ominous",
+   "t": "……光が、並んでいる……",
+   "fx": "pulse,red"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "先に結論。正体は、軍の飛行機の編隊と、訓練で落とされた照明弾。二つの別の出来事が重なったものと説明されています。",
+   "telop": "二つの出来事",
+   "fx": "zoom"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "未明新聞のミメイです。今日は、フェニックスの光を部品ごとに分解します。",
+   "scene": ""
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "第一面。出来事の詳細です。1997年3月13日の夜。舞台はアメリカ南西部、ネバダ州からアリゾナ州にかけての広い空です。",
+   "chapter": "出来事：夜空のV字",
+   "scene": "ch1",
+   "telop": "1997年3月13日",
+   "fx": "fog"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "乾いた砂漠と、ごつごつした岩山に囲まれた大都市、フェニックス。晴れた春の夜で、空には星がよく見えていました。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "フェニックスは、アリゾナ州でいちばん大きな街です。周りにはいくつもの町が広がり、夜になると、街の明かりが砂漠の中に大きく浮かび上がります。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "夜8時ごろから、ネバダ州の方で、空に不思議な光が並んでいる、という報告が出始めます。光は南東へ、アリゾナ州の方へと進んでいきました。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "見た人たちの説明は、場所が離れていても、よく似ていました。オレンジ色の光が五つから七つ、V字の形に並んでいる。そして、ゆっくりと、音もなく動いていく。",
+   "fx": ""
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "夜8時半ごろには、その光の列がフェニックスの上空を北から南へ横切った、と伝えられています。",
+   "telop": "夜8時半"
+  },
+  {
+   "c": "yomi",
+   "bgm": "normal",
+   "t": "V字って、ブーメランみたいな形ですか？",
+   "scene": "ch1b"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "そうです。中には、光と光の間に黒い大きな機体があって、星を隠していた、と話す人もいました。巨大な一つの乗り物だった、というのです。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "見た人の数は、数百人とも数千人とも言われます。仕事帰りの人、庭で星を見ていた人、車を止めて空を見上げた人。家族を呼んで、みんなで外に出た人もいました。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "警察や空港、地元のテレビ局には、あれは何だ、今のは何だったのか、という電話が次々にかかってきました。",
+   "fx": "flicker"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "ところが、この夜の話は、これで終わりではありませんでした。",
+   "fx": ""
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "第二面。二つ目の光です。夜10時ごろ、今度は別の光が現れました。",
+   "chapter": "目撃：夜10時の光の列",
+   "scene": "ch2",
+   "telop": "夜10時"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "フェニックスの南西の空に、明るい光が横一列に並び、ほとんど動かずに、じっと浮かんでいたのです。風に流される様子もありませんでした。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "光は、弧を描くように並び、しばらくすると、一つ、また一つと、消えていきました。",
+   "fx": ""
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "撮影された映像を見ると、光は横に長い弧のように並び、街の夜景の上で、しばらく静かにとどまっています。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "この光は、多くの人がビデオカメラで撮影しました。その映像はテレビで何度も流され、全米で知られるようになります。",
+   "telop": "テレビで全米へ"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "このころ、家庭用のビデオカメラが広まっていました。だからこそ、たくさんの映像が残り、何度も見返されることになったのです。"
+  },
+  {
+   "c": "yomi",
+   "bgm": "normal",
+   "t": "動かない光って、ちょっと怖いですね。",
+   "scene": "ch2b"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "そうなんです。そして多くの人は、八時半のV字と、十時の光の列を、同じ一つの出来事だと受け止めました。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "巨大な乗り物が、街の上に浮かんで、そして消えた。そんな話として、広まっていったのです。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "でも、ここが大事なところです。この夜の光は、時間も場所も違う、二つの出来事でした。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "まずは、一つ目のV字から、部品を見ていきましょう。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "第三面。古い部品です。V字の光を、望遠鏡でのぞいていた人がいました。",
+   "chapter": "部品：望遠鏡に映ったもの",
+   "scene": "ch3"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "フェニックスの隣町、スコッツデールに住むアマチュア天文家、ミッチ・スタンリー。大きな望遠鏡を持っていた人です。",
+   "telop": "アマチュア天文家"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "望遠鏡は、肉眼では一つの点にしか見えない光を、大きく拡大して見せてくれます。暗い空でも、細かい形まで見分けられる道具です。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "彼はその夜、V字の光を望遠鏡でとらえました。そこに見えたのは、一機一機の飛行機だった、と話しています。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "飛行機だった、見まちがえようがない。のちに彼は、そう語ったと伝えられています。"
+  },
+  {
+   "c": "yomi",
+   "bgm": "normal",
+   "t": "一つの巨大な乗り物じゃなくて、何機もの飛行機だったんですか？",
+   "scene": "ch3b"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "そう説明されています。この夜、アメリカ軍の攻撃機、A-10の編隊が、訓練のためにこの空を飛んでいたとされるのです。",
+   "telop": "A-10の編隊"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "飛行機が間をあけて並んで飛ぶと、下から見ると、光だけがV字に浮かびます。機体は暗い夜空にまぎれて見えません。点と点を、人の目が勝手に線で結んでしまうのです。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "光と光の間に黒い機体が見えた、という証言も、暗い空と光の組み合わせが、人の目にそう見せたのかもしれません。",
+   "fx": ""
+  },
+  {
+   "c": "hasu",
+   "bgm": "normal",
+   "t": "……つながって、見える……",
+   "fx": "pulse,red"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "第四面。決め手となる謎です。では、十時の光の列は何だったのか。",
+   "chapter": "謎：山の向こうに消えた光",
+   "scene": "ch4"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "この夜、メリーランド州の州兵の部隊がアリゾナで冬の訓練をしていました。乗っていたのは、同じA-10です。",
+   "fx": "scan"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "訓練の場所は、フェニックスの南西にある、軍の射撃訓練場。部隊はそこで、夜間の照明弾を落としていた、と説明されています。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "照明弾は、パラシュートで、ゆっくりと時間をかけて降りてくる、とても明るい光です。下から見ると、空中に止まっているように見えます。",
+   "telop": "照明弾",
+   "short": true,
+   "fx": ""
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "照明弾は、夜の訓練で地上を明るく照らすための道具です。一つ一つがとても明るく、遠くの街からでもはっきり見えます。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "では、なぜ一つずつ消えたのか。答えは、山です。光は、フェニックスの南西にある山なみ、シエラ・エストレラの向こうへ落ちていったのです。",
+   "fx": "shake"
+  },
+  {
+   "c": "yomi",
+   "bgm": "normal",
+   "t": "山の向こうに落ちたから、消えたように見えたんですね。",
+   "scene": "ch4b",
+   "fx": ""
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "そうです。街から見ると、山の影に入った光から順に見えなくなる。まるで、空の光が、一つずつ消されていくように見えたのです。",
+   "short": true
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "照明弾は、ずっと高いところで光るので、山の向こうのものでも、街から見上げることができました。だから距離が分かりにくく、街のすぐ上に浮かんでいるように見えたのです。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "当初、軍はすぐには説明しませんでした。照明弾だったと発表されたのは、数か月後のことです。その間に、うわさは広がり、謎はどんどん大きく育っていきました。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "第五面。その後の展開です。話をさらに大きくしたのは、州知事でした。",
+   "chapter": "その後：州知事の告白",
+   "scene": "ch5"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "当時のアリゾナ州知事、ファイフ・サイミントン。1997年の6月、彼は記者会見を開き、犯人を見つけた、と発表しました。",
+   "telop": "1997年6月"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "そこに連れてこられたのは、宇宙人の着ぐるみを着た、知事の側近でした。会場は笑いに包まれました。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "こうして、フェニックスの光の話は、ただの目撃談から、政治やテレビも巻きこんだ大きな話題へと育っていきました。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "騒ぎを落ち着かせるための冗談でした。でも、本気で不安を感じていた人たちの中には、ばかにされた、と受け止めた人もいました。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "ところが、10年後の2007年。サイミントン元知事は、実は自分もあの夜、光を見ていた、と打ち明けたのです。",
+   "scene": "ch5b",
+   "telop": "10年後の告白"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "自分はパイロットで、飛ぶ機械はほとんど知っている。でも、あれは見たことのない、巨大なものだった。そう語ったと伝えられています。"
+  },
+  {
+   "c": "yomi",
+   "bgm": "normal",
+   "t": "知事が見たって言うなら、信じたくなっちゃいますね。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "そうですね。ただ、本人が何を見たのか、時間がいつだったのかまでは、はっきりしていません。そして2008年には、同じ街で、また光の列が現れます。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "このときは、近所の人が、照明弾を風船につけて飛ばした、と名乗り出たと伝えられています。光の列は、条件さえそろえば、人の手でも作れてしまうのです。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "最後に、まとめです。フェニックスの光は、なぜ今も語られ続けているのか。三つの条件に分けてみます。",
+   "chapter": "まとめ：光の三つの条件",
+   "scene": ""
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "一つ目は、見た人の多さです。一人の目撃なら見まちがいで済みますが、何百人もとなると話は別です。大都市の上、晴れた夜。たくさんの人が、同じ空を、同じ時間に見上げていました。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "二つ目は、二つの出来事が一つに重なったことです。V字の編隊と、十時の照明弾。別々の光が、一つの巨大な乗り物の物語になりました。"
+  },
+  {
+   "c": "yomi",
+   "bgm": "normal",
+   "t": "三つ目は？"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "三つ目は、説明の遅れと、知事の冗談です。答えがすぐに出なかった空白に、うわさと不信が入りこみ、10年後の告白が、それにまた火をつけました。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "飛行機も照明弾も、それぞれは、ありふれたものです。でも、それが同じ夜、同じ空に並んだとき、人々の目には、一つの巨大な何かに見えたのです。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "そして、それを見上げた人たちが映像を撮り、話を語りつぎ、謎は今も、毎年のように取り上げられ続けているのです。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "ending",
+   "t": "もう一度、結論です。フェニックスの光は、軍の飛行機の編隊と、山の向こうに落ちた照明弾。二つの別の出来事が重なったものと説明されています。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "ending",
+   "t": "ただ、あの夜に空を見上げた人の驚きは、今も本物のまま残っています。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "ending",
+   "t": "次回は、ベル・ウィッチ。アメリカの開拓地で、一家を苦しめたと語られる、声だけの怪異を分解します。"
+  },
+  {
+   "c": "yomi",
+   "bgm": "ending",
+   "t": "……見上げたのは、あなたです。チャンネル登録、お願いします。"
+  },
+  {
+   "c": "hasu",
+   "bgm": "ending",
+   "t": "……今夜も、空に、並んでいる……"
+  }
+ ]
+}
