@@ -1,0 +1,424 @@
+{
+ "id": "bellwitch",
+ "title": "ベル・ウィッチ",
+ "subtitle": "開拓地の一家を苦しめた姿なき声",
+ "thumb_text": "声の正体は／誰だった？",
+ "category": "怪異新聞",
+ "summary": "1817年ごろから米テネシー州のベル家で起きたとされる、壁の音と姿のない声の怪異「ベル・ウィッチ」。奇妙な動物、娘ベッツィへの嫌がらせ、将軍の訪問、父ジョン・ベルの死と小びんの伝承をたどり、当時の記録が無く物語の多くが1894年の本で形になったという点までを分解します。場面は当チャンネル独自のイメージアニメーションで、人物は顔のないシルエットだけで描いています。",
+ "sources": [
+  "Wikipedia「Bell Witch」 https://en.wikipedia.org/wiki/Bell_Witch",
+  "World History Encyclopedia「The Bell Witch」 https://www.worldhistory.org/article/2810/the-bell-witch/",
+  "North Carolina Dept. of Natural and Cultural Resources「Bewitched in Tennessee」2016-12-20 https://www.dncr.nc.gov/blog/2016/12/20/bewitched-tennessee",
+  "Tennessee State Library and Archives「The Bell Witch」 https://s3.amazonaws.com/sharetngov.tnsosfiles.com/tsla/exhibits/myth/bellwitch.htm",
+  "Mental Floss「The Bell Witch of Tennessee」 https://mentalfloss.com/culture/folklore-mythology/bell-witch-tennessee",
+  "AP「Historian, descendant recount Bell Witch legend」Washington Times 2018-11-04 https://m.washingtontimes.com/news/2018/nov/4/historian-descendant-recount-bell-witch-legend/"
+ ],
+ "scenes": {
+  "hook": "A log cabin interior at night lit by one candle; the wooden wall shows knock ripples; shadows of quilts; faceless silhouettes huddled.",
+  "ch1": "A frontier farm by a river under a pale moon: log cabin, split-rail fence, cornfield, woods.",
+  "ch1b": "A strange dog-shaped creature with long rabbit ears in a moonlit field, half transparent, fading.",
+  "ch2": "Inside the cabin: a candle; floating curling sound lines forming in the air; an open bible on a table.",
+  "ch2b": "Many lanterns approaching the cabin along a dirt road at night: visitors.",
+  "ch3": "A horse-drawn wagon stuck on a forest road at night; wheels not turning; lantern.",
+  "ch3b": "A torn engagement ribbon and two wedding rings drifting apart on a wooden table.",
+  "ch4": "A small dark glass vial on a cupboard shelf glowing faintly; candle light.",
+  "ch4b": "A fireplace with a blue flame flaring up.",
+  "ch5": "An old printed book from 1894 opening, pages turning; dust in light.",
+  "ch5b": "A cave entrance in limestone with a lantern inside; tourists' faint light."
+ },
+ "motion": {
+  "hook": "Integer-cycle loop: camera drift, two moving elements, light flicker.",
+  "ch1": "Integer-cycle loop: camera drift, two moving elements, light flicker.",
+  "ch1b": "Integer-cycle loop: camera drift, two moving elements, light flicker.",
+  "ch2": "Integer-cycle loop: camera drift, two moving elements, light flicker.",
+  "ch2b": "Integer-cycle loop: camera drift, two moving elements, light flicker.",
+  "ch3": "Integer-cycle loop: camera drift, two moving elements, light flicker.",
+  "ch3b": "Integer-cycle loop: camera drift, two moving elements, light flicker.",
+  "ch4": "Integer-cycle loop: camera drift, two moving elements, light flicker.",
+  "ch4b": "Integer-cycle loop: camera drift, two moving elements, light flicker.",
+  "ch5": "Integer-cycle loop: camera drift, two moving elements, light flicker.",
+  "ch5b": "Integer-cycle loop: camera drift, two moving elements, light flicker."
+ },
+ "lines": [
+  {
+   "c": "mimei",
+   "bgm": "ominous",
+   "t": "夜ごと、壁をたたく音。",
+   "scene": "hook",
+   "telop": "テネシー州",
+   "fx": "pulse"
+  },
+  {
+   "c": "mimei",
+   "bgm": "ominous",
+   "t": "やがてその音は、人の言葉をしゃべり始めた。開拓地の一家を、四年にわたって苦しめた声です。"
+  },
+  {
+   "c": "hasu",
+   "bgm": "ominous",
+   "t": "……わたしは、ここにいる……",
+   "fx": "pulse,red"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "先に結論。声の正体は分かっていません。そして、当時の記録は一つも残っておらず、物語の多くは、六十年以上あとの本で形になったと考えられています。",
+   "telop": "当時の記録なし",
+   "fx": "zoom"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "未明新聞のミメイです。今日は、ベル・ウィッチを部品ごとに分解します。",
+   "scene": ""
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "第一面。出来事の詳細です。舞台はアメリカ南部、テネシー州の北の端。レッド川のほとり、今のアダムズという町の近くです。",
+   "chapter": "出来事：農場に来た声",
+   "scene": "ch1",
+   "fx": "fog"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "ここに、ジョン・ベルという農夫が、妻と子どもたちと暮らしていました。一家は、ノースカロライナ州から移り住んできた開拓者です。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "まわりは深い森と畑ばかり。夜になれば、ろうそくの明かりのほかに光はなく、川の音と虫の声だけが聞こえる。そんな静かな土地でした。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "1817年、奇妙なことが始まります。ある日、ジョン・ベルは畑で、見たことのない動物に出会いました。",
+   "telop": "1817年"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "伝えられる姿は、犬のような体に、うさぎのような頭。ジョン・ベルが銃で撃っても、その動物は傷ひとつ負わず、ふっと消えてしまったといいます。",
+   "fx": ""
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "その夜から、家の中で音がするようになりました。壁をたたく音、何かを引っかく音、ネズミがかじるような音。羽ばたくような音がしたという話もあります。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "寝ている子どもの布団が、見えない手で引きはがされることもあったといいます。",
+   "fx": "flicker"
+  },
+  {
+   "c": "yomi",
+   "bgm": "normal",
+   "t": "動物に、壁の音に、布団……。家族は、さぞ怖かったでしょうね。",
+   "scene": "ch1b",
+   "fx": ""
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "そうですね。特に、ひどい目にあったとされるのが、娘のベッツィです。当時は、まだ十代の少女でした。",
+   "telop": "娘ベッツィ"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "ベッツィは、見えない何かにほおをたたかれたり、髪を引っぱられたり、つねられたりしたと伝えられています。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "ジョン・ベルは、はじめは家族だけの秘密にしていました。けれど、どうにもならなくなり、近所の人に打ち明けます。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "話を聞いた近所の人たちは、ベル家に泊まりこんで、音の正体を確かめようとしました。ところが、彼らもまた、同じ音を聞くことになったと伝えられています。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "第二面。声の正体と広まり方です。やがて、音は言葉に変わりました。",
+   "chapter": "目撃：しゃべる何か",
+   "scene": "ch2"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "最初は、かすかなささやき。やがて、はっきりと聞き取れる声で、家の人や客に話しかけるようになったのです。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "伝承によると、その声は、自分は霊だと名乗ったとされます。ただし、何のために来たのかは、はっきりとは語りませんでした。",
+   "telop": "自らを霊と名乗る"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "さらに声は、遠く離れた二つの教会で同じ日に行われた説教を、二つともそっくり繰り返してみせたといいます。その場にいなかったはずなのに、です。"
+  },
+  {
+   "c": "yomi",
+   "bgm": "normal",
+   "t": "姿は見えないのに、声だけがする……。いちばん怖いやつじゃないですか。",
+   "scene": "ch2b"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "そうなんです。うわさはたちまち広まり、ベル家には、声を聞こうとする人たちが、遠くから訪ねてきたと伝えられています。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "一方で、声は自分の正体について、話すたびに違うことを言いました。昔の住人の霊だと言ったり、魔女の使いだと言ったり。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "こうして、この声はいつしか、ベル家の魔女、ベル・ウィッチと呼ばれるようになりました。",
+   "telop": "ベル・ウィッチ"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "ちなみに、魔女と呼ばれてはいますが、誰かがその姿を見たわけではありません。名前だけが先に生まれた、姿のない魔女なのです。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "第三面。物語の部品です。この話には、のちに有名になる場面がいくつも入っています。",
+   "chapter": "部品：有名な場面たち",
+   "scene": "ch3"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "一つは、将軍の訪問です。のちの大統領、アンドリュー・ジャクソンが、うわさを聞いて一家を訪ねてきた、という話です。",
+   "telop": "ジャクソン将軍"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "伝承では、将軍の一行の馬車が、家の近くで急に動かなくなった。そして、どこからか声がして、ようやく車輪が回り出したといいます。"
+  },
+  {
+   "c": "yomi",
+   "bgm": "normal",
+   "t": "大統領まで来たなら、本当の話っぽく聞こえますね。",
+   "scene": "ch3b"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "そこが落とし穴です。ジャクソンの手紙や記録には、この訪問はどこにも出てきません。複数の研究者が、そう指摘しています。",
+   "fx": ""
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "もう一つの場面は、ベッツィの婚約です。ベッツィには、ジョシュア・ガードナーという恋人がいました。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "ところが声は、この結婚に反対し続けたといいます。声に責められ続けたベッツィは、ついに心が折れてしまいます。結局、1821年に、二人の婚約は取りやめになったと伝えられています。",
+   "telop": "1821年"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "ベッツィはその後、別の男性と結婚したとされます。ただ、その年や相手については、資料によって書き方が分かれています。"
+  },
+  {
+   "c": "hasu",
+   "bgm": "normal",
+   "t": "……結婚しては、ならない……",
+   "fx": "pulse,red"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "第四面。決め手となる謎です。物語の中心にあるのは、父親ジョン・ベルの死です。",
+   "chapter": "謎：小びんと父の死",
+   "scene": "ch4"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "声は、なぜかジョン・ベルを強く嫌っていたとされます。やがて彼は体調をくずし、寝こむようになりました。",
+   "fx": "scan"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "1820年の12月。ジョン・ベルは、深い眠りから目を覚まさないまま、亡くなりました。",
+   "telop": "1820年12月",
+   "fx": ""
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "伝承では、そのとき戸棚に、見覚えのない小さなびんが置かれていたといいます。中には、何かの液体が入っていました。",
+   "short": true
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "家族がびんの中身を暖炉の火に投げ入れると、青い炎がぱっと燃え上がった、と語られています。そして声は、自分がやったのだ、と言ったとも伝えられます。",
+   "fx": "shake"
+  },
+  {
+   "c": "yomi",
+   "bgm": "normal",
+   "t": "それって、声が毒を盛ったってことですか？",
+   "scene": "ch4b",
+   "fx": ""
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "物語ではそう語られます。ただ、これを確かめる当時の記録は見つかっていません。亡くなったことは確かでも、その場面は伝承の中だけにあるのです。",
+   "short": true
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "ジョン・ベルの死のあと、声はしだいに弱まっていきました。そして、七年後にまた来る、と言い残して、静かになったとされます。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "伝承では、七年後の1828年に、声は本当にまた現れたといいます。ただ、そのときは短いあいだだけで、すぐに去っていったとされています。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "第五面。その後の展開です。ここからが、この話のいちばん大事なところです。",
+   "chapter": "その後：本が作った伝説",
+   "scene": "ch5"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "実は、この出来事について、当時に書かれた記録は見つかっていません。新聞記事も、日記も、手紙も、です。",
+   "telop": "同時代の記録なし"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "ベル一家がそこに暮らしていたことは確かでも、声や魔女について書いた、その時代の文書が、一つも見つかっていないのです。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "最初に、この話が文書に出てくるのは、1886年のテネシー州の歴史の本だとされます。出来事から、六十年以上がたっていました。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "そして1894年、マーティン・イングラムという人が、ベル・ウィッチの歴史を一冊の本にまとめます。今の伝説の多くは、この本がもとになっています。",
+   "scene": "ch5b",
+   "telop": "1894年の本"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "イングラムは、ベル家の息子が書き残した記録を使った、としています。ところが、その元の記録は、誰も見たことがないのです。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "出来事を直接見た人は、本が出たころには、もう誰も生きていませんでした。研究者の中には、本の多くが作られた話ではないか、と考える人もいます。"
+  },
+  {
+   "c": "yomi",
+   "bgm": "normal",
+   "t": "じゃあ、まったくの作り話なんですか？"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "そうとも言い切れません。ベル一家が実在し、ジョン・ベルが1820年に亡くなったことは確かです。地元で何かが語られていた可能性は十分にあります。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "ただ、私たちが知っている細かな場面の多くは、のちの本で形になったもの。そう考えるのが、いちばん正直な見方です。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "この伝説は、映画の題材にもなりました。2005年の映画のほか、1999年に話題になった森の魔女の映画も、一部この伝説に影響を受けたといわれます。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "近くの洞窟は観光地となり、今も、魔女の住む洞窟として、多くの人が訪れています。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "最後に、まとめです。ベル・ウィッチは、なぜアメリカで最も有名な幽霊の話になったのか。三つの条件に分けてみます。",
+   "chapter": "まとめ：魔女の三つの条件",
+   "scene": ""
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "一つ目は、実在の家族と土地です。人の名前も場所も本物で、今もその土地を訪ねることができる。だから、作り話には聞こえにくいのです。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "二つ目は、姿のない声です。見えないものは、確かめることも、否定することもできません。声だけの怪異は、聞く人の想像で、どこまでも大きくなります。"
+  },
+  {
+   "c": "yomi",
+   "bgm": "normal",
+   "t": "三つ目は？"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "三つ目は、記録の空白です。当時の記録が無い六十年のあいだに、話は語りつがれ、ふくらみ、最後に一冊の本が、それを一つの物語にまとめあげました。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "有名な将軍、こわれた婚約、なぞの小びん。人の心をつかむ場面がそろったことで、伝説は二百年たった今も生き続けているのです。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "ending",
+   "t": "もう一度、結論です。ベル・ウィッチの声の正体は分かっていません。そして、物語の多くは、六十年以上あとの本で形になったと考えられています。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "ending",
+   "t": "いちばん怖いのは、記録の残っていない時間の中で、話が育っていくことなのかもしれません。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "ending",
+   "t": "次回は、ブラックナイト衛星。地球のまわりを一万年以上回り続けるという、謎の黒い物体を分解します。"
+  },
+  {
+   "c": "yomi",
+   "bgm": "ending",
+   "t": "……選ばれたのは、あなたです。チャンネル登録、お願いします。"
+  },
+  {
+   "c": "hasu",
+   "bgm": "ending",
+   "t": "……七年たったら、また来る……"
+  }
+ ]
+}
