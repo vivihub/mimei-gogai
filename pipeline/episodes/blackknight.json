@@ -1,0 +1,439 @@
+{
+ "id": "blackknight",
+ "title": "ブラックナイト衛星",
+ "subtitle": "一万三千年、地球を回る黒い物体？",
+ "thumb_text": "黒い衛星の／正体は？",
+ "category": "怪異新聞",
+ "summary": "地球のまわりを一万三千年回り続ける宇宙人の探査機とされる「ブラックナイト衛星」。1899年のテスラの信号、1920年代オスロの長遅延エコー、1954年の新聞記事、1960年の海軍の黒い物体、1973年のルーナンの星図、1998年のシャトルの写真という、もとは関係のない出来事を一つずつたどります。写真の正体は船外活動中に失われた断熱カバーで、場面は当チャンネル独自のイメージアニメーションです。",
+ "sources": [
+  "Wikipedia「Black Knight satellite conspiracy theory」 https://en.wikipedia.org/wiki/Black_Knight_satellite_conspiracy_theory",
+  "Daisy Dobrijevic / David Crookes「The 'Black Knight' satellite: A 120-year-old conspiracy theory」Space.com https://www.space.com/what-is-the-black-knight.html",
+  "David Crookes「The Black Knight Satellite: A Hodgepodge of Alien Conspiracy Theories」Live Science https://www.livescience.com/what-is-the-black-knight.html",
+  "Brian Dunning「The Black Knight Satellite」Skeptoid #365 2013-06-04 https://skeptoid.com/episodes/365",
+  "Wikipedia「Long delayed echo」 https://en.wikipedia.org/wiki/Long_delayed_echo",
+  "TIME「Science: Space Watch's First Catch」1960-03-07 https://content.time.com/time/magazine/article/0,9171,894745,00.html"
+ ],
+ "scenes": {
+  "hook": "Earth's night side from orbit; a dark angular object drifting across the limb; faint radio rings pulse from it; stars.",
+  "ch1": "A starfield and the blue Earth horizon; a black jagged silhouette orbits slowly; orbit line traced.",
+  "ch1b": "An old photo print on a dark desk: the dark object over Earth, a magnifier sweeping over it, desk lamp.",
+  "ch2": "A 1899 wooden laboratory with a tall coil tower and crackling arcs; window to night sky.",
+  "ch2b": "A 1920s radio desk in Oslo: a radio set with glowing tubes, sound wave and its delayed echo traveling out to the sky and back.",
+  "ch3": "A newspaper printing press rolling sheets; a headline block with two satellite dots (no readable text).",
+  "ch3b": "A naval radar dish rotating under night sky; a radar scope sweep with a blip.",
+  "ch4": "A star chart: echo dots plotted on a grid that slowly connect into a constellation; Bootes stars glow.",
+  "ch4b": "The Moon with a tiny dark probe near it; slow orbit; faint signal ripples.",
+  "ch5": "A space shuttle cargo bay near Earth; a silvery-black thermal blanket tumbling away.",
+  "ch5b": "A blanket falling into the atmosphere and burning as a streak; then many screens sharing the image."
+ },
+ "motion": {
+  "hook": "Integer-cycle loop: camera drift, two moving elements, light flicker.",
+  "ch1": "Integer-cycle loop: camera drift, two moving elements, light flicker.",
+  "ch1b": "Integer-cycle loop: camera drift, two moving elements, light flicker.",
+  "ch2": "Integer-cycle loop: camera drift, two moving elements, light flicker.",
+  "ch2b": "Integer-cycle loop: camera drift, two moving elements, light flicker.",
+  "ch3": "Integer-cycle loop: camera drift, two moving elements, light flicker.",
+  "ch3b": "Integer-cycle loop: camera drift, two moving elements, light flicker.",
+  "ch4": "Integer-cycle loop: camera drift, two moving elements, light flicker.",
+  "ch4b": "Integer-cycle loop: camera drift, two moving elements, light flicker.",
+  "ch5": "Integer-cycle loop: camera drift, two moving elements, light flicker.",
+  "ch5b": "Integer-cycle loop: camera drift, two moving elements, light flicker."
+ },
+ "lines": [
+  {
+   "c": "mimei",
+   "bgm": "ominous",
+   "t": "地球のまわりを、黒い何かが回っている。",
+   "scene": "hook",
+   "fx": "pulse"
+  },
+  {
+   "c": "mimei",
+   "bgm": "ominous",
+   "t": "一万三千年前から、どこかへ合図を送り続けている。そんなうわさがあるのです。"
+  },
+  {
+   "c": "hasu",
+   "bgm": "ominous",
+   "t": "……ずっと、見られている……",
+   "fx": "pulse,red"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "先に結論。黒い衛星は存在しません。百年のあいだに起きた、関係のない出来事がいくつも縫い合わされて、一つの物語になったものです。",
+   "telop": "衛星は存在しない",
+   "fx": "zoom"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "未明新聞のミメイです。今日は、ブラックナイト衛星を部品ごとに分解します。",
+   "scene": ""
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "第一面。うわさの中身です。ブラックナイト、つまり黒い騎士。そう呼ばれる謎の物体が、地球のまわりを回っている、という話です。",
+   "chapter": "伝説：黒い騎士の正体",
+   "scene": "ch1"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "うわさによると、その物体は黒くて、いびつな形をしている。形や大きさは、語る人によってまちまちです。人類が衛星を打ち上げるより、ずっと前からそこにいる。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "そして、遠い星から来た宇宙人の探査機で、地球に向けて電波を送り続けている。年齢は、一万三千年とも言われます。",
+   "telop": "一万三千年？"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "さらに、アメリカの宇宙機関NASAは、そのことを知っていながら隠している。うわさは、そこまで話を広げます。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "インターネットの掲示板や動画サイトでは、今もこの話が、宇宙人がいる証拠として、くり返し語られています。"
+  },
+  {
+   "c": "yomi",
+   "bgm": "normal",
+   "t": "でも、そんな話、どこから出てきたんですか？",
+   "scene": "ch1b"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "いちばんの証拠とされるのが、一枚の写真です。青い地球を背に、黒くて角ばった物体が、宇宙にぽつんと浮かんでいる。",
+   "fx": "scan"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "撮ったのは、本物の宇宙飛行士です。写真もNASAの記録に、ちゃんと残っています。だから、この話は強い。",
+   "fx": ""
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "ただし、この写真が撮られたのは、伝説の最後の場面です。物語の始まりは、そのおよそ百年前までさかのぼります。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "第二面。初出と広まり方です。最初の部品は、発明家ニコラ・テスラです。",
+   "chapter": "初出：テスラの信号",
+   "scene": "ch2"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "1899年。テスラはアメリカ、コロラドスプリングスの実験室で、無線の研究をしていました。",
+   "telop": "1899年"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "そこで彼は、規則正しく繰り返す、奇妙な電波をとらえます。テスラは、これは地球の外、ほかの星から来た信号ではないか、と考えました。",
+   "fx": "flicker"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "当時、この発言は大きな話題になりましたが、多くの人は信じませんでした。",
+   "fx": ""
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "テスラは、電気の時代を切りひらいた天才として知られる人物です。その人が言ったという事実が、この話に重みをあたえ、百年後まで生き残らせました。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "NASAの研究者は、もし信号が本物だったとしても、出どころはおそらく地球だろう、と話しています。"
+  },
+  {
+   "c": "yomi",
+   "bgm": "normal",
+   "t": "テスラの話には、黒い衛星なんて出てきませんよね？",
+   "scene": "ch2b"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "その通りです。二つ目の部品は、1920年代の終わりの、ノルウェーです。",
+   "telop": "ノルウェー"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "首都オスロで、無線技師のヨルゲン・ハルスが、不思議なことに気づきました。自分が送った電波が、数秒おくれて、もう一度返ってくるのです。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "最初の信号が届いたあと、およそ三秒たってから、もう一度同じ信号が聞こえた。彼は、そう手紙に書いています。",
+   "telop": "約三秒のこだま"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "ふつうのこだまより、ずっと長いおくれ。報告を受けた物理学者たちも調べましたが、はっきりした原因は分かりませんでした。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "この現象は今、長遅延エコーと呼ばれています。原因はまだ一つに決まっていませんが、地球のまわりの電気をおびた大気など、自然の仕組みで説明する案がいくつも出されています。",
+   "telop": "長遅延エコー"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "第三面。古い部品です。三つ目の部品は、新聞記事でした。",
+   "chapter": "部品：二つの衛星記事",
+   "scene": "ch3"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "1954年。アメリカの新聞に、空軍が地球を回る二つの人工衛星を見つけた、という記事がのりました。",
+   "telop": "1954年"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "でも、おかしな話です。このころ、人工衛星を打ち上げられる国は、まだ一つもありませんでした。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "それでも、地球のまわりを、だれかの衛星が回っている。そんな考えが、新聞の見出しになったのは、このころのことでした。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "記事のもとになったのは、空飛ぶ円盤の本を書いていた作家、ドナルド・キーホーの話です。新聞も半分は冗談のような書き方だった、と指摘されています。",
+   "fx": ""
+  },
+  {
+   "c": "yomi",
+   "bgm": "normal",
+   "t": "じゃあ、本物の黒い物体が見つかったことは無いんですか？",
+   "scene": "ch3b"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "それが、あるんです。四つ目の部品。1960年、アメリカ海軍のレーダーが、正体の分からない暗い物体をとらえました。",
+   "telop": "1960年",
+   "fx": "scan"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "北極と南極の上を通る軌道を、くるくる回りながら飛んでいる。ソ連のスパイ衛星ではないか、と騒ぎになり、雑誌タイムも記事にしました。",
+   "fx": ""
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "当時は、アメリカとソ連が宇宙開発で激しく競い合っていた時代です。見えない敵の衛星が、頭の上を飛んでいるかもしれない。だれもが、それを恐れていました。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "ところが、正体はすぐに分かります。前の年に打ち上げられた、アメリカ空軍の衛星ディスカバラー8号から外れた部品でした。",
+   "telop": "ディスカバラー8号"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "この訂正も記事になりました。けれど、謎の黒い物体という最初の見出しほどは、人の記憶に残らなかったのです。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "第四面。決め手となる謎、一万三千年という数字です。",
+   "chapter": "謎：一万三千年の星図",
+   "scene": "ch4"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "1973年。スコットランドの作家ダンカン・ルーナンが、宇宙の雑誌に、ある論文を発表しました。",
+   "telop": "1973年"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "彼は、ノルウェーの、あの長いこだまのおくれ方を、点にして並べてみたのです。すると、星座の地図のような形が浮かび上がった、といいます。",
+   "fx": "flicker"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "こだまが返ってくるまでの秒数を縦に、届いた順番を横に並べて、点を打っていく。そんな方法だったとされます。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "ルーナンの読みでは、それは、うしかい座のイプシロン星を指していました。そこから来た探査機が、一万三千年ほど前から月の近くで待っている、という説です。",
+   "telop": "うしかい座",
+   "fx": ""
+  },
+  {
+   "c": "hasu",
+   "bgm": "normal",
+   "t": "……星の地図が、ひらく……",
+   "fx": "pulse,red"
+  },
+  {
+   "c": "yomi",
+   "bgm": "normal",
+   "t": "それ、ブラックナイトそのものじゃないですか！",
+   "scene": "ch4b",
+   "fx": ""
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "そう見えますよね。でも、のちにルーナン自身が、分析には誤りがあった、と認めたとされます。そして、自分の研究と黒い衛星の話は関係ない、とも語っています。",
+   "short": true
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "ほかにも、1963年に宇宙飛行士が軌道上で謎の物体を見た、という話が出回りました。けれど、交信の記録にはそんな報告は無く、本人も否定していたとされます。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "こうして、テスラの信号、オスロのこだま、新聞の衛星、海軍の黒い物体、一万三千年の星図。もとは関係のない部品が、そろっていきました。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "第五面。その後の展開です。最後の部品が、冒頭の写真です。",
+   "chapter": "その後：1998年の写真",
+   "scene": "ch5"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "1998年12月。スペースシャトル、エンデバー号が宇宙へ向かいました。国際宇宙ステーションを組み立てる、最初の飛行です。",
+   "telop": "1998年"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "船外活動、つまり宇宙遊泳の作業中に、部品を包んでいた断熱カバーが一枚、手を離れて飛んでいってしまいました。",
+   "fx": ""
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "写真を撮ったのは、乗り組んでいたロシアの宇宙飛行士です。船内の会話には、カバーが一枚離れていった、というやりとりが残っています。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "写真に写っていたのは、この断熱カバーです。のちに大気に落ちて燃えつき、NASAの記録では、宇宙のごみとして登録されています。",
+   "telop": "断熱カバー",
+   "short": true
+  },
+  {
+   "c": "yomi",
+   "bgm": "normal",
+   "t": "ただの落とし物だったんですね……。",
+   "scene": "ch5b"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "ただ、NASAの写真のページが移されて、しばらく見られなくなったことはあったようです。それがいつのまにか、NASAが写真を隠した、という話に変わっていきました。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "はい。では、ブラックナイトという名前はどこから来たのか。イギリスには、1958年から使われた、同じ名前のロケットがありました。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "ただ、それぞれの出来事が最初に伝えられたとき、黒い騎士という言葉は使われていません。名前はあとから付けられたものだ、と考えられています。",
+   "fx": ""
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "そしてインターネットの時代に、ばらばらの話と一枚の写真が、一つの物語として煮つめられ、世界中で共有されていったのです。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "北アイルランドの天文施設の専門家は、この伝説を、無関係な話がいくつもインターネットで煮つめられたもの、と表現しています。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "第六面。まとめです。この伝説が強い理由を、三つの条件に分けます。",
+   "chapter": "まとめ：信じる条件",
+   "scene": ""
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "一つ目は、部品の一つ一つが本物だということです。テスラの言葉も、新聞記事も、雑誌の記事も、宇宙で撮られた写真も、実際にあります。作り話の部分は、部品と部品のつなぎ目にだけあるのです。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "二つ目は、ふつうの人には確かめられない場所だということ。宇宙も電波も、目で見に行くことはできません。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "だからこそ、だれかが本当はこうだと言い出しても、その場で言い返すことが、とても難しいのです。"
+  },
+  {
+   "c": "yomi",
+   "bgm": "normal",
+   "t": "三つ目は？"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "三つ目は、名前です。黒い騎士という一つの名前が付いたことで、百年分のばらばらの話が、一つの物語としてつながりました。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "ending",
+   "t": "もう一度、結論です。黒い衛星は存在しません。関係のない出来事が縫い合わされて、一つの物語になったものです。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "ending",
+   "t": "いちばん強い作り話は、本物の部品だけで組み立てられているのかもしれません。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "ending",
+   "t": "次回は、ヤマノケ。山道で出会った何かの話が、どう生まれ、広まったのかを分解します。"
+  },
+  {
+   "c": "yomi",
+   "bgm": "ending",
+   "t": "……選ばれたのは、あなたです。チャンネル登録、お願いします。"
+  },
+  {
+   "c": "hasu",
+   "bgm": "ending",
+   "t": "……今も、空の上から……"
+  }
+ ]
+}
