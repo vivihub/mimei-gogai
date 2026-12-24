@@ -14,7 +14,23 @@
     "kind": "source_video",
     "source_start": 0.1,
     "source_end": 2.4
-   }
+   },
+   "audio_file": "thai_qa/audio/00_timed.wav",
+   "audio_seconds": 3.681,
+   "frames": 116,
+   "start_seconds": 0.0,
+   "end_seconds": 3.8666666666666667,
+   "subtitle_lines": [
+    "บนถนนภูเขายามค่ำคืน รถจู่ๆ ก็ดับ"
+   ],
+   "subtitle_boxes": [
+    [
+     60,
+     1525,
+     670,
+     1583
+    ]
+   ]
   },
   {
    "c": "mimei",
@@ -24,7 +40,30 @@
     "kind": "source_video",
     "source_start": 2.6,
     "source_end": 9.6
-   }
+   },
+   "audio_file": "thai_qa/audio/01_timed.wav",
+   "audio_seconds": 5.3305,
+   "frames": 166,
+   "start_seconds": 3.8666666666666667,
+   "end_seconds": 9.4,
+   "subtitle_lines": [
+    "จากในป่ามืด มีอะไรสีขาวบิดตัวเข้ามาใกล้",
+    "รูปร่างเหมือนคน แต่ไม่มีหัว"
+   ],
+   "subtitle_boxes": [
+    [
+     60,
+     1525,
+     771,
+     1564
+    ],
+    [
+     60,
+     1589,
+     547,
+     1639
+    ]
+   ]
   },
   {
    "c": "hasu",
@@ -34,7 +73,23 @@
     "kind": "source_video",
     "source_start": 9.8,
     "source_end": 13.0
-   }
+   },
+   "audio_file": "thai_qa/audio/02_timed.wav",
+   "audio_seconds": 2.7878333333333334,
+   "frames": 90,
+   "start_seconds": 9.4,
+   "end_seconds": 12.4,
+   "subtitle_lines": [
+    "เท็น... โซ... เมะสึ..."
+   ],
+   "subtitle_boxes": [
+    [
+     60,
+     1525,
+     389,
+     1564
+    ]
+   ]
   },
   {
    "c": "mimei",
@@ -44,7 +99,23 @@
     "kind": "source_video",
     "source_start": 13.2,
     "source_end": 17.0
-   }
+   },
+   "audio_file": "thai_qa/audio/03_timed.wav",
+   "audio_seconds": 4.113208333333334,
+   "frames": 129,
+   "start_seconds": 12.4,
+   "end_seconds": 16.7,
+   "subtitle_lines": [
+    "บอกข้อสรุปก่อนเลย ยามาโนะเกะไม่ใช่ตำนานโบราณ"
+   ],
+   "subtitle_boxes": [
+    [
+     60,
+     1525,
+     972,
+     1575
+    ]
+   ]
   },
   {
    "c": "yomi",
@@ -54,7 +125,42 @@
     "kind": "portrait",
     "source_start": null,
     "source_end": null
-   }
+   },
+   "audio_file": "thai_qa/audio/04_timed.wav",
+   "audio_seconds": 8.984583333333333,
+   "frames": 275,
+   "start_seconds": 16.7,
+   "end_seconds": 25.866666666666667,
+   "subtitle_lines": [
+    "มันคือตัวประหลาดที่เกิดจากเรื่องเล่าประสบการณ์",
+    "เรื่องหนึ่ง ซึ่งถูกโพสต์ลง",
+    "เว็บบอร์ดของญี่ปุ่นเมื่อปี 2007"
+   ],
+   "subtitle_boxes": [
+    [
+     60,
+     1525,
+     938,
+     1572
+    ],
+    [
+     60,
+     1589,
+     497,
+     1647
+    ],
+    [
+     60,
+     1653,
+     610,
+     1711
+    ]
+   ],
+   "manual_lines": [
+    "มันคือตัวประหลาดที่เกิดจากเรื่องเล่าประสบการณ์",
+    "เรื่องหนึ่ง ซึ่งถูกโพสต์ลง",
+    "เว็บบอร์ดของญี่ปุ่นเมื่อปี 2007"
+   ]
   },
   {
    "c": "mimei",
@@ -64,7 +170,50 @@
     "kind": "source_video",
     "source_start": 23.2,
     "source_end": 31.4
-   }
+   },
+   "audio_file": "thai_qa/audio/05_timed.wav",
+   "audio_seconds": 9.633125,
+   "frames": 295,
+   "start_seconds": 25.866666666666667,
+   "end_seconds": 35.7,
+   "subtitle_lines": [
+    "คำที่ไม่รู้ความหมาย",
+    "จะยิ่งขยายใหญ่ขึ้นในหัวของเราเอง",
+    "ยิ่งเสียงนั้นฟังเหมือนมีคำว่า \"ดับสูญ\" ซ่อนอยู่",
+    "ก็ยิ่งชวนให้คิดไปในทางร้าย"
+   ],
+   "subtitle_boxes": [
+    [
+     60,
+     1525,
+     398,
+     1583
+    ],
+    [
+     60,
+     1589,
+     682,
+     1644
+    ],
+    [
+     60,
+     1653,
+     881,
+     1709
+    ],
+    [
+     60,
+     1717,
+     539,
+     1761
+    ]
+   ],
+   "manual_lines": [
+    "คำที่ไม่รู้ความหมาย",
+    "จะยิ่งขยายใหญ่ขึ้นในหัวของเราเอง",
+    "ยิ่งเสียงนั้นฟังเหมือนมีคำว่า \"ดับสูญ\" ซ่อนอยู่",
+    "ก็ยิ่งชวนให้คิดไปในทางร้าย"
+   ]
   },
   {
    "c": "mimei",
@@ -74,7 +223,50 @@
     "kind": "source_video",
     "source_start": 31.6,
     "source_end": 40.6
-   }
+   },
+   "audio_file": "thai_qa/audio/06_timed.wav",
+   "audio_seconds": 9.60675,
+   "frames": 294,
+   "start_seconds": 35.7,
+   "end_seconds": 45.5,
+   "subtitle_lines": [
+    "บางคนอ้างว่าเรื่องนี้มาจากหนังสือเก่า",
+    "แต่ไม่มีใครบอกชื่อหนังสือ",
+    "และยังไม่พบหลักฐานว่ามีตำนาน",
+    "ยามาโนะเกะมาตั้งแต่โบราณ"
+   ],
+   "subtitle_boxes": [
+    [
+     60,
+     1525,
+     727,
+     1572
+    ],
+    [
+     60,
+     1589,
+     518,
+     1636
+    ],
+    [
+     60,
+     1653,
+     628,
+     1701
+    ],
+    [
+     60,
+     1717,
+     550,
+     1762
+    ]
+   ],
+   "manual_lines": [
+    "บางคนอ้างว่าเรื่องนี้มาจากหนังสือเก่า",
+    "แต่ไม่มีใครบอกชื่อหนังสือ",
+    "และยังไม่พบหลักฐานว่ามีตำนาน",
+    "ยามาโนะเกะมาตั้งแต่โบราณ"
+   ]
   },
   {
    "c": "hasu",
@@ -84,7 +276,23 @@
     "kind": "source_video",
     "source_start": 40.8,
     "source_end": 42.9
-   }
+   },
+   "audio_file": "thai_qa/audio/07_timed.wav",
+   "audio_seconds": 2.895875,
+   "frames": 93,
+   "start_seconds": 45.5,
+   "end_seconds": 48.6,
+   "subtitle_lines": [
+    "ภูเขา... กำลังมองอยู่..."
+   ],
+   "subtitle_boxes": [
+    [
+     60,
+     1525,
+     463,
+     1575
+    ]
+   ]
   }
  ],
  "caption": "【ข่าวประหลาด】ยามาโนะเกะ｜ยามาโนะเกะคืออะไร?\n\nพ่อกับลูกสาวขับรถบนถนนภูเขายามค่ำคืน แล้วรถก็ดับ จากในป่ามีอะไรสีขาวไม่มีหัวเดินบิดตัวเข้ามา พร้อมเสียง \"เท็น โซ เมะสึ\"\n\nสรุปก่อนเลย: ยามาโนะเกะไม่ใช่ตำนานโบราณ แต่เป็นเรื่องผีอินเทอร์เน็ตที่ถูกโพสต์ลงเว็บบอร์ดญี่ปุ่นเมื่อปี 2007\nแล้วทำไมคำนี้ถึงน่ากลัวนัก? ดูในคลิป\n\nพากย์ไทยเต็มเรื่อง ฟังจบในคลิปเดียว 🔔 กดติดตาม @ikaihousou_thailand ตอนใหม่ทุกวัน\n\nเสียงพากย์: AI (Microsoft Neural TTS) · แอนิเมชันสร้างอัตโนมัติ · อ้างอิง: Yokai Encyclopedia (yokai.jp) “Yamanoke”, Kowabana “The Truth Behind Yamanoke” (2020)\n\n#ยามาโนะเกะ #Yamanoke #เรื่องผีญี่ปุ่น #ตำนานญี่ปุ่น #เรื่องลี้ลับ #เรื่องผี #ตำนาน #เรื่องเล่า #สถานีลี้ลับ #พากย์ไทย",
@@ -113,5 +321,25 @@
  "source_method": "Translated from the Japanese script (episodes/yamanoke.json lines 0,1,2,3,42,53,66 short selection). No new factual claims; line 53 adds 'claims it came from an old book' for context, stated in the Japanese script line 52.",
  "adaptation_note_ja": "結論行の後半をヨミに再配分。行53は「そういう書きこみもありました」で始まり単体では分からないので、前の行（昔の本が元だといううわさ）を補った（台本内の事実）。",
  "reference_video": "../mimei_blackknight_20261223/short_th.mp4",
- "status": "script_ready"
+ "status": "scheduled_2026-12-24T22:00+09:00",
+ "post_tts_tempo": 0.8870748299319728,
+ "duration_seconds": 51.6,
+ "audio_mix": {
+  "original_japanese_audio_included": false,
+  "bgm": "bgm/ominous.mp3",
+  "bgm_rms_dbfs": -33,
+  "voice_max_concurrency": 1,
+  "peak_linear": 0.8261668682098389
+ },
+ "font_rendering": {
+  "fonts": [
+   "Noto Serif Thai Bold",
+   "Noto Sans Thai Bold"
+  ],
+  "shaper": "HarfBuzz + FreeType",
+  "thai_word_wrap": "PyThaiNLP newmm",
+  "missing_glyph_count": 0
+ },
+ "drive_file": "instagram_media/20261224_yamanoke_short_th_dub.mp4 (1S9BL91LieeMV0l6BrOK6AQ82-9d_LiG-)",
+ "metricool_post_id": 483475618
 }
