@@ -1,0 +1,432 @@
+{
+ "id": "yamanoke",
+ "title": "ヤマノケ",
+ "subtitle": "山道の夜、娘に入りこんだ白いもの",
+ "thumb_text": "ヤマノケの／正体は？",
+ "category": "怪異新聞",
+ "summary": "2007年、2ちゃんねるオカルト板の「洒落怖」スレッドに書きこまれた、山道で車が止まった父と娘の前に首のない白いものが現れる怪談「ヤマノケ」。話の筋、掲示板という発生の場、山の怪・憑き物・四十九日という古い部品、意味の分からないテンソウメツの声、その後の広まり方をたどります。昔からの言い伝えである証拠は見つかっておらず、場面は当チャンネル独自のイメージアニメーションです。",
+ "sources": [
+  "Yokai Encyclopedia「Yamanoke」yokai.jp（Glory Lab）2026 https://yokai.jp/en/yokai/yamanoke",
+  "Yokai Encyclopedia「Yamanoke: Genesis」yokai.jp https://yokai.jp/en/yokai/yamanoke/yamanoke-genesis",
+  "Tara A. Devlin「The Truth Behind Yamanoke」Kowabana 2020-03-20 https://www.kowabana.net/2020/03/20/the-truth-behind-yamanoke/",
+  "萌娘百科「山之件」 https://zh.moegirl.org.cn/%E5%B1%B1%E4%B9%8B%E4%BB%B6",
+  "ニコニコ大百科「洒落怖」 https://dic.nicovideo.jp/a/%E6%B4%92%E8%90%BD%E6%80%96",
+  "pixiv百科事典「洒落怖」 https://dic.pixiv.net/en/a/Sharekowa",
+  "板倉君枝（飯倉義之 談）「Japanese Urban Legends from the 'Slit-Mouthed Woman' to 'Kisaragi Station'」nippon.com 2019-12-27 https://www.nippon.com/en/japan-topics/g00789/"
+ ],
+ "scenes": {
+  "hook": "A dark mountain dirt road at night; a stalled car with dim headlights; mist; far in the trees a pale white featureless shape sways.",
+  "ch1": "Winding mountain road from above at dusk; a small car turning onto an unpaved side road; dense cedar forest.",
+  "ch1b": "Inside the car looking out the windshield: fogged glass, headlight beams into mist, a pale shape approaching between trunks.",
+  "ch2": "An old CRT monitor in a dark room showing a forum thread (abstract text lines scrolling), desk lamp.",
+  "ch2b": "Many small screens and phones glowing in the dark, the same story spreading from one to another.",
+  "ch3": "A mountain shrine gate in mist with cedar trees and a stone lantern; mountain ridge behind.",
+  "ch3b": "A temple altar with candles and incense smoke; a calendar of 49 marks being filled.",
+  "ch4": "Dark forest with a sound waveform glowing between trees; the waveform pulses three times.",
+  "ch4b": "Abstract kanji-like tiles shuffling and rearranging (no readable text), red glow.",
+  "ch5": "A topographic map of mountains with several pass markers blinking; a lantern light.",
+  "ch5b": "Video thumbnails and play icons multiplying in the dark; a pale shape silhouette on each."
+ },
+ "motion": {
+  "hook": "Integer-cycle loop: camera drift, two moving elements, light flicker.",
+  "ch1": "Integer-cycle loop: camera drift, two moving elements, light flicker.",
+  "ch1b": "Integer-cycle loop: camera drift, two moving elements, light flicker.",
+  "ch2": "Integer-cycle loop: camera drift, two moving elements, light flicker.",
+  "ch2b": "Integer-cycle loop: camera drift, two moving elements, light flicker.",
+  "ch3": "Integer-cycle loop: camera drift, two moving elements, light flicker.",
+  "ch3b": "Integer-cycle loop: camera drift, two moving elements, light flicker.",
+  "ch4": "Integer-cycle loop: camera drift, two moving elements, light flicker.",
+  "ch4b": "Integer-cycle loop: camera drift, two moving elements, light flicker.",
+  "ch5": "Integer-cycle loop: camera drift, two moving elements, light flicker.",
+  "ch5b": "Integer-cycle loop: camera drift, two moving elements, light flicker."
+ },
+ "lines": [
+  {
+   "c": "mimei",
+   "bgm": "ominous",
+   "t": "夜の山道で、車が止まった。",
+   "scene": "hook",
+   "fx": "pulse,fog"
+  },
+  {
+   "c": "mimei",
+   "bgm": "ominous",
+   "t": "暗い森の奥から、白い何かが、体をくねらせて近づいてくる。首のない、人のような形でした。"
+  },
+  {
+   "c": "hasu",
+   "bgm": "ominous",
+   "t": "……テン……ソウ……メツ……",
+   "fx": "pulse,red"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "先に結論。ヤマノケは、昔からの言い伝えではありません。2007年にネットの掲示板へ書きこまれた、一つの体験談から生まれた怪物です。",
+   "telop": "2007年の投稿",
+   "fx": "zoom"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "未明新聞のミメイです。今日は、ヤマノケを部品ごとに分解します。",
+   "scene": ""
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "第一面。どんな話なのか、です。語り手は、娘を連れて山へドライブに出かけた父親です。",
+   "chapter": "出来事：山道の夜",
+   "scene": "ch1",
+   "fx": "fog"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "ちょっとした寄り道のつもりで、舗装されていない細い脇道に入っていきます。ところが、そこで車が動かなくなってしまいました。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "道は細く、両側から木々がかぶさるように茂っています。昼間でも薄暗い、そんな山道だったのでしょう。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "あたりはすっかり暗くなり、助けを呼ぶこともできない。二人は、車の中で朝を待つことにします。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "すると、どこからか、妙な声が聞こえてきました。テン、ソウ、メツ。意味の分からない言葉を、何度も何度も繰り返しているのです。",
+   "telop": "テンソウメツ",
+   "fx": ""
+  },
+  {
+   "c": "yomi",
+   "bgm": "normal",
+   "t": "声の主は、見えたんですか？",
+   "scene": "ch1b"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "はい。森の中から現れたのは、白くて、のっぺりとした人のような形のもの。ただし、首がありません。顔は、胸のあたりにあったといいます。",
+   "telop": "首のない白い姿",
+   "fx": "flicker"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "それが、体をくねらせるようにして、車のほうへ近づいてくる。父親は娘を守ろうと、必死で叫びました。",
+   "fx": ""
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "すると白いものは、ふっと姿を消します。助かった。そう思ったのも、つかの間でした。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "となりの娘の様子が、おかしいのです。娘は、あの声と同じ言葉を、ぶつぶつとつぶやき続けていました。",
+   "telop": "娘に異変",
+   "fx": "red"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "父親は娘を乗せたまま、夜の山道を必死で下りました。けれど家に近づいても、娘のつぶやきは止まりませんでした。",
+   "fx": ""
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "第二面。この話がどこから来たのか、です。",
+   "chapter": "初出：掲示板の一夜",
+   "scene": "ch2",
+   "fx": ""
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "2007年。日本最大級の匿名掲示板、2ちゃんねるのオカルト板に、この話が書きこまれました。",
+   "telop": "2ちゃんねる"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "当時はまだ、スマートフォンが広まる前です。夜中にパソコンの前で、一人きりでこの話を読んだ人も多かったはずです。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "書きこまれたスレッドの名前は、死ぬ程洒落にならない怖い話を集めてみない？。略して、洒落怖と呼ばれています。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "このスレッドには、本当にあった話も、聞いた話も、作り話も、まじりあって集まります。2000年ごろから続く、ネット怪談の大きな倉庫のような場所でした。"
+  },
+  {
+   "c": "yomi",
+   "bgm": "normal",
+   "t": "ほかにも有名な話が出てきたんですか？",
+   "scene": "ch2b"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "はい。くねくね、八尺様、コトリバコ。今ではよく知られるネット怪談の多くが、この流れの中から生まれたとされます。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "同じ2ちゃんねるからは、2004年に、きさらぎ駅という話も生まれています。存在しないはずの駅に降りてしまった、という実況の書きこみでした。",
+   "telop": "きさらぎ駅"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "投稿者は、名前を名乗らない匿名の書き手です。読む人には、本当にあったことなのか、確かめるすべがありません。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "その分からなさが、かえって、ここにいる誰かが本当に体験したのかもしれない、という怖さを生みました。",
+   "fx": "scan"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "ネット怪談の研究者は、こうした話は読み手が一緒になって育てていくものだ、と指摘しています。ヤマノケも、そうして形を変えながら広まっていきました。",
+   "fx": ""
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "第三面。古い部品です。ヤマノケそのものは新しい怪物ですが、組み立てに使われた部品は、とても古いものです。",
+   "chapter": "部品：山の怪の伝統",
+   "scene": "ch3",
+   "fx": "fog"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "一つ目は、山そのものです。日本では昔から、山は人の住む里とは別の世界だと考えられてきました。山に入るときには、決まりごとを守る土地も少なくありません。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "二つ目は、山にすむ怪物の言い伝えです。日本各地には、一本足の山の妖怪の話が残っています。白くて人に似た、正体の分からないものの話は、山の怪談の定番でした。",
+   "telop": "山の怪"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "山で人に声をかけてくる、正体の分からないものの話も、山びこの言い伝えをはじめ、昔から各地に残っています。ヤマノケの声も、その流れの中にあります。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "三つ目は、取りつかれるという考え方です。人の体に何かが入りこみ、別人のようになってしまう。こうした憑き物の話も、古くからあります。",
+   "fx": ""
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "山にまつわる不思議な話は、今も山で働く人や登山者の間で語られています。山の中では説明のつかないことが起きる、という感覚は、昔も今も変わりません。"
+  },
+  {
+   "c": "yomi",
+   "bgm": "normal",
+   "t": "お寺のお坊さんが出てくるのも、昔話っぽいですね。",
+   "scene": "ch3b"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "そうなんです。話の後半で、父親は娘を連れてお寺に駆けこみます。そこで住職が、その正体をヤマノケだと告げるのです。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "そして住職は、四十九日のうちに娘から離れなければ、娘はもう元には戻らない、と言います。",
+   "telop": "四十九日",
+   "fx": "red"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "四十九日は、仏教で人が亡くなったあと、魂の行き先が決まるまでの日数とされます。誰もが知っている区切りを使うことで、話に重みが生まれました。",
+   "fx": ""
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "第四面。決め手となる謎、テンソウメツです。",
+   "chapter": "謎：テンソウメツの意味",
+   "scene": "ch4"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "この話でいちばん耳に残るのが、あの言葉です。テン、ソウ、メツ。ところが、この言葉の意味は、話の中でまったく説明されません。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "読んだ人たちは、さまざまな漢字を当てはめて、意味を探しました。けれど、これだと決まった答えは、今も見つかっていません。",
+   "telop": "意味は不明",
+   "fx": "scan"
+  },
+  {
+   "c": "hasu",
+   "bgm": "normal",
+   "t": "……テン……ソウ……メツ……",
+   "fx": "pulse,red"
+  },
+  {
+   "c": "yomi",
+   "bgm": "normal",
+   "t": "意味が分からないのに、どうしてこんなに怖いんでしょう？",
+   "scene": "ch4b",
+   "fx": ""
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "意味の分からない言葉は、頭の中で勝手にふくらむからです。滅という字が入っていそうな響きも、不吉な想像をかき立てます。",
+   "short": true
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "もし本当に、ほろびるという意味の滅の字なら、何かが終わるという知らせなのか。読み手の想像は、どんどん暗いほうへ進んでいきます。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "しかも、その言葉を、自分の家族が口にし始める。見知らぬ怪物より、身近な人が別のものに変わってしまうことのほうが、ずっと怖いのです。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "昔話の妖怪には、たいてい名前の由来や、追いはらう方法が語られます。ヤマノケには、そのどちらもはっきりしていません。だから、防ぎようのない怖さが残るのです。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "さらに、四十九日という期限が、話が終わったあとも読み手の頭に残ります。その娘は、結局どうなったのか。答えが書かれないまま、物語は閉じられます。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "第五面。その後の展開です。ヤマノケは、掲示板の外へ広がっていきました。",
+   "chapter": "その後：語り継ぐ人々",
+   "scene": "ch5"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "まとめサイトに転載され、朗読の動画やイラストが次々に作られます。テンソウメツという響きは、怪談好きの合言葉のようになりました。",
+   "telop": "朗読動画"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "怪談の朗読は、ネットで人気のジャンルの一つです。洒落怖の名作は、ニコニコ動画やYouTubeで、何度も読み上げられてきました。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "ネットでは、話の舞台はどこの山なのか、という推理も盛んです。いくつもの峠が候補に挙げられましたが、投稿には、はっきりした場所は書かれていません。",
+   "fx": "fog"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "話を読んだ人が、実際にその場所へ出かけて確かめようとする。ネット怪談では、こうした動きもよく見られます。現実の土地が、物語の続きの舞台になっていくのです。"
+  },
+  {
+   "c": "yomi",
+   "bgm": "normal",
+   "t": "昔の本に、元になった話がある、といううわさも聞きました。",
+   "scene": "ch5b",
+   "fx": ""
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "そういう書きこみもありました。けれど、その本の名前や中身は示されておらず、ヤマノケという言い伝えが昔からあった証拠は見つかっていません。",
+   "short": true
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "海外の怪談サイトでも、ヤマノケは日本のネット怪談の代表として紹介されています。そして多くの紹介が、これは作り話だろう、と結んでいます。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "英語に訳された話も広まり、日本語を知らない人たちまでが、テンソウメツという響きを口にするようになりました。ネット怪談は、国境をこえて読まれているのです。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "第六面。まとめです。ヤマノケが名作になった理由を、三つの条件に分けます。",
+   "chapter": "まとめ：名作の条件",
+   "scene": ""
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "一つ目は、古い部品です。山、白い怪物、憑き物、四十九日。誰もがどこかで聞いたことのある部品だから、初めて読んでも、昔からある話のように感じられます。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "二つ目は、意味の分からない言葉です。テンソウメツという響きが、説明されないまま頭に残り、何度でも口にしたくなります。"
+  },
+  {
+   "c": "yomi",
+   "bgm": "normal",
+   "t": "三つ目は？"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "三つ目は、身近な人が変わってしまう怖さです。怪物は消えても、家族の中に何かが残る。その終わり方が、読んだあとも不安を引きずらせるのです。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "ネット怪談は、いつでも、誰でも書きこめる場所から生まれます。次のヤマノケも、今夜どこかの掲示板で、静かに書きこまれているのかもしれません。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "ending",
+   "t": "もう一度、結論です。ヤマノケは昔からの言い伝えではなく、2007年に掲示板へ書きこまれた体験談から生まれた怪物です。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "ending",
+   "t": "けれど、新しい怪談は、古い恐怖の部品でできています。だからこそ、山の夜には今も、あの声が聞こえる気がするのかもしれません。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "ending",
+   "t": "次回は、ボドミンの獣。イギリスの荒れ野で家畜を襲うという、大きな猫の影を分解します。"
+  },
+  {
+   "c": "yomi",
+   "bgm": "ending",
+   "t": "……選ばれたのは、あなたです。チャンネル登録、お願いします。"
+  },
+  {
+   "c": "hasu",
+   "bgm": "ending",
+   "t": "……山は、見ている……"
+  }
+ ]
+}
