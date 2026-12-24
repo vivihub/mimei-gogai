@@ -1,0 +1,117 @@
+{
+ "id": "yamanoke",
+ "folder": "mimei_yamanoke_20261224",
+ "source_file": "short.mp4",
+ "output_file": "short_th.mp4",
+ "title": "ยามาโนะเกะ",
+ "hook": "ยามาโนะเกะ\nคืออะไร?",
+ "lines": [
+  {
+   "c": "mimei",
+   "t": "บนถนนภูเขายามค่ำคืน รถจู่ๆ ก็ดับ",
+   "source_jp": "夜の山道で、車が止まった。",
+   "visual": {
+    "kind": "source_video",
+    "source_start": 0.1,
+    "source_end": 2.4
+   }
+  },
+  {
+   "c": "mimei",
+   "t": "จากในป่ามืด มีอะไรสีขาวบิดตัวเข้ามาใกล้ รูปร่างเหมือนคน แต่ไม่มีหัว",
+   "source_jp": "暗い森の奥から、白い何かが、体をくねらせて近づいてくる。首のない、人のような形でした。",
+   "visual": {
+    "kind": "source_video",
+    "source_start": 2.6,
+    "source_end": 9.6
+   }
+  },
+  {
+   "c": "hasu",
+   "t": "เท็น... โซ... เมะสึ...",
+   "source_jp": "……テン……ソウ……メツ……",
+   "visual": {
+    "kind": "source_video",
+    "source_start": 9.8,
+    "source_end": 13.0
+   }
+  },
+  {
+   "c": "mimei",
+   "t": "บอกข้อสรุปก่อนเลย ยามาโนะเกะไม่ใช่ตำนานโบราณ",
+   "source_jp": "先に結論。ヤマノケは、昔からの言い伝えではありません。",
+   "visual": {
+    "kind": "source_video",
+    "source_start": 13.2,
+    "source_end": 17.0
+   }
+  },
+  {
+   "c": "yomi",
+   "t": "มันคือตัวประหลาดที่เกิดจากเรื่องเล่าประสบการณ์เรื่องหนึ่ง ซึ่งถูกโพสต์ลงเว็บบอร์ดของญี่ปุ่นเมื่อปี 2007",
+   "source_jp": "2007年にネットの掲示板へ書きこまれた、一つの体験談から生まれた怪物です。",
+   "visual": {
+    "kind": "portrait",
+    "source_start": null,
+    "source_end": null
+   }
+  },
+  {
+   "c": "mimei",
+   "t": "คำที่ไม่รู้ความหมาย จะยิ่งขยายใหญ่ขึ้นในหัวของเราเอง ยิ่งเสียงนั้นฟังเหมือนมีคำว่า \"ดับสูญ\" ซ่อนอยู่ ก็ยิ่งชวนให้คิดไปในทางร้าย",
+   "source_jp": "意味の分からない言葉は、頭の中で勝手にふくらむからです。滅という字が入っていそうな響きも、不吉な想像をかき立てます。",
+   "visual": {
+    "kind": "source_video",
+    "source_start": 23.2,
+    "source_end": 31.4
+   }
+  },
+  {
+   "c": "mimei",
+   "t": "บางคนอ้างว่าเรื่องนี้มาจากหนังสือเก่า แต่ไม่มีใครบอกชื่อหนังสือ และยังไม่พบหลักฐานว่ามีตำนานยามาโนะเกะมาตั้งแต่โบราณ",
+   "source_jp": "そういう書きこみもありました。けれど、その本の名前や中身は示されておらず、ヤマノケという言い伝えが昔からあった証拠は見つかっていません。",
+   "visual": {
+    "kind": "source_video",
+    "source_start": 31.6,
+    "source_end": 40.6
+   }
+  },
+  {
+   "c": "hasu",
+   "t": "ภูเขา... กำลังมองอยู่...",
+   "source_jp": "……山は、見ている……",
+   "visual": {
+    "kind": "source_video",
+    "source_start": 40.8,
+    "source_end": 42.9
+   }
+  }
+ ],
+ "caption": "【ข่าวประหลาด】ยามาโนะเกะ｜ยามาโนะเกะคืออะไร?\n\nพ่อกับลูกสาวขับรถบนถนนภูเขายามค่ำคืน แล้วรถก็ดับ จากในป่ามีอะไรสีขาวไม่มีหัวเดินบิดตัวเข้ามา พร้อมเสียง \"เท็น โซ เมะสึ\"\n\nสรุปก่อนเลย: ยามาโนะเกะไม่ใช่ตำนานโบราณ แต่เป็นเรื่องผีอินเทอร์เน็ตที่ถูกโพสต์ลงเว็บบอร์ดญี่ปุ่นเมื่อปี 2007\nแล้วทำไมคำนี้ถึงน่ากลัวนัก? ดูในคลิป\n\nพากย์ไทยเต็มเรื่อง ฟังจบในคลิปเดียว 🔔 กดติดตาม @ikaihousou_thailand ตอนใหม่ทุกวัน\n\nเสียงพากย์: AI (Microsoft Neural TTS) · แอนิเมชันสร้างอัตโนมัติ · อ้างอิง: Yokai Encyclopedia (yokai.jp) “Yamanoke”, Kowabana “The Truth Behind Yamanoke” (2020)\n\n#ยามาโนะเกะ #Yamanoke #เรื่องผีญี่ปุ่น #ตำนานญี่ปุ่น #เรื่องลี้ลับ #เรื่องผี #ตำนาน #เรื่องเล่า #สถานีลี้ลับ #พากย์ไทย",
+ "language": "th-TH",
+ "voices": {
+  "mimei": {
+   "voice": "th-TH-NiwatNeural",
+   "rate": "+6%",
+   "pitch": "+0Hz",
+   "name": "มิเมอิ"
+  },
+  "hasu": {
+   "voice": "th-TH-NiwatNeural",
+   "rate": "-14%",
+   "pitch": "-22Hz",
+   "name": "ฮาสุ"
+  },
+  "yomi": {
+   "voice": "Kanya",
+   "engine": "macOS say",
+   "locale": "th_TH",
+   "words_per_minute": 185,
+   "name": "โยมิ"
+  }
+ },
+ "source_method": "Translated from the Japanese script (episodes/yamanoke.json lines 0,1,2,3,42,53,66 short selection). No new factual claims; line 53 adds 'claims it came from an old book' for context, stated in the Japanese script line 52.",
+ "adaptation_note_ja": "結論行の後半をヨミに再配分。行53は「そういう書きこみもありました」で始まり単体では分からないので、前の行（昔の本が元だといううわさ）を補った（台本内の事実）。",
+ "reference_video": "../mimei_blackknight_20261223/short_th.mp4",
+ "status": "script_ready"
+}
