@@ -1,0 +1,416 @@
+{
+ "id": "bodmin",
+ "title": "ボドミンの獣",
+ "subtitle": "英国の荒れ野に潜むという黒い大型ネコ",
+ "thumb_text": "黒い獣は／本当にいる？",
+ "category": "怪異新聞",
+ "summary": "イギリス南西部コーンウォールのボドミン・ムーアで、1970年代の終わりから語られてきた黒い大型ネコ「ボドミンの獣」。目撃と家畜被害の訴え、各地の「エイリアン・ビッグキャット」、1976年の法律と逃げた猛獣の説、1995年の政府調査とファウイ川の頭骨、その後の目撃をたどります。場面は当チャンネル独自のイメージアニメーションです。",
+ "sources": [
+  "Wikipedia「Beast of Bodmin Moor」 https://en.wikipedia.org/wiki/Beast_of_Bodmin_Moor",
+  "Karin Davies（AP）「Scientists Say 'Bodmin Beast' Is Probably Just a Pussycat」Roanoke Times 1995-07-20 https://scholar.lib.vt.edu/VA-news/ROA-Times/issues/1995/rt9507/950720/07200053.htm",
+  "AP「Bodmin Moor Beast Takes Another Blow」Roanoke Times 1995-08-08 https://scholar.lib.vt.edu/VA-news/ROA-Times/issues/1995/rt9508/950808/08080060.htm",
+  "David Clarke「Cat's out of the bag?」2014-12-15 https://drdavidclarke.co.uk/2014/12/15/cats-out-of-the-bag/",
+  "Jan Hoole「Big cats in Britain: urban myth or scientific fact?」The Conversation 2017-11-01 https://theconversation.com/big-cats-in-britain-urban-myth-or-scientific-fact-86656",
+  "The Week「The mystery of Britain's alien big cats」2014-08-25 https://theweek.com/articles/444317/mystery-britains-alien-big-cats",
+  "Wikipedia「British big cats」 https://en.wikipedia.org/wiki/British_big_cats",
+  "Cornwalls.co.uk「Beast of Bodmin Moor」 https://www.cornwalls.co.uk/myths-legends/beast_of_bodmin.htm"
+ ],
+ "scenes": {
+  "hook": "Misty moorland at dusk with granite tors; a dark sheep shape lies in the grass (no gore); on a distant rock a black long-tailed cat silhouette with two faint eye glints.",
+  "ch1": "Wide Bodmin Moor landscape: rolling moor, granite tor, stone walls, grazing sheep dots, low cloud drifting.",
+  "ch1b": "Night country road with car headlights; a black long-tailed shape crosses the beam far away.",
+  "ch2": "Map of southwest England with glowing pins spreading from Bodmin to Exmoor and beyond.",
+  "ch2b": "Night moor with searchlight beams sweeping, distant hills, no people.",
+  "ch3": "An empty old zoo cage with open door at night, a lamp swinging, fallen leaves.",
+  "ch3b": "Museum display case with a stuffed lynx silhouette under a spotlight, dust in light.",
+  "ch4": "A desk with plaster paw-print casts, a photo print, a ruler and magnifier under a lamp.",
+  "ch4b": "Riverbank with flowing water; a pale skull shape (simple) half in reeds; ripples.",
+  "ch5": "Newspaper front pages fluttering with a black cat silhouette photo, camera flash.",
+  "ch5b": "Fog bank over the moor at night; a black cat silhouette shrinking to small size as fog clears (scale illusion)."
+ },
+ "motion": {
+  "hook": "Integer-cycle loop: camera drift, two moving elements, light flicker.",
+  "ch1": "Integer-cycle loop: camera drift, two moving elements, light flicker.",
+  "ch1b": "Integer-cycle loop: camera drift, two moving elements, light flicker.",
+  "ch2": "Integer-cycle loop: camera drift, two moving elements, light flicker.",
+  "ch2b": "Integer-cycle loop: camera drift, two moving elements, light flicker.",
+  "ch3": "Integer-cycle loop: camera drift, two moving elements, light flicker.",
+  "ch3b": "Integer-cycle loop: camera drift, two moving elements, light flicker.",
+  "ch4": "Integer-cycle loop: camera drift, two moving elements, light flicker.",
+  "ch4b": "Integer-cycle loop: camera drift, two moving elements, light flicker.",
+  "ch5": "Integer-cycle loop: camera drift, two moving elements, light flicker.",
+  "ch5b": "Integer-cycle loop: camera drift, two moving elements, light flicker."
+ },
+ "lines": [
+  {
+   "c": "mimei",
+   "bgm": "ominous",
+   "t": "霧の荒れ野で、羊が倒れていた。",
+   "scene": "hook",
+   "fx": "pulse,fog"
+  },
+  {
+   "c": "mimei",
+   "bgm": "ominous",
+   "t": "遠くの岩の上に、黒くて長い尾をもつ、大きな猫のような影。イギリスの南西の端で、何十年も語られてきた獣です。"
+  },
+  {
+   "c": "hasu",
+   "bgm": "ominous",
+   "t": "……まだ、そこにいる……",
+   "fx": "pulse,red"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "先に結論。ボドミンの獣が実在するという確かな証拠は、見つかっていません。1995年の政府の調査も、写真や足跡の多くはふつうの猫や犬だったと結論づけました。",
+   "telop": "1995年の調査",
+   "fx": "zoom"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "未明新聞のミメイです。今日は、ボドミンの獣を部品ごとに分解します。",
+   "scene": ""
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "第一面。どんな話なのか、です。舞台は、イギリスの南西の端、コーンウォール地方にあるボドミン・ムーア。木の少ない、岩と草の広がる荒れ野です。",
+   "chapter": "出来事：荒れ野の影",
+   "scene": "ch1",
+   "fx": "fog",
+   "telop": "コーンウォール"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "ここでは羊や牛が放牧されています。1970年代の終わりごろから、この荒れ野で、黒くて大きな猫を見たという話が出はじめました。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "荒れ野にはところどころに花こう岩の岩山がそびえ、天気が変わりやすく、すぐに霧が立ちこめます。見通しのきかない日も少なくありません。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "見た人たちは、ヒョウやピューマのような、黒く長い体の獣だったと語ります。夜の道で、車のライトの先を横切ったという話もあります。",
+   "fx": ""
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "そして、もう一つの噂がありました。家畜が襲われている、というものです。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "目撃された獣の大きさは、話によってまちまちです。犬ほどだったという人もいれば、人の背丈をこえる長さだったという人もいました。"
+  },
+  {
+   "c": "yomi",
+   "bgm": "normal",
+   "t": "本当に、羊がやられていたんですか？",
+   "scene": "ch1b"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "死んだ羊や子牛が見つかった、という訴えはいくつもありました。のどや体を傷つけられた家畜を見て、農家の人たちは大きな獣のしわざだと考えたのです。",
+   "telop": "家畜の被害"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "ある農家は、飼っていた羊が何頭もやられ、最後には羊を手放したと新聞に語っています。地元にとっては、笑い話ではなかったのです。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "一方で、地元の人の中には、そんな獣はいないと笑う人もいました。荒れ野の村は、信じる人と信じない人に分かれていったのです。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "新聞やテレビがこれを取り上げると、名前がつきました。ボドミンの獣。荒れ野の黒い影は、こうしてイギリス中に知られるようになります。",
+   "fx": "fog"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "第二面。こうした話がどこから来たのか、です。実は、ボドミンだけの話ではありません。",
+   "chapter": "広まり方：各地の大きな猫",
+   "scene": "ch2",
+   "fx": ""
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "イギリスでは、地元にいるはずのない大きな猫の目撃談が、昔から各地にあります。研究者はこれを、外から来た大型ネコ、エイリアン・ビッグキャットと呼んでいます。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "古くは、18世紀の作家が、少年のころに大きな猫を見たと書き残しています。大きな猫の話は、少なくとも250年前からあるのです。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "有名なのが、すぐ近くのエクスムーアです。1983年、ある農家が、三か月で百頭をこえる羊を失ったと訴えました。",
+   "telop": "エクスムーア"
+  },
+  {
+   "c": "yomi",
+   "bgm": "normal",
+   "t": "百頭も……それで、どうなったんですか？",
+   "scene": "ch2b"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "騒ぎは大きくなり、国は海兵隊の狙撃手まで送りこみました。けれど、獣は撃たれず、正体も分かりませんでした。今では、大きな犬など別の原因だったと考えられています。",
+   "telop": "1983年"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "一つの土地で騒ぎが起きると、別の土地でも同じような目撃が増えていく。ボドミンの獣は、そうした流れの中で生まれた一つでした。",
+   "fx": ""
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "見る人が、黒い大きな猫という型を知っているほど、遠くの影はその型に当てはめられやすくなります。",
+   "fx": "scan"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "新聞が騒げば、目撃の報告がさらに増え、それがまた記事になる。噂は、そうやって自分で自分を大きくしていきました。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "第三面。古い部品です。なぜ、いるはずのない大きな猫の話が、こんなに信じられたのでしょうか。",
+   "chapter": "部品：逃げた猛獣の説",
+   "scene": "ch3",
+   "fx": ""
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "鍵とされるのが、1976年にできた、危険な野生動物の法律です。ヒョウやピューマのような猛獣を飼うには、役所の許可が必要になりました。",
+   "telop": "1976年の法律"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "許可をとれない飼い主が、こっそり動物を野に放したのではないか。この説が、ボドミンの獣を支える柱になりました。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "当時は、珍しい猛獣をペットとして飼うことが、一部ではやっていました。法律が変わり、行き場を失った動物がいたとしても不思議ではない、と考えられたのです。"
+  },
+  {
+   "c": "yomi",
+   "bgm": "normal",
+   "t": "実際に、放した人がいたんですか？",
+   "scene": "ch3b"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "1978年に動物園を閉めたある調教師が、ピューマを三頭放した、という話が伝わっています。ただし、その家族は否定しています。",
+   "telop": "ピューマ三頭"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "本物の野生の大型ネコが、イギリスで見つかった例もあります。1903年ごろ、近くのデボン州でカナダオオヤマネコが撃たれ、今も博物館に残っています。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "つまり、逃げた猛獣がいる、という話には、ある程度の手がかりがありました。だからこそ、荒れ野の黒い影は、ありえない話には聞こえなかったのです。",
+   "fx": "fog"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "ただし、ボドミンの荒れ野で、大型ネコが捕まったり、撃たれたりしたことは、これまで一度もありません。手がかりは、あくまで手がかりのままでした。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "第四面。決め手となる調査です。1995年、イギリスの農業省が、ボドミン・ムーアを本格的に調べることにしました。",
+   "chapter": "謎：政府の調査と頭骨",
+   "scene": "ch4",
+   "fx": ""
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "専門家が半年をかけて、目撃談、写真、ビデオ、足跡、襲われたとされる家畜を一つずつ確かめました。",
+   "telop": "半年の調査"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "襲われた家畜も調べられました。けれど、見つかったのはキツネやアナグマ、カラスなど、地元の動物の痕跡でした。多くは、死んだあとに食べられたものだったとされます。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "石こうで型をとった足跡は三つ。調べると、二つはふつうの猫、一つは犬のものでした。",
+   "fx": "scan"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "写真とビデオに写っていたのも、体のつり合いから見て、ほとんどが家で飼われるような黒い猫だったとされます。近くに物差しになる物がないと、大きさはまるで分からなくなるのです。",
+   "short": true
+  },
+  {
+   "c": "yomi",
+   "bgm": "normal",
+   "t": "でも、見つからなかっただけで、いないとは言い切れないのでは？",
+   "scene": "ch4b"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "そのとおりです。報告書は、大きな猫がいる確かな証拠は無い、とまとめましたが、絶対にいないとまでは言いませんでした。そして、その直後に事件が起きます。",
+   "fx": ""
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "報告が出てすぐ、一人の少年が、荒れ野を流れるファウイ川のほとりで、大きな猫の頭の骨を見つけたのです。",
+   "telop": "ファウイ川",
+   "fx": "flicker"
+  },
+  {
+   "c": "hasu",
+   "bgm": "normal",
+   "t": "……ほら、いた……",
+   "fx": "pulse,red"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "骨を調べたロンドンの自然史博物館の答えは、意外なものでした。若いオスのヒョウの骨。ただし、イギリスで死んだものではない、というのです。",
+   "fx": ""
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "骨の中には、熱帯にすむゴキブリの卵のさやが残っていました。骨は、ヒョウの毛皮でつくった敷物から外れたものだったのです。",
+   "short": true,
+   "telop": "毛皮の敷物"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "第五面。その後の展開です。調査の結果が出ても、目撃は終わりませんでした。",
+   "chapter": "その後：消えない影",
+   "scene": "ch5"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "その後も、黒い獣を写したという写真やビデオが、何度も地元の新聞をにぎわせました。そのたびに、今度こそ本物だ、という声が上がります。",
+   "fx": "fog"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "一方で、科学者の多くは慎重です。もし大型ネコが何十年も生きのびているなら、子を産み、数を増やしているはずです。けれど、その死体も、はっきりした痕跡も見つかっていません。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "群れを保つには、それなりの数が必要です。それだけの数の猛獣が、何十年も誰にも捕まらずに暮らしているとは考えにくい、というのです。"
+  },
+  {
+   "c": "yomi",
+   "bgm": "normal",
+   "t": "放されたピューマが、ずっと生きていた、ということは？",
+   "scene": "ch5b"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "ピューマが生きるのは、ふつう十数年です。1970年代に放された動物がいたとしても、とうに寿命を迎えている計算になります。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "人は、驚いたり怖がったりしているとき、ものの大きさをうまく見積もれない、という指摘もあります。霧の中の黒猫は、それだけで大きな獣に見えてしまうのです。",
+   "fx": ""
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "それでも、地元では今も、獣を見たという人がいます。荒れ野の土産物屋には、黒い獣の絵が並び、観光の名物にもなっています。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "第六面。まとめです。ボドミンの獣が消えない理由を、三つの条件に分けます。",
+   "chapter": "まとめ：消えない条件",
+   "scene": ""
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "一つ目は、広くて見通しの悪い土地です。霧の出る荒れ野では、遠くの動物の大きさも距離も分かりません。物差しの無い場所は、影を大きくします。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "二つ目は、本当らしい筋書きです。法律ができて猛獣が放された、という説には、それらしい手がかりがありました。ありえる話は、疑われにくいのです。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "しかも、頭の骨のように、本物の証拠が見つかったかに見える出来事まで起きました。期待が高まるほど、物語はしぶとく生き残ります。"
+  },
+  {
+   "c": "yomi",
+   "bgm": "normal",
+   "t": "三つ目は？"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "三つ目は、説明のつかない被害です。家畜が倒れていれば、誰かが原因を探します。そこに黒い影の話があれば、二つは自然に結びついてしまいます。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "ending",
+   "t": "もう一度、結論です。ボドミンの獣が実在するという確かな証拠は、見つかっていません。1995年の調査でも、多くはふつうの猫や犬だったとされました。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "ending",
+   "t": "けれど、いないことを証明するのは、とても難しい。だからこそ、霧の荒れ野には今も、黒い影の居場所が残されているのかもしれません。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "ending",
+   "t": "次回は、フィラデルフィア実験。軍艦が消えて瞬間移動したという噂が、一通の手紙からどう広まったのかを分解します。"
+  },
+  {
+   "c": "yomi",
+   "bgm": "ending",
+   "t": "……選ばれたのは、あなたです。チャンネル登録、お願いします。"
+  },
+  {
+   "c": "hasu",
+   "bgm": "ending",
+   "t": "……霧の向こうで、目が光った……"
+  }
+ ]
+}
