@@ -113,5 +113,10 @@
  "source_method": "Translated from the Japanese script (episodes/bodmin.json lines 0,1,2,3,38,44,63 short selection). No new factual claims; line 44 adds that the leopard skull was found by a boy by the river, stated in the Japanese script line 42-43.",
  "adaptation_note_ja": "結論行の後半（1995年の調査）をヨミに再配分。行44は「骨の中には」で始まり単体では分からないので、少年が川辺で見つけたヒョウの頭骨であることを補った（台本内の事実）。",
  "reference_video": "../mimei_yamanoke_20261224/short_th.mp4",
- "status": "script_ready"
+ "status": "scheduled",
+ "drive_file": "1CJHxI0sRzLMDXnpx3qUmZJPA1h81oDA5",
+ "metricool_post_id": 485147336,
+ "scheduled_at": "2026-12-25T22:00:00+09:00",
+ "duration_sec": 52.7,
+ "built_on": "Mac mini build_thai.py (manual_lines 5か所)"
 }
