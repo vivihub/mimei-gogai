@@ -1,0 +1,117 @@
+{
+ "id": "bodmin",
+ "folder": "mimei_bodmin_20261225",
+ "source_file": "short.mp4",
+ "output_file": "short_th.mp4",
+ "title": "อสูรแห่งบอดมิน",
+ "hook": "สัตว์ดำตัวนั้น\nมีจริงไหม?",
+ "lines": [
+  {
+   "c": "mimei",
+   "t": "ในทุ่งร้างที่มีหมอกลง แกะตัวหนึ่งนอนตายอยู่",
+   "source_jp": "霧の荒れ野で、羊が倒れていた。",
+   "visual": {
+    "kind": "source_video",
+    "source_start": 0.1,
+    "source_end": 2.5
+   }
+  },
+  {
+   "c": "mimei",
+   "t": "บนก้อนหินไกลๆ มีเงาดำคล้ายแมวตัวใหญ่ หางยาว เป็นสัตว์ที่ถูกเล่าขานทางตะวันตกเฉียงใต้ของอังกฤษมาหลายสิบปี",
+   "source_jp": "遠くの岩の上に、黒くて長い尾をもつ、大きな猫のような影。イギリスの南西の端で、何十年も語られてきた獣です。",
+   "visual": {
+    "kind": "source_video",
+    "source_start": 2.7,
+    "source_end": 11.2
+   }
+  },
+  {
+   "c": "hasu",
+   "t": "มัน... ยังอยู่ที่นั่น...",
+   "source_jp": "……まだ、そこにいる……",
+   "visual": {
+    "kind": "source_video",
+    "source_start": 11.4,
+    "source_end": 13.3
+   }
+  },
+  {
+   "c": "mimei",
+   "t": "บอกข้อสรุปก่อนเลย ยังไม่มีหลักฐานแน่ชัดว่าอสูรแห่งบอดมินมีอยู่จริง",
+   "source_jp": "先に結論。ボドミンの獣が実在するという確かな証拠は、見つかっていません。",
+   "visual": {
+    "kind": "source_video",
+    "source_start": 13.5,
+    "source_end": 19.0
+   }
+  },
+  {
+   "c": "yomi",
+   "t": "การสอบสวนของรัฐบาลอังกฤษในปี 1995 สรุปว่า ภาพถ่ายและรอยเท้าส่วนใหญ่ เป็นของแมวบ้านหรือสุนัขธรรมดา",
+   "source_jp": "1995年の政府の調査も、写真や足跡の多くはふつうの猫や犬だったと結論づけました。",
+   "visual": {
+    "kind": "portrait",
+    "source_start": null,
+    "source_end": null
+   }
+  },
+  {
+   "c": "mimei",
+   "t": "ในภาพถ่ายและวิดีโอ สัดส่วนร่างกายบอกว่าส่วนใหญ่เป็นแมวดำธรรมดา ถ้าไม่มีอะไรให้เทียบขนาด เราก็กะขนาดไม่ถูกเลย",
+   "source_jp": "写真とビデオに写っていたのも、体のつり合いから見て、ほとんどが家で飼われるような黒い猫だったとされます。近くに物差しになる物がないと、大きさはまるで分からなくなるのです。",
+   "visual": {
+    "kind": "source_video",
+    "source_start": 26.1,
+    "source_end": 37.4
+   }
+  },
+  {
+   "c": "mimei",
+   "t": "ส่วนกะโหลกเสือดาวที่เด็กชายพบริมแม่น้ำ ข้างในมีไข่แมลงสาบเขตร้อนติดอยู่ มันหลุดมาจากพรมหนังเสือดาวนั่นเอง",
+   "source_jp": "骨の中には、熱帯にすむゴキブリの卵のさやが残っていました。骨は、ヒョウの毛皮でつくった敷物から外れたものだったのです。",
+   "visual": {
+    "kind": "source_video",
+    "source_start": 37.7,
+    "source_end": 46.3
+   }
+  },
+  {
+   "c": "hasu",
+   "t": "หลังม่านหมอก... มีดวงตาวาวขึ้นมา...",
+   "source_jp": "……霧の向こうで、目が光った……",
+   "visual": {
+    "kind": "source_video",
+    "source_start": 46.5,
+    "source_end": 49.2
+   }
+  }
+ ],
+ "caption": "【ข่าวประหลาด】อสูรแห่งบอดมิน｜สัตว์ดำตัวนั้นมีจริงไหม?\n\nที่ทุ่งร้างบอดมินมัวร์ ทางตะวันตกเฉียงใต้ของอังกฤษ มีคนเล่าว่าเห็นแมวดำตัวใหญ่คล้ายเสือดำ และมีแกะถูกฆ่ามาตั้งแต่ปลายทศวรรษ 1970\n\nสรุปก่อนเลย: ยังไม่มีหลักฐานแน่ชัดว่ามีอยู่จริง การสอบสวนของรัฐบาลในปี 1995 พบว่าภาพและรอยเท้าส่วนใหญ่เป็นของแมวบ้านหรือสุนัข\nแล้วกะโหลกเสือดาวที่พบริมแม่น้ำคืออะไร? ดูคำตอบในคลิป\n\nพากย์ไทยเต็มเรื่อง ฟังจบในคลิปเดียว 🔔 กดติดตาม @ikaihousou_thailand ตอนใหม่ทุกวัน\n\nเสียงพากย์: AI (Microsoft Neural TTS) · แอนิเมชันสร้างอัตโนมัติ · อ้างอิง: Wikipedia “Beast of Bodmin Moor”, AP (1995), The Conversation (2017)\n\n#อสูรแห่งบอดมิน #BeastOfBodmin #แมวยักษ์ #อังกฤษ #เรื่องลี้ลับ #ตำนาน #คดีปริศนา #เรื่องเล่า #สถานีลี้ลับ #พากย์ไทย",
+ "language": "th-TH",
+ "voices": {
+  "mimei": {
+   "voice": "th-TH-NiwatNeural",
+   "rate": "+6%",
+   "pitch": "+0Hz",
+   "name": "มิเมอิ"
+  },
+  "hasu": {
+   "voice": "th-TH-NiwatNeural",
+   "rate": "-14%",
+   "pitch": "-22Hz",
+   "name": "ฮาสุ"
+  },
+  "yomi": {
+   "voice": "Kanya",
+   "engine": "macOS say",
+   "locale": "th_TH",
+   "words_per_minute": 185,
+   "name": "โยมิ"
+  }
+ },
+ "source_method": "Translated from the Japanese script (episodes/bodmin.json lines 0,1,2,3,38,44,63 short selection). No new factual claims; line 44 adds that the leopard skull was found by a boy by the river, stated in the Japanese script line 42-43.",
+ "adaptation_note_ja": "結論行の後半（1995年の調査）をヨミに再配分。行44は「骨の中には」で始まり単体では分からないので、少年が川辺で見つけたヒョウの頭骨であることを補った（台本内の事実）。",
+ "reference_video": "../mimei_yamanoke_20261224/short_th.mp4",
+ "status": "script_ready"
+}
