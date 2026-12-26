@@ -1,0 +1,416 @@
+{
+ "id": "philadelphia",
+ "title": "フィラデルフィア実験",
+ "subtitle": "消えて瞬間移動したという軍艦の噂",
+ "thumb_text": "軍艦は／本当に消えた？",
+ "category": "怪異新聞",
+ "summary": "1943年、米海軍の駆逐艦エルドリッジが透明になり、ノーフォークへ瞬間移動したという「フィラデルフィア実験」。1956年に船乗りカール・アレンが研究者ジェサップに送った手紙と書き込み入りの本、消磁という本当の技術、海軍の記録と元乗組員の証言、その後の本や映画をたどります。場面は当チャンネル独自のイメージアニメーションで、実在の映画の映像は使用していません。",
+ "sources": [
+  "Wikipedia「Philadelphia Experiment」 https://en.wikipedia.org/wiki/Philadelphia_Experiment",
+  "Wikipedia「Carl Meredith Allen」 https://en.wikipedia.org/wiki/Carl_Meredith_Allen",
+  "Wikipedia「Morris K. Jessup」 https://en.wikipedia.org/wiki/Morris_K._Jessup",
+  "Task & Purpose「The Philadelphia Experiment: The bizarre WWII urban legend about an invisible Navy destroyer」2022-05-17 https://taskandpurpose.com/culture/navy-philadelphia-experiment-military-myth/",
+  "Military.com「This Is the Truth Behind WWII's Creepy Philadelphia Experiment」2020-05-04 https://www.military.com/off-duty/2020/05/04/truth-behind-wwiis-creepy-philadelphia-experiment.html",
+  "Robert Todd Carroll「Philadelphia Experiment」The Skeptic's Dictionary https://skepdic.com/philadel.html"
+ ],
+ "scenes": {
+  "hook": "Night harbor; a WWII destroyer silhouette wrapped in glowing green fog, flickering in and out of visibility; searchlight; calm water reflections.",
+  "ch1": "1940s naval shipyard at dusk: cranes, hangar roofs, destroyer at pier, lamp posts.",
+  "ch1b": "Two harbors side by side split screen with a dotted line between; a ship icon blinking from one to the other.",
+  "ch2": "A desk with an old typed letter and envelope under a lamp, fountain pen, ink spots, steam from a cup.",
+  "ch2b": "An open book with dense handwritten marginal notes in three ink colors (scribbles, no readable text), pages turning slightly.",
+  "ch3": "Wartime radar screen sweep in a dark control room, green blips.",
+  "ch3b": "Ship hull with coils of cable wrapped around it; electric current pulses along the cables; a sea mine floating below.",
+  "ch4": "Navy logbook pages and a calendar for 1943 with a stamp, desk lamp, map of US east coast with two ports.",
+  "ch4b": "Old reunion photo frame silhouettes (no faces) and a newspaper clipping, warm light.",
+  "ch5": "Stack of paperback books and a film reel with projector beam, dust in light.",
+  "ch5b": "Lecture hall stage with a podium spotlight and a projection of a ship silhouette, empty seats."
+ },
+ "motion": {
+  "hook": "Integer-cycle loop: camera drift, two moving elements, light flicker.",
+  "ch1": "Integer-cycle loop: camera drift, two moving elements, light flicker.",
+  "ch1b": "Integer-cycle loop: camera drift, two moving elements, light flicker.",
+  "ch2": "Integer-cycle loop: camera drift, two moving elements, light flicker.",
+  "ch2b": "Integer-cycle loop: camera drift, two moving elements, light flicker.",
+  "ch3": "Integer-cycle loop: camera drift, two moving elements, light flicker.",
+  "ch3b": "Integer-cycle loop: camera drift, two moving elements, light flicker.",
+  "ch4": "Integer-cycle loop: camera drift, two moving elements, light flicker.",
+  "ch4b": "Integer-cycle loop: camera drift, two moving elements, light flicker.",
+  "ch5": "Integer-cycle loop: camera drift, two moving elements, light flicker.",
+  "ch5b": "Integer-cycle loop: camera drift, two moving elements, light flicker."
+ },
+ "lines": [
+  {
+   "c": "mimei",
+   "bgm": "ominous",
+   "t": "1943年、軍艦が一隻、消えた。",
+   "scene": "hook",
+   "fx": "pulse"
+  },
+  {
+   "c": "mimei",
+   "bgm": "ominous",
+   "t": "緑の霧に包まれた駆逐艦が港から消え、遠くの別の港に一瞬あらわれて、また戻ってきたという。"
+  },
+  {
+   "c": "hasu",
+   "bgm": "ominous",
+   "t": "……乗っていた人は、どうなったの……",
+   "fx": "pulse,red"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "先に結論。フィラデルフィア実験が行われたという記録は、見つかっていません。話の出どころは、一人の船乗りが書いた手紙だったのです。",
+   "telop": "記録なし",
+   "fx": "zoom"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "未明新聞のミメイです。今日は、フィラデルフィア実験を部品ごとに分解します。",
+   "scene": ""
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "第一面。どんな話なのか、です。舞台は第二次世界大戦のさなか、アメリカ東部の港町フィラデルフィアにある、海軍の造船所です。",
+   "chapter": "出来事：消えた駆逐艦",
+   "scene": "ch1"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "噂によれば、1943年10月28日。アメリカ海軍の護衛駆逐艦エルドリッジで、ある秘密の実験が行われたといいます。",
+   "telop": "1943年10月28日"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "船に強い電気の装置を積み、その力で船を見えなくする。敵のレーダーや目から、軍艦を隠すための実験だった、というのです。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "装置が動きだすと、船のまわりに緑がかった霧が立ちこめ、やがて船そのものが、すうっと見えなくなった。話はそう続きます。",
+   "fx": "fog"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "さらに、消えた船は、遠く離れたバージニア州ノーフォークの港に、ほんの数分あらわれたとされます。そして、またフィラデルフィアに戻ってきた。",
+   "telop": "ノーフォーク"
+  },
+  {
+   "c": "yomi",
+   "bgm": "normal",
+   "t": "瞬間移動したってことですか？",
+   "scene": "ch1b",
+   "fx": ""
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "噂の上では、そうです。そして、この話でいちばん怖いとされるのが、乗っていた船員たちのその後です。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "船員の中には、心を病んだ人がいた。気分が悪くなった人がいた。中には、船の鉄の壁と体が一つになってしまった人がいた、とまで語られます。",
+   "fx": "shake"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "もちろん、そんな船員がいたという記録は、どこにもありません。けれど、この恐ろしい場面が、話をいっそう忘れがたいものにしました。",
+   "fx": ""
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "見えなくなる軍艦。消えて、また戻る船。そして、戻ってこられなかった人たち。噂の部品は、ここまでで、ほぼ出そろっています。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "この噂は、舞台となった港町の名前をとって、フィラデルフィア実験と呼ばれるようになりました。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "第二面。この話が、どこから始まったのかです。出発点は、実験があったとされる時から十年以上たった、1956年の手紙でした。",
+   "chapter": "初出：一通の手紙",
+   "scene": "ch2",
+   "telop": "1956年"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "受け取ったのは、モリス・ジェサップという天文学の研究者です。彼は前の年の1955年に、UFOについての本を出していました。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "手紙の送り主は、カルロス・ミゲル・アジェンデと名乗っていました。のちに、本名はカール・アレンという、商船の船乗りだと分かります。",
+   "telop": "カール・アレン"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "アレンは手紙の中で、自分は別の船の上から、その実験を見ていたと書きました。エルドリッジが消えるところを、この目で見た、というのです。"
+  },
+  {
+   "c": "yomi",
+   "bgm": "normal",
+   "t": "その手紙を、信じたんですか？",
+   "scene": "ch2b"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "ジェサップは、証拠を見せてほしいと返事を書いたとされます。けれど、たしかな証拠は届きませんでした。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "話が大きく動くのは、そのあとです。アメリカ海軍の研究部門に、ジェサップの本が一冊、送られてきました。余白には、びっしりと書き込みがあったのです。",
+   "fx": "flicker"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "書き込みは、何人かの別の人が言い合っているように見える文章で、宇宙や見えない船について、謎めいたことが書かれていました。",
+   "fx": ""
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "この書き込み入りの本は、テキサス州の会社ヴァロ社で写しが作られました。はじめは十数冊、やがて127冊になったとされます。",
+   "telop": "127冊"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "こうして、一人の船乗りの手紙と書き込みは、海軍の周りで写しが配られ、外の世界にも少しずつ知られていきます。",
+   "fx": "scan"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "第三面。古い部品です。この話が、なぜ本当らしく聞こえたのかを見ていきます。",
+   "chapter": "部品：戦争と秘密",
+   "scene": "ch3"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "一つ目の部品は、戦争です。第二次世界大戦では、レーダーや原子爆弾のように、軍が秘密に開発した技術がたくさんありました。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "戦争が終わってから、実はこんな研究があった、と明かされた話もいくつもあります。だから、まだ隠された実験がある、と考えるのは自然でした。"
+  },
+  {
+   "c": "yomi",
+   "bgm": "normal",
+   "t": "でも、船を見えなくする研究なんて、本当にあったんですか？",
+   "scene": "ch3b"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "ここが、二つ目の部品です。海軍は当時、船を磁気の機雷から守るために、船の磁気を消す処理をしていました。消磁と呼ばれる作業です。",
+   "telop": "消磁"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "磁気の機雷は、近づく鉄の船の磁気に反応して爆発します。そこで船の周りに電線を巻き、電気を流して、船の磁気を弱めていたのです。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "つまり、船に電線を巻いて電気を流し、敵から見つかりにくくする研究は、本当にありました。ただし、目に見えなくするのではなく、機雷に気づかれにくくするためです。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "海軍の歴史部門も、こうした消磁の研究が、透明になる実験と取りちがえられたのではないか、という見方を示しています。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "同じころの別の駆逐艦エングストロムの元乗組員も、船には消磁の装置が積まれていたと証言しています。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "また1950年代には、別の駆逐艦ティマーマンで、発電機の試験が行われたことも知られています。これも、噂と混ざったのではないかと言われます。",
+   "fx": ""
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "三つ目の部品は、当時の流行です。1950年代のアメリカでは、空飛ぶ円盤の話が大流行していました。見えない船の話は、その空気の中で生まれたのです。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "第四面。決め手となる記録です。噂の主役、エルドリッジという船について、実際の記録を見てみましょう。",
+   "chapter": "謎：船の記録",
+   "scene": "ch4"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "エルドリッジが海軍の船として動きはじめたのは、1943年の8月です。そのあと、ほかの港で準備や訓練をしていたとされます。",
+   "telop": "1943年8月"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "海軍の歴史部門は、そのような実験が行われたことを示す文書は見つかっていない、としています。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "海軍の研究部門も、透明になる研究をしたことは一度もない、と答えています。しかもこの研究部門ができたのは、戦争が終わった後の1946年でした。",
+   "telop": "1946年"
+  },
+  {
+   "c": "yomi",
+   "bgm": "normal",
+   "t": "でも、秘密だから記録を消した、ということは？",
+   "scene": "ch4b"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "そう考える人もいます。けれど、もう一つの証言があります。1999年、エルドリッジの元乗組員たちが集まり、新聞の取材に答えました。",
+   "fx": "flicker"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "彼らは、エルドリッジはフィラデルフィアの港に入ったことはない、と語ったのです。実際に船で暮らしていた人たちの言葉でした。",
+   "fx": ""
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "そして何より、話の出どころであるカール・アレン本人が、のちに作り話だったことを認めています。",
+   "telop": "作り話"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "1969年、アレンは、本の書き込みは自分が書いたもので、ジェサップを怖がらせるためだった、と語りました。言ったことを取り消したり、また認めたりもしています。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "第五面。その後の展開です。手紙の主が作り話だと言っても、話は止まりませんでした。",
+   "chapter": "その後：本と映画",
+   "scene": "ch5"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "1959年、ジェサップがフロリダで亡くなります。のちの本は、この死を実験の秘密と結びつけて語りました。けれど、そう示す証拠はありません。",
+   "fx": "red"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "1979年、作家のチャールズ・バーリッツとウィリアム・ムーアが、この実験を事実として描いた本を出しました。これが大きな話題になります。",
+   "telop": "1979年",
+   "fx": ""
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "ところがこの本には、前の年に出た別の小説から、多くの部分を借りていたという指摘もあります。"
+  },
+  {
+   "c": "yomi",
+   "bgm": "normal",
+   "t": "それでも、みんな信じたんですか？",
+   "scene": "ch5b"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "1984年には、この噂をもとにした映画も作られました。1943年の船員が、未来の世界に飛ばされてしまうという物語です。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "さらに1989年ごろからは、自分はエルドリッジに乗っていた、と名乗る人まであらわれました。講演会で体験を語り、話はますますふくらんでいきます。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "作り話だという証拠が増えるほど、それは本当のことを隠すためだ、と言う人も出てきます。こうして実験の噂は、今も語りつがれているのです。",
+   "fx": "fog"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "第六面。まとめです。フィラデルフィア実験が消えない理由を、三つの条件に分けます。",
+   "chapter": "まとめ：消えない条件",
+   "scene": "",
+   "fx": ""
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "一つ目は、本当にあった秘密です。戦争中の軍には、実際に隠された研究がありました。だから、まだ何か隠されていると思いやすいのです。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "二つ目は、目撃者を名乗る人の手紙です。見たという人がいれば、話は急に生々しくなります。けれど、その人が本当のことを言っているとはかぎりません。"
+  },
+  {
+   "c": "yomi",
+   "bgm": "normal",
+   "t": "三つ目は？"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "三つ目は、否定がかえって燃料になることです。記録が無いのは隠したからだ、と考えれば、どんな反論も、話を強める材料になってしまいます。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "見えないものほど、想像はいくらでも大きくなります。消えた軍艦の話は、その仕組みをよく見せてくれる例なのです。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "ending",
+   "t": "もう一度、結論です。フィラデルフィア実験が行われたという記録は見つかっておらず、話の出どころは、一人の船乗りの手紙と書き込みでした。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "ending",
+   "t": "けれど、緑の霧と消える軍艦という場面は、あまりにも印象的でした。だからこそ、この幻の実験は、八十年たった今も語られているのでしょう。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "ending",
+   "t": "次回は、バネ足ジャック。19世紀のロンドンを跳び回ったという怪人の正体を、新聞と見世物から分解します。"
+  },
+  {
+   "c": "yomi",
+   "bgm": "ending",
+   "t": "……選ばれたのは、あなたです。チャンネル登録、お願いします。"
+  },
+  {
+   "c": "hasu",
+   "bgm": "ending",
+   "t": "……港の霧が、また緑色に光った……"
+  }
+ ]
+}
