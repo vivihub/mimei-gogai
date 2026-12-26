@@ -136,5 +136,11 @@
     "source_end": 40.9
    }
   }
- ]
+ ],
+ "status": "scheduled",
+ "drive_file": "14jqTcf6h8VZRn4IlzbvuA8J1vGOdxEj1",
+ "metricool_post_id": 486196021,
+ "scheduled_at": "2026-12-26T22:00:00+09:00",
+ "duration_sec": 51.5,
+ "built_on": "Mac mini build_thai.py（修正なし）"
 }
