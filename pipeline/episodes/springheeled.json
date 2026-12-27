@@ -1,0 +1,422 @@
+{
+ "id": "springheeled",
+ "title": "バネ足ジャック",
+ "subtitle": "19世紀ロンドンを跳び回った炎を吐く怪人",
+ "thumb_text": "跳ぶ怪人の／正体は？",
+ "category": "怪異新聞",
+ "summary": "1837年からロンドンで語られた、マント姿で炎を吐き、塀を跳び越える怪人「バネ足ジャック」。メアリー・スティーブンスやジェーン・オルソップの事件、市長が読み上げた手紙、疑われた侯爵、真似をした人たち、1904年のリバプールでの最後の目撃をたどります。場面は当チャンネル独自のイメージアニメーションです。",
+ "sources": [
+  "Wikipedia「Spring-heeled Jack」 https://en.wikipedia.org/wiki/Spring-heeled_Jack",
+  "Historic UK「Spring Heeled Jack」 https://www.historic-uk.com/CultureUK/Spring-heeled-Jack/",
+  "Rachel Littlewood「The mystery of Spring Heeled Jack」History.co.uk https://www.history.co.uk/articles/the-mystery-of-spring-heeled-jack",
+  "Greg Beyer「How Spring Heeled Jack Terrified Victorian England」TheCollector 2026-09-08 https://www.thecollector.com/spring-heeled-jack-victorian-england/",
+  "HowStuffWorks「Spring-heeled Jack」 https://science.howstuffworks.com/space/aliens-ufos/spring-heeled-jack.htm",
+  "Jacob Middleton「Georgian Ghosts: An Aristocratic Spectre」History Today https://www.historytoday.com/archive/georgian-ghosts-aristocratic-spectre",
+  "Mackley「Spring-heeled Jack」論考 Aeternum 2016（University of Northampton NECTAR） https://nectar.northampton.ac.uk/id/eprint/9059/"
+ ],
+ "scenes": {
+  "hook": "Victorian London night street with gas lamps and fog; a cloaked silhouette leaps over a high brick wall, a burst of blue-white flame glow; no face.",
+  "ch1": "Dark open common at night with sparse trees, a distant gas lamp, path, low fog.",
+  "ch1b": "Cottage doorway at night with a lantern; a tall cloaked silhouette with a helmet shape in the doorway (no face), blue glow.",
+  "ch2": "Mansion House style hall: a lectern with an open letter under a chandelier, papers.",
+  "ch2b": "Stack of 1830s broadsheet newspapers on a press, ink, headline bars (no readable text), a springy boot silhouette illustration.",
+  "ch3": "Foggy lane with white sheet 'ghost' silhouette, a bear shadow and armour shadow on the wall (shadow play).",
+  "ch3b": "Aristocratic manor gate at night with a coat of arms shape, carriage lantern, wine glasses on a table.",
+  "ch4": "Police station desk with a lantern, handcuffs, a wanted poster with cloaked silhouette.",
+  "ch4b": "Many cloaked silhouettes with different heights on rooftops, multiplying.",
+  "ch5": "Army camp at night: sentry box, tents, searchlight lantern, a shape bounding away.",
+  "ch5b": "Liverpool rooftops and chimneys at night, a church spire, a small cloaked figure leaping between roofs; crowd silhouettes below (no faces)."
+ },
+ "motion": {
+  "hook": "Integer-cycle loop: camera drift, two moving elements, light flicker.",
+  "ch1": "Integer-cycle loop: camera drift, two moving elements, light flicker.",
+  "ch1b": "Integer-cycle loop: camera drift, two moving elements, light flicker.",
+  "ch2": "Integer-cycle loop: camera drift, two moving elements, light flicker.",
+  "ch2b": "Integer-cycle loop: camera drift, two moving elements, light flicker.",
+  "ch3": "Integer-cycle loop: camera drift, two moving elements, light flicker.",
+  "ch3b": "Integer-cycle loop: camera drift, two moving elements, light flicker.",
+  "ch4": "Integer-cycle loop: camera drift, two moving elements, light flicker.",
+  "ch4b": "Integer-cycle loop: camera drift, two moving elements, light flicker.",
+  "ch5": "Integer-cycle loop: camera drift, two moving elements, light flicker.",
+  "ch5b": "Integer-cycle loop: camera drift, two moving elements, light flicker."
+ },
+ "lines": [
+  {
+   "c": "mimei",
+   "bgm": "ominous",
+   "t": "夜道に、炎を吐く男が跳んだ。",
+   "scene": "hook",
+   "fx": "pulse,fog"
+  },
+  {
+   "c": "mimei",
+   "bgm": "ominous",
+   "t": "19世紀のロンドン。マントとかぶと姿の怪人が、青白い炎を吐き、高い塀を跳び越えて消えたという。"
+  },
+  {
+   "c": "hasu",
+   "bgm": "ominous",
+   "t": "……足音が、屋根の上から……",
+   "fx": "pulse,red"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "先に結論。バネ足ジャックの正体は分かっていません。ただ一人の怪人ではなく、いたずら者や真似をした人たちと、新聞が作り上げた存在だと考えられています。",
+   "telop": "正体は不明",
+   "fx": "zoom"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "未明新聞のミメイです。今日は、バネ足ジャックを部品ごとに分解します。",
+   "scene": ""
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "第一面。どんな話なのか、です。始まりは1837年の秋。ロンドンの南にある野原、クラパム・コモンでした。",
+   "chapter": "出来事：夜道の怪人",
+   "scene": "ch1",
+   "fx": "fog",
+   "telop": "1837年"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "クラパム・コモンは、町のはずれに広がる野原です。夜になると明かりも少なく、あたりはほとんど真っ暗でした。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "夜道を歩いていた住み込みの女性、メアリー・スティーブンスに、暗がりから何者かが飛びかかったといいます。その手は、氷のように冷たかったと語られています。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "翌日には、同じ近くで、マントの男が馬車の前に飛び出しました。御者がけがをし、男は高笑いを残して、人の背丈を大きくこえる塀を跳び越えたとされます。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "ふつうの人間には、とても跳べない高さです。この跳躍こそが、のちの呼び名のもとになりました。",
+   "fx": ""
+  },
+  {
+   "c": "yomi",
+   "bgm": "normal",
+   "t": "その後も、現れたんですか？",
+   "scene": "ch1b"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "はい。翌年の1838年2月。ロンドンの東、ボウとオールド・フォードの間の小道に住む、十八歳のジェーン・オルソップの家の戸口に、男が現れました。",
+   "telop": "1838年2月"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "男は警官を名乗り、明かりを持ってくるように言ったとされます。ジェーンが明かりを向けると、そこに立っていたのは、異様な姿の人物でした。",
+   "fx": "flicker"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "大きなかぶとをかぶり、白くぴったりした油布のような服にマント。金属のような爪で彼女をつかみ、口から青と白の炎を吐いたというのです。",
+   "fx": "shake"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "ジェーンは服を裂かれながらも必死に逃げ、悲鳴を聞いた家族に助けられたとされます。",
+   "fx": ""
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "男は闇の中へ逃げ去りました。この事件は大きな新聞にも載り、ロンドン中を騒がせることになります。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "第二面。この噂が、どう広まったかです。実はジェーンの事件の前から、ロンドンの外れでは奇妙な話がささやかれていました。",
+   "chapter": "広まり方：市長への手紙",
+   "scene": "ch2"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "決定的だったのは、1838年1月です。ロンドンの市長サー・ジョン・コーワンが、市長公邸での公の場で、一通の手紙を読み上げました。",
+   "telop": "ロンドン市長"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "送り主は、ペッカムの住人とだけ名乗っていました。若い貴族たちが賭けをして、幽霊や熊や悪魔に変装した男に、女性たちを怖がらせている、という内容です。",
+   "fx": "scan"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "手紙によれば、怖がらされた女性は七人にのぼるとされていました。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "市長は、はじめ半信半疑だったとされます。けれど、この話が新聞に載ると、同じような目撃の訴えが次々と寄せられるようになりました。",
+   "fx": ""
+  },
+  {
+   "c": "yomi",
+   "bgm": "normal",
+   "t": "名前は、誰がつけたんですか？",
+   "scene": "ch2b"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "新聞です。人間離れした跳躍から、靴のかかとにバネを仕込んでいるに違いない、という意味で、バネ足ジャックと呼ばれるようになりました。",
+   "telop": "バネ足ジャック"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "1838年のうちに、早くもバネ足ジャックを題材にした小冊子や芝居が登場しました。怪人は、あっという間に見世物の主役になったのです。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "ジェーンの事件から数日後には、東ロンドンのライムハウスで、十八歳のルーシー・スケールズが襲われます。顔に青い炎を浴びせられ、しばらく発作が続いたといいます。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "襲われたと語る女性たちの説明は、どれもよく似ていました。マント、光る目、冷たい爪、そして炎。怪人の姿は、新聞を通して一つの形にまとまっていったのです。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "怖がる人が増えるほど、夜道を一人で歩く人は減り、町の噂はさらに大きくなっていきました。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "第三面。古い部品です。こうした夜の怪人は、バネ足ジャックが初めてではありませんでした。",
+   "chapter": "部品：いたずらの幽霊",
+   "scene": "ch3"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "ロンドンの周りでは、その前から、白い布や仮装で夜道の人を驚かせる、いたずらの幽霊騒ぎがたびたび起きていました。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "1837年の噂でも、バーンズでは白い牛の姿で、別の町では熊の姿や、鉄のよろいの姿で現れたと語られています。姿は、話によってばらばらでした。"
+  },
+  {
+   "c": "yomi",
+   "bgm": "normal",
+   "t": "じゃあ、犯人の見当はついていたんですか？",
+   "scene": "ch3b"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "疑われた人物がいます。ウォーターフォード侯爵、ヘンリー・ベレスフォード。酒に酔っての乱暴やいたずらで知られ、狂った侯爵とあだ名された貴族です。",
+   "telop": "侯爵",
+   "fx": "red"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "市長の読み上げた手紙にも、貴族の若者たちの賭けという話がありました。そこから、いたずら好きの侯爵こそが正体だ、という噂が広まったのです。",
+   "fx": ""
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "けれど、侯爵がやったという証拠は見つかっていません。侯爵は1859年に乗馬の事故で亡くなりましたが、そのあとも目撃の話は続いていきます。",
+   "telop": "1859年"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "身分の高い人が、夜な夜な庶民を脅かしている。そんな筋書きは、当時の人々の不満や不安とも結びつきやすかった、という見方もあります。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "第四面。決め手となるのは、真似をする人たちの存在です。",
+   "chapter": "謎：何人もいたジャック",
+   "scene": "ch4"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "ジェーンの事件のあと、自分がバネ足ジャックだと言いふらしたトーマス・ミルバンクという男が捕まりました。けれど、彼は有罪になりませんでした。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "ジェーンが、犯人は炎を吐いた、と言い張ったからです。ミルバンクには、火を吐くことはできなかったのです。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "人々は、捕まった男が本物かどうかを、炎を吐けるかどうかで見分けようとしたのです。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "1847年には、南西部のデボン州で、フィンチという男が、バネ足ジャックをまねて女性たちを脅かしたとして有罪になっています。",
+   "telop": "1847年",
+   "short": true
+  },
+  {
+   "c": "yomi",
+   "bgm": "normal",
+   "t": "じゃあ、ジャックは一人じゃなかったってことですか？",
+   "scene": "ch4b"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "そう考えられています。いろいろな時代、いろいろな場所で、怪人の名前を借りていたずらをする人が出てきたのです。噂は、真似する人を生み、真似がまた噂を生みました。",
+   "short": true
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "新聞は、こうした事件が起きるたびに、またバネ足ジャックが現れた、と書き立てました。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "では、炎や大ジャンプは本当だったのでしょうか。強い恐怖の中では、見たものが大きくゆがんで記憶されることがあります。集団の思い込みも、話をふくらませたと言われます。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "炎の正体については、仕掛けを使った手品だったという説もあります。けれど、決め手となる証拠は残っていません。",
+   "fx": "flicker"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "一方で、炎や大ジャンプこそ本物の怪物がいた証拠だ、と考える人も今もいます。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "第五面。その後の展開です。噂はロンドンを飛び出していきました。",
+   "chapter": "その後：最後の目撃",
+   "scene": "ch5",
+   "fx": ""
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "1850年代から60年代には、イングランド中部でも目撃が語られます。そのころには、バネ足ジャックは安い読み物の主人公にもなっていました。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "こうした読み物の中で、ジャックは何度も登場する人気の悪役になっていきます。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "1877年には、南部の軍の町オルダーショットで、見張りの兵士がほおを叩かれたと報告されます。兵士が撃っても、相手は跳んで逃げたとされます。",
+   "telop": "1877年"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "同じころ、東部のリンカーンでも、人々が怪人を追いかけて撃ったものの、逃げられたという話が残っています。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "兵士や群衆が撃ったという話が何度も出てくるのに、一度も捕まっていない。それも、この怪人の不思議なところです。"
+  },
+  {
+   "c": "yomi",
+   "bgm": "normal",
+   "t": "最後に現れたのは、いつなんですか？",
+   "scene": "ch5b"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "最後の大きな目撃とされるのが、1904年です。北西部の港町リバプールのエバートン地区で、マントの男が家々の屋根を跳び回るのを、大勢が見たといわれます。",
+   "telop": "1904年",
+   "fx": "fog"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "最初の噂から、およそ七十年。誰も捕まえられないまま、バネ足ジャックは姿を消しました。けれどその名前は、今も小説や漫画、ゲームの中で生き続けています。",
+   "fx": ""
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "第六面。まとめです。バネ足ジャックが生まれた理由を、三つの条件に分けます。",
+   "chapter": "まとめ：怪人ができる条件",
+   "scene": ""
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "一つ目は、暗い夜道です。ガス灯も少ない町外れでは、マントの影も、跳び去る足音も、実際より大きく怖く見えます。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "二つ目は、新聞です。名前をつけ、似た話を集めて並べることで、ばらばらの出来事が一人の怪人の物語になりました。"
+  },
+  {
+   "c": "yomi",
+   "bgm": "normal",
+   "t": "三つ目は？"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "三つ目は、真似をする人です。有名な怪人の姿を借りれば、ただのいたずらでも人を震え上がらせることができます。こうして、怪人は何度もよみがえりました。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "暗闇、名前、そして真似。この三つがそろうと、どこにでも怪人は生まれます。今のネットの噂も、よく似た仕組みで広がっていきます。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "ending",
+   "t": "もう一度、結論です。バネ足ジャックの正体は分かっていません。ただ、いたずら者や真似をした人たちと新聞が、一人の怪人を作り上げたと考えられています。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "ending",
+   "t": "姿をはっきり見た人がいないからこそ、怪人はいくらでも高く跳ぶことができた。私たちの怖がる心が、そのバネだったのかもしれません。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "ending",
+   "t": "次回は、猿夢。夢の中の電車で、乗客が順番に……。ネット掲示板から生まれた怪談の型を分解します。"
+  },
+  {
+   "c": "yomi",
+   "bgm": "ending",
+   "t": "……選ばれたのは、あなたです。チャンネル登録、お願いします。"
+  },
+  {
+   "c": "hasu",
+   "bgm": "ending",
+   "t": "……今夜も、屋根の上で笑い声が……"
+  }
+ ]
+}
