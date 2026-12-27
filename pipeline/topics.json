@@ -1,12 +1,6 @@
 {
  "queue": [
   {
-   "id": "springheeled",
-   "title": "バネ足ジャック",
-   "genre": "都市伝説",
-   "angle": "19世紀ロンドンを跳び回ったという怪人。新聞と見世物と模倣犯が作った怪物の正体"
-  },
-  {
    "id": "saruyume",
    "title": "猿夢",
    "genre": "都市伝説",
@@ -509,6 +503,14 @@
    "angle": "1943年、米海軍の駆逐艦が透明になって瞬間移動したという噂。一通の手紙から始まった話はどう広まったか",
    "date": "2026-12-26",
    "note": "本編 9:14・ショート 43.6秒。2026-12-31 20:00 JST 公開予約 本編 https://youtu.be/i00KAveGRbI ショート https://youtu.be/2hAogZgbs3g アニメーション 11/11（コード描画、Runway 0/1）、サムネ auto、IG 予約 12/31 20:00（Metricool 486192422）、TH 12/26 22:00（Metricool 486196021）"
+  },
+  {
+   "id": "springheeled",
+   "title": "バネ足ジャック",
+   "genre": "都市伝説",
+   "angle": "19世紀ロンドンを跳び回ったという怪人。新聞と見世物と模倣犯が作った怪物の正体",
+   "date": "2026-12-27",
+   "note": "本編 9:05・ショート 50.6秒。2027-01-01 20:00 JST 公開予約 本編 https://youtu.be/8OqWM2pdwAs ショート https://youtu.be/Bv-WymO2Zeo アニメーション 11/11（コード描画、Runway 0/1）、サムネ auto、IG 予約 1/1 20:00（Metricool 487516719）、TH 12/27 22:00（Metricool 487519087）"
   }
  ]
 }
