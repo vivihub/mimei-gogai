@@ -1,0 +1,439 @@
+{
+ "id": "saruyume",
+ "title": "猿夢",
+ "subtitle": "夢の中の電車で乗客が順番に消える怪談",
+ "thumb_text": "夢の電車は／実在する？",
+ "category": "怪異新聞",
+ "summary": "夢の中の駅に来た小さな電車で、乗客が後ろから順番に消えていく怪談「猿夢」。2000年に2ちゃんねるのオカルト板へ書き込まれた初出、四年後の続き、のちに続いた似た夢の書き込みをたどり、夢・乗り物・アナウンスという部品から怖さの仕組みを分解します。場面は当チャンネル独自のイメージアニメーションです。",
+ "sources": [
+  "Wikipedia「猿夢」 https://ja.wikipedia.org/wiki/%E7%8C%BF%E5%A4%A2",
+  "pixiv百科事典「猿夢」 https://dic.pixiv.net/a/%E7%8C%BF%E5%A4%A2",
+  "Glory Lab「Saruyume」yokai.jp 2026-06-29 https://yokai.jp/en/yokai/saruyume",
+  "「Phantom Days」解説 020（猿夢） https://www.ne.jp/asahi/molmol/sky/phantomdays/pdcomment_020.htm",
+  "パルモ「ネット内で語り継がれる都市伝説「猿夢」」カラパイア 2009-08-22 https://karapaia.com/archives/51484073.html",
+  "板倉君枝（飯倉義之 談）「「口裂け女」から「きさらぎ駅」まで」nippon.com 2019-12-27 https://www.nippon.com/ja/japan-topics/g00789/"
+ ],
+ "scenes": {
+  "hook": "Dim empty night train interior seen down the aisle, rows of seats, purple tunnel light flickering through windows; a small amusement-park style monkey train front at the far end; no faces.",
+  "ch1": "Dark unmanned small station platform at night, a single lamp, a station sign with no readable name, fog, speaker horn on a pole.",
+  "ch1b": "Tiny toy-like train with open cars entering a tunnel glowing purple; seats with empty silhouettes; lights pass.",
+  "ch2": "Old CRT monitor on a desk at early morning, a bulletin board style page with text lines scrolling (no readable text), clock showing 7:03.",
+  "ch2b": "Bedroom at night: futon, window with moonlight, faint purple glow at door as if a voice echoes; sound wave rings.",
+  "ch3": "Surreal dream space: floating clouds and a door, a bed floating, swirl of stars.",
+  "ch3b": "Amusement park at night with a small monkey train ride on a circular track, lanterns, empty.",
+  "ch4": "Train seats viewed from the side; the rear seats darken one by one (lights going out), a numbered seat indicator.",
+  "ch4b": "Ragged small shadow figures (no faces) at the end of a dark carriage, a station speaker horn emitting rings.",
+  "ch5": "Montage of vehicles: roller coaster, bullet train, streetcar silhouettes passing in a dark tunnel.",
+  "ch5b": "Many monitors/phone screens glowing in the dark, each showing a small train icon; text lines appearing."
+ },
+ "motion": {
+  "hook": "Integer-cycle loop: camera drift, two moving elements, light flicker.",
+  "ch1": "Integer-cycle loop: camera drift, two moving elements, light flicker.",
+  "ch1b": "Integer-cycle loop: camera drift, two moving elements, light flicker.",
+  "ch2": "Integer-cycle loop: camera drift, two moving elements, light flicker.",
+  "ch2b": "Integer-cycle loop: camera drift, two moving elements, light flicker.",
+  "ch3": "Integer-cycle loop: camera drift, two moving elements, light flicker.",
+  "ch3b": "Integer-cycle loop: camera drift, two moving elements, light flicker.",
+  "ch4": "Integer-cycle loop: camera drift, two moving elements, light flicker.",
+  "ch4b": "Integer-cycle loop: camera drift, two moving elements, light flicker.",
+  "ch5": "Integer-cycle loop: camera drift, two moving elements, light flicker.",
+  "ch5b": "Integer-cycle loop: camera drift, two moving elements, light flicker."
+ },
+ "lines": [
+  {
+   "c": "mimei",
+   "bgm": "ominous",
+   "t": "夢の中で、電車が来た。",
+   "scene": "hook",
+   "fx": "pulse"
+  },
+  {
+   "c": "mimei",
+   "bgm": "ominous",
+   "t": "夢だと分かっているのに、降りられない。乗客は、後ろの席から順番に、消えていく。"
+  },
+  {
+   "c": "hasu",
+   "bgm": "ominous",
+   "t": "……次は、あなたの番……",
+   "fx": "pulse,red"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "先に結論。猿夢は、実際の出来事ではありません。2000年にネットの掲示板へ書き込まれた怪談で、読んだ人が自分の夢を疑ってしまう仕掛けで広まりました。",
+   "telop": "実話ではない",
+   "fx": "zoom"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "未明新聞のミメイです。今日は、猿夢を部品ごとに分解します。",
+   "scene": ""
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "第一面。どんな話なのか、です。語り手の「私」は、ある晩、夢を見ます。しかも、これは夢だと自分で分かっている夢でした。",
+   "chapter": "出来事：夢の中の電車",
+   "scene": "ch1",
+   "fx": "fog"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "気がつくと、薄暗い無人の駅に一人で立っています。どこの駅かは分かりません。あたりには、ほかに誰もいませんでした。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "すると、駅に、生気のない男の人の声でアナウンスが流れます。次の電車に乗ると、怖い目にあいますよ、という内容でした。",
+   "fx": "flicker"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "やってきたのは、遊園地にあるような、小さなおさるの電車でした。乗客は何人か乗っていて、私は、なんとなく後ろから三番目の席に座ります。夢の中なので、怖いとは思っていませんでした。",
+   "telop": "後ろから3番目"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "どうせ夢だから、と思っていたのです。電車は動き出し、紫色の光に照らされたトンネルへ入っていきました。",
+   "fx": ""
+  },
+  {
+   "c": "yomi",
+   "bgm": "normal",
+   "t": "そこで、何が起きるんですか？",
+   "scene": "ch1b"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "車内に、またアナウンスが流れます。「次は、活けづくり」。料理の名前のような言葉です。",
+   "fx": "pulse"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "その直後、一番後ろの席にいた乗客のところへ、ぼろを着た小人たちが集まってきて、ひどいことをしたと語られます。",
+   "fx": ""
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "次のアナウンスは「えぐり出し」。今度は、後ろから二番目の乗客の番でした。順番が、少しずつ前へ進んでくるのです。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "そして、次は私の番です。アナウンスが「挽肉」と告げたところで、私は、これは夢だ、覚めろと強く念じました。",
+   "telop": "次は私の番",
+   "fx": "shake"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "目を開けると、自分の部屋の布団の中でした。私は、ぎりぎりのところで夢から逃げ出したのです。",
+   "fx": ""
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "夢の中で、これは夢だと気づき、自分の意思で目を覚ます。猿夢の語り手は、そうやって危ないところで助かったのです。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "第二面。この話が、いつ、どこに現れたのかです。初出は、2000年8月2日とされています。",
+   "chapter": "初出：2000年の掲示板",
+   "scene": "ch2",
+   "telop": "2000年8月2日"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "場所は、大型掲示板2ちゃんねるのオカルト板。死ぬほど洒落にならない怖い話を集めてみない？という、最初のスレッドでした。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "書き込みは、朝の七時ごろ、数回に分けて投稿されたと記録されています。読む人は、続きを待ちながら、少しずつ話を受け取っていきました。",
+   "fx": "scan"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "当時は、まだスマートフォンもない時代です。パソコンの画面の前で、深夜から朝にかけて、名前も顔も分からない人たちが、次々と怖い話を書き込んでいました。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "最初の書き込みには、題名がありませんでした。猿夢という名前は、あとから読み手たちがつけたものだとされています。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "この怖い話のスレッドは、その後も長く続いていきます。猿夢は、その中でも代表的な一話として語られるようになり、ネットの怖い話を語るときに、真っ先に名前が挙がる話の一つになりました。",
+   "fx": ""
+  },
+  {
+   "c": "yomi",
+   "bgm": "normal",
+   "t": "話には、続きがあったんですか？",
+   "scene": "ch2b"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "はい。最初の夢から四年たって、私は、また同じ夢を見たと語られます。しかも、えぐり出しの場面の続きからでした。",
+   "telop": "四年後"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "私は前回と同じように、必死に、覚めろと念じます。そして、目を覚ますことができました。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "ところが、目が覚めたはずの部屋で、声が聞こえたというのです。「また逃げるんですか。次に来た時は最後ですよ」。",
+   "fx": "red"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "話は、ここで終わります。私が次にあの電車に乗ったらどうなるのか。それは書かれないまま、読む人の想像に任されました。",
+   "fx": ""
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "第三面。猿夢を作っている、古い部品を見ていきます。一つ目の部品は、夢です。",
+   "chapter": "部品：夢と乗り物",
+   "scene": "ch3"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "夢の中で怖いものに追いかけられ、つかまる寸前に目が覚める。これは、多くの人が実際に経験したことのある感覚です。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "猿夢は、そのよく知っている感覚を、そのまま物語の骨組みにしました。だから、読む人は、自分の体験と重ねてしまうのです。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "夢は、自分ではどうにもできない場所です。目が覚めるまでは、自分の足で歩いて出ていくことができません。"
+  },
+  {
+   "c": "yomi",
+   "bgm": "normal",
+   "t": "二つ目の部品は？",
+   "scene": "ch3b"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "二つ目は、乗り物です。いったん乗ってしまえば、走っている間は降りられない。電車は、逃げ場のない部屋でもあります。",
+   "telop": "逃げ場がない"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "しかも、出てくるのは、遊園地のおさるの電車です。子どものころの楽しい思い出の乗り物が、そのまま恐怖の舞台に変わっています。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "三つ目は、駅のアナウンスです。誰もが毎日聞いている「次は、〇〇」という言い方が、そのまま死の予告になっています。",
+   "fx": "flicker"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "ふだんの生活にある、ありふれた物を少しだけずらす。これは、ネットで生まれた怪談によく見られる作り方です。",
+   "fx": ""
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "同じ2ちゃんねるからは、2004年に、存在しない駅に迷い込む「きさらぎ駅」の話も生まれました。電車と駅は、ネット怪談の定番の舞台になっていきます。",
+   "telop": "きさらぎ駅"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "第四面。猿夢の、いちばん怖い仕掛けを考えます。それは、順番です。",
+   "chapter": "謎：順番という恐怖",
+   "scene": "ch4"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "一番後ろから、一人ずつ。アナウンスが鳴るたびに、自分の番が近づいてきます。何が起きるかより、いつ来るかが怖いのです。",
+   "short": true
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "後ろから三番目という席は、すぐには来ないけれど、逃げきれるほど遠くもない。とても絶妙な位置です。",
+   "fx": "pulse"
+  },
+  {
+   "c": "yomi",
+   "bgm": "normal",
+   "t": "アナウンスの人は、誰なんですか？",
+   "scene": "ch4b"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "正体は、最後まで説明されません。声の主も、小人たちも、どこから来たのか、なぜそんなことをするのかは書かれていないのです。",
+   "telop": "正体は不明"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "説明がないからこそ、読む人は、それぞれ自分にとっていちばん怖い姿を思い浮かべます。名前のない相手は、とても怖いものです。",
+   "fx": ""
+  },
+  {
+   "c": "yomi",
+   "bgm": "normal",
+   "t": "見えないほうが、怖いですね。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "はい。しかも、この話は一人称で書かれています。私が見た夢、として語られるので、読む人は、まるで自分が電車に乗っているような気持ちになります。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "そして最後のひと言。次に来た時は最後ですよ。この言葉で、話は読んだ人の夢の中にまで、つながってしまいます。",
+   "short": true
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "今夜、もし自分が電車の夢を見たら。そう思わせた時点で、この怪談は、読む人の頭の中で続き始めるのです。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "第五面。その後の猿夢です。この話は、一回で終わりませんでした。",
+   "chapter": "その後：続く猿夢",
+   "scene": "ch5"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "2003年には、猿夢を読んだあとに似た夢を見た、という書き込みが現れます。遊園地への旅行から始まり、乗り物が新幹線に変わる話でした。",
+   "telop": "2003年"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "2008年には、路面電車が舞台の話も書き込まれました。乗り物も、アナウンスの言葉も、手を下すものの姿も、少しずつ違っています。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "似た夢を見た、という書き込みは、元の話を読んだ人にしか書けません。話を読んだことが、次の夢の入り口になっていたのです。"
+  },
+  {
+   "c": "yomi",
+   "bgm": "normal",
+   "t": "それって、同じ話なんですか？",
+   "scene": "ch5b"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "骨組みは同じです。夢の中の乗り物、順番にやってくる死の予告、そして自分の番の直前で目が覚める。中身だけが入れ替わっていきました。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "その後も、2012年ごろまで、猿夢を見た、という書き込みが続いたとされています。最初の書き込みから十年以上たっても、話は新しい語り手を得て、形を変えながら生き続けました。",
+   "telop": "2012年"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "猿夢は、歌や漫画の題材にもなりました。掲示板に書き込まれた、たった一つの短い話が、ネットの外の世界にまで広がっていったのです。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "一方で、猿夢は、言い伝えの都市伝説ではなく、初めから作られた創作の怪談だ、という見方もあります。どちらにしても、誰かが書いた物語から始まった話です。",
+   "fx": ""
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "第六面。まとめです。猿夢がこれほど怖い理由を、三つの条件に分けます。",
+   "chapter": "まとめ：夢が怖い条件",
+   "scene": ""
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "一つ目は、誰もが見る夢を舞台にしたことです。夢は、誰も確かめることができず、誰にでも起こりうる場所です。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "二つ目は、ありふれた物を使ったことです。電車、駅、アナウンス。毎日目にする物ほど、ほんの少しずれただけで、とても怖くなります。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "知らない怪物よりも、毎朝乗る電車のほうが、ずっと身近で、逃げようのない怖さを持っています。"
+  },
+  {
+   "c": "yomi",
+   "bgm": "normal",
+   "t": "三つ目は？"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "三つ目は、終わらせなかったことです。次に来た時は最後。この予告が、物語の続きを、読んだ人の今夜の夢へと、そのまま手渡してしまうのです。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "身近な舞台、ありふれた道具、そして終わらない結末。この三つがそろうと、ネットの一話は、何十年も生き続ける怪談になります。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "ending",
+   "t": "もう一度、結論です。猿夢は実際の出来事ではなく、2000年にネットの掲示板へ書き込まれた怪談です。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "ending",
+   "t": "それでも、読んだ夜に電車の夢を見ると、少しだけ怖くなる。その怖さこそが、この話がいまも語られる理由なのかもしれません。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "ending",
+   "t": "次回は、ツングースカ大爆発。1908年、シベリアの森が一瞬でなぎ倒された謎を分解します。"
+  },
+  {
+   "c": "yomi",
+   "bgm": "ending",
+   "t": "……選ばれたのは、あなたです。チャンネル登録、お願いします。"
+  },
+  {
+   "c": "hasu",
+   "bgm": "ending",
+   "t": "……次は、あなたの番……"
+  }
+ ]
+}
