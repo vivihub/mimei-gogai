@@ -1,0 +1,405 @@
+{
+  "id": "tunguska",
+  "folder": "mimei_tunguska_20261229",
+  "source_file": "short.mp4",
+  "output_file": "short_th.mp4",
+  "title": "การระเบิดที่ตุงกุสคา",
+  "hook": "จุดระเบิดที่ไม่มีหลุม\nตัวการคืออะไร?",
+  "caption": "【ข่าวประหลาด】การระเบิดที่ตุงกุสคา｜จุดระเบิดที่ไม่มีหลุม ตัวการคืออะไร?\n\nเช้าวันที่ 30 มิถุนายน 1908 ป่าในไซบีเรียกว่า 2,000 ตารางกิโลเมตรถูกพัดล้มในพริบตา ต้นไม้ราว 80 ล้านต้นล้มออกไปรอบทิศ แต่ที่ใจกลางกลับไม่มีหลุมอุกกาบาตเลย\n\nสรุปก่อนเลย: ตัวการน่าจะเป็นก้อนหินจากอวกาศที่ระเบิดกลางอากาศก่อนถึงพื้น\nแล้วทำไมมันถึงเป็นปริศนานานกว่าร้อยปี? ดูคำตอบในคลิป\n\nพากย์ไทยเต็มเรื่อง ฟังจบในคลิปเดียว 🔔 กดติดตาม @ikaihousou_thailand ตอนใหม่ทุกวัน\n\nเสียงพากย์: AI (Microsoft Neural TTS) · แอนิเมชันสร้างอัตโนมัติ · อ้างอิง: Wikipedia “Tunguska event”, Scientific American, APS News\n\n#ตุงกุสคา #Tunguska #ไซบีเรีย #อุกกาบาต #ปริศนาโลก #เรื่องลี้ลับ #ตำนาน #คดีปริศนา #เรื่องเล่า #สถานีลี้ลับ #พากย์ไทย",
+  "language": "th-TH",
+  "voices": {
+    "mimei": {
+      "voice": "th-TH-NiwatNeural",
+      "rate": "+6%",
+      "pitch": "+0Hz",
+      "name": "มิเมอิ"
+    },
+    "hasu": {
+      "voice": "th-TH-NiwatNeural",
+      "rate": "-14%",
+      "pitch": "-22Hz",
+      "name": "ฮาสุ"
+    },
+    "yomi": {
+      "voice": "Kanya",
+      "engine": "macOS say",
+      "locale": "th_TH",
+      "words_per_minute": 185,
+      "name": "โยมิ"
+    }
+  },
+  "source_method": "Translated from the Japanese script (episodes/tunguska.json lines 0,1,2,3,37,39 short selection). Final hasu line is a short ominous closer with no factual claim.",
+  "adaptation_note_ja": "結論行の後半をヨミ（立ち絵）に再配分。最後にハスの不穏な一言（事実を含まない）を足した。visual の秒数は元ショートの字幕の切り替わりを測って入れること。",
+  "reference_video": "../mimei_saruyume_20261228/short_th.mp4",
+  "lines": [
+    {
+      "c": "mimei",
+      "t": "ปี 1908 ป่าทั้งผืนในไซบีเรียหายไป",
+      "source_jp": "1908年、シベリアの森が消えた。",
+      "manual_lines": [
+        "ปี 1908",
+        "ป่าทั้งผืนในไซบีเรียหายไป"
+      ],
+      "visual": {
+        "kind": "source_video",
+        "source_start": 0.1,
+        "source_end": 4.6
+      },
+      "audio_file": "thai_qa/audio/00_timed.wav",
+      "audio_seconds": 4.541083333333333,
+      "frames": 142,
+      "start_seconds": 0.0,
+      "end_seconds": 4.733333333333333,
+      "subtitle_lines": [
+        "ปี 1908",
+        "ป่าทั้งผืนในไซบีเรียหายไป"
+      ],
+      "subtitle_boxes": [
+        [
+          60,
+          1525,
+          200,
+          1562
+        ],
+        [
+          60,
+          1589,
+          506,
+          1634
+        ]
+      ]
+    },
+    {
+      "c": "mimei",
+      "t": "ต้นไม้ราว 80 ล้านต้น ถูกพัดล้มออกไปรอบทิศในพริบตาเดียว แต่ที่ใจกลางกลับไม่มีหลุมเลย",
+      "source_jp": "8000万本の木が、一瞬で外向きになぎ倒された。なのに、穴がない。",
+      "manual_lines": [
+        "ต้นไม้ราว 80 ล้านต้น",
+        "ถูกพัดล้มออกไปรอบทิศในพริบตาเดียว",
+        "แต่ที่ใจกลางกลับไม่มีหลุมเลย"
+      ],
+      "visual": {
+        "kind": "source_video",
+        "source_start": 3.4,
+        "source_end": 8.7
+      },
+      "audio_file": "thai_qa/audio/01_timed.wav",
+      "audio_seconds": 7.777833333333334,
+      "frames": 239,
+      "start_seconds": 4.733333333333333,
+      "end_seconds": 12.7,
+      "subtitle_lines": [
+        "ต้นไม้ราว 80 ล้านต้น",
+        "ถูกพัดล้มออกไปรอบทิศในพริบตาเดียว",
+        "แต่ที่ใจกลางกลับไม่มีหลุมเลย"
+      ],
+      "subtitle_boxes": [
+        [
+          60,
+          1525,
+          424,
+          1564
+        ],
+        [
+          60,
+          1589,
+          749,
+          1639
+        ],
+        [
+          60,
+          1653,
+          581,
+          1711
+        ]
+      ]
+    },
+    {
+      "c": "hasu",
+      "t": "ท้องฟ้า... ลุกเป็นไฟ...",
+      "source_jp": "……空が、燃えた……",
+      "visual": {
+        "kind": "source_video",
+        "source_start": 8.9,
+        "source_end": 11.0
+      },
+      "audio_file": "thai_qa/audio/02_timed.wav",
+      "audio_seconds": 3.0930833333333334,
+      "frames": 99,
+      "start_seconds": 12.7,
+      "end_seconds": 16.0,
+      "subtitle_lines": [
+        "ท้องฟ้า... ลุกเป็นไฟ..."
+      ],
+      "subtitle_boxes": [
+        [
+          60,
+          1525,
+          444,
+          1575
+        ]
+      ]
+    },
+    {
+      "c": "mimei",
+      "t": "บอกข้อสรุปก่อนเลย ตัวการน่าจะเป็นก้อนหินจากอวกาศ",
+      "source_jp": "先に結論。犯人は、宇宙から来た岩のかたまりと考えられています。",
+      "manual_lines": [
+        "บอกข้อสรุปก่อนเลย",
+        "ตัวการน่าจะเป็นก้อนหินจากอวกาศ"
+      ],
+      "visual": {
+        "kind": "source_video",
+        "source_start": 11.1,
+        "source_end": 16.0
+      },
+      "audio_file": "thai_qa/audio/03_timed.wav",
+      "audio_seconds": 4.598958333333333,
+      "frames": 144,
+      "start_seconds": 16.0,
+      "end_seconds": 20.8,
+      "subtitle_lines": [
+        "บอกข้อสรุปก่อนเลย",
+        "ตัวการน่าจะเป็นก้อนหินจากอวกาศ"
+      ],
+      "subtitle_boxes": [
+        [
+          60,
+          1525,
+          416,
+          1575
+        ],
+        [
+          60,
+          1589,
+          670,
+          1628
+        ]
+      ]
+    },
+    {
+      "c": "yomi",
+      "t": "มันระเบิดกลางอากาศก่อนจะถึงพื้น ก็เลยไม่มีหลุมเหลือไว้เลย",
+      "source_jp": "地面に届く前に空中で爆発したため、穴が残らなかったのです。",
+      "manual_lines": [
+        "มันระเบิดกลางอากาศก่อนจะถึงพื้น",
+        "ก็เลยไม่มีหลุมเหลือไว้เลย"
+      ],
+      "visual": {
+        "kind": "portrait",
+        "source_start": null,
+        "source_end": null
+      },
+      "audio_file": "thai_qa/audio/04_timed.wav",
+      "audio_seconds": 5.941875,
+      "frames": 184,
+      "start_seconds": 20.8,
+      "end_seconds": 26.933333333333334,
+      "subtitle_lines": [
+        "มันระเบิดกลางอากาศก่อนจะถึงพื้น",
+        "ก็เลยไม่มีหลุมเหลือไว้เลย"
+      ],
+      "subtitle_boxes": [
+        [
+          60,
+          1525,
+          674,
+          1572
+        ],
+        [
+          60,
+          1589,
+          507,
+          1639
+        ]
+      ]
+    },
+    {
+      "c": "mimei",
+      "t": "หินที่พุ่งเข้าชั้นบรรยากาศ ทนแรงกดและความร้อนไม่ไหว จึงแตกและระเบิดที่ความสูงราว 5 ถึง 10 กิโลเมตร",
+      "source_jp": "大気に飛び込んだ岩は、空気の圧力と熱で耐えきれなくなり、地上5キロから10キロほどの高さで、一気に砕けて爆発したと考えられています。",
+      "manual_lines": [
+        "หินที่พุ่งเข้าชั้นบรรยากาศ",
+        "ทนแรงกดและความร้อนไม่ไหว",
+        "จึงแตกและระเบิด",
+        "ที่ความสูงราว 5 ถึง 10 กิโลเมตร"
+      ],
+      "visual": {
+        "kind": "source_video",
+        "source_start": 21.1,
+        "source_end": 30.6
+      },
+      "audio_file": "thai_qa/audio/05_timed.wav",
+      "audio_seconds": 8.288875,
+      "frames": 255,
+      "start_seconds": 26.933333333333334,
+      "end_seconds": 35.43333333333333,
+      "subtitle_lines": [
+        "หินที่พุ่งเข้าชั้นบรรยากาศ",
+        "ทนแรงกดและความร้อนไม่ไหว",
+        "จึงแตกและระเบิด",
+        "ที่ความสูงราว 5 ถึง 10 กิโลเมตร"
+      ],
+      "subtitle_boxes": [
+        [
+          60,
+          1525,
+          506,
+          1583
+        ],
+        [
+          60,
+          1589,
+          599,
+          1628
+        ],
+        [
+          60,
+          1653,
+          369,
+          1690
+        ],
+        [
+          60,
+          1717,
+          637,
+          1775
+        ]
+      ]
+    },
+    {
+      "c": "mimei",
+      "t": "พลังระเบิดคาดว่ามากกว่าระเบิดปรมาณูที่ฮิโรชิมาหลายร้อยถึงพันเท่า แต่ตัวเลขยังต่างกันมากตามวิธีคำนวณ",
+      "source_jp": "爆発の大きさは、広島型原爆の数百倍から千倍ほどと見積もられています。ただし、計算の方法によって、数字には大きな幅があります。",
+      "manual_lines": [
+        "พลังระเบิดคาดว่ามากกว่า",
+        "ระเบิดปรมาณูที่ฮิโรชิมา",
+        "หลายร้อยถึงพันเท่า",
+        "แต่ตัวเลขยังต่างกันมากตามวิธีคำนวณ"
+      ],
+      "visual": {
+        "kind": "source_video",
+        "source_start": 30.8,
+        "source_end": 40.7
+      },
+      "audio_file": "thai_qa/audio/06_timed.wav",
+      "audio_seconds": 9.140666666666666,
+      "frames": 280,
+      "start_seconds": 35.43333333333333,
+      "end_seconds": 44.766666666666666,
+      "subtitle_lines": [
+        "พลังระเบิดคาดว่ามากกว่า",
+        "ระเบิดปรมาณูที่ฮิโรชิมา",
+        "หลายร้อยถึงพันเท่า",
+        "แต่ตัวเลขยังต่างกันมากตามวิธีคำนวณ"
+      ],
+      "subtitle_boxes": [
+        [
+          60,
+          1525,
+          511,
+          1564
+        ],
+        [
+          60,
+          1589,
+          472,
+          1647
+        ],
+        [
+          60,
+          1653,
+          407,
+          1692
+        ],
+        [
+          60,
+          1717,
+          749,
+          1756
+        ]
+      ]
+    },
+    {
+      "c": "hasu",
+      "t": "ท้องฟ้า... จะลุกเป็นไฟอีกครั้ง...",
+      "source_jp": "（追加）……空は、また燃える……",
+      "visual": {
+        "kind": "source_video",
+        "source_start": 40.9,
+        "source_end": 43.0
+      },
+      "audio_file": "thai_qa/audio/07_timed.wav",
+      "audio_seconds": 3.5768333333333335,
+      "frames": 113,
+      "start_seconds": 44.766666666666666,
+      "end_seconds": 48.53333333333333,
+      "subtitle_lines": [
+        "ท้องฟ้า... จะลุกเป็นไฟอีกครั้ง..."
+      ],
+      "subtitle_boxes": [
+        [
+          60,
+          1525,
+          614,
+          1581
+        ]
+      ]
+    }
+  ],
+  "measured_jp_subtitle_boundaries": {
+    "line0_mimei": [
+      0,
+      3.3
+    ],
+    "line1_mimei": [
+      3.3,
+      8.8
+    ],
+    "line2_hasu": [
+      8.8,
+      11.03
+    ],
+    "line3_mimei_conclusion": [
+      11.03,
+      21.03
+    ],
+    "line37_mimei": [
+      21.03,
+      30.73
+    ],
+    "line39_mimei": [
+      30.73,
+      40.8
+    ],
+    "line66_hasu": [
+      40.8,
+      43.07
+    ],
+    "end_card": [
+      43.07,
+      45.57
+    ]
+  },
+  "post_tts_tempo": 0.845578231292517,
+  "duration_seconds": 51.53333333333333,
+  "audio_mix": {
+    "original_japanese_audio_included": false,
+    "bgm": "bgm/ominous.mp3",
+    "bgm_rms_dbfs": -33,
+    "voice_max_concurrency": 1,
+    "peak_linear": 0.8225114345550537
+  },
+  "status": "scheduled 2026-12-29 22:00 JST",
+  "font_rendering": {
+    "fonts": [
+      "Noto Serif Thai Bold",
+      "Noto Sans Thai Bold"
+    ],
+    "shaper": "HarfBuzz + FreeType",
+    "thai_word_wrap": "PyThaiNLP newmm",
+    "missing_glyph_count": 0
+  },
+  "drive_file": "20261229_tunguska_short_th_dub.mp4",
+  "metricool_post_id": 491143436
+}
