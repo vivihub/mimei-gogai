@@ -1,0 +1,434 @@
+{
+ "id": "tunguska",
+ "title": "ツングースカ大爆発",
+ "subtitle": "シベリアの森が一瞬で消えた穴のない爆発",
+ "thumb_text": "穴のない爆心地／犯人は？",
+ "category": "怪異新聞",
+ "summary": "1908年6月30日の朝、シベリア中部の森で2000平方キロメートルを超える木々がなぎ倒されたツングースカ大爆発。1927年にクーリックがたどり着いた爆心にはクレーターがなく、立ったままの焦げた木が並んでいました。空中爆発説、彗星説、宇宙船の小説まで、百年以上続いた謎を分解します。場面は当チャンネル独自のイメージアニメーションです。",
+ "sources": [
+  "Wikipedia「Tunguska event」 https://en.wikipedia.org/wiki/Tunguska_event",
+  "AFP「シベリアの「ツングースカ大爆発」から100年、小惑星？彗星？深まる謎」AFPBB News 2008-07-01 https://www.afpbb.com/articles/-/2412286",
+  "「約100年前にシベリアで発生した謎の事件…ツングースカ大爆発をご存じか？」ブルーバックス（講談社）現代ビジネス 2021-06-30 https://gendai.media/articles/-/84631",
+  "Leah Poffenberger「June 30, 1908: The Tunguska Event」APS News 2018-06 https://aps.org/apsnews/2018/06/tunguska-event",
+  "Tom Metcalfe「What Caused Siberia's Mysterious Tunguska Event?」HISTORY 2026-10-08 https://www.history.com/articles/tunguska-event-cause-asteroid",
+  "「The Tunguska Mystery--100 Years Later」Scientific American 2008-06 https://www.scientificamerican.com/article/the-tunguska-mystery-100-years-later/"
+ ],
+ "scenes": {
+  "hook": "Endless taiga forest at dawn seen from a low hill; a blinding fireball bursts high in the sky, shockwave ring expanding, trees bending outward in a wave.",
+  "ch1": "Morning taiga river valley with mist, dark conifers, a bright streak of light crossing the sky.",
+  "ch1b": "Small wooden trading post cabin with a porch, windows flashing white, shockwave dust and leaves blown sideways.",
+  "ch2": "European city rooftops at midnight under an unnaturally bright glowing sky, an old newspaper on a window sill.",
+  "ch2b": "Old seismograph drum with a needle drawing a spike, lamp light, paper scrolling.",
+  "ch3": "Expedition camp in a swampy taiga: canvas tent, campfire, pack-horse silhouette, endless fallen trunks.",
+  "ch3b": "Aerial map-like view of radially fallen trees forming a butterfly shape; at the centre burnt bare trunks still standing.",
+  "ch4": "Diagram-like night sky: a glowing rock entering the atmosphere, breaking apart, fireball at altitude above the forest line with altitude ticks.",
+  "ch4b": "Comet with a long tail over the forest, then a vague disc-like silhouette as a fringe idea, starfield.",
+  "ch5": "Microscope view: tiny glowing spheres in soil and amber resin, slowly drifting.",
+  "ch5b": "Modern city at dawn with a bright meteor contrail across the sky and a flash."
+ },
+ "motion": {
+  "hook": "Integer-cycle loop: camera drift, two moving elements, light flicker.",
+  "ch1": "Integer-cycle loop: camera drift, two moving elements, light flicker.",
+  "ch1b": "Integer-cycle loop: camera drift, two moving elements, light flicker.",
+  "ch2": "Integer-cycle loop: camera drift, two moving elements, light flicker.",
+  "ch2b": "Integer-cycle loop: camera drift, two moving elements, light flicker.",
+  "ch3": "Integer-cycle loop: camera drift, two moving elements, light flicker.",
+  "ch3b": "Integer-cycle loop: camera drift, two moving elements, light flicker.",
+  "ch4": "Integer-cycle loop: camera drift, two moving elements, light flicker.",
+  "ch4b": "Integer-cycle loop: camera drift, two moving elements, light flicker.",
+  "ch5": "Integer-cycle loop: camera drift, two moving elements, light flicker.",
+  "ch5b": "Integer-cycle loop: camera drift, two moving elements, light flicker."
+ },
+ "lines": [
+  {
+   "c": "mimei",
+   "bgm": "ominous",
+   "t": "1908年、シベリアの森が消えた。",
+   "scene": "hook",
+   "fx": "pulse"
+  },
+  {
+   "c": "mimei",
+   "bgm": "ominous",
+   "t": "8000万本の木が、一瞬で外向きになぎ倒された。なのに、穴がない。"
+  },
+  {
+   "c": "hasu",
+   "bgm": "ominous",
+   "t": "……空が、燃えた……",
+   "fx": "pulse,red"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "先に結論。犯人は、宇宙から来た岩のかたまりと考えられています。地面に届く前に空中で爆発したため、穴が残らなかったのです。",
+   "telop": "空中で爆発",
+   "fx": "zoom"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "未明新聞のミメイです。今日は、ツングースカ大爆発を部品ごとに分解します。",
+   "scene": ""
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "第一面。その朝、何が起きたのか、です。1908年6月30日、朝の7時ごろ。場所は、シベリアの中部を流れるポドカメンナヤ・ツングースカ川の近くでした。",
+   "chapter": "出来事：消えた森",
+   "scene": "ch1",
+   "telop": "1908年6月30日",
+   "fx": "fog"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "このあたりは、針葉樹の森がどこまでも続く土地で、人はほとんど住んでいません。トナカイを飼うエヴェンキの人々が、点々と暮らしていました。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "その空を、まぶしい光の柱のようなものが横切りました。そして次の瞬間、空の上で、とてつもない爆発が起きます。",
+   "fx": "flicker"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "爆風は森をなぎ倒しました。倒れた範囲は2000平方キロメートルを超え、倒れた木は8000万本ほどと言われています。",
+   "telop": "約8000万本",
+   "fx": ""
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "木々は、爆心から外へ向かって、放射状に寝かされていました。まるで、巨大な手が、森を上から押しつぶしたかのようでした。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "倒れた範囲の広さは、東京都の面積にも近いほどです。それが、ほんの一瞬の出来事でした。"
+  },
+  {
+   "c": "yomi",
+   "bgm": "normal",
+   "t": "近くにいた人は、無事だったんですか？",
+   "scene": "ch1b"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "爆心から65キロほど離れた交易所では、男性が強い熱を感じ、数メートル投げ飛ばされて気を失ったと伝えられています。",
+   "telop": "65キロ先",
+   "fx": "shake"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "数百キロ離れた町でも窓ガラスが割れ、遠くの観測所の地震計が揺れを記録しました。",
+   "fx": ""
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "それでも、人がほとんど住んでいない土地だったため、亡くなった人は、ごくわずかだったとされています。",
+   "fx": ""
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "地元の人々の中には、これを雷の神の仕業だと考えた人もいたと伝えられています。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "ただ、この土地は、あまりにも遠すぎました。爆発の知らせが、すぐに都会へ届くことはなかったのです。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "第二面。世界は、どう気づいたのか、です。実は、遠く離れたヨーロッパでも、異変が起きていました。",
+   "chapter": "異変：明るすぎる夜",
+   "scene": "ch2"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "爆発のあと数日間、ヨーロッパの夜空が、異様に明るくなったのです。ロンドンでは、真夜中に外で新聞が読めたと伝えられています。",
+   "telop": "真夜中に新聞"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "当時の人々は、何が起きたのか分かりませんでした。シベリアの奥地での爆発と、この明るい夜を結びつけた人は、ほとんどいなかったのです。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "一方で、気象の観測所では、気圧の乱れが記録されていました。地球全体が、どこかで起きた大きな爆発に、気づいていたことになります。",
+   "telop": "気圧の乱れ"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "ロシアは、その後、戦争と革命の時代に入ります。森の奥の爆発を調べに行く余裕など、ありませんでした。",
+   "fx": "fog"
+  },
+  {
+   "c": "yomi",
+   "bgm": "normal",
+   "t": "じゃあ、誰も調べなかったんですか？",
+   "scene": "ch2b"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "およそ十年以上、ほとんど手つかずでした。そこに現れたのが、レオニード・クーリックという鉱物の研究者です。",
+   "telop": "クーリック",
+   "fx": ""
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "クーリックは、古い新聞の記事などから、シベリアに大きな隕石が落ちたのではないかと考えました。落ちたのなら、そこには鉄のかたまりが眠っているはずです。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "彼は1921年に最初の調査に出ますが、爆心までは、たどり着けませんでした。森は深く、道もなく、沼地が行く手をふさいでいたのです。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "第三面。ついに爆心へ、です。1927年、クーリックの調査隊は、とうとう爆心にたどり着きました。",
+   "chapter": "調査：穴のない爆心地",
+   "scene": "ch3",
+   "telop": "1927年"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "そこで彼が目にしたのは、外向きに倒れた木々が、どこまでも続く光景でした。すでに爆発から、19年がたっていました。",
+   "fx": "fog"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "クーリックは、この森の倒れ方を地図に書き込んでいきました。倒れた木の向きをたどれば、爆発の中心が分かるはずだと考えたのです。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "ところが、肝心のものが見つかりません。隕石が落ちたのなら、あるはずの大きな穴、クレーターが、どこにもなかったのです。",
+   "fx": "shake"
+  },
+  {
+   "c": "yomi",
+   "bgm": "normal",
+   "t": "穴がないって、どういうことですか？",
+   "scene": "ch3b",
+   "fx": ""
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "さらに不思議なことに、爆心の真下では、木が倒れずに立っていました。枝は吹き飛ばされ、焦げた幹だけが、電信柱のように並んでいたのです。",
+   "telop": "立ったままの木"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "爆心から離れるほど、木はきれいに外向きに倒れ、中心だけが立っている。この並び方こそが、あとで大きな手がかりになります。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "クーリックは、それでも隕石を探し続けます。穴らしいくぼみを見つけて水を抜きましたが、底から出てきたのは、古い木の切り株でした。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "彼は、その後も何度も調査に入りましたが、隕石のかけらは見つかりませんでした。のちの調査で、倒れた森は、羽を広げた蝶のような形をしていたことも分かります。",
+   "telop": "蝶の形"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "穴がない。かけらもない。それなのに、森だけが消えている。この矛盾が、ツングースカを、長く続く謎にしていきました。",
+   "fx": "pulse"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "第四面。正体は何だったのか、です。いまの有力な説は、宇宙から来た岩のかたまりが、空中で爆発したというものです。",
+   "chapter": "謎：空中で爆発した正体",
+   "scene": "ch4",
+   "fx": ""
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "大気に飛び込んだ岩は、空気の圧力と熱で耐えきれなくなり、地上5キロから10キロほどの高さで、一気に砕けて爆発したと考えられています。",
+   "telop": "高さ5〜10キロ",
+   "short": true
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "空中で爆発したなら、地面に大きな穴はできません。真下の木は、真上からの爆風を受けたので、枝だけを失って立ったまま残ったのです。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "爆発の大きさは、広島型原爆の数百倍から千倍ほどと見積もられています。ただし、計算の方法によって、数字には大きな幅があります。",
+   "short": true
+  },
+  {
+   "c": "yomi",
+   "bgm": "normal",
+   "t": "ほかの説もあったんですか？",
+   "scene": "ch4b"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "はい。氷とちりでできた彗星だったという説も、長く唱えられてきました。彗星なら、蒸発してかけらが残りにくいからです。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "地下から大量のガスが噴き出して燃えた、という説を唱えた研究者もいます。ただ、こちらは少数の意見です。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "ほかにも、正体については、さまざまな説が出されてきました。かけらが見つからないことが、想像をふくらませたのです。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "そして1946年、ソ連のSF作家が、宇宙船が爆発したという小説を書きました。穴もかけらもない謎は、こうして宇宙人の話にまで広がっていったのです。",
+   "telop": "1946年",
+   "fx": "flicker"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "第五面。その後の調査です。1950年代から60年代にかけて、新しい調査隊が、何度も現地に入りました。",
+   "chapter": "その後：残されたかけら",
+   "scene": "ch5",
+   "fx": ""
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "彼らは、土の中から、目に見えないほど小さな丸い粒を見つけます。宇宙から来た物質が、溶けて固まったものかもしれない粒でした。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "1990年代には、イタリアの研究者たちが、木の樹脂の中に閉じ込められた細かな粒を調べました。森そのものが、あの朝の証拠を抱えていたのです。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "ただし、これらの粒が本当に宇宙から来たものなのか、いまも研究者の間で調べが続いています。はっきりした大きなかけらは、まだ見つかっていません。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "さらに、爆心から8キロほどの場所にあるチェコ湖が、落ちたかけらの作った穴ではないか、という説も出ました。ただ、これには反対の意見もあり、決着していません。",
+   "telop": "チェコ湖",
+   "fx": "fog"
+  },
+  {
+   "c": "yomi",
+   "bgm": "normal",
+   "t": "今でも、同じことは起きるんですか？",
+   "scene": "ch5b",
+   "fx": ""
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "2013年、ロシアのチェリャビンスクの上空で、隕石が空中で爆発しました。衝撃波で多くの窓ガラスが割れ、空中爆発の怖さが、改めて映像で記録されました。",
+   "telop": "2013年"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "この出来事は、ツングースカと同じ空中爆発の仕組みを考える、手がかりにもなりました。百年前の謎が、現代の観測とつながったのです。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "ツングースカほどの爆発は、数百年から千年に一度ほど起きると見積もる研究者もいます。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "つまり、ツングースカは、遠い昔の珍しい事件ではありません。空から来る石は、いまも地球に降り続けているのです。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "第六面。まとめです。ツングースカ大爆発が、百年以上も謎であり続けた理由を、三つの条件に分けます。",
+   "chapter": "まとめ：謎が続いた条件",
+   "scene": ""
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "一つ目は、誰も見に行けなかったことです。爆発の現場は深い森の奥で、調査隊がたどり着くまでに、19年もかかりました。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "二つ目は、証拠が消えていたことです。空中で爆発したため、穴も、大きなかけらも残りませんでした。残ったのは、倒れた木だけでした。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "しかも、手がかりの多くは、時間とともに森の中で朽ちていきました。調べるほど、答えは遠ざかっていったのです。"
+  },
+  {
+   "c": "yomi",
+   "bgm": "normal",
+   "t": "三つ目は？"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "三つ目は、想像が入りこむ余地があったことです。分からない部分が大きいほど、彗星や宇宙船といった、さまざまな説がその穴を埋めていきました。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "遠い現場、消えた証拠、そして空いたままの答え。この三つがそろうと、本当に起きた出来事でも、怪異のように語られ続けます。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "ending",
+   "t": "もう一度、結論です。ツングースカ大爆発の正体は、宇宙から来た岩のかたまりが、空中で爆発したものと考えられています。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "ending",
+   "t": "穴がないのは、それが地面に届かなかったから。あの朝、シベリアの空そのものが、爆心だったのです。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "ending",
+   "t": "次回は、さまよえるオランダ人。喜望峰の沖に現れるという幽霊船の噂を分解します。"
+  },
+  {
+   "c": "yomi",
+   "bgm": "ending",
+   "t": "……選ばれたのは、あなたです。チャンネル登録、お願いします。"
+  },
+  {
+   "c": "hasu",
+   "bgm": "ending",
+   "t": "……空は、また燃える……"
+  }
+ ]
+}
