@@ -10,4 +10,13 @@
 <h3>利用する情報</h3><p>カレンダーへのアクセスは任意です。許可された場合、20xxはiPhoneのカレンダーに登録された予定とカレンダー情報を、画面に表示するために読み取ります。追加・編集した予定を連携先へ保存する場合、Appleのカレンダー機能が処理し、選択したiCloudやGoogle等のアカウントには各サービスの設定に従って同期されます。</p>
 <h3>開発者への送信</h3><p>20xxは予定や設定を開発者のサーバーに送信しません。アプリ独自のアカウント登録、広告、トラッキング、アプリ内分析はありません。利用者から任意にメールでいただいた情報は、お問い合わせへの対応に使用します。</p>
 <h3>アクセス停止と削除</h3><p>連携は20xxの設定で停止でき、iPhoneの設定でカレンダーへのアクセス権を取り消せます。20xxの端末内に保存した予定はアプリ内で削除できます。アプリを削除すると端末上のアプリ内データも削除されますが、iCloudやGoogle等に保存済みの予定は削除されません。</p></section>
+<section id="new-data"><h2>新しい任意機能のデータの扱い</h2>
+<p>以下は対応バージョンで、機能を自分で有効にした場合だけ適用されます。Google、写真、日記を使わなくても20xxを利用できます。</p>
+<h3>Googleカレンダーへの直接接続</h3>
+<p>Googleにログインして同意した場合だけ、Google Calendar APIでカレンダーの一覧と予定を読み取り、20xxに表示します。利用者自身がGoogleを保存先に選んで操作したときだけ、指定した予定を追加・編集・削除します。予定や認証トークンを20xxの開発者のサーバーに送信しません。接続の維持に用いる認証情報はGoogleのログイン機能を通じて端末に保存されます。20xxの設定またはGoogleアカウントでアクセスを取り消せます。接続を解除してもGoogle側の予定は消えません。Googleのユーザーデータはカレンダー機能のためだけに使い、広告やAI学習には利用しません。Google APIから受け取る情報の利用は、Limited Use（限定使用）の要件を含む<a href="https://developers.google.com/terms/api-services-user-data-policy">Google API サービスのユーザーデータに関するポリシー</a>に従います。</p>
+<h3>日付ごとの写真</h3><p>設定で許可した場合だけ、端末で閲覧可能な写真の撮影日を使って、その日の写真を表示します。「限定アクセス」では許可した写真だけが対象です。20xxが写真を編集・アップロードすることはありません。権限はiPhoneの設定で取り消せます。</p>
+<h3>2文字日記</h3><p>利用者が選んで取り込んだ日記ファイルの内容だけを端末に保存します。元の日記を自動で読み取ったり、20xxの開発者に送信したりしません。コピーは20xx内から削除でき、原本は変更しません。</p></section>
+<section id="privacy-en" lang="en"><h2>Privacy: optional features</h2>
+<p>20xx works without linking Google, granting photo access or importing a diary. If you connect Google, the app requests access to your calendar list and events to display them. It changes Google events only when you choose Google as the destination and make the change. Calendar content and tokens are not sent to the 20xx developer's servers. Sign-in credentials used for the connection are kept on the device by the Google sign-in integration. You can disconnect in 20xx or revoke access in your Google Account; disconnecting does not delete your Google events. Google user data is used only to provide calendar functionality, never for advertising or AI training. Our use of information received from Google APIs adheres to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including its Limited Use requirements.</p>
+<p>If you enable photo access, 20xx uses the capture date of photos available on your device to show them on that day. Limited access means only the photos you allow. 20xx does not edit or upload photos. It keeps only copies of diary entries you explicitly import; you can delete a copy without changing the original. Contact the developer using the address above.</p></section>
 </main><footer>made in muscle CEO</footer></body></html>
