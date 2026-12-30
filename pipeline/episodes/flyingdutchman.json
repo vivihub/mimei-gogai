@@ -1,0 +1,434 @@
+{
+ "id": "flyingdutchman",
+ "title": "さまよえるオランダ人",
+ "subtitle": "嵐の喜望峰に現れる永遠の幽霊船",
+ "thumb_text": "永遠の幽霊船／正体は？",
+ "category": "怪異新聞",
+ "summary": "喜望峰の沖で、嵐に逆らう誓いを立てた船長が、永遠に海をさまようことになったという幽霊船の伝説。1790年の旅行記、1821年の雑誌の物語、1843年のワーグナーのオペラ、1881年の王子たちの目撃記録をたどり、蜃気楼という説明まで分解します。場面は当チャンネル独自のイメージアニメーションで、オペラや映画の映像は使用していません。",
+ "sources": [
+  "Wikipedia「Flying Dutchman」 https://en.wikipedia.org/wiki/Flying_Dutchman",
+  "D. L. Ashliman「The Flying Dutchman」Folktexts（University of Pittsburgh） https://sites.pitt.edu/~dash/type0777ast.html",
+  "Joshua「Flying Dutchman: Phantom Ship, Legend and Sightings」Historic Mysteries 2020-07-04 https://www.historicmysteries.com/myths-legends/flying-dutchman/891/",
+  "William DeLong「The Mystery Of The Flying Dutchman Explained By The Physics Of Light」All That's Interesting 2021-10-08 https://allthatsinteresting.com/flying-dutchman",
+  "「The Flying Dutchman」Encyclopedia of Occultism and Parapsychology（Encyclopedia.com） https://www.encyclopedia.com/science/encyclopedias-almanacs-transcripts-and-maps/flying-dutchman",
+  "Kristine De Abreu「Exploration Mysteries: Ghost Ships」ExplorersWeb 2024-11-01 https://explorersweb.com/exploration-mysteries-ghost-ships/"
+ ],
+ "scenes": {
+  "hook": "Stormy night sea, a sailing ship with torn glowing red sails riding the waves, lightning flashes, rain.",
+  "ch1": "Rocky cape with a lighthouse sweeping its beam, rough sea, a small sailing ship fighting waves, spray.",
+  "ch1b": "Ship deck in a storm: spinning ship's wheel, swinging lantern, railing, rain, the frame rolling.",
+  "ch2": "Old open book on a desk with printed lines and a small ship engraving, a quill, candle light sweeping.",
+  "ch2b": "Opera stage with red curtains, painted waves rolling, a ghost ship with red sails under a moving spotlight.",
+  "ch3": "Golden sunset sea with a 17th century merchant sailing ship gliding, sun reflection streaks.",
+  "ch3b": "Dark sea at night, a pale glowing ghost ship; sealed letters fly in an arc toward another ship's deck lantern.",
+  "ch4": "Starry night from a warship's deck and rigging; on the horizon a ship glowing red pulses.",
+  "ch4b": "Mirage diagram: calm sea, a real ship on the horizon and an inverted floating copy above it, bent light ray, shimmering air layers.",
+  "ch5": "Beach at dusk with gentle surf; a faint sailing ship on the horizon fades in and out.",
+  "ch5b": "Green radar screen with a rotating sweep, ship blips, and a red blip that appears only briefly."
+ },
+ "motion": {
+  "hook": "Integer-cycle loop: camera drift, two moving elements, light flicker.",
+  "ch1": "Integer-cycle loop: camera drift, two moving elements, light flicker.",
+  "ch1b": "Integer-cycle loop: camera drift, two moving elements, light flicker.",
+  "ch2": "Integer-cycle loop: camera drift, two moving elements, light flicker.",
+  "ch2b": "Integer-cycle loop: camera drift, two moving elements, light flicker.",
+  "ch3": "Integer-cycle loop: camera drift, two moving elements, light flicker.",
+  "ch3b": "Integer-cycle loop: camera drift, two moving elements, light flicker.",
+  "ch4": "Integer-cycle loop: camera drift, two moving elements, light flicker.",
+  "ch4b": "Integer-cycle loop: camera drift, two moving elements, light flicker.",
+  "ch5": "Integer-cycle loop: camera drift, two moving elements, light flicker.",
+  "ch5b": "Integer-cycle loop: camera drift, two moving elements, light flicker."
+ },
+ "lines": [
+  {
+   "c": "mimei",
+   "bgm": "ominous",
+   "t": "嵐の夜、赤く光る船が現れた。",
+   "scene": "hook",
+   "fx": "pulse"
+  },
+  {
+   "c": "mimei",
+   "bgm": "ominous",
+   "t": "見た者には、不幸が訪れる。永遠に港へ帰れない、幽霊船。"
+  },
+  {
+   "c": "hasu",
+   "bgm": "ominous",
+   "t": "……手紙を、受け取って……",
+   "fx": "pulse,red"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "先に結論。さまよえるオランダ人は、実在の船ではなく、船乗りたちの言い伝えです。目撃の多くは、海の上に現れる蜃気楼で説明できると考えられています。",
+   "telop": "船乗りの伝説",
+   "fx": "zoom"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "未明新聞のミメイです。今日は、さまよえるオランダ人を部品ごとに分解します。",
+   "scene": ""
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "第一面。どんな伝説なのか、です。舞台は、アフリカ大陸の南の端にある喜望峰の沖。昔から嵐が多く、船乗りたちが恐れてきた海です。",
+   "chapter": "伝説：呪われた船長",
+   "scene": "ch1",
+   "telop": "喜望峰",
+   "fx": "fog"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "ある日、一隻のオランダ船が、ひどい嵐の中で、この岬を回ろうとしていました。風も波も強く、船はなかなか前へ進めません。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "嵐の音に負けないほどの声で、乗組員たちは叫びました。このままでは船が沈んでしまう、と。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "乗組員たちは、引き返そうと船長に頼みます。けれど船長は、聞き入れませんでした。",
+   "fx": ""
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "そして船長は、こう誓ったと語られます。たとえ最後の審判の日まで、ここで粘ることになっても、俺はこの岬を回ってみせる、と。",
+   "telop": "最後の審判",
+   "fx": "shake"
+  },
+  {
+   "c": "yomi",
+   "bgm": "normal",
+   "t": "それで、どうなったんですか？",
+   "scene": "ch1b",
+   "fx": ""
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "その言葉どおりになりました。船は、二度と港にたどり着くことができず、永遠に海をさまよい続ける運命を負ったのです。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "この船は、嵐の夜にだけ姿を見せると言われます。そして、その姿を見た船には不幸が訪れる。船乗りにとって、最悪の前ぶれとされてきました。",
+   "fx": "flicker"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "さらに不気味な話があります。幽霊船の乗組員は、出会った船に、故郷へ届けてほしいと手紙を託そうとするのです。",
+   "telop": "託される手紙",
+   "fx": ""
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "宛先は、とうの昔に亡くなった人たちだとも語られます。そして、その手紙を受け取った船には、災いが降りかかると言われていました。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "だから船乗りたちは、この船に声をかけられても、決して手紙を受け取ってはいけないと言い伝えてきたのです。"
+  },
+  {
+   "c": "hasu",
+   "bgm": "normal",
+   "t": "……返事を、待っている……",
+   "fx": "pulse,red"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "第二面。いつから語られているのか、です。この伝説が文字に残った例として、よく挙げられるのが、1790年にロンドンで出た旅行記です。",
+   "chapter": "初出：船乗りの噂話",
+   "scene": "ch2",
+   "telop": "1790年",
+   "fx": ""
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "そこには、嵐がひどかったので、水夫たちはさまよえるオランダ人を見たと言った、という一文があります。すでに船乗りの間では、おなじみの噂だったのでしょう。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "つまり、この伝説は、誰か一人の作家が考えたものではありません。船乗りたちが、甲板や港の酒場で語り合ううちに育っていった話なのです。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "1795年に出た航海記にも、喜望峰の沖に現れる船の話が出てきます。ただ、この航海記は、作者とされる人物が本当に書いたものか、疑う見方もあります。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "その後、イギリスの作家ウォルター・スコットは、この船を見ることは、船乗りにとってあらゆる前ぶれの中で最悪のものだと書き残しました。"
+  },
+  {
+   "c": "yomi",
+   "bgm": "normal",
+   "t": "物語になったのは、いつですか？",
+   "scene": "ch2b"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "1821年、イギリスの雑誌に、一つの短い物語が載りました。船長の名前はヴァンダーデッケン。手紙を託そうとする幽霊船の話は、ここで形になったとされます。",
+   "telop": "1821年"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "物語の中で、幽霊船の乗組員は、出会った船に手紙の束を渡そうとします。けれど、その船の乗組員たちは、受け取るのをためらうのです。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "やがてドイツの詩人ハイネが、この話に新しい筋を加えます。誠実な女性の愛によって、呪われた船長が救われる、という結末です。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "そして1843年、作曲家ワーグナーが、この話をオペラにしてドレスデンで初演しました。題名は、さまよえるオランダ人です。",
+   "telop": "1843年",
+   "fx": "flicker"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "船乗りの噂話は、こうして劇場の舞台に上がり、海を知らない人々にまで広く知られるようになっていきました。",
+   "fx": ""
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "第三面。伝説の部品をたどります。どうしてオランダの船だったのでしょうか。",
+   "chapter": "部品：東インド会社の海",
+   "scene": "ch3"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "この伝説は、17世紀、オランダの東インド会社が世界の海で活躍した時代に生まれたと考えられています。",
+   "telop": "東インド会社"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "オランダの船は、ヨーロッパからアジアへ向かう途中、必ずと言っていいほど、喜望峰の沖を通りました。そこは、航海の中でも特に危険な難所でした。",
+   "fx": "fog"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "嵐で戻らなかった船も、数多くあったはずです。帰ってこない船の記憶が、永遠に帰れない船の物語を生んだのかもしれません。",
+   "fx": ""
+  },
+  {
+   "c": "yomi",
+   "bgm": "normal",
+   "t": "モデルになった船長はいるんですか？",
+   "scene": "ch3b"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "モデルの一人とされるのが、ベルナルド・フォッケという船長です。オランダからジャワ島まで、驚くほど速く航海したと伝えられています。",
+   "telop": "フォッケ船長"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "あまりに速いので、悪魔と取引をしたのではないか、と噂されました。人並み外れた速さが、呪いの物語と結びつけられたのです。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "当時の航海は、何か月もかかるのが当たり前でした。それを大きく縮めることは、人の力を超えたことのように思われたのかもしれません。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "船長の名前は、話によってヴァンダーデッケンだったり、ファルケンベルクだったりと、いくつもの形があります。一人の実在の人物ではなく、たくさんの噂が混ざり合った姿なのでしょう。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "第四面。目撃談の謎です。最も有名な記録は、1881年7月11日のものです。",
+   "chapter": "謎：王子たちの目撃",
+   "scene": "ch4",
+   "telop": "1881年7月11日"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "のちのイギリス国王ジョージ5世と、その兄の王子は、若い頃、海軍の艦で世界を巡る航海をしていました。その航海の記録に、この夜の出来事が書かれています。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "午前4時、さまよえるオランダ人が、艦の前を横切った。まるで幽霊船が丸ごと光っているような、奇妙な赤い光が見えた。",
+   "fx": "pulse",
+   "short": true
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "記録によれば、この船を見た人は、全部で13人いたとされています。",
+   "telop": "13人が目撃",
+   "fx": ""
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "そして、その日のうちに、最初に船を見つけた水兵が、帆柱から落ちて亡くなったと記録されています。この出来事が、呪いの噂をいっそう強めることになりました。",
+   "fx": "red"
+  },
+  {
+   "c": "yomi",
+   "bgm": "normal",
+   "t": "本当に、幽霊船だったんですか？",
+   "scene": "ch4b",
+   "fx": ""
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "有力な説明は、蜃気楼です。冷たい海の上に暖かい空気が重なると、光が曲がり、遠くの船が、空に浮かんだり、引き伸ばされたりして見えることがあります。",
+   "telop": "蜃気楼",
+   "short": true
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "このような、上に浮かんで見える蜃気楼は、ファタ・モルガーナとも呼ばれます。水平線の向こうにある本物の船が、宙を進む幽霊船のように見えるのです。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "しかも蜃気楼の船は、ゆらゆらと形を変え、近づいたかと思うと、ふっと消えてしまいます。まさに、伝説に語られる幽霊船の姿そのものです。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "夕日や月明かりを受けると、その船は赤く光って見えることもあるでしょう。嵐の海で疲れた目には、呪われた船に見えたとしても不思議ではありません。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "第五面。その後の目撃談です。20世紀になっても、さまよえるオランダ人を見た、という話は続きました。",
+   "chapter": "その後：浜辺の目撃者",
+   "scene": "ch5"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "1939年には、南アフリカのグレンケアンの浜辺で、大勢の人が、帆をいっぱいに張った古い船を見たと伝えられています。",
+   "telop": "1939年",
+   "fx": "fog"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "その船は、岸の方へ進んできたかと思うと、ふっと消えてしまったと語られています。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "ただ、この日に見えた船の正体は、はっきりしていません。遠くを通った本物の船が、蜃気楼で浮かび上がって見えたという見方もあります。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "第二次世界大戦の頃には、潜水艦の乗組員が、似たような船を見たという話も伝わっています。ただ、その場所は話によって食い違っています。",
+   "fx": ""
+  },
+  {
+   "c": "yomi",
+   "bgm": "normal",
+   "t": "今でも、見えるんですか？",
+   "scene": "ch5b"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "いまの船は、レーダーで周りの船を確かめながら進みます。それでも、遠くの景色が浮かび上がる蜃気楼そのものは、今も海の上で起きています。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "伝説は、オペラや小説、映画やゲームにも登場し続けています。永遠にさまよう船は、海の怖さを語る物語の、代表的な姿になりました。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "見た人が正体を説明できないかぎり、幽霊船の噂は、これからも海のどこかで生まれ続けるのかもしれません。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "第六面。まとめです。さまよえるオランダ人が、二百年以上も語られ続けた理由を、三つの条件に分けます。",
+   "chapter": "まとめ：幽霊船の条件",
+   "scene": ""
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "一つ目は、本当に危険な場所があったことです。喜望峰の沖は、多くの船が嵐に苦しんだ難所でした。怖い話は、怖い場所に住みつきます。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "二つ目は、目の錯覚が起こりやすかったことです。蜃気楼は、本物の船を、空に浮かぶ船に変えてしまいます。見た人は、嘘をついていたわけではありません。"
+  },
+  {
+   "c": "yomi",
+   "bgm": "normal",
+   "t": "三つ目は？"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "三つ目は、物語が人の心を映していたことです。帰れない船、届かない手紙。家族を残して海に出た船乗りたちの不安が、この幽霊船の姿になったのです。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "危険な海、目の錯覚、そして帰れない人の思い。この三つがそろうと、一つの噂は、二百年以上語り継がれる伝説になります。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "ending",
+   "t": "もう一度、結論です。さまよえるオランダ人は実在の船ではなく、船乗りたちの言い伝えです。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "ending",
+   "t": "目撃の多くは蜃気楼で説明できるとされます。それでも、嵐の夜の海に赤い光を見たら、誰でも、あの船を思い出してしまうでしょう。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "ending",
+   "t": "次回は、チュパカブラ。プエルトリコで家畜の血を吸うと噂された怪物の正体を分解します。"
+  },
+  {
+   "c": "yomi",
+   "bgm": "ending",
+   "t": "……選ばれたのは、あなたです。チャンネル登録、お願いします。"
+  },
+  {
+   "c": "hasu",
+   "bgm": "ending",
+   "t": "……手紙を、受け取って……"
+  }
+ ]
+}
