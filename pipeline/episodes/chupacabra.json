@@ -1,0 +1,440 @@
+{
+ "id": "chupacabra",
+ "title": "チュパカブラ",
+ "subtitle": "家畜の血を吸う怪物、その正体",
+ "thumb_text": "血を吸う怪物／正体は？",
+ "category": "怪異新聞",
+ "summary": "1995年、プエルトリコで家畜の血を吸うと噂された怪物チュパカブラ。カノバナスの目撃証言、名前の始まり、1975年のモカの吸血鬼、映画との類似、解剖の結果、テキサスの毛のない獣までをたどって分解します。場面は当チャンネル独自のイメージアニメーションで、映画の映像は使用していません。",
+ "sources": [
+  "Wikipedia「Chupacabra」 https://en.wikipedia.org/wiki/Chupacabra",
+  "Benjamin Radford「El Chupacabra Mystery Solved: Case of Mistaken Identity」Live Science 2011-03-21 https://www.livescience.com/13356-el-chupacabra-mystery-solved.html",
+  "Benjamin Radford「Chupacabra: Facts about the Mysterious Vampire Beast」Live Science https://www.livescience.com/24036-chupacabra-facts.html",
+  "「El Chupacabra mystery origins traced to 1995 sci-fi film」The Christian Science Monitor 2011-03-22 https://www.csmonitor.com/Science/2011/0322/El-Chupacabra-mystery-origins-traced-to-1995-sci-fi-film",
+  "Brian Dunning「The Chupacabra」Skeptoid Podcast #815 https://skeptoid.com/episodes/815",
+  "「What Are Chupacabras, The Vampiric Cryptids Of The Southwest?」All That's Interesting https://allthatsinteresting.com/chupacabra",
+  "McGill Office for Science and Society「Chupacabra」 https://www.mcgill.ca/oss/node/9559"
+ ],
+ "scenes": {
+  "hook": "Moonlit farmyard at night, wooden fence and goat pen, a faceless spiky silhouette standing on two legs behind the fence, glowing eyes as two dots, wind in grass.",
+  "ch1": "Tropical island at dusk seen from the sea, palm trees swaying, small farm houses with lit windows, rolling clouds.",
+  "ch1b": "Backyard at night under a porch lamp, laundry line swaying, a spiky silhouette hopping between bushes.",
+  "ch2": "Old radio on a table with a glowing dial and sound waves, a newspaper with a sketch frame, steam from a coffee cup.",
+  "ch2b": "Map of the Caribbean and Americas with glowing dots spreading from Puerto Rico to Mexico, Florida and South America.",
+  "ch3": "Hillside village at night with a church bell tower, livestock pen, a large winged shadow passing over the moon.",
+  "ch3b": "Old storybook pages with a bat-winged vampire silhouette, candle flame flickering, pages turning.",
+  "ch4": "Cinema at night: marquee lights blinking, projector beam with dust, a spiky alien silhouette on the screen (original design).",
+  "ch4b": "Veterinary lab table with a microscope, test tubes with red liquid level steady, a clipboard checklist.",
+  "ch5": "Dry Texas ranch at dawn, windmill turning, fence posts, a thin hairless four-legged canine silhouette trotting.",
+  "ch5b": "Microscope view: magnified mites crawling on skin texture, a DNA helix rotating beside."
+ },
+ "motion": {
+  "hook": "Integer-cycle loop: camera drift, two moving elements, light flicker.",
+  "ch1": "Integer-cycle loop: camera drift, two moving elements, light flicker.",
+  "ch1b": "Integer-cycle loop: camera drift, two moving elements, light flicker.",
+  "ch2": "Integer-cycle loop: camera drift, two moving elements, light flicker.",
+  "ch2b": "Integer-cycle loop: camera drift, two moving elements, light flicker.",
+  "ch3": "Integer-cycle loop: camera drift, two moving elements, light flicker.",
+  "ch3b": "Integer-cycle loop: camera drift, two moving elements, light flicker.",
+  "ch4": "Integer-cycle loop: camera drift, two moving elements, light flicker.",
+  "ch4b": "Integer-cycle loop: camera drift, two moving elements, light flicker.",
+  "ch5": "Integer-cycle loop: camera drift, two moving elements, light flicker.",
+  "ch5b": "Integer-cycle loop: camera drift, two moving elements, light flicker."
+ },
+ "lines": [
+  {
+   "c": "mimei",
+   "bgm": "ominous",
+   "t": "夜の庭に、背中にトゲのある影が立っていた。",
+   "scene": "hook",
+   "fx": "pulse"
+  },
+  {
+   "c": "mimei",
+   "bgm": "ominous",
+   "t": "翌朝、家畜の首には小さな穴。血を吸う怪物、チュパカブラ。"
+  },
+  {
+   "c": "hasu",
+   "bgm": "ominous",
+   "t": "……のどが、かわいた……",
+   "fx": "pulse,red"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "先に結論。チュパカブラは未知の怪物ではなく、映画の怪物の記憶と、犬やコヨーテの仕業が重なって生まれた噂だと考えられています。",
+   "telop": "噂の怪物",
+   "fx": "zoom"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "未明新聞のミメイです。今日は、チュパカブラを部品ごとに分解します。",
+   "scene": ""
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "第一面。何が起きたのか、です。舞台は1995年、カリブ海に浮かぶ島、プエルトリコ。この年の春から、奇妙な家畜の死が話題になり始めました。",
+   "chapter": "事件：島を襲った怪物",
+   "scene": "ch1",
+   "telop": "プエルトリコ",
+   "fx": "fog"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "最初に騒ぎになったのは、3月の出来事とされます。農場で死んでいた家畜の体に、小さな穴のような傷が見つかったのです。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "そして噂が広まりました。死んだ家畜は、その穴から血を一滴残らず吸い取られていた、と。",
+   "fx": ""
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "その後も、ヤギやニワトリ、ウサギなどが次々に死んでいるのが見つかり、島のあちこちで、同じような話が語られるようになります。",
+   "telop": "家畜の死"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "8月には、島の北東にあるカノバナスという町で、さらに大きな騒ぎになりました。多くの家畜やペットが襲われたと伝えられたのです。"
+  },
+  {
+   "c": "yomi",
+   "bgm": "normal",
+   "t": "怪物を見た人は、いたんですか？",
+   "scene": "ch1b"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "いました。カノバナスに住むマデリン・トレンティーノさんという女性が、母親の家の庭で、奇妙な生き物を見たと証言したのです。",
+   "telop": "1995年8月"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "彼女によると、その生き物は二本の足で立ち、細長い手足を持っていました。頭は宇宙人のような形で、大きな目をしていたといいます。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "そして背中には、首から下へ向かって、トゲのようなものが並んでいました。跳ねるように動いた、という話も伝わっています。",
+   "fx": "flicker"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "この証言をもとにしたスケッチが新聞に載ると、怪物の姿は一気に島じゅうに広まりました。噂に、はっきりした顔と形が与えられたのです。",
+   "fx": ""
+  },
+  {
+   "c": "hasu",
+   "bgm": "normal",
+   "t": "……庭に、いたの……",
+   "fx": "pulse,red"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "第二面。名前の始まりです。チュパカブラは、スペイン語で、ヤギの血を吸うもの、という意味です。",
+   "chapter": "初出：名前が生まれた日",
+   "scene": "ch2",
+   "telop": "ヤギを吸う者"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "この名前を広めたのは、プエルトリコのコメディアンで、ラジオの司会もしていたシルベリオ・ペレスだと、一般には考えられています。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "ラジオで面白おかしく語られた名前は、覚えやすく、口に出したくなる響きでした。名前がついたことで、噂は一つの怪物の物語になります。"
+  },
+  {
+   "c": "yomi",
+   "bgm": "normal",
+   "t": "名前って、そんなに大事なんですか？",
+   "scene": "ch2b"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "とても大事です。家畜が死んだ、というだけでは、ただの事件です。けれど、チュパカブラにやられた、と言えば、誰もが同じ怪物を思い浮かべます。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "名前は、恐怖の入れ物のようなものです。入れ物ができると、各地のばらばらな出来事が、次々にその中へ入っていきます。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "1996年には、噂は海を越えました。メキシコやアメリカのフロリダ、さらに中南米の国々でも、チュパカブラの仕業とされる話が報告されます。",
+   "telop": "1996年"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "どの国でも、話の形はよく似ていました。夜のうちに家畜が死に、朝になって小さな穴が見つかる。そして、誰かがチュパカブラの名を口にするのです。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "ラジオ、テレビ、新聞が次々に取り上げ、Tシャツやお土産まで作られました。チュパカブラは、ちょっとした有名人のような存在になったのです。",
+   "fx": "flicker"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "ただし、熱狂は長くは続きませんでした。2000年ごろになると、騒ぎはしだいに落ち着いていったとされます。",
+   "fx": ""
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "第三面。古い部品です。実はプエルトリコには、それより前にも、よく似た騒ぎがありました。",
+   "chapter": "古い部品：モカの吸血鬼",
+   "scene": "ch3"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "1975年、島の西にあるモカという町で、家畜が次々に死に、体の小さな傷から血を抜かれていたと噂されたのです。",
+   "telop": "1975年",
+   "fx": "fog"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "人々はこの正体不明の犯人を、モカの吸血鬼と呼びました。羽を持つ大きな生き物だった、という話も伝わっています。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "モカの騒ぎも、時がたつにつれて静まっていきました。けれど、話そのものは、人々の記憶の中に眠り続けていたのです。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "つまり、家畜の血を吸う何かがいる、という噂の型は、チュパカブラが登場する20年も前から、島の人々の記憶にあったのです。"
+  },
+  {
+   "c": "yomi",
+   "bgm": "normal",
+   "t": "吸血鬼の話って、昔からあるんですね。",
+   "scene": "ch3b",
+   "fx": ""
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "はい。夜のうちに家畜が死に、朝になって見つかる。その理由が分からないとき、人は、見えない何かが血を吸ったと考えてきました。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "ヨーロッパの吸血鬼の言い伝えも、ある意味では同じです。説明できない死に、夜に来る怪物という形を与えたものだと言えるでしょう。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "チュパカブラは、そんな古い部品に、宇宙人のような顔という新しい部品を組み合わせた、現代版の吸血鬼だったのです。"
+  },
+  {
+   "c": "hasu",
+   "bgm": "normal",
+   "t": "……夜に、来るの……",
+   "fx": "pulse,red"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "第四面。決め手となる謎です。なぜ目撃された怪物は、宇宙人のような顔をしていたのでしょうか。",
+   "chapter": "謎：映画とそっくりの姿",
+   "scene": "ch4"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "この謎を5年かけて調べたのが、アメリカの作家で調査者のベンジャミン・ラドフォードです。2011年、その結果を一冊の本にまとめました。",
+   "telop": "5年の調査"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "彼は、目撃証言や当時の新聞記事、そして死んだ動物の調べの記録などを、一つずつ確かめていきました。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "ラドフォードが注目したのは、1995年の夏にプエルトリコで公開された、一本のSF映画でした。題名はスピーシーズです。",
+   "fx": "flicker"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "その映画に出てくる宇宙生物は、二本足で立ち、背中にトゲが並んでいました。トレンティーノさんの証言と、驚くほどよく似ていたのです。",
+   "short": true,
+   "fx": ""
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "そしてトレンティーノさん自身が、目撃の少し前に、その映画を見ていたと話していました。",
+   "telop": "SF映画"
+  },
+  {
+   "c": "yomi",
+   "bgm": "normal",
+   "t": "じゃあ、嘘をついていたんですか？",
+   "scene": "ch4b"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "そうとは限りません。ラドフォードは、彼女が映画の出来事を現実にもあり得ると思っていたようだ、と述べています。見た影に、記憶の怪物が重なったのかもしれません。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "もう一つの謎は、血を抜かれた家畜です。こちらは獣医などによる調べで、答えに近づいています。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "専門家が解剖して調べた家畜には、ちゃんと血が残っていました。血を吸い取られていた、という話は、確かめられなかったのです。",
+   "short": true,
+   "telop": "血は残っていた"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "小さな穴は、犬などの動物にかまれた歯の跡と考えられます。血が流れ出ていないように見えても、体の中に残っていることは珍しくありません。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "第五面。その後の展開です。2000年代に入ると、チュパカブラの姿が、がらりと変わります。",
+   "chapter": "その後：毛のない獣",
+   "scene": "ch5"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "アメリカのテキサス州などで見つかったのは、二本足の宇宙人ではなく、四本足で歩く、毛のない犬のような動物でした。",
+   "telop": "テキサス",
+   "fx": "fog"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "灰色の皮膚がむき出しで、やせこけた姿。たしかに見慣れない、不気味な動物です。人々はそれを、新しいチュパカブラだと呼びました。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "同じころ、アメリカ南部やメキシコでも、似た姿の死骸が見つかるたびに、ついにチュパカブラが見つかったと話題になりました。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "けれど、DNAを調べると、正体はコヨーテや犬でした。毛が抜けていたのは、ダニの仲間が皮膚に寄生して起きる、疥癬という病気のせいだったのです。",
+   "telop": "疥癬"
+  },
+  {
+   "c": "yomi",
+   "bgm": "normal",
+   "t": "病気で、毛が抜けちゃったんですね。",
+   "scene": "ch5b",
+   "fx": ""
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "はい。アメリカの大学の生物学者も、テキサスなどの報告は、疥癬にかかったコヨーテで説明できると考えました。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "病気で弱った動物は、野生の獲物をうまく狩れず、人里の家畜を狙うようになります。だから、家畜の近くで見つかりやすかったのでしょう。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "こうしてチュパカブラは、宇宙人のような怪物から、毛のない犬へと姿を変えながら、今も目撃され続けています。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "同じ名前のまま、中身だけが入れ替わる。それこそが、この怪物のいちばん不思議なところかもしれません。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "第六面。まとめです。チュパカブラが、短い間に世界へ広がった理由を、三つの条件に分けます。",
+   "chapter": "まとめ：怪物の条件",
+   "scene": ""
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "一つ目は、本当に家畜が死んでいたことです。目の前に、説明の分からない死がある。怪物がいなくても、死んだ家畜は本物でした。それが、すべての始まりです。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "二つ目は、姿と名前が与えられたことです。新聞のスケッチと、覚えやすい名前。この二つがそろって、噂は一つの怪物になりました。"
+  },
+  {
+   "c": "yomi",
+   "bgm": "normal",
+   "t": "三つ目は？"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "三つ目は、見る人の頭に、すでに怪物の形があったことです。古い吸血鬼の話と、映画の宇宙生物。人は、知っている形で影を見るのです。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "見えたものが本物の怪物でなくても、見た人の恐怖は本物です。だからこそ、噂は人から人へ、力強く伝わっていきました。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "説明できない死、覚えやすい姿と名前、そして心の中の怪物。この三つがそろうと、一つの噂は、国境を越える伝説になります。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "ending",
+   "t": "もう一度、結論です。チュパカブラは未知の怪物ではなく、映画の記憶と動物の仕業が重なった噂だと考えられています。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "ending",
+   "t": "それでも、夜の庭で見慣れない影を見たら、誰でも、あの名前を思い出してしまうでしょう。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "ending",
+   "t": "次回は、ヘスダーレンの光。ノルウェーの谷に何十年も現れる、謎の光を分解します。"
+  },
+  {
+   "c": "yomi",
+   "bgm": "ending",
+   "t": "……選ばれたのは、あなたです。チャンネル登録、お願いします。"
+  },
+  {
+   "c": "hasu",
+   "bgm": "ending",
+   "t": "……のどが、かわいた……"
+  }
+ ]
+}
