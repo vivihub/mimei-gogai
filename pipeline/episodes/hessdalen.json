@@ -1,0 +1,442 @@
+{
+ "id": "hessdalen",
+ "title": "ヘスダーレンの光",
+ "subtitle": "ノルウェーの谷に浮かぶ謎の光",
+ "thumb_text": "谷に浮かぶ光／正体は？",
+ "category": "怪異新聞",
+ "summary": "ノルウェー中部の谷、ヘスダーレンで1980年代から目撃が続く謎の光。1983年に始まった調査、1984年冬のレーダー観測、世界の鬼火伝承、2014年の電池説、1998年からの自動観測所までをたどって分解します。場面は当チャンネル独自のイメージアニメーションです。",
+ "sources": [
+  "Wikipedia「Hessdalen lights」 https://en.wikipedia.org/wiki/Hessdalen_lights",
+  "Arnfinn Christensen「Little valley – a giant battery?」Science Norway 2014-05-13 https://www.sciencenorway.no/electricity-forskningno-geology/little-valley--a-giant-battery/1401223",
+  "Sarah Zhang「Why Mysterious UFO-Like Lights Glow in This Norwegian Valley」Gizmodo 2014-05-13 https://gizmodo.com/why-mysterious-ufo-like-lights-glow-in-this-norwegian-v-1575731405",
+  "「Hessdalen Lights」Historic Mysteries https://www.historicmysteries.com/science/hessdalen-lights/40226/",
+  "「Hessdalen Lights: Natural Phenomenon or Extraterrestrial Signals?」Discovery UK 2023-09-18 https://www.discoveryuk.com/mysteries/hessdalen-lights-natural-phenomenon-or-extraterrestrial-signals/",
+  "Project Hessdalen「About」 https://www.hessdalen.org/home/about",
+  "Erling Strand「Project Hessdalen」EGU General Assembly 2011 https://presentations.copernicus.org/EGU2011/EGU2011-9137_presentation.pdf"
+ ],
+ "scenes": {
+  "hook": "Snowy Norwegian valley at night, dark pine slopes, a bright white-yellow ball of light hovering low over the valley floor, a smaller red light beside it, stars.",
+  "ch1": "Wide snowy valley at dusk with a winding frozen river, scattered farmhouses with lit windows, mountains, drifting clouds.",
+  "ch1b": "Night sky above a ridge: several lights in white, yellow and red, one hovering, one swaying, one streaking fast.",
+  "ch2": "Field camp in the snow at night: tents and a small hut, a radar dish rotating, a lantern, snowfall.",
+  "ch2b": "Instrument panel close-up: radar scope with sweep and a blip, a seismograph needle, a magnetometer dial.",
+  "ch3": "Marshland at night with reeds and mist, small floating flame-like lights (will-o'-the-wisp) drifting.",
+  "ch3b": "Old Japanese-style village path at night with paper lantern, a row of foxfire lights along the distant hills.",
+  "ch4": "Cross-section diagram of the valley: iron/zinc rock on one side, copper rock on the other, the river between, electric sparks.",
+  "ch4b": "River close-up at night with flowing water, rising glowing bubbles and faint sparks above it.",
+  "ch5": "Small automatic observation hut on a snowy hill, camera on a mast turning, a blinking status light, aurora above.",
+  "ch5b": "Computer monitor with a live camera feed of the dark valley and a light appearing, data graph scrolling."
+ },
+ "motion": {
+  "hook": "Integer-cycle loop: camera drift, two moving elements, light flicker.",
+  "ch1": "Integer-cycle loop: camera drift, two moving elements, light flicker.",
+  "ch1b": "Integer-cycle loop: camera drift, two moving elements, light flicker.",
+  "ch2": "Integer-cycle loop: camera drift, two moving elements, light flicker.",
+  "ch2b": "Integer-cycle loop: camera drift, two moving elements, light flicker.",
+  "ch3": "Integer-cycle loop: camera drift, two moving elements, light flicker.",
+  "ch3b": "Integer-cycle loop: camera drift, two moving elements, light flicker.",
+  "ch4": "Integer-cycle loop: camera drift, two moving elements, light flicker.",
+  "ch4b": "Integer-cycle loop: camera drift, two moving elements, light flicker.",
+  "ch5": "Integer-cycle loop: camera drift, two moving elements, light flicker.",
+  "ch5b": "Integer-cycle loop: camera drift, two moving elements, light flicker."
+ },
+ "lines": [
+  {
+   "c": "mimei",
+   "bgm": "ominous",
+   "t": "ノルウェーの谷に、光が浮かぶ。",
+   "scene": "hook",
+   "fx": "pulse"
+  },
+  {
+   "c": "mimei",
+   "bgm": "ominous",
+   "t": "何十年も現れ続ける、白や赤の光。科学者が見張っても、正体はまだ分からない。"
+  },
+  {
+   "c": "hasu",
+   "bgm": "ominous",
+   "t": "……谷が、光ってる……",
+   "fx": "pulse,red"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "先に結論。ヘスダーレンの光は、宇宙人の乗り物ではなく、まだ仕組みが決まっていない自然現象だと考えられています。一部は、星や車のライトの見間違いでした。",
+   "telop": "自然現象？",
+   "fx": "zoom"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "未明新聞のミメイです。今日は、ヘスダーレンの光を部品ごとに分解します。",
+   "scene": ""
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "第一面。何が起きたのか、です。舞台は、ノルウェーの中部にある、長さ12キロほどの細長い谷、ヘスダーレンです。",
+   "chapter": "出来事：光が群れた冬",
+   "scene": "ch1",
+   "telop": "ヘスダーレン",
+   "fx": "fog"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "古い鉱山の町ロロスの近くにある、山と森に囲まれた静かな谷です。冬は長く、夜になると、あたりは真っ暗になります。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "この谷では、1981年より前から、空に光を見たという話がぽつぽつとあったとされます。けれど、本当の騒ぎは、その後に始まりました。谷の人々も驚くほどの数だったのです。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "1981年の12月ごろから、光の目撃が急に増えたのです。多いときには、一週間に15回から20回も見られたと伝えられています。",
+   "telop": "週に20回",
+   "fx": ""
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "うわさを聞いた人々が、遠くから車でやって来て、寒い夜の谷で光が出るのを待ちました。夜通し見張る観光客まで現れたのです。小さな谷は、一気に有名になりました。"
+  },
+  {
+   "c": "yomi",
+   "bgm": "normal",
+   "t": "どんな光なんですか？",
+   "scene": "ch1b"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "色は、白や黄色、ときには赤。山の上だけでなく、尾根より低い谷の中に浮かぶこともありました。",
+   "telop": "白・黄・赤"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "ある光は、空中にじっと止まっています。別の光は、ゆらゆらと揺れ、ときには、目で追えないほどの速さで動いたといいます。",
+   "fx": "flicker"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "光っている時間もばらばらです。ほんの数秒で消えるものもあれば、一時間以上も浮かび続けたものもあったとされます。",
+   "fx": ""
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "昼間に見たという報告まであります。ただの星や飛行機にしては、あまりに変わった動きでした。だからこそ、人々は宇宙人の乗り物を思い浮かべたのです。"
+  },
+  {
+   "c": "hasu",
+   "bgm": "normal",
+   "t": "……また、出た……",
+   "fx": "pulse,red"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "第二面。調査の始まりです。目撃があまりに多かったため、この光を本気で調べようという人たちが現れました。",
+   "chapter": "調査：雪の谷の観測隊",
+   "scene": "ch2"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "1983年、ノルウェーとスウェーデンのUFO研究団体が中心になって、プロジェクト・ヘスダーレンが始まります。",
+   "telop": "1983年"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "中心となった一人が、エンジニアのエアリング・ストランドです。のちに、ノルウェーのエストフォル大学で、この光の研究を続けることになります。"
+  },
+  {
+   "c": "yomi",
+   "bgm": "normal",
+   "t": "どうやって調べたんですか？",
+   "scene": "ch2b"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "翌1984年の冬、およそ5週間にわたって、雪の谷で泊まり込みの観測が行われました。軍の協力もあったとされます。",
+   "telop": "1984年冬",
+   "fx": "fog"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "持ち込まれたのは、レーダー、地震計、磁力計、放射線を測る計器、そして光の成分を調べるカメラなど、本格的な道具でした。",
+   "fx": "scan"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "この観測で、正体の分からない光として記録されたのは、53件だったとされます。レーダーに映った例もありました。",
+   "telop": "53件の光",
+   "fx": ""
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "観測の期間中に寄せられた報告は、もっとたくさんありました。けれど、その多くは、星や飛行機など、説明のつくものだったとされます。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "つまり、この光は、ただのうわさ話ではありません。機械にも記録された、本物の現象だったのです。ここから、谷の光は科学の研究の対象になっていきます。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "ただし、記録できたことと、正体が分かったことは別の話です。光は、調査隊の前に現れても、その理由までは教えてくれませんでした。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "第三面。古い部品です。夜の山や沼に、正体の分からない光が浮かぶ。実はこれは、世界中で昔から語られてきた、とてもありふれた話なのです。",
+   "chapter": "古い部品：夜道の火の玉",
+   "scene": "ch3"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "日本では、鬼火や狐火と呼ばれてきました。夜の野山に、いくつもの火の玉が並んで見える、という言い伝えです。",
+   "telop": "鬼火・狐火"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "鬼火は、雨の夜に、墓地や沼のそばで見られると言われてきました。青白い炎が、音もなく宙を漂うのです。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "ヨーロッパにも、沼地にゆらめく光の伝説があります。旅人を道から迷わせる、いたずら者の灯りだと考えられていました。",
+   "fx": "fog"
+  },
+  {
+   "c": "yomi",
+   "bgm": "normal",
+   "t": "どこの国にも、あるんですね。",
+   "scene": "ch3b",
+   "fx": ""
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "はい。暗い場所に、理由の分からない光が見える。それだけで、人は魂や妖怪、あるいは宇宙からの乗り物を思い浮かべます。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "昔の人は、それを死者の魂や化け物の灯りと呼びました。20世紀の人々は、同じような光をUFOと呼ぶようになったのです。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "ヘスダーレンの光も、最初はUFOとして注目されました。けれど、この谷が特別なのは、光が同じ場所に、何度も繰り返し現れたことでした。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "一度きりの目撃なら、確かめようがありません。でも、何度も現れるなら、機械を置いて待つことができる。ここが、ほかの伝説との大きな違いです。"
+  },
+  {
+   "c": "hasu",
+   "bgm": "normal",
+   "t": "……待っていれば、来る……",
+   "fx": "pulse,red"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "第四面。決め手となる謎です。では、この光の正体は何なのか。研究者たちは、いくつもの説を出してきました。",
+   "chapter": "謎：谷は巨大な電池か",
+   "scene": "ch4"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "まず、見間違いの説です。調べていくと、一部の光は、星や飛行機、遠くを走る車のライトだったことが分かりました。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "けれど、それだけでは説明できない光が残りました。そこで注目されたのが、谷そのものの性質です。",
+   "fx": ""
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "2014年、イタリアの研究者が、ある説を発表しました。谷全体が、巨大な電池のように働いているのではないか、というものです。",
+   "short": true,
+   "telop": "電池説"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "谷の片側の斜面には鉄や亜鉛を含む岩、反対側には銅を含む岩があります。その間を、ヘシャという川が流れています。"
+  },
+  {
+   "c": "yomi",
+   "bgm": "normal",
+   "t": "それが、電池になるんですか？",
+   "scene": "ch4b"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "谷には古い鉱山の跡があり、そこから流れ出た成分で、川の水が電気を通しやすくなっていると考えられています。両側の岩と川で、電池の形ができるのです。",
+   "short": true
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "つまり、地面の下で、谷そのものが静かに電気を生み出しているのかもしれない、というわけです。発表した研究者は、川の両側に石を置いて電気が流れることも確かめたと伝えられています。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "そこで生まれた電気の力で、空気中の小さな粒やガスが光るのではないか。これが、電池説の考え方です。",
+   "fx": "flicker"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "ほかにも、空中の塵やガスが燃えている、あるいは電気を帯びて光っている、という説もあります。",
+   "fx": ""
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "ただし、どの説も、すべての光をまだ説明しきれてはいません。謎の答えは、いくつかの候補にしぼられつつある、という段階なのです。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "第五面。その後の展開です。1980年代の騒ぎが落ち着いても、研究は終わりませんでした。",
+   "chapter": "その後：無人の観測所",
+   "scene": "ch5"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "1998年、谷に、自動で光を見張る観測所が作られました。カメラや計器を置き、人がいない夜も、光を記録し続けるのです。",
+   "telop": "1998年",
+   "fx": "scan"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "観測所には、カメラだけでなく、電波や磁気を測る装置も置かれ、光が出たときに周りで何が起きているのかを調べています。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "この観測所を中心になって動かしてきたのが、エストフォル大学のエンジニアたちです。",
+   "fx": ""
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "2000年代に入ると、イタリアの研究者たちも加わりました。物理学者たちが、光の色を細かく分けて、その成分を調べようとしたのです。",
+   "telop": "イタリア"
+  },
+  {
+   "c": "yomi",
+   "bgm": "normal",
+   "t": "今も、光は出ているんですか？",
+   "scene": "ch5b"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "はい。ただ、数はずっと減りました。2010年ごろには、一年に10回から20回ほどの目撃にとどまるとされます。",
+   "telop": "年に10〜20回"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "1980年代の、週に20回という頃と比べると、ずいぶん静かになりました。それでも、光は消えてはいないのです。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "観測所のカメラは、今も夜の谷を見つめています。いつか、光が生まれる瞬間を、はっきりと記録するために。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "正体の分からない光を、何十年も科学の目で追い続けている。それ自体が、この谷のいちばん不思議なところかもしれません。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "第六面。まとめです。ヘスダーレンの光が、世界的な謎になった理由を、三つの条件に分けます。",
+   "chapter": "まとめ：謎の光の条件",
+   "scene": ""
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "一つ目は、暗くて静かな場所だったことです。人の明かりが少ない谷では、小さな光でもよく目立ち、遠くからでも見つけられました。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "二つ目は、同じ場所で何度も繰り返し現れたことです。だからこそ人が集まり、機械を置いて待つことができました。"
+  },
+  {
+   "c": "yomi",
+   "bgm": "normal",
+   "t": "三つ目は？"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "三つ目は、すぐには答えが出なかったことです。見間違いで片づけられない光が残ったから、人々は、宇宙や地球の不思議を思い浮かべ続けました。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "答えが出ないからこそ、人はそれぞれ、自分の好きな物語を、その光に重ねることができたのです。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "見えやすい暗さ、くり返し、そして答えの出ない謎。この三つがそろうと、一つの谷の光は、世界中が注目する伝説になります。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "ending",
+   "t": "もう一度、結論です。ヘスダーレンの光は、宇宙人の乗り物ではなく、まだ仕組みが決まっていない自然現象だと考えられています。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "ending",
+   "t": "それでも、冬の夜の谷に、音もなく浮かぶ光を見たら、誰でも空を見上げたまま、動けなくなってしまうでしょう。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "ending",
+   "t": "次回は、ニンゲン。南極の海に白い巨大な人型の生き物がいるという噂を分解します。"
+  },
+  {
+   "c": "yomi",
+   "bgm": "ending",
+   "t": "……選ばれたのは、あなたです。チャンネル登録、お願いします。"
+  },
+  {
+   "c": "hasu",
+   "bgm": "ending",
+   "t": "……谷が、光ってる……"
+  }
+ ]
+}
