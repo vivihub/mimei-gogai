@@ -1,0 +1,409 @@
+{
+  "id": "hessdalen",
+  "folder": "mimei_hessdalen_20270101",
+  "source_file": "short.mp4",
+  "output_file": "short_th.mp4",
+  "title": "แสงปริศนาแห่งเฮสดาเลน",
+  "hook": "แสงลอยในหุบเขา\nตัวจริงคืออะไร?",
+  "caption": "【ข่าวประหลาด】แสงปริศนาแห่งเฮสดาเลน｜แสงลอยในหุบเขา ตัวจริงคืออะไร?\n\nในหุบเขาเฮสดาเลน ประเทศนอร์เวย์ มีแสงสีขาว เหลือง และแดงลอยอยู่กลางอากาศมาหลายสิบปี ช่วงปี 1981 ถึง 1984 มีคนเห็นมากถึงสัปดาห์ละ 15 ถึง 20 ครั้ง นักวิทยาศาสตร์ตั้งสถานีเฝ้าดูอัตโนมัติไว้ตั้งแต่ปี 1998\n\nสรุปก่อนเลย: ไม่ใช่ยานของมนุษย์ต่างดาว แต่น่าจะเป็นปรากฏการณ์ธรรมชาติที่ยังอธิบายกลไกไม่ได้ และบางส่วนเป็นแค่ดาวหรือไฟรถที่มองผิดไป\nทำไมหุบเขานี้ถึงเรืองแสง? ดูทฤษฎีแบตเตอรี่ยักษ์ในคลิป\n\nพากย์ไทยเต็มเรื่อง ฟังจบในคลิปเดียว 🔔 กดติดตาม @ikaihousou_thailand ตอนใหม่ทุกวัน\n\nเสียงพากย์: AI (Microsoft Neural TTS) · แอนิเมชันสร้างอัตโนมัติ · อ้างอิง: Wikipedia “Hessdalen lights”, Science Norway, Project Hessdalen\n\n#แสงเฮสดาเลน #HessdalenLights #นอร์เวย์ #แสงปริศนา #ยูเอฟโอ #เรื่องลี้ลับ #ตำนาน #ปรากฏการณ์ธรรมชาติ #เรื่องเล่า #สถานีลี้ลับ #พากย์ไทย",
+  "language": "th-TH",
+  "voices": {
+    "mimei": {
+      "voice": "th-TH-NiwatNeural",
+      "rate": "+6%",
+      "pitch": "+0Hz",
+      "name": "มิเมอิ"
+    },
+    "hasu": {
+      "voice": "th-TH-NiwatNeural",
+      "rate": "-14%",
+      "pitch": "-22Hz",
+      "name": "ฮาสุ"
+    },
+    "yomi": {
+      "voice": "Kanya",
+      "engine": "macOS say",
+      "locale": "th_TH",
+      "words_per_minute": 185,
+      "name": "โยมิ"
+    }
+  },
+  "source_method": "Translated from the Japanese script (episodes/hessdalen.json short selection: lines 0,1,2,3,39,42). Final hasu line reuses a hasu line from the main episode, no factual claim.",
+  "adaptation_note_ja": "結論行の後半をヨミ（立ち絵）に再配分。最後のハスの一言は本編のハスの台詞「待っていれば、来る」。visual の秒数は元ショートの字幕の切り替わりを測って入れた。",
+  "reference_video": "../mimei_chupacabra_20261231/short_th.mp4",
+  "lines": [
+    {
+      "c": "mimei",
+      "t": "ที่หุบเขาในนอร์เวย์ มีแสงลอยอยู่กลางอากาศ",
+      "source_jp": "ノルウェーの谷に、光が浮かぶ。",
+      "manual_lines": [
+        "ที่หุบเขาในนอร์เวย์",
+        "มีแสงลอยอยู่กลางอากาศ"
+      ],
+      "visual": {
+        "kind": "source_video",
+        "source_start": 0.1,
+        "source_end": 4.6
+      },
+      "audio_file": "thai_qa/audio/00_timed.wav",
+      "audio_seconds": 3.46875,
+      "frames": 110,
+      "start_seconds": 0.0,
+      "end_seconds": 3.6666666666666665,
+      "subtitle_lines": [
+        "ที่หุบเขาในนอร์เวย์",
+        "มีแสงลอยอยู่กลางอากาศ"
+      ],
+      "subtitle_boxes": [
+        [
+          60,
+          1525,
+          385,
+          1583
+        ],
+        [
+          60,
+          1589,
+          516,
+          1639
+        ]
+      ]
+    },
+    {
+      "c": "mimei",
+      "t": "แสงสีขาวและสีแดงที่ปรากฏมาหลายสิบปี แม้นักวิทยาศาสตร์จะเฝ้าดู ก็ยังไม่รู้ว่ามันคืออะไร",
+      "source_jp": "何十年も現れ続ける、白や赤の光。科学者が見張っても、正体はまだ分からない。",
+      "manual_lines": [
+        "แสงสีขาวและสีแดงที่ปรากฏมาหลายสิบปี",
+        "แม้นักวิทยาศาสตร์จะเฝ้าดู",
+        "ก็ยังไม่รู้ว่ามันคืออะไร"
+      ],
+      "visual": {
+        "kind": "source_video",
+        "source_start": 2.6,
+        "source_end": 8.9
+      },
+      "audio_file": "thai_qa/audio/01_timed.wav",
+      "audio_seconds": 7.438541666666667,
+      "frames": 229,
+      "start_seconds": 3.6666666666666665,
+      "end_seconds": 11.3,
+      "subtitle_lines": [
+        "แสงสีขาวและสีแดงที่ปรากฏมาหลายสิบปี",
+        "แม้นักวิทยาศาสตร์จะเฝ้าดู",
+        "ก็ยังไม่รู้ว่ามันคืออะไร"
+      ],
+      "subtitle_boxes": [
+        [
+          60,
+          1525,
+          789,
+          1581
+        ],
+        [
+          60,
+          1589,
+          523,
+          1639
+        ],
+        [
+          60,
+          1653,
+          436,
+          1703
+        ]
+      ]
+    },
+    {
+      "c": "hasu",
+      "t": "หุบเขา... กำลังเรืองแสง...",
+      "source_jp": "……谷が、光ってる……",
+      "visual": {
+        "kind": "source_video",
+        "source_start": 9.1,
+        "source_end": 11.2
+      },
+      "audio_file": "thai_qa/audio/02_timed.wav",
+      "audio_seconds": 2.9650416666666666,
+      "frames": 95,
+      "start_seconds": 11.3,
+      "end_seconds": 14.466666666666667,
+      "subtitle_lines": [
+        "หุบเขา... กำลังเรืองแสง..."
+      ],
+      "subtitle_boxes": [
+        [
+          60,
+          1525,
+          523,
+          1573
+        ]
+      ]
+    },
+    {
+      "c": "mimei",
+      "t": "บอกข้อสรุปก่อนเลย แสงเฮสดาเลนไม่ใช่ยานของมนุษย์ต่างดาว",
+      "source_jp": "先に結論。ヘスダーレンの光は、宇宙人の乗り物ではなく、",
+      "manual_lines": [
+        "บอกข้อสรุปก่อนเลย",
+        "แสงเฮสดาเลน",
+        "ไม่ใช่ยานของมนุษย์ต่างดาว"
+      ],
+      "visual": {
+        "kind": "source_video",
+        "source_start": 11.3,
+        "source_end": 17.5
+      },
+      "audio_file": "thai_qa/audio/03_timed.wav",
+      "audio_seconds": 4.686083333333333,
+      "frames": 146,
+      "start_seconds": 14.466666666666667,
+      "end_seconds": 19.333333333333332,
+      "subtitle_lines": [
+        "บอกข้อสรุปก่อนเลย",
+        "แสงเฮสดาเลน",
+        "ไม่ใช่ยานของมนุษย์ต่างดาว"
+      ],
+      "subtitle_boxes": [
+        [
+          60,
+          1525,
+          416,
+          1575
+        ],
+        [
+          60,
+          1589,
+          317,
+          1616
+        ],
+        [
+          60,
+          1653,
+          551,
+          1703
+        ]
+      ]
+    },
+    {
+      "c": "yomi",
+      "t": "แต่น่าจะเป็นปรากฏการณ์ธรรมชาติที่ยังอธิบายกลไกไม่ได้ บางส่วนเป็นแค่ดาวหรือไฟรถที่มองผิดไป",
+      "source_jp": "まだ仕組みが決まっていない自然現象だと考えられています。一部は、星や車のライトの見間違いでした。",
+      "manual_lines": [
+        "แต่น่าจะเป็นปรากฏการณ์ธรรมชาติ",
+        "ที่ยังอธิบายกลไกไม่ได้",
+        "บางส่วนเป็นแค่ดาวหรือไฟรถที่มองผิดไป"
+      ],
+      "visual": {
+        "kind": "portrait",
+        "source_start": null,
+        "source_end": null
+      },
+      "audio_file": "thai_qa/audio/04_timed.wav",
+      "audio_seconds": 9.497416666666666,
+      "frames": 291,
+      "start_seconds": 19.333333333333332,
+      "end_seconds": 29.033333333333335,
+      "subtitle_lines": [
+        "แต่น่าจะเป็นปรากฏการณ์ธรรมชาติ",
+        "ที่ยังอธิบายกลไกไม่ได้",
+        "บางส่วนเป็นแค่ดาวหรือไฟรถที่มองผิดไป"
+      ],
+      "subtitle_boxes": [
+        [
+          60,
+          1525,
+          679,
+          1573
+        ],
+        [
+          60,
+          1589,
+          443,
+          1636
+        ],
+        [
+          60,
+          1653,
+          782,
+          1700
+        ]
+      ]
+    },
+    {
+      "c": "mimei",
+      "t": "ปี 2014 นักวิจัยชาวอิตาลีเสนอทฤษฎีว่า ทั้งหุบเขาอาจทำงานเหมือนแบตเตอรี่ขนาดยักษ์",
+      "source_jp": "2014年、イタリアの研究者が、ある説を発表しました。谷全体が、巨大な電池のように働いているのではないか、というものです。",
+      "manual_lines": [
+        "ปี 2014 นักวิจัยชาวอิตาลีเสนอทฤษฎีว่า",
+        "ทั้งหุบเขาอาจทำงาน",
+        "เหมือนแบตเตอรี่ขนาดยักษ์"
+      ],
+      "visual": {
+        "kind": "source_video",
+        "source_start": 22.8,
+        "source_end": 32.4
+      },
+      "audio_file": "thai_qa/audio/05_timed.wav",
+      "audio_seconds": 7.358583333333334,
+      "frames": 227,
+      "start_seconds": 29.033333333333335,
+      "end_seconds": 36.6,
+      "subtitle_lines": [
+        "ปี 2014 นักวิจัยชาวอิตาลีเสนอทฤษฎีว่า",
+        "ทั้งหุบเขาอาจทำงาน",
+        "เหมือนแบตเตอรี่ขนาดยักษ์"
+      ],
+      "subtitle_boxes": [
+        [
+          60,
+          1525,
+          760,
+          1573
+        ],
+        [
+          60,
+          1589,
+          411,
+          1645
+        ],
+        [
+          60,
+          1653,
+          545,
+          1700
+        ]
+      ]
+    },
+    {
+      "c": "mimei",
+      "t": "ในหุบเขามีเหมืองเก่า สารที่ไหลออกมาทำให้น้ำในแม่น้ำนำไฟฟ้าได้ดีขึ้น หินสองฝั่งกับแม่น้ำจึงกลายเป็นแบตเตอรี่",
+      "source_jp": "谷には古い鉱山の跡があり、そこから流れ出た成分で、川の水が電気を通しやすくなっていると考えられています。両側の岩と川で、電池の形ができるのです。",
+      "manual_lines": [
+        "ในหุบเขามีเหมืองเก่า",
+        "สารที่ไหลออกมาทำให้น้ำในแม่น้ำ",
+        "นำไฟฟ้าได้ดีขึ้น",
+        "หินสองฝั่งกับแม่น้ำจึงกลายเป็นแบตเตอรี่"
+      ],
+      "visual": {
+        "kind": "source_video",
+        "source_start": 32.6,
+        "source_end": 43.7
+      },
+      "audio_file": "thai_qa/audio/06_timed.wav",
+      "audio_seconds": 8.206125,
+      "frames": 252,
+      "start_seconds": 36.6,
+      "end_seconds": 45.0,
+      "subtitle_lines": [
+        "ในหุบเขามีเหมืองเก่า",
+        "สารที่ไหลออกมาทำให้น้ำในแม่น้ำ",
+        "นำไฟฟ้าได้ดีขึ้น",
+        "หินสองฝั่งกับแม่น้ำจึงกลายเป็นแบตเตอรี่"
+      ],
+      "subtitle_boxes": [
+        [
+          60,
+          1525,
+          426,
+          1575
+        ],
+        [
+          60,
+          1589,
+          634,
+          1636
+        ],
+        [
+          60,
+          1653,
+          323,
+          1700
+        ],
+        [
+          60,
+          1717,
+          802,
+          1764
+        ]
+      ]
+    },
+    {
+      "c": "hasu",
+      "t": "รอไว้... เดี๋ยว... มันก็มา...",
+      "source_jp": "（追加、本編のハスの台詞）……待っていれば、来る……",
+      "visual": {
+        "kind": "source_video",
+        "source_start": 9.1,
+        "source_end": 11.2
+      },
+      "audio_file": "thai_qa/audio/07_timed.wav",
+      "audio_seconds": 3.4167916666666667,
+      "frames": 108,
+      "start_seconds": 45.0,
+      "end_seconds": 48.6,
+      "subtitle_lines": [
+        "รอไว้... เดี๋ยว... มันก็มา..."
+      ],
+      "subtitle_boxes": [
+        [
+          60,
+          1525,
+          504,
+          1572
+        ]
+      ]
+    }
+  ],
+  "measured_jp_subtitle_boundaries": {
+    "line0_mimei": [
+      0,
+      2.5
+    ],
+    "line1_mimei": [
+      2.5,
+      9.03
+    ],
+    "line2_hasu": [
+      9.03,
+      11.27
+    ],
+    "line3_mimei_conclusion": [
+      11.27,
+      22.77
+    ],
+    "line39_mimei": [
+      22.77,
+      32.53
+    ],
+    "line42_mimei": [
+      32.53,
+      43.87
+    ],
+    "end_card": [
+      43.87,
+      46.37
+    ]
+  },
+  "post_tts_tempo": 0.9068027210884353,
+  "duration_seconds": 51.6,
+  "audio_mix": {
+    "original_japanese_audio_included": false,
+    "bgm": "bgm/ominous.mp3",
+    "bgm_rms_dbfs": -33,
+    "voice_max_concurrency": 1,
+    "peak_linear": 0.873382568359375
+  },
+  "status": "scheduled 2027-01-01 22:00 JST (異界放送 Thailand)",
+  "font_rendering": {
+    "fonts": [
+      "Noto Serif Thai Bold",
+      "Noto Sans Thai Bold"
+    ],
+    "shaper": "HarfBuzz + FreeType",
+    "thai_word_wrap": "PyThaiNLP newmm",
+    "missing_glyph_count": 0
+  },
+  "drive_file": "instagram_media/20270101_hessdalen_short_th_dub.mp4 (1v22j4jpKiiybq6CXp2Fz-R1P_CrAnJ_g)",
+  "metricool_post_id": 497058412
+}
