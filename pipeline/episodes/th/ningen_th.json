@@ -1,0 +1,401 @@
+{
+  "id": "ningen",
+  "folder": "mimei_ningen_20270102",
+  "source_file": "short.mp4",
+  "output_file": "short_th.mp4",
+  "title": "ยักษ์ขาวนิงเง็น",
+  "hook": "ยักษ์ขาวในทะเลน้ำแข็ง\nตัวจริงคืออะไร?",
+  "caption": "【ข่าวประหลาด】ยักษ์ขาวนิงเง็น｜ยักษ์ขาวในทะเลน้ำแข็ง ตัวจริงคืออะไร?\n\nมีข่าวลือว่าในทะเลแอนตาร์กติกามีสิ่งมีชีวิตสีขาวรูปร่างคล้ายคน ยาว 20 ถึง 30 เมตร ลูกเรือเรือวิจัยวาฬญี่ปุ่นเห็นมันตอนกลางคืน ปี 2007 นิตยสารลี้ลับของญี่ปุ่นนำภาพดาวเทียมนอกชายฝั่งนามิเบียมาลงจนเป็นกระแส\n\nสรุปก่อนเลย: ไม่ใช่สัตว์ที่ยืนยันว่ามีจริง แต่น่าจะเป็นตำนานเมืองยุคใหม่ที่แพร่มาจากเว็บบอร์ดญี่ปุ่นในช่วงปี 2000\nตัวจริงคือภูเขาน้ำแข็งหรือวาฬ? ดูในคลิป\n\nพากย์ไทยเต็มเรื่อง ฟังจบในคลิปเดียว 🔔 กดติดตาม @ikaihousou_thailand ตอนใหม่ทุกวัน\n\nเสียงพากย์: AI (Microsoft Neural TTS) · แอนิเมชันสร้างอัตโนมัติ · อ้างอิง: Wikipedia “Ningen (folklore)”, Pink Tentacle, All That's Interesting\n\n#นิงเง็น #Ningen #แอนตาร์กติกา #สัตว์ลึกลับ #ตำนานเมือง #เรื่องลี้ลับ #เรื่องหลอน #ตำนาน #เรื่องเล่า #สถานีลี้ลับ #พากย์ไทย",
+  "language": "th-TH",
+  "voices": {
+    "mimei": {
+      "voice": "th-TH-NiwatNeural",
+      "rate": "+6%",
+      "pitch": "+0Hz",
+      "name": "มิเมอิ"
+    },
+    "hasu": {
+      "voice": "th-TH-NiwatNeural",
+      "rate": "-14%",
+      "pitch": "-22Hz",
+      "name": "ฮาสุ"
+    },
+    "yomi": {
+      "voice": "Kanya",
+      "engine": "macOS say",
+      "locale": "th_TH",
+      "words_per_minute": 185,
+      "name": "โยมิ"
+    }
+  },
+  "source_method": "Translated from the Japanese script (episodes/ningen.json short selection: lines 0,1,2,3,41,43). Final hasu line reuses a hasu line from the main episode, no factual claim.",
+  "adaptation_note_ja": "結論行の後半をヨミ（立ち絵）に再配分。最後のハスの一言は本編のハスの台詞「こっちを、向いた」。visual の秒数は元ショートの字幕の切り替わりを測って入れた。",
+  "reference_video": "../mimei_hessdalen_20270101/short_th.mp4",
+  "lines": [
+    {
+      "c": "mimei",
+      "t": "ในทะเลยามค่ำคืนของแอนตาร์กติกา มีเงาคนสีขาว",
+      "source_jp": "南極の夜の海に、白い人影。",
+      "manual_lines": [
+        "ในทะเลยามค่ำคืนของแอนตาร์กติกา",
+        "มีเงาคนสีขาว"
+      ],
+      "visual": {
+        "kind": "source_video",
+        "source_start": 0.1,
+        "source_end": 4.6
+      },
+      "audio_file": "thai_qa/audio/00_timed.wav",
+      "audio_seconds": 4.59875,
+      "frames": 144,
+      "start_seconds": 0.0,
+      "end_seconds": 4.8,
+      "subtitle_lines": [
+        "ในทะเลยามค่ำคืนของแอนตาร์กติกา",
+        "มีเงาคนสีขาว"
+      ],
+      "subtitle_boxes": [
+        [
+          60,
+          1525,
+          698,
+          1572
+        ],
+        [
+          60,
+          1589,
+          293,
+          1626
+        ]
+      ]
+    },
+    {
+      "c": "mimei",
+      "t": "ตัวยาวหลายสิบเมตร มีทั้งแขนและขา แต่บนใบหน้ามีแค่ตากับปาก",
+      "source_jp": "体長は数十メートル。手も足もあるのに、その顔には、目と口しかない。",
+      "manual_lines": [
+        "ตัวยาวหลายสิบเมตร",
+        "มีทั้งแขนและขา",
+        "แต่บนใบหน้ามีแค่ตากับปาก"
+      ],
+      "visual": {
+        "kind": "source_video",
+        "source_start": 3.0,
+        "source_end": 8.2
+      },
+      "audio_file": "thai_qa/audio/01_timed.wav",
+      "audio_seconds": 5.380958333333333,
+      "frames": 167,
+      "start_seconds": 4.8,
+      "end_seconds": 10.366666666666667,
+      "subtitle_lines": [
+        "ตัวยาวหลายสิบเมตร",
+        "มีทั้งแขนและขา",
+        "แต่บนใบหน้ามีแค่ตากับปาก"
+      ],
+      "subtitle_boxes": [
+        [
+          60,
+          1525,
+          427,
+          1561
+        ],
+        [
+          60,
+          1589,
+          333,
+          1634
+        ],
+        [
+          60,
+          1653,
+          547,
+          1692
+        ]
+      ]
+    },
+    {
+      "c": "hasu",
+      "t": "มัน... มองมาจากทะเล...",
+      "source_jp": "……海から、見てる……",
+      "visual": {
+        "kind": "source_video",
+        "source_start": 8.5,
+        "source_end": 10.5
+      },
+      "audio_file": "thai_qa/audio/02_timed.wav",
+      "audio_seconds": 3.037875,
+      "frames": 97,
+      "start_seconds": 10.366666666666667,
+      "end_seconds": 13.6,
+      "subtitle_lines": [
+        "มัน... มองมาจากทะเล..."
+      ],
+      "subtitle_boxes": [
+        [
+          60,
+          1525,
+          483,
+          1561
+        ]
+      ]
+    },
+    {
+      "c": "mimei",
+      "t": "บอกข้อสรุปก่อนเลย นิงเง็นไม่ใช่สัตว์ที่มีการยืนยันว่ามีอยู่จริงในแอนตาร์กติกา",
+      "source_jp": "先に結論。ニンゲンは、南極で実在が確かめられた生き物ではなく、",
+      "manual_lines": [
+        "บอกข้อสรุปก่อนเลย",
+        "นิงเง็นไม่ใช่สัตว์ที่มีการยืนยัน",
+        "ว่ามีอยู่จริงในแอนตาร์กติกา"
+      ],
+      "visual": {
+        "kind": "source_video",
+        "source_start": 10.7,
+        "source_end": 16.5
+      },
+      "audio_file": "thai_qa/audio/03_timed.wav",
+      "audio_seconds": 6.855291666666667,
+      "frames": 212,
+      "start_seconds": 13.6,
+      "end_seconds": 20.666666666666668,
+      "subtitle_lines": [
+        "บอกข้อสรุปก่อนเลย",
+        "นิงเง็นไม่ใช่สัตว์ที่มีการยืนยัน",
+        "ว่ามีอยู่จริงในแอนตาร์กติกา"
+      ],
+      "subtitle_boxes": [
+        [
+          60,
+          1525,
+          416,
+          1575
+        ],
+        [
+          60,
+          1589,
+          574,
+          1636
+        ],
+        [
+          60,
+          1653,
+          552,
+          1703
+        ]
+      ]
+    },
+    {
+      "c": "yomi",
+      "t": "แต่น่าจะเป็นตำนานเมืองยุคใหม่ ที่แพร่มาจากเว็บบอร์ดญี่ปุ่นในช่วงปี 2000",
+      "source_jp": "2000年代の日本のネット掲示板から広まった、現代の都市伝説だと考えられています。",
+      "manual_lines": [
+        "แต่น่าจะเป็นตำนานเมืองยุคใหม่",
+        "ที่แพร่มาจากเว็บบอร์ดญี่ปุ่น",
+        "ในช่วงปี 2000"
+      ],
+      "visual": {
+        "kind": "portrait",
+        "source_start": null,
+        "source_end": null
+      },
+      "audio_file": "thai_qa/audio/04_timed.wav",
+      "audio_seconds": 7.222125,
+      "frames": 223,
+      "start_seconds": 20.666666666666668,
+      "end_seconds": 28.1,
+      "subtitle_lines": [
+        "แต่น่าจะเป็นตำนานเมืองยุคใหม่",
+        "ที่แพร่มาจากเว็บบอร์ดญี่ปุ่น",
+        "ในช่วงปี 2000"
+      ],
+      "subtitle_boxes": [
+        [
+          60,
+          1525,
+          615,
+          1575
+        ],
+        [
+          60,
+          1589,
+          551,
+          1647
+        ],
+        [
+          60,
+          1653,
+          315,
+          1692
+        ]
+      ]
+    },
+    {
+      "c": "mimei",
+      "t": "ถ้าเห็นน้ำแข็งสีขาวลอยโยกไปมาในทะเลมืด ก็อาจดูเหมือนสัตว์กำลังขยับได้ ภาพส่วนใหญ่ก็ดูเหมือนภูเขาน้ำแข็ง",
+      "source_jp": "夜の暗い海で、波に揺れる白い氷を見れば、生き物が動いているように見えても、おかしくありません。写真の多くも、氷山のように見える、と指摘されてきました。",
+      "manual_lines": [
+        "ถ้าเห็นน้ำแข็งสีขาวลอยโยกไปมา",
+        "ในทะเลมืด ก็อาจดูเหมือนสัตว์กำลังขยับได้",
+        "ภาพส่วนใหญ่ก็ดูเหมือนภูเขาน้ำแข็ง"
+      ],
+      "visual": {
+        "kind": "source_video",
+        "source_start": 22.0,
+        "source_end": 32.8
+      },
+      "audio_file": "thai_qa/audio/05_timed.wav",
+      "audio_seconds": 8.703333333333333,
+      "frames": 267,
+      "start_seconds": 28.1,
+      "end_seconds": 37.0,
+      "subtitle_lines": [
+        "ถ้าเห็นน้ำแข็งสีขาวลอยโยกไปมา",
+        "ในทะเลมืด ก็อาจดูเหมือนสัตว์กำลังขยับได้",
+        "ภาพส่วนใหญ่ก็ดูเหมือนภูเขาน้ำแข็ง"
+      ],
+      "subtitle_boxes": [
+        [
+          60,
+          1525,
+          633,
+          1572
+        ],
+        [
+          60,
+          1589,
+          803,
+          1639
+        ],
+        [
+          60,
+          1653,
+          692,
+          1711
+        ]
+      ]
+    },
+    {
+      "c": "mimei",
+      "t": "ทะเลแอนตาร์กติกามีวาฬตัวใหญ่มากมาย บางคนเชื่อว่าคนเห็นวาฬสีขาวหรือวาฬที่สีผิวจางแล้วเข้าใจผิด",
+      "source_jp": "あります。南極の海には、大きなクジラがたくさんいます。白っぽいクジラや、体の色が抜けたクジラを見間違えた、という説もあります。",
+      "manual_lines": [
+        "ทะเลแอนตาร์กติกามีวาฬตัวใหญ่มากมาย",
+        "บางคนเชื่อว่าคนเห็นวาฬสีขาว",
+        "หรือวาฬที่สีผิวจางแล้วเข้าใจผิด"
+      ],
+      "visual": {
+        "kind": "source_video",
+        "source_start": 33.1,
+        "source_end": 42.3
+      },
+      "audio_file": "thai_qa/audio/06_timed.wav",
+      "audio_seconds": 7.924708333333333,
+      "frames": 244,
+      "start_seconds": 37.0,
+      "end_seconds": 45.13333333333333,
+      "subtitle_lines": [
+        "ทะเลแอนตาร์กติกามีวาฬตัวใหญ่มากมาย",
+        "บางคนเชื่อว่าคนเห็นวาฬสีขาว",
+        "หรือวาฬที่สีผิวจางแล้วเข้าใจผิด"
+      ],
+      "subtitle_boxes": [
+        [
+          60,
+          1525,
+          782,
+          1572
+        ],
+        [
+          60,
+          1589,
+          587,
+          1636
+        ],
+        [
+          60,
+          1653,
+          613,
+          1700
+        ]
+      ]
+    },
+    {
+      "c": "hasu",
+      "t": "มัน... หันมาทางนี้แล้ว...",
+      "source_jp": "（追加、本編のハスの台詞）……こっちを、向いた……",
+      "visual": {
+        "kind": "source_video",
+        "source_start": 8.5,
+        "source_end": 10.5
+      },
+      "audio_file": "thai_qa/audio/07_timed.wav",
+      "audio_seconds": 3.183291666666667,
+      "frames": 101,
+      "start_seconds": 45.13333333333333,
+      "end_seconds": 48.5,
+      "subtitle_lines": [
+        "มัน... หันมาทางนี้แล้ว..."
+      ],
+      "subtitle_boxes": [
+        [
+          60,
+          1525,
+          480,
+          1572
+        ]
+      ]
+    }
+  ],
+  "measured_jp_subtitle_boundaries": {
+    "line0_mimei": [
+      0,
+      2.9
+    ],
+    "line1_mimei": [
+      2.9,
+      8.37
+    ],
+    "line2_hasu": [
+      8.37,
+      10.6
+    ],
+    "line3_mimei_conclusion": [
+      10.6,
+      21.87
+    ],
+    "line41_mimei": [
+      21.87,
+      33.0
+    ],
+    "line43_mimei": [
+      33.0,
+      42.43
+    ],
+    "end_card": [
+      42.43,
+      44.9
+    ]
+  },
+  "post_tts_tempo": 0.8299319727891156,
+  "duration_seconds": 51.5,
+  "audio_mix": {
+    "original_japanese_audio_included": false,
+    "bgm": "bgm/ominous.mp3",
+    "bgm_rms_dbfs": -33,
+    "voice_max_concurrency": 1,
+    "peak_linear": 0.8329522013664246
+  },
+  "status": "scheduled 2027-01-02 22:00 JST (異界放送 Thailand)",
+  "font_rendering": {
+    "fonts": [
+      "Noto Serif Thai Bold",
+      "Noto Sans Thai Bold"
+    ],
+    "shaper": "HarfBuzz + FreeType",
+    "thai_word_wrap": "PyThaiNLP newmm",
+    "missing_glyph_count": 0
+  },
+  "drive_file": "instagram_media/20270102_ningen_short_th_dub.mp4 (1aeczqL5kFrUGni8Qo3PBXA2voN-ZveFe)",
+  "metricool_post_id": 498632591
+}
