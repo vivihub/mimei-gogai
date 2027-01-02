@@ -1,0 +1,456 @@
+{
+ "id": "ningen",
+ "title": "ニンゲン",
+ "subtitle": "南極の海に浮かぶ白い巨人",
+ "thumb_text": "南極の白い巨人／正体は？",
+ "category": "怪異新聞",
+ "summary": "南極の海に白い巨大な人型の生き物がいるという都市伝説、ニンゲン。2000年代の掲示板の書き込み、2007年の雑誌記事とナミビア沖の衛星写真、海坊主や人魚との共通点、氷山やクジラの見間違い説、その後のネットでの広がりまでをたどって分解します。場面は当チャンネル独自のイメージアニメーションです。",
+ "sources": [
+  "Wikipedia「Ningen (folklore)」 https://en.wikipedia.org/wiki/Ningen_(folklore)",
+  "「What Is The Ningen, The Mermaid-Like Cryptid Of Japanese Lore?」All That's Interesting 2026-07-03 https://allthatsinteresting.com/ningen",
+  "「Do Ningen Lurk in the Icy Waters of the Southern Ocean?」HowStuffWorks https://science.howstuffworks.com/science-vs-myth/strange-creatures/ningen.htm",
+  "「Ningen: Giant humanoid creatures of the Antarctic」Pink Tentacle 2010-01-06 https://pinktentacle.com/?p=5267",
+  "パルモ「南極海に存在する謎の巨大生物「ニンゲン」」カラパイア 2010-01-07 https://karapaia.com/archives/51580254.html",
+  "山口敏太郎「UMA図鑑 ニンゲン」東京スポーツ 2013-07-26 https://www.tokyo-sports.co.jp/articles/-/36201",
+  "Nitten Nair「Ningen」Mythlok 2024-09-09 https://mythlok.com/urban-legends/ningen/"
+ ],
+ "scenes": {
+  "hook": "Dark Antarctic sea at night, floating ice, a huge pale white humanoid silhouette rising from the water (no face detail except two dark eye spots), moonlight, mist.",
+  "ch1": "Research whaling ship on a dark icy sea at night, deck lights, searchlight beam sweeping, icebergs.",
+  "ch1b": "Underwater view: a vast pale white shape with long arms gliding below the surface, light rays from above, bubbles.",
+  "ch2": "Old CRT computer with an anonymous bulletin board thread scrolling (abstract text lines), dark room, keyboard glow.",
+  "ch2b": "Satellite map view of a dark ocean off a coastline, a small white human-like shape, zoom box, grid lines.",
+  "ch3": "Stormy night sea with a giant dark rounded silhouette (umibozu) rising near a small wooden boat with a lantern.",
+  "ch3b": "Old icebreaker ship among pack ice at dusk, smoke from funnel, a dark shape in the water nearby.",
+  "ch4": "Icebergs drifting in dark water under moonlight, waves making a white ice chunk look like it moves.",
+  "ch4b": "Whale surfacing and diving at night, pale back arching, spout mist, water splashes.",
+  "ch5": "Smartphone screen showing a grainy underwater video with a blurry white shape, view counter rising.",
+  "ch5b": "Desk with sketches of the white giant, a book and a globe with Antarctica, lamp light."
+ },
+ "motion": {
+  "hook": "Integer-cycle loop: camera drift, two moving elements, light flicker.",
+  "ch1": "Integer-cycle loop: camera drift, two moving elements, light flicker.",
+  "ch1b": "Integer-cycle loop: camera drift, two moving elements, light flicker.",
+  "ch2": "Integer-cycle loop: camera drift, two moving elements, light flicker.",
+  "ch2b": "Integer-cycle loop: camera drift, two moving elements, light flicker.",
+  "ch3": "Integer-cycle loop: camera drift, two moving elements, light flicker.",
+  "ch3b": "Integer-cycle loop: camera drift, two moving elements, light flicker.",
+  "ch4": "Integer-cycle loop: camera drift, two moving elements, light flicker.",
+  "ch4b": "Integer-cycle loop: camera drift, two moving elements, light flicker.",
+  "ch5": "Integer-cycle loop: camera drift, two moving elements, light flicker.",
+  "ch5b": "Integer-cycle loop: camera drift, two moving elements, light flicker."
+ },
+ "lines": [
+  {
+   "c": "mimei",
+   "bgm": "ominous",
+   "t": "南極の夜の海に、白い人影。",
+   "scene": "hook",
+   "fx": "pulse"
+  },
+  {
+   "c": "mimei",
+   "bgm": "ominous",
+   "t": "体長は数十メートル。手も足もあるのに、その顔には、目と口しかない。"
+  },
+  {
+   "c": "hasu",
+   "bgm": "ominous",
+   "t": "……海から、見てる……",
+   "fx": "pulse,red"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "先に結論。ニンゲンは、南極で実在が確かめられた生き物ではなく、2000年代の日本のネット掲示板から広まった、現代の都市伝説だと考えられています。",
+   "telop": "ネット発？",
+   "fx": "zoom"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "未明新聞のミメイです。今日は、ニンゲンを部品ごとに分解します。",
+   "scene": ""
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "第一面。どんな話なのか、です。舞台は、南極の冷たい海。調査のために南極へ向かった、日本の捕鯨船の話として語られてきました。",
+   "chapter": "出来事：南極の白い巨人",
+   "scene": "ch1",
+   "telop": "南極の海",
+   "fx": "fog"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "うわさによれば、ある夜、甲板にいた乗組員が、暗い海に浮かぶ白くて大きな影に気づきました。",
+   "fx": ""
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "最初は、どこかの国の潜水艦だと思ったそうです。ところが、船が近づくと、それは明らかに生き物の動きをしていました。",
+   "telop": "潜水艦？"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "船の明かりに照らされた白い体は、波の間からゆっくりと持ち上がり、まるでこちらを見ているようだった、とも語られます。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "そして、その白い影は、あっという間に海の中へ消えてしまった。話は、そう続きます。乗組員たちは、ただ黙って、暗い海を見つめるしかありませんでした。",
+   "fx": "pulse"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "目撃は、ほとんどが夜だったとされます。闇の中で、白い体だけがぼんやりと浮かび上がるのです。",
+   "fx": ""
+  },
+  {
+   "c": "yomi",
+   "bgm": "normal",
+   "t": "どんな姿なんですか？",
+   "scene": "ch1b"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "全身が真っ白で、つるりとした肌。大きさは20メートルから30メートルほど、と語られることが多い生き物です。",
+   "telop": "20〜30m"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "人のような腕や脚を持ち、手には五本の指がある、という話もあります。その一方で、脚の代わりに、人魚のような大きな尾びれを持つ、という話もあります。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "顔には、目と口だけ。鼻や耳は、はっきりしないと言われます。人に似ているのに、人ではない。その不気味さが、この話の芯なのです。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "海の中では長い腕をゆっくり動かし、クジラのように水面へ浮かび上がってくる、とも言われます。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "さらに、二つの上半身がくっついた姿だった、という報告まで語られています。話によって、姿がまるで違うのです。"
+  },
+  {
+   "c": "hasu",
+   "bgm": "normal",
+   "t": "……人の、形……",
+   "fx": "pulse,red"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "第二面。初出と広まり方です。この話が生まれたのは、海の上ではなく、インターネットの中でした。",
+   "chapter": "初出：掲示板から雑誌へ",
+   "scene": "ch2",
+   "fx": "scan"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "2000年代、日本の大きな匿名掲示板に、知り合いが調査捕鯨の船に乗っている、という人の書き込みがあったとされます。",
+   "telop": "2000年代"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "その書き込みによると、乗組員の間では、南極の海で、人の形をした謎のものを見たという話が、ひそかに語られている、というのです。",
+   "fx": ""
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "書き込みは、あくまで人から聞いた話、という形でした。それでも、調査捕鯨という言葉が、話に本当らしさを与えたのです。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "このうわさの中で、謎の生き物は、ニンゲン、あるいはヒトガタと呼ばれるようになりました。人間、そして人の形、という意味です。",
+   "telop": "ヒトガタ"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "名前が付いたことで、話はぐっと語りやすくなりました。正体の分からないものに名前が付くと、人はそれを、本当にいるもののように感じ始めるのです。"
+  },
+  {
+   "c": "yomi",
+   "bgm": "normal",
+   "t": "雑誌にも、載ったんですか？",
+   "scene": "ch2b"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "はい。2007年、オカルト雑誌のムーが、この話を取り上げました。そこで紹介されたのが、一枚の衛星写真です。",
+   "telop": "2007年"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "グーグルの地図サービスの画像に、アフリカのナミビア沖の海で、白い人のような形が写っている、というものでした。",
+   "fx": "scan"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "南極ではなく、大西洋の海です。それでも、白くて大きな人の形というだけで、ニンゲンではないか、と話題になりました。",
+   "fx": ""
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "こうして、掲示板の一つの書き込みは、雑誌の記事になり、さらに海外のサイトへと広がっていきました。日本発の、新しい怪物の誕生です。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "第三面。古い部品です。海に、人の形をした大きなものが現れる。実はこれは、とても古くからある話の形なのです。",
+   "chapter": "古い部品：海の巨人と人魚",
+   "scene": "ch3"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "日本には、海坊主という言い伝えがあります。夜の海に、黒くて大きな坊主頭が現れ、船を沈めようとする、という妖怪です。",
+   "telop": "海坊主",
+   "fx": "fog"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "ヨーロッパにも、人魚や、海の巨人の伝説がたくさんあります。人の上半身に、魚の尾。ニンゲンの、尾びれのある姿とよく似ています。",
+   "fx": ""
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "遠い海は、いつの時代も、怪物の住みかでした。霧の向こうの巨大な影を、船乗りたちは恐れ、語り伝えてきたのです。"
+  },
+  {
+   "c": "yomi",
+   "bgm": "normal",
+   "t": "南極の話は、ほかにもあるんですか？",
+   "scene": "ch3b"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "はい。1958年には、日本の南極観測船、宗谷の乗組員が、南極の海で見慣れない生き物を見た、という話も伝わっています。",
+   "telop": "1958年"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "これは、ニンゲンのうわさが広まるずっと前の話です。のちに、ニンゲンの先がけのように語られることもあります。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "人が行かない遠い海。そこには、まだ知られていない巨大な生き物がいるかもしれない。昔の船乗りたちが抱いた想像を、ネットの時代に受けついだのがニンゲンなのです。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "そして、姿を人に近づけたことで、ただの海の怪物よりも、ずっと不気味な存在になりました。"
+  },
+  {
+   "c": "hasu",
+   "bgm": "normal",
+   "t": "……こっちを、向いた……",
+   "fx": "pulse,red"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "第四面。決め手となる謎です。では、船乗りたちが見たという白い影は、いったい何だったのでしょうか。",
+   "chapter": "謎：白い影の正体は",
+   "scene": "ch4"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "まず、名前が挙がるのが氷山です。南極の海には、白い氷のかたまりがたくさん浮かんでいます。",
+   "fx": "fog"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "夜の暗い海で、波に揺れる白い氷を見れば、生き物が動いているように見えても、おかしくありません。写真の多くも、氷山のように見える、と指摘されてきました。",
+   "short": true,
+   "telop": "氷山"
+  },
+  {
+   "c": "yomi",
+   "bgm": "normal",
+   "t": "クジラの可能性は？",
+   "scene": "ch4b",
+   "fx": ""
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "あります。南極の海には、大きなクジラがたくさんいます。白っぽいクジラや、体の色が抜けたクジラを見間違えた、という説もあります。",
+   "short": true,
+   "telop": "白いクジラ"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "クジラは、海面に浮かんでは、すっと潜ります。近づくと海の中に消えた、という話にも、ぴったり合うのです。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "さらに、出回っている画像の多くは、目撃談をもとに作られた合成写真だと言われています。",
+   "fx": "scan"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "白い人の形を描き込んだ画像は、一度ネットに出ると、本物の写真のようにあちこちへ広がっていきます。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "そもそも、最初の話は、友人から聞いた、という形の書き込みでした。誰が見たのか、確かめる方法がないのです。",
+   "fx": ""
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "つまり、ニンゲンの正体は、氷山やクジラの見間違いと、ネットで作られた話と画像が重なったもの。そう考えるのが、いちばん自然なのです。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "第五面。その後の展開です。ニンゲンは、うわさで終わらず、ネットの人気者になっていきました。",
+   "chapter": "その後：ネットの怪物へ",
+   "scene": "ch5"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "2010年ごろには、海の中のニンゲンを写したという動画が、動画サイトに投稿され、大きな話題になりました。",
+   "telop": "2010年",
+   "fx": "scan"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "けれど、どの動画も、画質が粗く、何が写っているのか、はっきりとは分からないものばかりでした。",
+   "fx": ""
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "それでも、はっきり見えないことが、かえって想像をかき立てました。見る人が、白い影の中に、それぞれの怪物を見てしまうのです。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "2016年には、イギリスの新聞までが、ニンゲンの映像を取り上げました。日本の掲示板のうわさが、海の向こうのニュースになったのです。",
+   "telop": "2016年"
+  },
+  {
+   "c": "yomi",
+   "bgm": "normal",
+   "t": "今でも、人気なんですか？",
+   "scene": "ch5b"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "はい。多くの人が、白い巨人のイラストを描き、ゲームや動画の作品にも、よく似た生き物が登場するようになりました。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "2020年には、海外の研究者が論文で、ニンゲンを、ネットから生まれた現代の伝説の一つとして取り上げています。",
+   "telop": "2020年"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "本物の生き物としてではなく、人々がどうやって新しい怪物を作り出すのかを知るための、よい例として研究されたのです。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "南極の海で確かめられたことは一度もない。それでも、ニンゲンは、ネットの海の中で、今も生き続けているのです。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "第六面。まとめです。ニンゲンが、世界中に広まった理由を、三つの条件に分けます。",
+   "chapter": "まとめ：新しい怪物の条件",
+   "scene": ""
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "一つ目は、誰も確かめに行けない場所だったことです。南極の海は遠く、寒く、ふつうの人は行くことができません。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "二つ目は、本当らしく聞こえる語り手です。調査の船に乗っている人から聞いた、という話の形が、うわさに重みを与えました。"
+  },
+  {
+   "c": "yomi",
+   "bgm": "normal",
+   "t": "三つ目は？"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "三つ目は、人に似ているのに、人ではない姿です。白い肌と、目と口だけの顔。誰もが一目で、怖いと感じる形でした。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "確かめられない場所、それらしい語り手、そして人に似た不気味な姿。この三つがそろうと、一つの書き込みが、世界中で語られる怪物になります。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "normal",
+   "t": "怖い話は、本当かどうかよりも、誰かに話したくなるかどうかで広がっていきます。ニンゲンは、まさにその力を持っていたのです。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "ending",
+   "t": "もう一度、結論です。ニンゲンは、実在が確かめられた生き物ではなく、ネット掲示板から広まった現代の都市伝説だと考えられています。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "ending",
+   "t": "それでも、夜の南極の海で、白い影がこちらを向いたら。誰でも、その場から動けなくなってしまうでしょう。"
+  },
+  {
+   "c": "mimei",
+   "bgm": "ending",
+   "t": "次回は、オーク島の財宝。200年以上掘り続けても、底にたどり着けない謎の縦穴を分解します。"
+  },
+  {
+   "c": "yomi",
+   "bgm": "ending",
+   "t": "……選ばれたのは、あなたです。チャンネル登録、お願いします。"
+  },
+  {
+   "c": "hasu",
+   "bgm": "ending",
+   "t": "……海から、見てる……"
+  }
+ ]
+}
